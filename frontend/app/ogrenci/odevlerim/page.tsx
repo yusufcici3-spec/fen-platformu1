@@ -8,6 +8,7 @@ import { EmptyPanelState } from "@/components/ui/EmptyPanelState";
 import { useAuth } from "@/context/AuthContext";
 import { apiFetch } from "@/lib/api";
 import { Assignment } from "@/types/analysis";
+import { icerikAyir } from "@/lib/odevIcerik";
 
 const NAV_ITEMS = [
   { href: "/ogrenci", label: "Genel Bakış", icon: "🏠" },
@@ -65,6 +66,7 @@ function AssignmentsContent() {
           <div className="space-y-3">
             {assignments.map((a) => {
               const isOverdue = new Date(a.dueDate) < new Date() && !a.isCompleted;
+              const { text, link } = icerikAyir(a.description);
               return (
                 <div
                   key={a.id}
@@ -79,7 +81,12 @@ function AssignmentsContent() {
                   <div className="flex items-start justify-between gap-3">
                     <div>
                       <h3 className="font-semibold">{a.title}</h3>
-                      {a.description && <p className="mt-1 text-sm text-lab-inkMuted dark:text-lab-paper/60">{a.description}</p>}
+                      {text && <p className="mt-1 text-sm text-lab-inkMuted dark:text-lab-paper/60">{text}</p>}
+                      {link && (
+                        <Link href={link.href} className="mt-3 inline-block rounded-full bg-reaction px-5 py-2.5 text-sm font-bold text-white">
+                          ▶ {link.title} – Başla
+                        </Link>
+                      )}
                       <p className="mt-2 text-xs text-lab-inkMuted dark:text-lab-paper/50">
                         Son teslim: {new Date(a.dueDate).toLocaleDateString("tr-TR")}
                         {a.teacher && ` · ${a.teacher.firstName} ${a.teacher.lastName}`}

@@ -6,6 +6,7 @@ import { RequireRole } from "@/components/auth/RequireRole";
 import { DashboardShell } from "@/components/layout/DashboardShell";
 import { Card } from "@/components/ui/Card";
 import { DailyChallengesWidget } from "@/components/student/DailyChallengesWidget";
+import { PendingAssignments } from "@/components/student/PendingAssignments";
 import { BadgesWidget } from "@/components/student/BadgesWidget";
 import { useAuth } from "@/context/AuthContext";
 import { apiFetch } from "@/lib/api";
@@ -48,6 +49,8 @@ function StudentPanelContent() {
       <p className="mt-1 text-sm text-lab-inkMuted dark:text-lab-paper/60">
         {user?.classLevel}. sınıf öğrencisisin. İlerlemen aşağıda.
       </p>
+
+      <PendingAssignments />
 
       <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
         <Card>
