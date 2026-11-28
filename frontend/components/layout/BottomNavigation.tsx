@@ -5,11 +5,11 @@ import { usePathname } from "next/navigation";
 import styles from "./BottomNavigation.module.css";
 
 const links = [
-  { href: "/", label: "Ana Sayfa", icon: "⌂" },
-  { href: "/konu-tarama", label: "Konu Tarama\nTestleri", icon: "◎" },
-  { href: "/animasyonlar", label: "Animasyonlar", icon: "▷" },
-  { href: "/oyunlar", label: "Oyunlar", icon: "♧" },
-  { href: "/fasikuller", label: "Fasiküller", icon: "▤" },
+  { href: "/", label: ["Ana Sayfa"], icon: "⌂" },
+  { href: "/konu-tarama", label: ["Konu Tarama", "Testleri"], icon: "◎" },
+  { href: "/animasyonlar", label: ["Animasyonlar"], icon: "▷" },
+  { href: "/oyunlar", label: ["Oyunlar"], icon: "♧" },
+  { href: "/fasikuller", label: ["Fasiküller"], icon: "▤" },
 ];
 
 export function BottomNavigation() {
@@ -27,7 +27,7 @@ export function BottomNavigation() {
             className={`${styles.link} ${active ? styles.active : ""}`}
           >
             <span className={styles.icon} aria-hidden="true">{item.icon}</span>
-            <span>{item.label.split("\\n").map((part, index) => <span key={index}>{index > 0 && <br />}{part}</span>)}</span>
+            <span>{item.label.map((part) => <span className={styles.labelLine} key={part}>{part}</span>)}</span>
           </Link>
         );
       })}
