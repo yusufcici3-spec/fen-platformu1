@@ -12,16 +12,14 @@ export default function HomePage() {
   return (
     <>
       <Hero />
-
-      <section className="mx-auto grid max-w-7xl gap-5 px-4 py-12 sm:px-6 md:grid-cols-2 lg:px-8">
-        <DailyQuestion />
-        <DailyFact />
-      </section>
-
       <ClassesSection />
       <AnimationsSection />
-      <YazililarSection />
+      <section className="mx-auto grid max-w-7xl gap-4 px-4 py-8 sm:px-6 lg:grid-cols-2 lg:px-8">
+        <DailyFact />
+        <DailyQuestion />
+      </section>
       <RecentAdditions />
+      <YazililarSection />
       <PopularTopics />
       <StatsSection />
     </>
