@@ -1,5 +1,5 @@
 export type Fasikul = { title: string; file: string };
-export const FASIKUL_GRADES = [5, 6, 7, 8] as const;
+export const FASIKUL_GRADES = [5, 6, 7, 8, 9] as const;
 const data: Record<number, Fasikul[]> = {
   5: [{ title: "Güneş ve Ay Çalışma Kâğıdı", file: "Güneş ve Ay Çalışma Kâğıdı.pdf" }],
   6: [{ title: "Güneş Sistemi Çalışma Kâğıdı", file: "Güneş Sistemi Çalışma Kâğıdı.pdf" }],
@@ -7,6 +7,7 @@ const data: Record<number, Fasikul[]> = {
   8: [{ title: "Mevsimler ve İklim Fasikülü", file: "Mevsimler ve İklim Fasikülü.pdf" },
     { title: "DNA - Gen - Kromozom - Nükleotid Fasikülü", file: "DNA - Gen - Kromozom - Nükleotid Fasikülü.pdf" },
     { title: "Basınç Fasikülü", file: "Basınç Fasikülü.pdf" }],
+  9: [{ title: "Fizik 1. Ünite: Fizik Bilimi ve Kariyer Keşfi Fasikülü", file: "Fizik 1. Ünite Fizik Bilimi ve Kariyer Keşfi Fasikülü.pdf" }],
 };
 export function getFasikuller(grade: number) {
   return (data[grade] ?? []).map((f) => ({ ...f, url: `/fasikuller/${grade}/${encodeURIComponent(f.file)}` }));

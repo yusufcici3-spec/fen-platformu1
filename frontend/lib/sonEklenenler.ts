@@ -11,6 +11,7 @@ export type SonEklenen = {
 };
 
 export const SON_EKLENENLER: SonEklenen[] = [
+  { id: "fas-9-1", title: "9. Sınıf Fizik 1. Ünite Fasikülü", type: "PDF", label: "Fasikül", createdAt: "2026-11-28", href: "/fasikuller?sinif=9", classLevel: 9 },
   { id: "soru-9-1", title: "9. Sınıf Fizik: 50 Görselli Yeni Nesil Soru", type: "Soru", label: "Soru Çöz", createdAt: "2026-11-28", href: "/sinif/9/fizik-bilimi-ve-kariyer-kesfi/soru-coz", classLevel: 9 },
   { id: "konu-9-1", title: "9. Sınıf Fizik 1. Ünite: Fizik Bilimi ve Kariyer Keşfi", type: "Konu", label: "Görselli konu anlatımı", createdAt: "2026-11-28", href: "/sinif/9", classLevel: 9 },
   { id: "fas-8-basinc", title: "Basınç Fasikülü", type: "PDF", label: "Fasikül", createdAt: "2026-11-28", href: "/fasikuller", classLevel: 8 },

@@ -4,8 +4,8 @@ import { EmptyPanelState } from "@/components/ui/EmptyPanelState";
 import { FASIKUL_GRADES, getFasikuller } from "@/lib/fasikuller";
 
 export const metadata = {
-  title: "Fasiküller | 5, 6, 7 ve 8. Sınıf Fen Bilimleri",
-  description: "Fen bilimleri fasiküllerini ve çalışma kâğıtlarını PDF olarak aç ve indir.",
+  title: "Fasiküller | 5-9. Sınıf Fen Bilimleri ve Fizik",
+  description: "Fen bilimleri ve fizik fasiküllerini ve çalışma kâğıtlarını PDF olarak aç ve indir.",
 };
 
 export default function FasikullerPage({ searchParams }: { searchParams: { sinif?: string } }) {
