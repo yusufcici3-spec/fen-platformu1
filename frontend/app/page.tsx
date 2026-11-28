@@ -10,7 +10,7 @@ import { StatsSection } from "@/components/home/StatsSection";
 
 export default function HomePage() {
   return (
-    <>
+    <div className="bg-[#f5faff]">
       <Hero />
       <ClassesSection />
       <AnimationsSection />
@@ -22,6 +22,6 @@ export default function HomePage() {
       <YazililarSection />
       <PopularTopics />
       <StatsSection />
-    </>
+    </div>
   );
 }
