@@ -11,7 +11,7 @@ export function Hero() {
           <p>Konu anlatımları, etkileşimli animasyonlar, yeni nesil sorular ve LGS hazırlık içerikleri tek platformda.</p>
           <div className={styles.actions}>
             <Link href="/konular" className={styles.primary}>Hemen Keşfet <span aria-hidden="true">→</span></Link>
-            <Link href="/denemeler" className={styles.secondary}>♜ LGS Denemesi</Link>
+            <Link href="/denemeler" className={styles.secondary}>🏆 LGS Denemesi</Link>
           </div>
           <div className={styles.features}>
             <span>◉ Etkileşimli animasyonlar</span>
