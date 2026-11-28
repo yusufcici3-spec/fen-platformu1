@@ -12,18 +12,19 @@ export default function HomePage() {
   return (
     <>
       <Hero />
+      <ClassesSection />
+      <AnimationsSection />
+      <RecentAdditions />
+      <PopularTopics />
 
-      <section className="mx-auto grid max-w-7xl gap-5 px-4 py-12 sm:px-6 md:grid-cols-2 lg:px-8">
+      <section className="mx-auto grid max-w-6xl gap-5 px-4 py-8 sm:px-6 md:grid-cols-2 lg:px-8">
         <DailyQuestion />
         <DailyFact />
       </section>
 
-      <ClassesSection />
-      <AnimationsSection />
       <YazililarSection />
-      <RecentAdditions />
-      <PopularTopics />
       <StatsSection />
+      <img src="/tasarim/manzara.jpg" alt="" aria-hidden="true" loading="lazy" className="block h-32 w-full object-cover object-left sm:h-auto dark:brightness-50" />
     </>
   );
 }

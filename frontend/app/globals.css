@@ -17,6 +17,15 @@ html {
   scroll-behavior: smooth;
 }
 
+/* Gökyüzü mavisi arka plan */
+html:not(.dark) body {
+  background-color: #f3f8ff;
+  background-image: radial-gradient(circle at 10% 15%, rgba(56, 189, 248, 0.18), transparent 35%),
+    radial-gradient(circle at 90% 45%, rgba(99, 102, 241, 0.12), transparent 35%),
+    radial-gradient(circle at 20% 85%, rgba(56, 189, 248, 0.14), transparent 35%);
+  background-attachment: fixed;
+}
+
 body {
   @apply bg-lab-paper text-lab-ink dark:bg-lab-ink dark:text-lab-paper font-body antialiased transition-colors duration-300;
 }
