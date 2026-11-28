@@ -1,0 +1,5 @@
+.nav { position: fixed; z-index: 60; right: 0; bottom: 0; left: 0; display: none; grid-template-columns: repeat(5, minmax(0, 1fr)); padding: 7px 5px calc(7px + env(safe-area-inset-bottom)); border-top: 1px solid #dce8f4; background: rgba(255,255,255,.96); box-shadow: 0 -5px 20px rgba(24,57,91,.08); backdrop-filter: blur(14px); }
+.link { display: flex; min-width: 0; flex-direction: column; align-items: center; justify-content: center; gap: 3px; padding: 5px 2px; border-radius: 11px; color: #6b7e92; font-size: 9px; font-weight: 700; line-height: 1.15; text-align: center; text-decoration: none; }
+.icon { font-size: 20px; line-height: 1; }
+.active { color: #1767ad; background: #edf6ff; }
+@media (max-width: 767px) { .nav { display: grid; } }
