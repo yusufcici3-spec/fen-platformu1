@@ -6,7 +6,7 @@ export function Hero() {
       <div className="mx-auto grid max-w-7xl gap-10 px-4 py-16 sm:px-6 lg:grid-cols-2 lg:items-center lg:px-8 lg:py-24">
         <div>
           <span className="inline-flex items-center gap-2 rounded-full border border-beaker/30 bg-beaker/10 px-3 py-1 font-mono text-xs font-medium text-beaker-dark dark:text-beaker-light">
-            5 · 6 · 7 · 8. SINIFLAR İÇİN
+            5 · 6 · 7 · 8 · 9. SINIFLAR İÇİN
           </span>
           <h1 className="mt-5 font-display text-4xl font-bold leading-tight tracking-tight sm:text-5xl lg:text-6xl">
             Fen bilimlerini <span className="text-beaker">deneyerek</span>,{" "}

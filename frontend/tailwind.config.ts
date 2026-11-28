@@ -41,6 +41,7 @@ const config: Config = {
           6: "#3B82C4",
           7: "#8B5CF6",
           8: "#F5A623",
+          9: "#E11D48",
         },
       },
       fontFamily: {

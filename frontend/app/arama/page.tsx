@@ -82,7 +82,7 @@ export default function SearchPage() {
             className="rounded-full border border-lab-paperLine bg-white px-4 py-3 text-sm outline-none focus:border-beaker dark:border-white/10 dark:bg-lab-inkSoft"
           >
             <option value="">Tüm Sınıflar</option>
-            {[5, 6, 7, 8].map((lvl) => (
+            {[5, 6, 7, 8, 9].map((lvl) => (
               <option key={lvl} value={lvl}>
                 {lvl}. Sınıf
               </option>

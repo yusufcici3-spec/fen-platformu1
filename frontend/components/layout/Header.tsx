@@ -13,6 +13,7 @@ const NAV_LINKS = [
   { href: "/sinif/6", label: "6. Sınıf" },
   { href: "/sinif/7", label: "7. Sınıf" },
   { href: "/sinif/8", label: "8. Sınıf" },
+  { href: "/sinif/9", label: "9. Sınıf" },
   { href: "/denemeler", label: "Denemeler" },
   { href: "/konu-tarama", label: "Konu Tarama" },
   { href: "/fasikuller", label: "Fasiküller" },

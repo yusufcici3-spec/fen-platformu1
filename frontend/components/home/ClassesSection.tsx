@@ -5,6 +5,7 @@ const CLASSES = [
   { level: 6, color: "bg-grade-6", desc: "Gözlem ve deney becerilerini derinleştiriyoruz." },
   { level: 7, color: "bg-grade-7", desc: "Sistemleri ve ilişkileri anlamlandırıyoruz." },
   { level: 8, color: "bg-grade-8", desc: "LGS'ye hazırlık ve ileri düzey konular." },
+  { level: 9, color: "bg-grade-9", desc: "Lise fiziğine ilk adım." },
 ];
 
 export function ClassesSection() {
@@ -12,7 +13,7 @@ export function ClassesSection() {
     <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
       <SectionHeading eyebrow="Sınıflar" title="Kendi sınıfını seç, öğrenmeye başla" />
 
-      <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+      <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-5">
         {CLASSES.map((c) => (
           <Link
             key={c.level}

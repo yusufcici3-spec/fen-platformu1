@@ -6,7 +6,7 @@ import { apiFetch } from "@/lib/api";
 import { UnitSummary, TopicSummary } from "@/types/curriculum";
 import { getStaticUnitsForLevel } from "@/lib/maarifContent";
 
-const VALID_LEVELS = [5, 6, 7, 8];
+const VALID_LEVELS = [5, 6, 7, 8, 9];
 
 interface ClassDetail {
   id: string;
@@ -16,7 +16,7 @@ interface ClassDetail {
 }
 
 export async function generateMetadata({ params }: { params: { level: string } }) {
-  return { title: `${params.level}. Sınıf Üniteleri` };
+  return { title: params.level === "9" ? "9. Sınıf Fizik Üniteleri" : `${params.level}. Sınıf Üniteleri` };
 }
 
 export default async function ClassLevelPage({ params }: { params: { level: string } }) {
@@ -45,7 +45,7 @@ export default async function ClassLevelPage({ params }: { params: { level: stri
     <>
       <PageHeader
         eyebrow={`${level}. Sınıf`}
-        title={`${level}. Sınıf Fen Bilimleri Üniteleri`}
+        title={`${level}. Sınıf ${level === 9 ? "Fizik" : "Fen Bilimleri"} Üniteleri`}
         description="Bir üniteye tıklayarak o ünitedeki konuları görüntüleyebilirsin."
       />
       <section className="mx-auto max-w-6xl px-4 py-14 sm:px-6 lg:px-8">

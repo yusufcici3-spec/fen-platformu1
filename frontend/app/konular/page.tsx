@@ -8,7 +8,7 @@ type DbUnit = UnitSummary & { topics: TopicSummary[] };
 
 export const metadata = { title: "Tüm Konular" };
 
-const LEVELS = [5, 6, 7, 8];
+const LEVELS = [5, 6, 7, 8, 9];
 
 async function loadDbUnits(level: number): Promise<DbUnit[]> {
   try {
@@ -33,8 +33,8 @@ export default async function KonularPage() {
   return (
     <>
       <PageHeader
-        eyebrow="5 · 6 · 7 · 8. Sınıflar"
-        title="Tüm Fen Bilimleri Konuları"
+        eyebrow="5 · 6 · 7 · 8 · 9. Sınıflar"
+        title="Tüm Fen Bilimleri ve Fizik Konuları"
         description="Sınıfını seç, ünitelere ve konulara ulaş."
       />
       <section className="mx-auto max-w-6xl px-4 py-14 sm:px-6 lg:px-8">

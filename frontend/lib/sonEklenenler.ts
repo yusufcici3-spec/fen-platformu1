@@ -11,6 +11,7 @@ export type SonEklenen = {
 };
 
 export const SON_EKLENENLER: SonEklenen[] = [
+  { id: "konu-9-1", title: "9. Sınıf Fizik 1. Ünite: Fizik Bilimi ve Kariyer Keşfi", type: "Konu", label: "Görselli konu anlatımı", createdAt: "2026-11-28", href: "/sinif/9", classLevel: 9 },
   { id: "fas-8-basinc", title: "Basınç Fasikülü", type: "PDF", label: "Fasikül", createdAt: "2026-11-28", href: "/fasikuller", classLevel: 8 },
   { id: "fas-8-dna", title: "DNA - Gen - Kromozom - Nükleotid Fasikülü", type: "PDF", label: "Fasikül", createdAt: "2026-11-26", href: "/fasikuller", classLevel: 8 },
   { id: "vid-8-6", title: "Enerji Dönüşümleri ve Çevre Bilimi Konu Anlatım Videosu", type: "Video", label: "Konu anlatımı", createdAt: "2026-11-26", href: "/videolar", classLevel: 8 },
