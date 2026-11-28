@@ -1,0 +1,858 @@
+{
+ "grade": 9,
+ "unit": 1,
+ "title": "Fizik Bilimi ve Kariyer Keşfi",
+ "slug": "fizik-bilimi-ve-kariyer-kesfi",
+ "questions": [
+  {
+   "id": 1,
+   "code": "FİZ.9.1.1",
+   "topic": "Fizik Bilimi",
+   "image": "/sorular/9-fizik-1/q01.svg",
+   "alt": "Gözlem Olan Demir tel ısıtıldı Uzadı Bakır tel ısıtıldı Uzadı Alüminyum tel ısıtıldı Uzadı",
+   "scenario": "Bir öğrenci üç farklı olayı gözlemleyip not alıyor.",
+   "question": "Bu gözlemlerden tümevarımla ulaşılabilecek en uygun genelleme hangisidir?",
+   "options": [
+    "Yalnızca demir ısıtıldığında uzar.",
+    "Metaller ısıtıldığında genellikle genleşir.",
+    "Isıtılan her maddenin kütlesi artar.",
+    "Metallerin rengi sıcaklıkla değişmez."
+   ],
+   "answer": 1,
+   "explanation": "Üç ayrı metalde görülen ortak sonuçtan metallerle ilgili genel bir sonuca ulaşılır."
+  },
+  {
+   "id": 2,
+   "code": "FİZ.9.1.1",
+   "topic": "Fizik Bilimi",
+   "image": "/sorular/9-fizik-1/q02.svg",
+   "alt": "1. Farklı olayları gözlemle 2. ? 3. Genel bir tanıma ulaş",
+   "scenario": "Elif, fiziğin tanımına ulaşmak için aşağıdaki basamakları izliyor.",
+   "question": "Boş bırakılan 2. basamağa hangisi yazılmalıdır?",
+   "options": [
+    "Olayların ortak yönlerini belirle",
+    "Olaylardan yalnızca birini seç",
+    "Tanımı ezberleyip gözlemleri unut",
+    "Gözlemleri rastgele sil"
+   ],
+   "answer": 0,
+   "explanation": "Tümevarımda tek tek örneklerin ortak yönleri bulunur, sonra genellemeye gidilir."
+  },
+  {
+   "id": 3,
+   "code": "FİZ.9.1.1",
+   "topic": "Fizik Bilimi",
+   "image": "/sorular/9-fizik-1/q03.svg",
+   "alt": "❤️ Kalp Canlıda oluşan elektriksel sinyal 📈 EKG cihazı Sinyali ölçüp grafiğe döker",
+   "scenario": "Bir hastanede kalbin elektriksel sinyalleri cihazla kaydediliyor.",
+   "question": "Bu uygulama en çok hangi iki disiplinin iş birliğini gösterir?",
+   "options": [
+    "Fizik ve tarih",
+    "Biyoloji ve edebiyat",
+    "Fizik ve biyoloji",
+    "Coğrafya ve müzik"
+   ],
+   "answer": 2,
+   "explanation": "Canlı yapısı biyolojinin, elektriksel sinyalin ölçülmesi fiziğin konusudur."
+  },
+  {
+   "id": 4,
+   "code": "FİZ.9.1.1",
+   "topic": "Fizik Bilimi",
+   "image": "/sorular/9-fizik-1/q04.svg",
+   "alt": "Zaman (s) Alınan yol (m) 1 5 2 20 3 45",
+   "scenario": "Bir araştırmacı, düşen bir topun aldığı yolu zamana göre ölçüp tabloya yazıyor.",
+   "question": "Verileri bir bağıntıyla ifade etmek isteyen araştırmacı hangi alandan yararlanır?",
+   "options": [
+    "Edebiyat",
+    "Tarih",
+    "Matematik",
+    "Felsefe tarihi"
+   ],
+   "answer": 2,
+   "explanation": "Ölçülen nicelikler arasındaki ilişki matematiksel modelle ifade edilir."
+  },
+  {
+   "id": 5,
+   "code": "FİZ.9.1.1",
+   "topic": "Fizik Bilimi",
+   "image": "/sorular/9-fizik-1/q05.svg",
+   "alt": "Zaman (s) Toplam yol (m) 1 5 2 20 3 45 4 ?",
+   "scenario": "Tablodaki verilere göre topun aldığı yol ile zaman arasındaki ilişki inceleniyor.",
+   "question": "Aynı düzen sürerse 4. saniyenin sonunda alınan toplam yol kaç metre olur?",
+   "options": [
+    "60",
+    "70",
+    "80",
+    "90"
+   ],
+   "answer": 2,
+   "explanation": "Veriler 5 × zaman × zaman düzenine uyar: 5 × 4 × 4 = 80 m. Fizik, ölçümlerdeki düzeni matematikle ifade eder."
+  },
+  {
+   "id": 6,
+   "code": "FİZ.9.1.1",
+   "topic": "Fizik Bilimi",
+   "image": "/sorular/9-fizik-1/q06.svg",
+   "alt": "Tel boyu Duyulan ses Uzun Kalın Orta Daha ince Kısa En ince",
+   "scenario": "Bir müzik öğretmeni aynı telin boyunu değiştirerek sesleri dinletiyor.",
+   "question": "Bu etkinlikten çıkarılabilecek en uygun sonuç hangisidir?",
+   "options": [
+    "Müzik, fizikten tamamen bağımsızdır.",
+    "Fizik, ses ve titreşim yoluyla müzikle ilişkilidir.",
+    "Telin boyu sesi hiçbir zaman etkilemez.",
+    "Ses olayları yalnızca kimyanın konusudur."
+   ],
+   "answer": 1,
+   "explanation": "Tel boyu titreşimi, titreşim de sesin inceliğini etkiler."
+  },
+  {
+   "id": 7,
+   "code": "FİZ.9.1.1",
+   "topic": "Fizik Bilimi",
+   "image": "/sorular/9-fizik-1/q07.svg",
+   "alt": "👧 Ada Fizik yalnızca hareketi inceler. 👦 Bora Fizik madde, enerji ve etkileşimleri inceler. 👧 Ceren Fizik sadece formül ezberidir. 👦 Deniz Fizik yalnızca uzayı inceler.",
+   "scenario": "Panoda dört öğrencinin fizik tanımı yer alıyor.",
+   "question": "Hangi öğrencinin tanımı en kapsayıcıdır?",
+   "options": [
+    "Ada",
+    "Ceren",
+    "Deniz",
+    "Bora"
+   ],
+   "answer": 3,
+   "explanation": "Hareket ve uzay fiziğin konularından yalnızca bazılarıdır; Bora'nın tanımı kapsayıcıdır."
+  },
+  {
+   "id": 8,
+   "code": "FİZ.9.1.1",
+   "topic": "Fizik Bilimi",
+   "image": "/sorular/9-fizik-1/q08.svg",
+   "alt": "🔴 Kırmızı ışık 🟢 Yeşil ışık 🔵 Mavi ışık 🎭 Sahne yeni renkler",
+   "scenario": "Bir sanatçı sahnede kırmızı, yeşil ve mavi ışıkları üst üste düşürerek farklı renkler elde ediyor.",
+   "question": "Bu çalışma fiziğin hangi alanla ilişkisine en iyi örnektir?",
+   "options": [
+    "Görsel sanatlar",
+    "Tarih",
+    "Hukuk",
+    "Ekonomi"
+   ],
+   "answer": 0,
+   "explanation": "Işık ve renk bilgisi sahne ve görsel sanat çalışmalarında kullanılır."
+  },
+  {
+   "id": 9,
+   "code": "FİZ.9.1.1",
+   "topic": "Fizik Bilimi",
+   "image": "/sorular/9-fizik-1/q09.svg",
+   "alt": "Disiplin Ortak konu Astronomi Gezegenlerin hareketi Kimya Atomun yapısı Biyoloji Gözün görmesi Müzik Kayaçların yaşı",
+   "scenario": "Kavram haritasında fiziğin bazı disiplinlerle ortak çalışma konuları verilmiştir.",
+   "question": "Hangi eşleştirme yanlıştır?",
+   "options": [
+    "Astronomi - Gezegenlerin hareketi",
+    "Kimya - Atomun yapısı",
+    "Biyoloji - Gözün görmesi",
+    "Müzik - Kayaçların yaşı"
+   ],
+   "answer": 3,
+   "explanation": "Müzikle ortak konu ses ve titreşimdir; kayaçların yaşı jeoloji ile ilgilidir."
+  },
+  {
+   "id": 10,
+   "code": "FİZ.9.1.1",
+   "topic": "Fizik Bilimi",
+   "image": "/sorular/9-fizik-1/q10.svg",
+   "alt": "Gözlemler yapıldı Genelleme oluşturuldu Yeni deney: sonuç uymadı!",
+   "scenario": "Bir genellemeye ulaşan öğrenci, yeni yaptığı deneyde genellemesine uymayan bir sonuç görüyor.",
+   "question": "Öğrencinin bilimsel olan davranışı hangisidir?",
+   "options": [
+    "Uymayan sonucu yok saymak",
+    "Sonucu genellemeye uyacak şekilde değiştirmek",
+    "Deneyi kontrol edip gerekirse genellemeyi değiştirmek",
+    "Bir daha deney yapmamak"
+   ],
+   "answer": 2,
+   "explanation": "Bilimsel genellemeler yeni kanıtlarla sınanır ve gerektiğinde güncellenir."
+  },
+  {
+   "id": 11,
+   "code": "FİZ.9.1.1",
+   "topic": "Fizik Bilimi",
+   "image": "/sorular/9-fizik-1/q11.svg",
+   "alt": "🌌 K Galaksi ⚛️ L Atom 🌍 M Dünya 🧍 N İnsan",
+   "scenario": "Fizik çok küçük ölçekten çok büyük ölçeğe kadar inceleme yapar.",
+   "question": "Görseldeki varlıklar küçükten büyüğe nasıl sıralanır?",
+   "options": [
+    "L - M - N - K",
+    "L - N - M - K",
+    "N - L - M - K",
+    "K - M - N - L"
+   ],
+   "answer": 1,
+   "explanation": "Atom, insan, Dünya ve galaksi küçükten büyüğe doğru sıralanır."
+  },
+  {
+   "id": 12,
+   "code": "FİZ.9.1.1",
+   "topic": "Fizik Bilimi",
+   "image": "/sorular/9-fizik-1/q12.svg",
+   "alt": "🏃 Sporcu Daha uzağa atlamak istiyor 📹 Video analizi Hız ve açı ölçülüyor",
+   "scenario": "Bir sporcu, uzun atlayışını geliştirmek için video kaydından hızını ve sıçrama açısını ölçtürüyor.",
+   "question": "Bu durumdan aşağıdakilerden hangisi çıkarılır?",
+   "options": [
+    "Fizik yalnızca laboratuvarda geçerlidir.",
+    "Ölçüm yapmak performansı incelemeyi engeller.",
+    "Sporda hareket fizik yasalarına uymaz.",
+    "Fizik, spor performansının incelenmesine katkı sağlar."
+   ],
+   "answer": 3,
+   "explanation": "Hız, açı ve hareket fizik kavramlarıdır; spor bilimleri bunlardan yararlanır."
+  },
+  {
+   "id": 13,
+   "code": "FİZ.9.1.2",
+   "topic": "Alt Dallar",
+   "image": "/sorular/9-fizik-1/q13.svg",
+   "alt": "🌦️ Gözlem Güneş ışığı su damlalarından geçip renklere ayrılıyor",
+   "scenario": "Yağmur sonrası gökyüzünde renkli bir yay görülüyor.",
+   "question": "Bu olayı öncelikle fiziğin hangi alt dalı inceler?",
+   "options": [
+    "Optik",
+    "Mekanik",
+    "Nükleer fizik",
+    "Termodinamik"
+   ],
+   "answer": 0,
+   "explanation": "Işığın kırılması ve renklere ayrılması optiğin konusudur."
+  },
+  {
+   "id": 14,
+   "code": "FİZ.9.1.2",
+   "topic": "Alt Dallar",
+   "image": "/sorular/9-fizik-1/q14.svg",
+   "alt": "♨️ I Çaydanlıktaki suyun ısınması 🧲 II Mıknatısın dolaba yapışması 🥄 III Kaşığın suda kırık görünmesi",
+   "scenario": "Mutfakta üç olay gözlemleniyor.",
+   "question": "Olayların öncelikli ilgili olduğu alt dallar sırasıyla hangisidir?",
+   "options": [
+    "Mekanik - Optik - Termodinamik",
+    "Optik - Elektromanyetizma - Mekanik",
+    "Termodinamik - Elektromanyetizma - Optik",
+    "Termodinamik - Mekanik - Nükleer fizik"
+   ],
+   "answer": 2,
+   "explanation": "Isınma termodinamik, mıknatıs elektromanyetizma, ışığın kırılması optik konusudur."
+  },
+  {
+   "id": 15,
+   "code": "FİZ.9.1.2",
+   "topic": "Alt Dallar",
+   "image": "/sorular/9-fizik-1/q15.svg",
+   "alt": "🎡 Lunapark Hareket, kuvvet ve denge",
+   "scenario": "Bir lunaparkta salıncağın hareketi ve zincirlerdeki kuvvetler inceleniyor.",
+   "question": "Bu incelemeyi yapan bilim insanı hangi alt dalda çalışmaktadır?",
+   "options": [
+    "Mekanik",
+    "Optik",
+    "Atom fiziği",
+    "Katıhal fiziği"
+   ],
+   "answer": 0,
+   "explanation": "Kuvvet, hareket ve denge mekaniğin konusudur."
+  },
+  {
+   "id": 16,
+   "code": "FİZ.9.1.2",
+   "topic": "Alt Dallar",
+   "image": "/sorular/9-fizik-1/q16.svg",
+   "alt": "Güneş ışığı Silisyum (yarı iletken) levha Elektrik enerjisi",
+   "scenario": "Mühendisler daha verimli bir güneş pili için silisyumun elektriksel özelliklerini inceliyor.",
+   "question": "Yarı iletken yapısını inceleyen bu çalışma en çok hangi alt dalla ilgilidir?",
+   "options": [
+    "Nükleer fizik",
+    "Termodinamik",
+    "Katıhal fiziği",
+    "Mekanik"
+   ],
+   "answer": 2,
+   "explanation": "Katı maddelerin yapısı ve elektriksel özellikleri katıhal fiziğinin konusudur."
+  },
+  {
+   "id": 17,
+   "code": "FİZ.9.1.2",
+   "topic": "Alt Dallar",
+   "image": "/sorular/9-fizik-1/q17.svg",
+   "alt": "Kalan radyoaktif karbon Yeni örnek 100 birim Eski örnek 50 birim Daha eski 25 birim",
+   "scenario": "Arkeologlar bir kalıntının yaşını radyoaktif karbon miktarından belirliyor.",
+   "question": "Bu yöntem hangi alt dalın bilgisine dayanır?",
+   "options": [
+    "Optik",
+    "Nükleer fizik",
+    "Mekanik",
+    "Termodinamik"
+   ],
+   "answer": 1,
+   "explanation": "Radyoaktif bozunma atom çekirdeğiyle ilgilidir."
+  },
+  {
+   "id": 18,
+   "code": "FİZ.9.1.2",
+   "topic": "Alt Dallar",
+   "image": "/sorular/9-fizik-1/q18.svg",
+   "alt": "Güneş'ten yüklü parçacıklar Dünya'nın manyetik alanı ve atmosferi Kutup ışıkları",
+   "scenario": "Kutup bölgelerinde gece gökyüzünde renkli ışımalar oluşuyor.",
+   "question": "Güneş'ten gelen yüklü parçacıklarla ilgili bu olayı inceleyen alt dal hangisidir?",
+   "options": [
+    "Yüksek enerji ve plazma fiziği",
+    "Katıhal fiziği",
+    "Mekanik",
+    "Termodinamik"
+   ],
+   "answer": 0,
+   "explanation": "Yüklü parçacıklar ve plazma bu alt dalın çalışma alanındadır."
+  },
+  {
+   "id": 19,
+   "code": "FİZ.9.1.2",
+   "topic": "Alt Dallar",
+   "image": "/sorular/9-fizik-1/q19.svg",
+   "alt": "Satır Olay Alt dal 1 Pusulanın yön göstermesi Elektromanyetizma 2 Gözlükle net görme Optik 3 Termosun sıcak tutması Nükleer fizik 4 Köprünün dengede durması Mekanik",
+   "scenario": "Tabloda bir öğrencinin yaptığı sınıflandırma verilmiştir.",
+   "question": "Hangi satırda hata yapılmıştır?",
+   "options": [
+    "3",
+    "1",
+    "2",
+    "4"
+   ],
+   "answer": 0,
+   "explanation": "Termosun ısı kaybını azaltması termodinamiğin konusudur."
+  },
+  {
+   "id": 20,
+   "code": "FİZ.9.1.2",
+   "topic": "Alt Dallar",
+   "image": "/sorular/9-fizik-1/q20.svg",
+   "alt": "1. Grup 2. Grup Mercekte görüntü Buzun erimesi Aynada yansıma Motorun ısınması",
+   "scenario": "Öğrenciler dört olayı iki gruba ayırıyor.",
+   "question": "Gruplandırmada kullanılan alt dallar hangileridir?",
+   "options": [
+    "1: Mekanik, 2: Optik",
+    "1: Termodinamik, 2: Elektromanyetizma",
+    "1: Optik, 2: Termodinamik",
+    "1: Optik, 2: Nükleer fizik"
+   ],
+   "answer": 2,
+   "explanation": "Birinci grup ışıkla, ikinci grup ısı ve sıcaklıkla ilgilidir."
+  },
+  {
+   "id": 21,
+   "code": "FİZ.9.1.2",
+   "topic": "Alt Dallar",
+   "image": "/sorular/9-fizik-1/q21.svg",
+   "alt": "Atomdaki elektron enerji düzeyi değiştirir Belirli frekansta ışıma Hassas zaman ölçümü",
+   "scenario": "Atom saati, atomların belirli frekanstaki ışımalarından yararlanarak zamanı çok hassas ölçer.",
+   "question": "Elektronların enerji düzeyleriyle ilgili bu çalışma hangi alt dala aittir?",
+   "options": [
+    "Mekanik",
+    "Termodinamik",
+    "Atom fiziği",
+    "Katıhal fiziği"
+   ],
+   "answer": 2,
+   "explanation": "Atomun yapısı ve elektron geçişleri atom fiziğinin konusudur."
+  },
+  {
+   "id": 22,
+   "code": "FİZ.9.1.2",
+   "topic": "Alt Dallar",
+   "image": "/sorular/9-fizik-1/q22.svg",
+   "alt": "Elektrikli bisiklet ⚙️ Dişlinin dönmesi 🔌 Motorun akımla çalışması 🌡️ Frenin ısınması 🔦 Reflektörden yansıma",
+   "scenario": "Bir elektrikli bisikletin parçaları ve gerçekleşen olaylar gösteriliyor.",
+   "question": "Hangi olay elektromanyetizma ile en doğrudan ilişkilidir?",
+   "options": [
+    "Motorun akımla çalışması",
+    "Dişlinin dönmesi",
+    "Frenin ısınması",
+    "Reflektörden yansıma"
+   ],
+   "answer": 0,
+   "explanation": "Akımın manyetik etkisiyle motorun dönmesi elektromanyetizmanın konusudur."
+  },
+  {
+   "id": 23,
+   "code": "FİZ.9.1.2",
+   "topic": "Alt Dallar",
+   "image": "/sorular/9-fizik-1/q23.svg",
+   "alt": "🎢 K standı Rampadan kayan arabalar 🔭 L standı Mercekle teleskop yapımı 🧊 M standı Isı yalıtımı yarışması 🧲 N standı Elektromıknatıs yapımı",
+   "scenario": "Bir okulun bilim şenliğinde dört stant kuruluyor. Ziyaretçi ışıkla ilgili standa gitmek istiyor.",
+   "question": "Ziyaretçi hangi standı seçmelidir?",
+   "options": [
+    "L",
+    "K",
+    "M",
+    "N"
+   ],
+   "answer": 0,
+   "explanation": "Mercek ve teleskop ışığın davranışıyla, yani optikle ilgilidir."
+  },
+  {
+   "id": 24,
+   "code": "FİZ.9.1.2",
+   "topic": "Alt Dallar",
+   "image": "/sorular/9-fizik-1/q24.svg",
+   "alt": "Akıllı telefon 💻 İşlemci çipi 📷 Kamera merceği 📡 Anten 🔋 Isınan batarya",
+   "scenario": "Bir akıllı telefonda farklı parçalar farklı fizik bilgilerine dayanır.",
+   "question": "Aşağıdaki yargılardan hangileri doğrudur?  I. İşlemci çipi katıhal fiziğiyle ilgilidir.  II. Kamera merceği optikle ilgilidir.  III. Bir cihaz yalnızca tek bir alt dalla açıklanabilir.",
+   "options": [
+    "Yalnız I",
+    "II ve III",
+    "I, II ve III",
+    "I ve II"
+   ],
+   "answer": 3,
+   "explanation": "Tek bir cihazda birden fazla alt dalın bilgisi kullanılır; III yanlıştır."
+  },
+  {
+   "id": 25,
+   "code": "FİZ.9.1.2",
+   "topic": "Alt Dallar",
+   "image": "/sorular/9-fizik-1/q25.svg",
+   "alt": "Olay sayısı K 3 L 2 M 1",
+   "scenario": "Bir sınıfta olaylar alt dallara göre sayılıp grafik çiziliyor. Listede: salıncak, asansör, kayak (hareket); mercek, ayna (ışık); buz erimesi (ısı) vardır.",
+   "question": "Grafikteki K, L ve M sütunları sırasıyla hangi alt dallar olabilir?",
+   "options": [
+    "Optik - Mekanik - Termodinamik",
+    "Mekanik - Optik - Termodinamik",
+    "Termodinamik - Optik - Mekanik",
+    "Mekanik - Termodinamik - Optik"
+   ],
+   "answer": 1,
+   "explanation": "Üç hareket olayı mekanik, iki ışık olayı optik, bir ısı olayı termodinamiktir."
+  },
+  {
+   "id": 26,
+   "code": "FİZ.9.1.2",
+   "topic": "Alt Dallar",
+   "image": "/sorular/9-fizik-1/q26.svg",
+   "alt": "1. Çekirdek bölünür 2. Su ısınır, buhar türbini döndürür 3. Jeneratörde elektrik üretilir",
+   "scenario": "Bir nükleer santralde enerji elde edilip elektriğe dönüştürülüyor.",
+   "question": "Akıştaki 1. ve 3. aşamalarla en çok ilgili alt dallar sırasıyla hangileridir?",
+   "options": [
+    "Atom fiziği - Optik",
+    "Nükleer fizik - Optik",
+    "Katıhal fiziği - Termodinamik",
+    "Nükleer fizik - Elektromanyetizma"
+   ],
+   "answer": 3,
+   "explanation": "Çekirdek bölünmesi nükleer fiziğin, jeneratörde elektrik üretimi elektromanyetizmanın konusudur."
+  },
+  {
+   "id": 27,
+   "code": "FİZ.9.1.3",
+   "topic": "Bilime Yön Verenler",
+   "image": "/sorular/9-fizik-1/q27.svg",
+   "alt": "🛁 Arşimet ? 🍎 Newton ? ☢️ Marie Curie ?",
+   "scenario": "Bir müzede üç bilim insanına ait tanıtım kartları karışmıştır.",
+   "question": "Kütle çekimi ve hareket yasalarıyla ilgili kartın sahibi kimdir?",
+   "options": [
+    "Arşimet",
+    "Marie Curie",
+    "Hiçbiri",
+    "Newton"
+   ],
+   "answer": 3,
+   "explanation": "Newton hareket yasaları ve evrensel kütle çekimiyle tanınır."
+  },
+  {
+   "id": 28,
+   "code": "FİZ.9.1.3",
+   "topic": "Bilime Yön Verenler",
+   "image": "/sorular/9-fizik-1/q28.svg",
+   "alt": "Soru: Işık nasıl yayılır? Karanlık oda düzeneği Gözlem ve sonuç",
+   "scenario": "İbnü'l-Heysem, ışıkla ilgili düşüncelerini karanlık oda düzenekleriyle sınamıştır.",
+   "question": "Bu bilgiden onun çalışma biçimiyle ilgili hangi sonuca ulaşılır?",
+   "options": [
+    "Yalnızca söylentilere dayanmıştır.",
+    "Düşüncelerini deney ve gözlemle sınamıştır.",
+    "Gözlem yapmayı gereksiz görmüştür.",
+    "Sadece edebiyat eserleri yazmıştır."
+   ],
+   "answer": 1,
+   "explanation": "Düzenek kurup sonucu gözlemesi deneysel yaklaşımı gösterir."
+  },
+  {
+   "id": 29,
+   "code": "FİZ.9.1.3",
+   "topic": "Bilime Yön Verenler",
+   "image": "/sorular/9-fizik-1/q29.svg",
+   "alt": "⚗️ Uzun süreli çalışma Yıllarca süren ayırma işlemleri ☢️ Sonuç Radyumun elde edilmesi",
+   "scenario": "Marie Curie, zor koşullarda tonlarca cevheri yıllarca işleyerek radyum elde etmeye çalışmıştır.",
+   "question": "Bu bilgi en çok hangi özelliğini yansıtır?",
+   "options": [
+    "Acelecilik",
+    "Azim ve çalışkanlık",
+    "Merak eksikliği",
+    "Kanıta önem vermeme"
+   ],
+   "answer": 1,
+   "explanation": "Yıllarca süren sabırlı çalışma azim ve çalışkanlığın göstergesidir."
+  },
+  {
+   "id": 30,
+   "code": "FİZ.9.1.3",
+   "topic": "Bilime Yön Verenler",
+   "image": "/sorular/9-fizik-1/q30.svg",
+   "alt": "MÖ 3. yy Arşimet 11. yy İbnü'l-Heysem 17. yy Newton 20. yy Einstein",
+   "scenario": "Zaman çizelgesinde bazı bilim insanları verilmiştir.",
+   "question": "Çizelgedeki sıralamaya göre hangisi doğrudur?",
+   "options": [
+    "Newton, Arşimet'ten önce yaşamıştır.",
+    "Einstein, İbnü'l-Heysem'den önce yaşamıştır.",
+    "Dört bilim insanı aynı yüzyılda yaşamıştır.",
+    "İbnü'l-Heysem, Newton'dan önce yaşamıştır."
+   ],
+   "answer": 3,
+   "explanation": "11. yüzyıl, 17. yüzyıldan öncedir."
+  },
+  {
+   "id": 31,
+   "code": "FİZ.9.1.3",
+   "topic": "Bilime Yön Verenler",
+   "image": "/sorular/9-fizik-1/q31.svg",
+   "alt": "Yaygın görüş: Her şey Dünya çevresinde döner Gözlem: Uydular Jüpiter çevresinde dolanıyor Görüş sorgulanır",
+   "scenario": "Galileo, teleskopla Jüpiter'in çevresinde dolanan uyduları gözlemledi. Bu, her gök cisminin Dünya çevresinde döndüğü görüşüyle uyuşmuyordu.",
+   "question": "Bu olaydan bilimle ilgili hangi çıkarım yapılır?",
+   "options": [
+    "Yaygın görüşler hiçbir zaman değişmez.",
+    "Teknolojinin gözleme katkısı yoktur.",
+    "Yeni gözlemler kabul edilen görüşleri sorgulatabilir.",
+    "Bilimde çoğunluğun fikri kanıttan üstündür."
+   ],
+   "answer": 2,
+   "explanation": "Teleskopla elde edilen kanıt eski görüşün sorgulanmasını sağladı."
+  },
+  {
+   "id": 32,
+   "code": "FİZ.9.1.3",
+   "topic": "Bilime Yön Verenler",
+   "image": "/sorular/9-fizik-1/q32.svg",
+   "alt": "Mıknatıs hareket eder Bobinde akım oluşur",
+   "scenario": "Faraday, mıknatısı bobine yaklaştırıp uzaklaştırdığında akım oluştuğunu gözlemledi.",
+   "question": "Bu keşif aşağıdaki teknolojilerden hangisinin temelini oluşturur?",
+   "options": [
+    "Jeneratör",
+    "Büyüteç",
+    "Su terazisi",
+    "Güneş saati"
+   ],
+   "answer": 0,
+   "explanation": "Jeneratörler elektromanyetik indüksiyonla elektrik üretir."
+  },
+  {
+   "id": 33,
+   "code": "FİZ.9.1.3",
+   "topic": "Bilime Yön Verenler",
+   "image": "/sorular/9-fizik-1/q33.svg",
+   "alt": "📘 Kitap Çizimler ve yapım adımları ⚙️ Düzenekler Su saatleri, otomatlar",
+   "scenario": "Cezerî, tasarladığı düzenekleri çizimleri ve yapım aşamalarıyla kitabında anlatmıştır.",
+   "question": "Bu çalışma biçiminin bilime en önemli katkısı hangisidir?",
+   "options": [
+    "Bilginin gizli kalması",
+    "Deneylerin tekrar edilememesi",
+    "Bilginin başkalarınca anlaşılıp geliştirilebilmesi",
+    "Tasarımların unutulması"
+   ],
+   "answer": 2,
+   "explanation": "Belgelenen bilgi aktarılır, sınanır ve geliştirilebilir."
+  },
+  {
+   "id": 34,
+   "code": "FİZ.9.1.3",
+   "topic": "Bilime Yön Verenler",
+   "image": "/sorular/9-fizik-1/q34.svg",
+   "alt": "Bilim insanı Çalışma Arşimet Kaldırma kuvveti Faraday Elektromanyetik indüksiyon Einstein Görelilik kuramları Bîrûnî Radyumun keşfi",
+   "scenario": "Tabloda bilim insanları ve bilinen çalışmaları eşleştirilmiştir.",
+   "question": "Hangi eşleştirme yanlıştır?",
+   "options": [
+    "Bîrûnî - Radyumun keşfi",
+    "Arşimet - Kaldırma kuvveti",
+    "Faraday - Elektromanyetik indüksiyon",
+    "Einstein - Görelilik kuramları"
+   ],
+   "answer": 0,
+   "explanation": "Radyum Marie ve Pierre Curie'nin çalışmasıdır; Bîrûnî ölçüm çalışmalarıyla tanınır."
+  },
+  {
+   "id": 35,
+   "code": "FİZ.9.1.3",
+   "topic": "Bilime Yön Verenler",
+   "image": "/sorular/9-fizik-1/q35.svg",
+   "alt": "Kopernik, Kepler, Galileo'nun çalışmaları Newton'ın yasaları Sonraki çalışmalar",
+   "scenario": "Newton, kendisinden önceki bilim insanlarının çalışmalarından da yararlanmıştır.",
+   "question": "Bu durum bilimin hangi özelliğini gösterir?",
+   "options": [
+    "Tek bir kişiyle tamamlandığını",
+    "Eski çalışmaların işe yaramadığını",
+    "Birikerek ilerlediğini",
+    "Değişime tamamen kapalı olduğunu"
+   ],
+   "answer": 2,
+   "explanation": "Yeni bilgiler önceki birikimin üzerine kurulur."
+  },
+  {
+   "id": 36,
+   "code": "FİZ.9.1.3",
+   "topic": "Bilime Yön Verenler",
+   "image": "/sorular/9-fizik-1/q36.svg",
+   "alt": "👩‍🔬 Engin Arık Parçacık fiziği 🌐 CERN Uluslararası iş birliği",
+   "scenario": "Türk fizikçi Engin Arık, CERN'deki deneylerde çalışmış ve Türkiye'nin parçacık fiziği alanındaki katılımı için emek vermiştir.",
+   "question": "Bu bilgiden hangisi çıkarılır?",
+   "options": [
+    "Bilim yalnızca tek başına yapılır.",
+    "Parçacık fiziği deney gerektirmez.",
+    "Türk bilim insanları fiziğe katkı sağlamamıştır.",
+    "Bilimsel çalışmalar uluslararası iş birliğiyle yürütülebilir."
+   ],
+   "answer": 3,
+   "explanation": "CERN'de farklı ülkelerden araştırmacılar birlikte çalışır."
+  },
+  {
+   "id": 37,
+   "code": "FİZ.9.1.3",
+   "topic": "Bilime Yön Verenler",
+   "image": "/sorular/9-fizik-1/q37.svg",
+   "alt": "💭 Zihinde canlandırma \"Işıkla birlikte gitseydim ne görürdüm?\"",
+   "scenario": "Einstein, bir ışık demetiyle birlikte hareket etse ne göreceğini zihninde canlandırarak sorular sormuştur.",
+   "question": "Bu yaklaşım aşağıdakilerden hangisine örnektir?",
+   "options": [
+    "Rastgele ezber",
+    "Düşünce deneyi",
+    "Kaynak taramasız kopyalama",
+    "Ölçüm cihazı onarımı"
+   ],
+   "answer": 1,
+   "explanation": "Zihinde kurgulanan senaryoyla fikir sınamaya düşünce deneyi denir."
+  },
+  {
+   "id": 38,
+   "code": "FİZ.9.1.3",
+   "topic": "Bilime Yön Verenler",
+   "image": "/sorular/9-fizik-1/q38.svg",
+   "alt": "Kod Davranış I Merak etme II Kanıta önem verme III İlk denemede vazgeçme",
+   "scenario": "Bir öğrenci, farklı bilim insanlarının yaşamlarından ortak özellikleri not ediyor.",
+   "question": "Aşağıdakilerden hangileri bu listede yer almalıdır?  I. Merak etme  II. Kanıta önem verme  III. İlk denemede vazgeçme",
+   "options": [
+    "Yalnız I",
+    "I ve II",
+    "II ve III",
+    "I, II ve III"
+   ],
+   "answer": 1,
+   "explanation": "Bilim insanları merak eder, kanıt arar ve zorluk karşısında çalışmayı sürdürür."
+  },
+  {
+   "id": 39,
+   "code": "FİZ.9.1.4",
+   "topic": "Kariyer Keşfi",
+   "image": "/sorular/9-fizik-1/q39.svg",
+   "alt": "🛰️ TUA Türkiye Uzay Ajansı ⛏️ MTA Maden ve yer altı araştırmaları 🌾 DSİ Su kaynakları 📮 PTT Posta hizmetleri",
+   "scenario": "Selin; uydu, uzay ve gök bilimleriyle ilgili kariyer araştırmak istiyor.",
+   "question": "Selin'in öncelikle incelemesi en uygun kurum hangisidir?",
+   "options": [
+    "MTA",
+    "DSİ",
+    "TUA",
+    "PTT"
+   ],
+   "answer": 2,
+   "explanation": "Uzayla ilgili çalışmaları yürüten kurum Türkiye Uzay Ajansı'dır."
+  },
+  {
+   "id": 40,
+   "code": "FİZ.9.1.4",
+   "topic": "Kariyer Keşfi",
+   "image": "/sorular/9-fizik-1/q40.svg",
+   "alt": "Hasta tedaviye alınacak Işın dozu hesaplanır ve kontrol edilir Güvenli uygulama",
+   "scenario": "Hastanede ışınla tedavi planlanırken verilecek dozun hesaplanıp kontrol edilmesi gerekiyor.",
+   "question": "Bu işte fizik bilgisini kullanan uzman hangisidir?",
+   "options": [
+    "Optisyen",
+    "Medikal fizikçi",
+    "Meteoroloji mühendisi",
+    "Harita teknikeri"
+   ],
+   "answer": 1,
+   "explanation": "Işın dozunun planlanması ve kalite kontrolü medikal fizikçinin görev alanındadır."
+  },
+  {
+   "id": 41,
+   "code": "FİZ.9.1.4",
+   "topic": "Kariyer Keşfi",
+   "image": "/sorular/9-fizik-1/q41.svg",
+   "alt": "Öğrenci Merak ettiği iş Ali Depremleri ve yer altını incelemek Buse Gözlük camı hazırlamak Can Yıldızları incelemek Duru Hava tahmini yapmak",
+   "scenario": "Dört öğrenci merak ettikleri işleri yazıyor.",
+   "question": "Jeofizik mühendisliğine yönelmesi en uygun olan hangisidir?",
+   "options": [
+    "Ali",
+    "Buse",
+    "Can",
+    "Duru"
+   ],
+   "answer": 0,
+   "explanation": "Jeofizik mühendisleri deprem ve yer altı yapısını fizik yöntemleriyle inceler."
+  },
+  {
+   "id": 42,
+   "code": "FİZ.9.1.4",
+   "topic": "Kariyer Keşfi",
+   "image": "/sorular/9-fizik-1/q42.svg",
+   "alt": "🏛️ Kaynak 1 Üniversitenin güncel bölüm sayfası 💬 Kaynak 2 Adı bilinmeyen forum yorumu 📢 Kaynak 3 Tarihsiz reklam 📱 Kaynak 4 Kaynaksız kısa video",
+   "scenario": "Bir öğrenci meslek araştırırken dört kaynak buluyor.",
+   "question": "Öncelikle hangi kaynağa güvenmesi en uygundur?",
+   "options": [
+    "Kaynak 2",
+    "Kaynak 1",
+    "Kaynak 3",
+    "Kaynak 4"
+   ],
+   "answer": 1,
+   "explanation": "Resmî ve güncel kurum sayfaları daha güvenilirdir."
+  },
+  {
+   "id": 43,
+   "code": "FİZ.9.1.4",
+   "topic": "Kariyer Keşfi",
+   "image": "/sorular/9-fizik-1/q43.svg",
+   "alt": "Merak ettiğim konuyu belirle Sorular hazırla Bilgi topla ? Çıkarım yap",
+   "scenario": "Mert bir kariyer araştırması planlıyor.",
+   "question": "Boş basamağa hangisi gelmelidir?",
+   "options": [
+    "Bilgilerin doğruluğunu kontrol et",
+    "İlk bulduğunu hemen kabul et",
+    "Soruları sil",
+    "Kaynakları gizle"
+   ],
+   "answer": 0,
+   "explanation": "Çıkarım yapmadan önce toplanan bilgilerin doğruluğu değerlendirilir."
+  },
+  {
+   "id": 44,
+   "code": "FİZ.9.1.4",
+   "topic": "Kariyer Keşfi",
+   "image": "/sorular/9-fizik-1/q44.svg",
+   "alt": "🔭 Konuk: Astrofizikçi Görüşme süresi 10 dakika",
+   "scenario": "Bir öğrenci astrofizikçi bir araştırmacıyla görüşecek.",
+   "question": "Mesleği tanımak için sorulabilecek en işlevsel soru hangisidir?",
+   "options": [
+    "En sevdiğiniz renk hangisi?",
+    "Hangi takımı tutuyorsunuz?",
+    "Tatilde nereye gitmek istersiniz?",
+    "Çalışmalarınızda fiziğin hangi bilgilerini kullanıyorsunuz?"
+   ],
+   "answer": 3,
+   "explanation": "Soru, mesleğin içeriği ve fizikle ilişkisi hakkında bilgi sağlar."
+  },
+  {
+   "id": 45,
+   "code": "FİZ.9.1.4",
+   "topic": "Kariyer Keşfi",
+   "image": "/sorular/9-fizik-1/q45.svg",
+   "alt": "Radar dalga gönderir Dalga cisimden yansır Alıcı sinyali işler",
+   "scenario": "Bir ilandaki ekip radar sistemi geliştirecektir.",
+   "question": "Ekibe katılacak mühendisin en çok hangi alt dal bilgisini kullanması beklenir?",
+   "options": [
+    "Nükleer fizik",
+    "Yalnızca termodinamik",
+    "Yalnızca atom fiziği",
+    "Elektromanyetizma"
+   ],
+   "answer": 3,
+   "explanation": "Radar elektromanyetik dalgalarla çalışır."
+  },
+  {
+   "id": 46,
+   "code": "FİZ.9.1.4",
+   "topic": "Kariyer Keşfi",
+   "image": "/sorular/9-fizik-1/q46.svg",
+   "alt": "Öğrenci sayısı Uzay 12 Sağlık 8 Enerji 6 Optik 4",
+   "scenario": "Grafikte bir sınıfın merak ettiği kariyer alanları gösteriliyor.",
+   "question": "Grafiğe göre aşağıdakilerden hangisi kesinlikle söylenebilir?",
+   "options": [
+    "En çok merak edilen alan uzaydır.",
+    "Herkes uzay alanında çalışacaktır.",
+    "Optik alanında iş imkânı yoktur.",
+    "Sağlık alanını kimse seçmeyecektir."
+   ],
+   "answer": 0,
+   "explanation": "Grafik yalnızca bu sınıftaki merak sayılarını gösterir; gelecekle ilgili kesin sonuç vermez."
+  },
+  {
+   "id": 47,
+   "code": "FİZ.9.1.4",
+   "topic": "Kariyer Keşfi",
+   "image": "/sorular/9-fizik-1/q47.svg",
+   "alt": "Öğrenci sayısı Uzay 12 Sağlık 8 Enerji 6 Optik 4",
+   "scenario": "Aynı grafikte toplam 30 öğrencinin her biri bir alan seçmiştir.",
+   "question": "Uzay veya enerji alanını seçen öğrenci sayısı kaçtır?",
+   "options": [
+    "14",
+    "18",
+    "20",
+    "16"
+   ],
+   "answer": 1,
+   "explanation": "Uzay 12, enerji 6 öğrencidir; toplam 18 eder."
+  },
+  {
+   "id": 48,
+   "code": "FİZ.9.1.4",
+   "topic": "Kariyer Keşfi",
+   "image": "/sorular/9-fizik-1/q48.svg",
+   "alt": "⚛️ İlgi alanı Parçacık hızlandırıcıları",
+   "scenario": "Parçacık fiziğiyle ilgilenen bir öğrenci uluslararası bir araştırma merkezini incelemek istiyor.",
+   "question": "Hangi merkez bu ilgiyle en doğrudan ilişkilidir?",
+   "options": [
+    "UNICEF",
+    "Dünya Bankası",
+    "UEFA",
+    "CERN"
+   ],
+   "answer": 3,
+   "explanation": "CERN, parçacık hızlandırıcılarıyla temel araştırmalar yapan merkezdir."
+  },
+  {
+   "id": 49,
+   "code": "FİZ.9.1.4",
+   "topic": "Kariyer Keşfi",
+   "image": "/sorular/9-fizik-1/q49.svg",
+   "alt": "Doğrulanmamış bir yorum okundu ? Yol haritasına ekle veya ekleme",
+   "scenario": "Kariyer yol haritası hazırlayan Zeynep, meslek hakkında \"Bunu yalnızca fizik bölümü mezunları yapar.\" bilgisini bir yorumda okuyor.",
+   "question": "Zeynep ne yapmalıdır?",
+   "options": [
+    "Yorumu doğrudan yol haritasına yazmalı",
+    "Araştırmayı tamamen bırakmalı",
+    "Yalnızca en çok beğenilen yorumu seçmeli",
+    "Bilgiyi resmî ve farklı kaynaklardan karşılaştırmalı"
+   ],
+   "answer": 3,
+   "explanation": "Doğrulanmamış bilgi güvenilir kaynaklardan kontrol edilmelidir."
+  },
+  {
+   "id": 50,
+   "code": "FİZ.9.1.4",
+   "topic": "Kariyer Keşfi",
+   "image": "/sorular/9-fizik-1/q50.svg",
+   "alt": "Rüzgâr santrali 🌬️ Kanat tasarımı ⚡ Jeneratör 👷 Mühendisler 🌦️ Hava verisi uzmanı",
+   "scenario": "Bir rüzgâr santrali projesinde farklı görevler vardır.",
+   "question": "Aşağıdaki yargılardan hangileri doğrudur?  I. Kanat tasarımında mekanik bilgisi kullanılır.  II. Jeneratörde elektromanyetizma bilgisi kullanılır.  III. Projede farklı meslekler birlikte çalışabilir.",
+   "options": [
+    "Yalnız I",
+    "I, II ve III",
+    "I ve II",
+    "II ve III"
+   ],
+   "answer": 1,
+   "explanation": "Kanatlar mekanik, jeneratör elektromanyetizma ile ilgilidir; proje ekip işidir."
+  }
+ ]
+}
