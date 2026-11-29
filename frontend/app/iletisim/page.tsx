@@ -15,7 +15,7 @@ export default function ContactPage() {
         <Card>
           <h2 className="font-display text-lg font-semibold">İletişim Bilgileri</h2>
           <ul className="mt-4 space-y-3 text-sm text-lab-inkMuted dark:text-lab-paper/70">
-            <li>📧 destek@fenplatformu.com</li>
+            <li>📧 <a href="mailto:fenveebilimkulubu@gmail.com" className="break-all underline">fenveebilimkulubu@gmail.com</a></li>
             <li>📍 Türkiye</li>
             <li>🕐 Hafta içi 09:00 - 18:00</li>
           </ul>
