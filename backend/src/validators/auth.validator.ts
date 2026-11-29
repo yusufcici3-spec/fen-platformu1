@@ -12,7 +12,7 @@ export const registerSchema = z.object({
       .regex(/[a-z]/, "Şifre en az bir küçük harf içermeli.")
       .regex(/[0-9]/, "Şifre en az bir rakam içermeli."),
     role: z.enum(["STUDENT", "PARENT"]).default("STUDENT"),
-    classLevel: z.number().int().min(5).max(8).optional(),
+    classLevel: z.number().int().min(5).max(12).optional(),
   }),
 });
 
