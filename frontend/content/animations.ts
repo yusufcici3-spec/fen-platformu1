@@ -45,6 +45,7 @@ export const ANIMATIONS_7 = [
   { title: "Atom, Molekül ve Bileşik Modelleme", href: "/animasyonlar/7/atom-molekul-bilesik", icon: "🧪", description: "Atomları birleştirerek model oluştur; atom, molekül ve bileşik ayrımını keşfet.", category: "SAF MADDELER" },
   { title: "Sindirim Sistemi", href: "/animasyonlar/7/sindirim-sistemi", icon: "🥗", category: "VÜCUDUMUZ" },
   { title: "Dolaşım Sistemi", href: "/animasyonlar/7/dolasim-sistemi", icon: "❤️", category: "VÜCUDUMUZ" },
+  { title: "3D Dolaşım Sistemi Laboratuvarı", href: "/animasyonlar/7/dolasim-sistemi-laboratuvari", icon: "🫀", description: "İnsan vücudunu, kalbin odacıklarını ve kan dolaşımının yollarını etkileşimli keşfet.", category: "VÜCUDUMUZ · YENİ LABORATUVAR" },
   { title: "Solunum Sistemi", href: "/animasyonlar/7/solunum-sistemi", icon: "🫁", category: "VÜCUDUMUZ" },
   { title: "Boşaltım Sistemi", href: "/animasyonlar/7/bosaltim-sistemi", icon: "🫘", category: "VÜCUDUMUZ" },
   { title: "Elektroskop Laboratuvarı", href: "/animasyonlar/7/elektroskop", icon: "⚡", description: "Yükleri yaklaştır, dokundur ve etki ile elektriklenme basamaklarını uygula.", category: "ELEKTRİKLENME" },
