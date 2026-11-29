@@ -8,6 +8,10 @@ import { RecentAdditions } from "@/components/home/RecentAdditions";
 import { PopularTopics } from "@/components/home/PopularTopics";
 import { StatsSection } from "@/components/home/StatsSection";
 
+export const metadata = {
+  alternates: { canonical: "https://fenvebilimkulubu.com/" },
+};
+
 export default function HomePage() {
   return (
     <>
