@@ -2,7 +2,7 @@ import Link from "next/link";
 
 export const metadata = {
   title: "Fen Bilimleri Animasyonları | Sınıfını Seç",
-  description: "5, 6, 7 ve 8. sınıf fen bilimleri etkileşimli animasyonlarını sınıfına göre keşfet.",
+  description: "5, 6, 7, 8 ve 9. sınıf fen bilimleri etkileşimli animasyonlarını sınıfına göre keşfet.",
 };
 
 const grades = [
@@ -10,6 +10,7 @@ const grades = [
   { grade: 6, image: "/animasyonlar/kapak/6-sinif.jpg", subtitle: "Sinir sistemi, kuvvet, bitkiler ve uzay", color: "from-violet-500 to-indigo-700" },
   { grade: 7, image: "/animasyonlar/kapak/7-sinif.jpg", subtitle: "Vücudumuz, enerji, uzay ve yıldızlar", color: "from-emerald-500 to-teal-700" },
   { grade: 8, image: "/animasyonlar/kapak/8-sinif.jpg", subtitle: "Mevsimler, basınç, DNA ve kalıtım", color: "from-amber-500 to-orange-700" },
+  { grade: 9, image: "/tasarim/animasyon-9.svg", subtitle: "Fizik, kimya, biyoloji ve temel bilim konuları", color: "from-blue-600 to-indigo-900" },
 ] as const;
 
 export default function AnimationsPage() {
