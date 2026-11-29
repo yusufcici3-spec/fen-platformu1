@@ -1,0 +1,858 @@
+{
+ "grade": 9,
+ "unit": 4,
+ "title": "Enerji",
+ "slug": "enerji",
+ "questions": [
+  {
+   "id": 1,
+   "code": "FİZ.9.4.1",
+   "topic": "İç Enerji, Isı ve Sıcaklık",
+   "image": "/sorular/9-fizik-4/q01.svg",
+   "alt": "K 40 °C L 40 °C Kaplarda saf su vardır.",
+   "scenario": "İki kapta aynı sıcaklıkta farklı miktarlarda su var.",
+   "question": "Hangi ifade doğrudur?",
+   "options": [
+    "K'deki suyun iç enerjisi daha büyüktür.",
+    "L'deki suyun sıcaklığı daha büyüktür.",
+    "İki suyun iç enerjisi eşittir.",
+    "L'deki suyun iç enerjisi daha büyüktür."
+   ],
+   "answer": 3,
+   "explanation": "Sıcaklık ve cins aynıyken kütlesi büyük olanın iç enerjisi büyüktür."
+  },
+  {
+   "id": 2,
+   "code": "FİZ.9.4.1",
+   "topic": "İç Enerji, Isı ve Sıcaklık",
+   "image": "/sorular/9-fizik-4/q02.svg",
+   "alt": "🥄 Kaşık 90 °C 💧 Su 20 °C",
+   "scenario": "Sıcak bir kaşık soğuk suya bırakılıyor.",
+   "question": "Isı aktarımının yönü hangisidir?",
+   "options": [
+    "Sudan kaşığa",
+    "İki yönde net olarak eşit",
+    "Aktarım olmaz",
+    "Kaşıktan suya"
+   ],
+   "answer": 3,
+   "explanation": "Isı, sıcaklığı yüksek olandan düşük olana aktarılır."
+  },
+  {
+   "id": 3,
+   "code": "FİZ.9.4.1",
+   "topic": "İç Enerji, Isı ve Sıcaklık",
+   "image": "/sorular/9-fizik-4/q03.svg",
+   "alt": "I. ifade: ısı II. ifade: sıcaklık III. ifade: iç enerji",
+   "scenario": "Bir öğrenci defterine üç ifade yazıyor.",
+   "question": "Hangi ifadeler doğrudur?  I. Isı aktarılan enerjidir.  II. Sıcaklık joule ile ölçülür.  III. İç enerji madde miktarına bağlıdır.",
+   "options": [
+    "I ve II",
+    "II ve III",
+    "I ve III",
+    "I, II ve III"
+   ],
+   "answer": 2,
+   "explanation": "Sıcaklığın birimi K veya °C'dir; joule enerji birimidir."
+  },
+  {
+   "id": 4,
+   "code": "FİZ.9.4.1",
+   "topic": "İç Enerji, Isı ve Sıcaklık",
+   "image": "/sorular/9-fizik-4/q04.svg",
+   "alt": "Durum Sıcaklık İlk 20 °C Son 80 °C",
+   "scenario": "Bir gaz örneği kapalı kapta ısıtılıyor ve sıcaklığı artıyor.",
+   "question": "Taneciklerle ilgili hangisi doğrudur?",
+   "options": [
+    "Ortalama kinetik enerjileri artar.",
+    "Tanecik sayısı artar.",
+    "Taneciklerin kütlesi artar.",
+    "Tanecikler hareketsiz kalır."
+   ],
+   "answer": 0,
+   "explanation": "Sıcaklık, ortalama kinetik enerjinin göstergesidir."
+  },
+  {
+   "id": 5,
+   "code": "FİZ.9.4.1",
+   "topic": "İç Enerji, Isı ve Sıcaklık",
+   "image": "/sorular/9-fizik-4/q05.svg",
+   "alt": "Termometre: 27 °C T(K) ≈ t(°C) + 273",
+   "scenario": "Hava sıcaklığı 27 °C olarak ölçülüyor.",
+   "question": "Bu değer yaklaşık kaç kelvindir?",
+   "options": [
+    "300",
+    "246",
+    "273",
+    "327"
+   ],
+   "answer": 0,
+   "explanation": "27 + 273 = 300 K."
+  },
+  {
+   "id": 6,
+   "code": "FİZ.9.4.1",
+   "topic": "İç Enerji, Isı ve Sıcaklık",
+   "image": "/sorular/9-fizik-4/q06.svg",
+   "alt": "☕ Çay sıcak 🧊 Buz soğuk",
+   "scenario": "Günlük konuşmada kullanılan dört cümle veriliyor.",
+   "question": "Fizik açısından doğru olan hangisidir?",
+   "options": [
+    "Çaydan havaya ısı aktarılır.",
+    "Çayın ısısı 80 derecedir.",
+    "Buzda hiç iç enerji yoktur.",
+    "Sıcaklık bir maddeden diğerine akan maddedir."
+   ],
+   "answer": 0,
+   "explanation": "Isı aktarılan enerjidir; cisimde bulunan iç enerjidir."
+  },
+  {
+   "id": 7,
+   "code": "FİZ.9.4.1",
+   "topic": "İç Enerji, Isı ve Sıcaklık",
+   "image": "/sorular/9-fizik-4/q07.svg",
+   "alt": "Örnek Sıcaklık Kütle Kıvılcım Çok yüksek Çok küçük Küvetteki su 40 °C Çok büyük",
+   "scenario": "Küçük bir kıvılcım ile bir küvet dolusu ılık su karşılaştırılıyor.",
+   "question": "Bu tabloya göre hangisi söylenebilir?",
+   "options": [
+    "Sıcaklığı yüksek olanın iç enerjisi mutlaka daha büyük değildir.",
+    "Sıcaklığı yüksek olanın iç enerjisi her zaman büyüktür.",
+    "Kütlenin iç enerjiye etkisi yoktur.",
+    "Küvetteki suyun sıcaklığı daha yüksektir."
+   ],
+   "answer": 0,
+   "explanation": "İç enerji sıcaklığın yanında kütle ve maddenin cinsine de bağlıdır."
+  },
+  {
+   "id": 8,
+   "code": "FİZ.9.4.1",
+   "topic": "İç Enerji, Isı ve Sıcaklık",
+   "image": "/sorular/9-fizik-4/q08.svg",
+   "alt": "Limonata 5 °C, oda 28 °C Bir süre beklenir",
+   "scenario": "Soğuk limonata sıcak bir odada bırakılıyor.",
+   "question": "Hâl değişimi olmayan limonata için hangisi doğrudur?",
+   "options": [
+    "Isı verir, iç enerjisi azalır.",
+    "Isı alır, iç enerjisi artar.",
+    "Isı alır, sıcaklığı azalır.",
+    "Odaya soğukluk adlı bir enerji verir ve ısınır."
+   ],
+   "answer": 1,
+   "explanation": "Isı odadan limonataya aktarılır."
+  },
+  {
+   "id": 9,
+   "code": "FİZ.9.4.1",
+   "topic": "İç Enerji, Isı ve Sıcaklık",
+   "image": "/sorular/9-fizik-4/q09.svg",
+   "alt": "K 30 °C L 50 °C M 70 °C Hepsi saf sudur.",
+   "scenario": "Üç bardaktaki suyun miktarı ve sıcaklığı verilmiştir.",
+   "question": "Taneciklerin ortalama kinetik enerjisi en büyük olan hangisidir?",
+   "options": [
+    "K",
+    "L",
+    "M",
+    "Üçü eşittir"
+   ],
+   "answer": 2,
+   "explanation": "Ortalama kinetik enerji sıcaklığa bağlıdır; sıcaklığı en yüksek olan M'dir."
+  },
+  {
+   "id": 10,
+   "code": "FİZ.9.4.2",
+   "topic": "Isı, Öz Isı ve Isı Sığası",
+   "image": "/sorular/9-fizik-4/q10.svg",
+   "alt": "m = 2 kg İlk 15 °C, son 30 °C Q = m · c · ΔT",
+   "scenario": "2 kg su 15 °C'den 30 °C'ye ısıtılıyor. (c = 4200 J/(kg·°C))",
+   "question": "Suyun aldığı ısı kaç J'dür?",
+   "options": [
+    "252 000",
+    "63 000",
+    "126 000",
+    "8400"
+   ],
+   "answer": 2,
+   "explanation": "2 × 4200 × 15 = 126 000 J."
+  },
+  {
+   "id": 11,
+   "code": "FİZ.9.4.2",
+   "topic": "Isı, Öz Isı ve Isı Sığası",
+   "image": "/sorular/9-fizik-4/q11.svg",
+   "alt": "m c ΔT 0,5 kg 900 40 °C",
+   "scenario": "0,5 kg alüminyumun sıcaklığı 40 °C artırılıyor. (c = 900 J/(kg·°C))",
+   "question": "Gerekli ısı kaç J'dür?",
+   "options": [
+    "18 000",
+    "36 000",
+    "1800",
+    "450"
+   ],
+   "answer": 0,
+   "explanation": "0,5 × 900 × 40 = 18 000 J."
+  },
+  {
+   "id": 12,
+   "code": "FİZ.9.4.2",
+   "topic": "Isı, Öz Isı ve Isı Sığası",
+   "image": "/sorular/9-fizik-4/q12.svg",
+   "alt": "Q = 13 500 J m = 1,5 kg ΔT = ?",
+   "scenario": "1,5 kg demire 13 500 J ısı veriliyor. (c = 450 J/(kg·°C))",
+   "question": "Sıcaklık artışı kaç °C olur?",
+   "options": [
+    "30",
+    "45",
+    "20",
+    "9"
+   ],
+   "answer": 2,
+   "explanation": "ΔT = 13 500 ÷ (1,5 × 450) = 20 °C."
+  },
+  {
+   "id": 13,
+   "code": "FİZ.9.4.2",
+   "topic": "Isı, Öz Isı ve Isı Sığası",
+   "image": "/sorular/9-fizik-4/q13.svg",
+   "alt": "Sıcaklık artışı K 10 °C L 30 °C M 20 °C",
+   "scenario": "Eşit kütleli K, L ve M sıvılarına eşit ısı veriliyor; hâl değişimi olmuyor.",
+   "question": "Öz ısıları arasındaki ilişki nedir?",
+   "options": [
+    "L > M > K",
+    "K > M > L",
+    "M > K > L",
+    "K = L = M"
+   ],
+   "answer": 1,
+   "explanation": "Eşit Q ve m için ΔT küçükse c büyüktür."
+  },
+  {
+   "id": 14,
+   "code": "FİZ.9.4.2",
+   "topic": "Isı, Öz Isı ve Isı Sığası",
+   "image": "/sorular/9-fizik-4/q14.svg",
+   "alt": "C = m · c m = 4 kg, c = 450 J/(kg·°C)",
+   "scenario": "Bir cismin kütlesi 4 kg, öz ısısı 450 J/(kg·°C)'dir.",
+   "question": "Cismin ısı sığası kaç J/°C'dir?",
+   "options": [
+    "1800",
+    "112,5",
+    "454",
+    "900"
+   ],
+   "answer": 0,
+   "explanation": "C = 4 × 450 = 1800 J/°C."
+  },
+  {
+   "id": 15,
+   "code": "FİZ.9.4.2",
+   "topic": "Isı, Öz Isı ve Isı Sığası",
+   "image": "/sorular/9-fizik-4/q15.svg",
+   "alt": "🔹 Küçük küp 1 kg demir 🔷 Büyük küp 3 kg demir",
+   "scenario": "Aynı maddeden yapılmış iki küpten biri daha büyüktür.",
+   "question": "Hangi nicelikler ikisinde de aynıdır?",
+   "options": [
+    "Isı sığası",
+    "Kütle",
+    "10 °C ısınmak için gereken ısı",
+    "Öz ısı"
+   ],
+   "answer": 3,
+   "explanation": "Öz ısı madde için ayırt edicidir; diğerleri kütleye bağlıdır."
+  },
+  {
+   "id": 16,
+   "code": "FİZ.9.4.2",
+   "topic": "Isı, Öz Isı ve Isı Sığası",
+   "image": "/sorular/9-fizik-4/q16.svg",
+   "alt": "Deney Su kütlesi Verilen ısı 1 1 kg 20 kJ 2 2 kg 20 kJ 3 1 kg 40 kJ 4 3 kg 60 kJ",
+   "scenario": "Öz ısının kütleyle ilişkisini değil, ısının sıcaklık artışıyla ilişkisini incelemek isteyen bir öğrenci su kullanıyor.",
+   "question": "Hangi iki deney karşılaştırılmalıdır?",
+   "options": [
+    "1 ve 2",
+    "1 ve 3",
+    "2 ve 4",
+    "3 ve 4"
+   ],
+   "answer": 1,
+   "explanation": "Kütle sabit tutulup yalnız verilen ısı değiştirilmelidir."
+  },
+  {
+   "id": 17,
+   "code": "FİZ.9.4.2",
+   "topic": "Isı, Öz Isı ve Isı Sığası",
+   "image": "/sorular/9-fizik-4/q17.svg",
+   "alt": "Su 0,5 kg Çevreye ısı kaybı yoktur.",
+   "scenario": "0,5 kg suya 8400 J ısı veriliyor. (c = 4200 J/(kg·°C))",
+   "question": "Suyun sıcaklığı kaç °C artar?",
+   "options": [
+    "2",
+    "8",
+    "4",
+    "16"
+   ],
+   "answer": 2,
+   "explanation": "8400 ÷ (0,5 × 4200) = 4 °C."
+  },
+  {
+   "id": 18,
+   "code": "FİZ.9.4.2",
+   "topic": "Isı, Öz Isı ve Isı Sığası",
+   "image": "/sorular/9-fizik-4/q18.svg",
+   "alt": "🏖️ Kum hızlı ısınır 🌊 Deniz yavaş ısınır",
+   "scenario": "Deniz kıyısında gündüz kum çok sıcakken su serin kalıyor.",
+   "question": "Bunda etkili olan özellik hangisidir?",
+   "options": [
+    "Suyun öz ısısının büyük olması",
+    "Kumun öz ısısının sudan büyük olması",
+    "Suyun hiç ısı almaması",
+    "Kumun ısıyı üretmesi"
+   ],
+   "answer": 0,
+   "explanation": "Öz ısısı büyük olan suyun sıcaklığı daha yavaş değişir."
+  },
+  {
+   "id": 19,
+   "code": "FİZ.9.4.2",
+   "topic": "Isı, Öz Isı ve Isı Sığası",
+   "image": "/sorular/9-fizik-4/q19.svg",
+   "alt": "Verilen ısı Sıcaklık artışı 3000 J 10 °C 6000 J 20 °C 9000 J 30 °C ? 40 °C",
+   "scenario": "Bir sıvıya verilen ısı ve sıcaklık artışı ölçülüyor.",
+   "question": "40 °C'lik artış için kaç J gerekir? (Kütle sabit, hâl değişimi yok)",
+   "options": [
+    "12 000",
+    "10 000",
+    "15 000",
+    "18 000"
+   ],
+   "answer": 0,
+   "explanation": "Her 10 °C için 3000 J gerekir."
+  },
+  {
+   "id": 20,
+   "code": "FİZ.9.4.3",
+   "topic": "Hâl Değişimi",
+   "image": "/sorular/9-fizik-4/q20.svg",
+   "alt": "0 °C buz, 0,3 kg 0 °C su Q = m · L",
+   "scenario": "0 °C'deki 0,3 kg buz, 0 °C'de suya dönüşüyor. (L = 334 000 J/kg)",
+   "question": "Buzun aldığı ısı kaç J'dür?",
+   "options": [
+    "334 000",
+    "100 200",
+    "1 002 000",
+    "10 020"
+   ],
+   "answer": 1,
+   "explanation": "0,3 × 334 000 = 100 200 J."
+  },
+  {
+   "id": 21,
+   "code": "FİZ.9.4.3",
+   "topic": "Hâl Değişimi",
+   "image": "/sorular/9-fizik-4/q21.svg",
+   "alt": "Kütle Sıcaklık L 0,5 kg 100 °C 2 260 000 J/kg",
+   "scenario": "100 °C'deki 0,5 kg su aynı sıcaklıkta buhara dönüşüyor. (L = 2 260 000 J/kg)",
+   "question": "Gerekli ısı kaç J'dür?",
+   "options": [
+    "1 130 000",
+    "2 260 000",
+    "4 520 000",
+    "113 000"
+   ],
+   "answer": 0,
+   "explanation": "0,5 × 2 260 000 = 1 130 000 J."
+  },
+  {
+   "id": 22,
+   "code": "FİZ.9.4.3",
+   "topic": "Hâl Değişimi",
+   "image": "/sorular/9-fizik-4/q22.svg",
+   "alt": "Q = 66 800 J L = 334 000 J/kg m = ?",
+   "scenario": "0 °C'deki buzun bir kısmını eritmek için 66 800 J ısı veriliyor. (L = 334 000 J/kg)",
+   "question": "Kaç kg buz erir?",
+   "options": [
+    "0,5",
+    "0,2",
+    "2",
+    "0,02"
+   ],
+   "answer": 1,
+   "explanation": "66 800 ÷ 334 000 = 0,2 kg."
+  },
+  {
+   "id": 23,
+   "code": "FİZ.9.4.3",
+   "topic": "Hâl Değişimi",
+   "image": "/sorular/9-fizik-4/q23.svg",
+   "alt": "Sıcaklık (°C) Zaman 0 20 80 K L M N P R",
+   "scenario": "Saf bir katı sabit basınçta sabit güçlü ısıtıcıyla ısıtılıyor.",
+   "question": "Grafikte hâl değiştirmenin görüldüğü bölümler hangileridir?",
+   "options": [
+    "K–L ve M–N",
+    "M–N ve P–R",
+    "Yalnız K–L",
+    "L–M ve N–P"
+   ],
+   "answer": 3,
+   "explanation": "Hâl değişimi sırasında saf maddenin sıcaklığı sabit kalır."
+  },
+  {
+   "id": 24,
+   "code": "FİZ.9.4.3",
+   "topic": "Hâl Değişimi",
+   "image": "/sorular/9-fizik-4/q24.svg",
+   "alt": "Sıcaklık (°C) Zaman 0 20 80 K L M N P R",
+   "scenario": "Grafik, başlangıçta katı olan saf bir maddenin ısıtılmasını gösteriyor.",
+   "question": "Maddenin erime sıcaklığı kaç °C'dir?",
+   "options": [
+    "0",
+    "20",
+    "80",
+    "60"
+   ],
+   "answer": 1,
+   "explanation": "İlk yatay bölüm erimeye aittir ve 20 °C'dedir."
+  },
+  {
+   "id": 25,
+   "code": "FİZ.9.4.3",
+   "topic": "Hâl Değişimi",
+   "image": "/sorular/9-fizik-4/q25.svg",
+   "alt": "Sıcaklık (°C) Zaman 0 20 80 K L M N P R",
+   "scenario": "Aynı grafikteki madde başlangıçta katıdır.",
+   "question": "M–N aralığında madde hangi hâldedir?",
+   "options": [
+    "Katı",
+    "Sıvı",
+    "Gaz",
+    "Katı ve gaz karışımı"
+   ],
+   "answer": 1,
+   "explanation": "Erime L–M'de tamamlanır, kaynama N'de başlar."
+  },
+  {
+   "id": 26,
+   "code": "FİZ.9.4.3",
+   "topic": "Hâl Değişimi",
+   "image": "/sorular/9-fizik-4/q26.svg",
+   "alt": "Kütle Alınan ısı 1 kg 200 kJ 2 kg 400 kJ 3 kg 600 kJ",
+   "scenario": "Erime sıcaklığındaki aynı katıdan farklı kütleler tamamen eritiliyor.",
+   "question": "Bu verilerden hangi sonuç çıkar?",
+   "options": [
+    "Gereken ısı kütleyle ters orantılıdır.",
+    "Gereken ısı kütleye bağlı değildir.",
+    "Hâl değiştirmek için gereken ısı kütleyle doğru orantılıdır.",
+    "Kütle arttıkça hâl değiştirme ısısı L azalır."
+   ],
+   "answer": 2,
+   "explanation": "Q ÷ m oranı sabittir: 200 kJ/kg."
+  },
+  {
+   "id": 27,
+   "code": "FİZ.9.4.3",
+   "topic": "Hâl Değişimi",
+   "image": "/sorular/9-fizik-4/q27.svg",
+   "alt": "🏊 Islak deri su buharlaşır 🌬️ Rüzgâr buharlaşma hızlanır",
+   "scenario": "Sudan çıkan bir yüzücü rüzgârda üşüyor.",
+   "question": "Temel neden hangisidir?",
+   "options": [
+    "Buharlaşan su vücuda ısı verir.",
+    "Buharlaşan su vücuttan ısı alır.",
+    "Rüzgâr vücutta buz oluşturur.",
+    "Su vücudun ısı kaybını tamamen durdurur."
+   ],
+   "answer": 1,
+   "explanation": "Buharlaşma için gereken ısı kısmen deriden alınır."
+  },
+  {
+   "id": 28,
+   "code": "FİZ.9.4.3",
+   "topic": "Hâl Değişimi",
+   "image": "/sorular/9-fizik-4/q28.svg",
+   "alt": "Şişe buzdolabından çıkarılır Dış yüzeyde damlacıklar görülür",
+   "scenario": "Soğuk bir meyve suyu şişesinin dışında su damlacıkları oluşuyor.",
+   "question": "Bu olayda gerçekleşen değişim ve ısı alışverişi hangisidir?",
+   "options": [
+    "Yoğuşma; su buharı ısı verir.",
+    "Buharlaşma; su ısı alır.",
+    "Yoğuşma; su buharı ısı alır.",
+    "Erime; cam ısı verir."
+   ],
+   "answer": 0,
+   "explanation": "Havadaki su buharı soğuk yüzeyde ısı vererek sıvılaşır."
+  },
+  {
+   "id": 29,
+   "code": "FİZ.9.4.4",
+   "topic": "Isıl Denge",
+   "image": "/sorular/9-fizik-4/q29.svg",
+   "alt": "Sıcaklık (°C) Zaman (dk) 70 30 10 X Y 8",
+   "scenario": "Yalıtılmış kapta iki sıvının sıcaklık–zaman grafiği çizilmiştir.",
+   "question": "Isıl denge sıcaklığı kaç °C'dir?",
+   "options": [
+    "70",
+    "10",
+    "30",
+    "40"
+   ],
+   "answer": 2,
+   "explanation": "Eğriler 30 °C'de birleşip sabit kalır."
+  },
+  {
+   "id": 30,
+   "code": "FİZ.9.4.4",
+   "topic": "Isıl Denge",
+   "image": "/sorular/9-fizik-4/q30.svg",
+   "alt": "Sıcaklık (°C) Zaman (dk) 70 30 10 X Y 8",
+   "scenario": "Aynı grafikte X sıvısı kırmızı, Y sıvısı mavi çizgiyle gösterilmiştir.",
+   "question": "Hangisi doğrudur?",
+   "options": [
+    "Y ısı verirken X ısı alır.",
+    "X ısı verirken Y ısı alır.",
+    "İkisi de ısı verir.",
+    "8. dakikadan sonra X'ten Y'ye net ısı aktarılır."
+   ],
+   "answer": 1,
+   "explanation": "Sıcaklığı azalan X ısı vermiş, artan Y ısı almıştır."
+  },
+  {
+   "id": 31,
+   "code": "FİZ.9.4.4",
+   "topic": "Isıl Denge",
+   "image": "/sorular/9-fizik-4/q31.svg",
+   "alt": "K 2 kg, 20 °C L 1 kg, 80 °C Kabın ısı sığası önemsizdir.",
+   "scenario": "2 kg 20 °C su ile 1 kg 80 °C su yalıtılmış kapta karıştırılıyor.",
+   "question": "Denge sıcaklığı kaç °C'dir?",
+   "options": [
+    "50",
+    "60",
+    "40",
+    "30"
+   ],
+   "answer": 2,
+   "explanation": "2 × (T − 20) = 1 × (80 − T) → T = 40 °C."
+  },
+  {
+   "id": 32,
+   "code": "FİZ.9.4.4",
+   "topic": "Isıl Denge",
+   "image": "/sorular/9-fizik-4/q32.svg",
+   "alt": "Su Kütle Sıcaklık 1 100 g 90 °C 2 300 g 30 °C",
+   "scenario": "100 g 90 °C su ile 300 g 30 °C su karıştırılıyor.",
+   "question": "Son sıcaklık kaç °C olur? (Çevreyle ısı alışverişi yok)",
+   "options": [
+    "60",
+    "75",
+    "45",
+    "40"
+   ],
+   "answer": 2,
+   "explanation": "100 × (90 − T) = 300 × (T − 30) → T = 45 °C."
+  },
+  {
+   "id": 33,
+   "code": "FİZ.9.4.4",
+   "topic": "Isıl Denge",
+   "image": "/sorular/9-fizik-4/q33.svg",
+   "alt": "Termometre sıvıya daldırılır Gösterge değişir Gösterge sabitlenince okunur",
+   "scenario": "Bir öğrenci termometreyi sıvıya daldırır daldırmaz okumak yerine bir süre bekliyor.",
+   "question": "Beklemesinin amacı nedir?",
+   "options": [
+    "Termometrenin sıvıyla ısıl dengeye gelmesi",
+    "Sıvının öz ısısının sıfırlanması",
+    "Termometrenin sıvıdan kütle alması",
+    "Sıvının iç enerjisinin yok olması"
+   ],
+   "answer": 0,
+   "explanation": "Termometre, dengedeyken sıvının sıcaklığını gösterir."
+  },
+  {
+   "id": 34,
+   "code": "FİZ.9.4.4",
+   "topic": "Isıl Denge",
+   "image": "/sorular/9-fizik-4/q34.svg",
+   "alt": "Dakika Madde X Madde Y 0 90 °C 10 °C 3 60 °C 25 °C 6 40 °C 35 °C 9 37 °C 37 °C 12 37 °C 37 °C",
+   "scenario": "Farklı sıcaklıktaki iki maddenin karışımında ölçümler alınıyor.",
+   "question": "Verilere göre hangi dakikada ısıl dengeye ulaşıldığı ilk kez gözlenmiştir?",
+   "options": [
+    "9",
+    "3",
+    "6",
+    "12"
+   ],
+   "answer": 0,
+   "explanation": "Sıcaklıklar ilk kez 9. dakikada eşit ölçülmüştür."
+  },
+  {
+   "id": 35,
+   "code": "FİZ.9.4.4",
+   "topic": "Isıl Denge",
+   "image": "/sorular/9-fizik-4/q35.svg",
+   "alt": "⚪ Metal bilye 120 g, 90 °C 💧 Su 500 g, 20 °C",
+   "scenario": "Sıcak metal bilye soğuk suya atılıyor. Sistem çevreden yalıtılmıştır.",
+   "question": "Dengeye kadar hangisi kesinlikle eşittir?",
+   "options": [
+    "Bilye ile suyun sıcaklık değişimi",
+    "Bilye ile suyun öz ısısı",
+    "Bilye ile suyun ilk iç enerjisi",
+    "Bilyenin verdiği ısı ile suyun aldığı ısı"
+   ],
+   "answer": 3,
+   "explanation": "Yalıtılmış sistemde alınan ve verilen ısı eşittir."
+  },
+  {
+   "id": 36,
+   "code": "FİZ.9.4.4",
+   "topic": "Isıl Denge",
+   "image": "/sorular/9-fizik-4/q36.svg",
+   "alt": "K 20 °C L 60 °C Kütleler bilinmiyor.",
+   "scenario": "20 °C ve 60 °C'deki iki sıvı ısı alışverişine bırakılıyor; hâl değişimi ve çevre etkisi yok.",
+   "question": "Denge sıcaklığı hangisi olamaz?",
+   "options": [
+    "25 °C",
+    "40 °C",
+    "55 °C",
+    "65 °C"
+   ],
+   "answer": 3,
+   "explanation": "Denge sıcaklığı 20 °C ile 60 °C arasında olmalıdır."
+  },
+  {
+   "id": 37,
+   "code": "FİZ.9.4.5",
+   "topic": "Isı Aktarım Yolları",
+   "image": "/sorular/9-fizik-4/q37.svg",
+   "alt": "Olay Açıklama K Güneşte yüzün ısınması L Metal kaşığın sapının ısınması M Kaloriferin odadaki havayı dolaştırması",
+   "scenario": "Üç günlük olay inceleniyor.",
+   "question": "İletim, konveksiyon ve ışıma örnekleri sırasıyla hangileridir?",
+   "options": [
+    "K, L, M",
+    "L, M, K",
+    "M, K, L",
+    "L, K, M"
+   ],
+   "answer": 1,
+   "explanation": "Kaşık iletim, hava dolaşımı konveksiyon, Güneş ışımadır."
+  },
+  {
+   "id": 38,
+   "code": "FİZ.9.4.5",
+   "topic": "Isı Aktarım Yolları",
+   "image": "/sorular/9-fizik-4/q38.svg",
+   "alt": "☀️ Güneş enerji yayar 🌍 Dünya enerji alır",
+   "scenario": "Uzayda Güneş ile Dünya arasında büyük ölçüde boşluk vardır.",
+   "question": "Güneş enerjisi Dünya'ya hangi yolla ulaşır?",
+   "options": [
+    "İletim",
+    "Konveksiyon",
+    "Işıma",
+    "İletim ve konveksiyon"
+   ],
+   "answer": 2,
+   "explanation": "Işıma için maddesel ortam gerekmez."
+  },
+  {
+   "id": 39,
+   "code": "FİZ.9.4.5",
+   "topic": "Isı Aktarım Yolları",
+   "image": "/sorular/9-fizik-4/q39.svg",
+   "alt": "Tencere alttan ısıtılır Alttaki suyun yoğunluğu azalır",
+   "scenario": "Alttan ısıtılan tenceredeki suyun hareketi inceleniyor.",
+   "question": "Isınan alt kısımdaki su için hangisi olur?",
+   "options": [
+    "Dipte hareketsiz kalır.",
+    "Soğuk suyu yukarıda tutup dibe doğru sıkışır.",
+    "Yükselir ve yerine daha soğuk su iner.",
+    "Boşlukta ışımaya dönüşüp kaybolur."
+   ],
+   "answer": 2,
+   "explanation": "Yoğunluk farkı konveksiyon akımı oluşturur."
+  },
+  {
+   "id": 40,
+   "code": "FİZ.9.4.5",
+   "topic": "Isı Aktarım Yolları",
+   "image": "/sorular/9-fizik-4/q40.svg",
+   "alt": "❄️ Soğuk hava yoğunluğu büyük 🔥 Sıcak hava yoğunluğu küçük",
+   "scenario": "Klimalar genellikle duvarın üst kısmına takılır.",
+   "question": "Soğutmada bunun yararı nedir?",
+   "options": [
+    "Soğuk hava aşağı inerek odada dolaşım sağlar.",
+    "Soğuk hava tavanda toplanıp kalır.",
+    "Hava iletimle katılaşır.",
+    "Odada konveksiyon tamamen durur."
+   ],
+   "answer": 0,
+   "explanation": "Yoğun olan soğuk hava aşağı iner."
+  },
+  {
+   "id": 41,
+   "code": "FİZ.9.4.5",
+   "topic": "Isı Aktarım Yolları",
+   "image": "/sorular/9-fizik-4/q41.svg",
+   "alt": "Yol Maddesel ortam Madde akışı X Gerekmez Yok Y Gerekir Var Z Gerekir Yok",
+   "scenario": "Isı aktarım yolları bir tabloda karşılaştırılıyor.",
+   "question": "X, Y ve Z sırasıyla hangisidir?",
+   "options": [
+    "İletim, konveksiyon, ışıma",
+    "Işıma, konveksiyon, iletim",
+    "Konveksiyon, ışıma, iletim",
+    "Işıma, iletim, konveksiyon"
+   ],
+   "answer": 1,
+   "explanation": "Işıma ortam istemez; konveksiyonda madde akar; iletimde akmaz."
+  },
+  {
+   "id": 42,
+   "code": "FİZ.9.4.5",
+   "topic": "Isı Aktarım Yolları",
+   "image": "/sorular/9-fizik-4/q42.svg",
+   "alt": "⬛ Koyu mat kutu içi: 41 °C ⬜ Açık parlak kutu içi: 32 °C",
+   "scenario": "Güneşte bekleyen biri koyu mat, diğeri açık parlak iki özdeş kutu var.",
+   "question": "Koyu kutunun daha çok ısınmasının nedeni nedir?",
+   "options": [
+    "Işımayı daha fazla yansıtması",
+    "Güneş'e iletimle bağlı olması",
+    "İçinde konveksiyonun ısı üretmesi",
+    "Işımayı daha fazla soğurması"
+   ],
+   "answer": 3,
+   "explanation": "Koyu mat yüzeyler ışımayı daha çok soğurur."
+  },
+  {
+   "id": 43,
+   "code": "FİZ.9.4.5",
+   "topic": "Isı Aktarım Yolları",
+   "image": "/sorular/9-fizik-4/q43.svg",
+   "alt": "İç kap Vakum bölgesi Dış kap",
+   "scenario": "Termosun çift duvarı arasındaki hava büyük ölçüde boşaltılmıştır.",
+   "question": "Bu vakum özellikle hangi aktarım yollarını azaltır?",
+   "options": [
+    "Yalnız ışıma",
+    "Işıma ve buharlaşma",
+    "Hiçbirini",
+    "İletim ve konveksiyon"
+   ],
+   "answer": 3,
+   "explanation": "İletim ve konveksiyon maddesel ortam gerektirir."
+  },
+  {
+   "id": 44,
+   "code": "FİZ.9.4.5",
+   "topic": "Isı Aktarım Yolları",
+   "image": "/sorular/9-fizik-4/q44.svg",
+   "alt": "🔥 Kamp ateşi yanında hava yükselir 🧒 Öğrenci yan tarafta, temas yok",
+   "scenario": "Bir kamp ateşinin yanında oturan öğrenci, ateşin yan tarafında olduğu hâlde yüzünde sıcaklık hissediyor.",
+   "question": "Bu histe en etkili yol hangisidir?",
+   "options": [
+    "İletim",
+    "Işıma",
+    "Yalnız konveksiyon",
+    "Erime"
+   ],
+   "answer": 1,
+   "explanation": "Temas yoktur ve sıcak hava yükselir; yana enerji çoğunlukla ışımayla gelir."
+  },
+  {
+   "id": 45,
+   "code": "FİZ.9.4.6",
+   "topic": "Isı İletim Hızı",
+   "image": "/sorular/9-fizik-4/q45.svg",
+   "alt": "Mumun düşme süresi K 40 s L 15 s M 90 s",
+   "scenario": "Aynı boyutta üç çubuğun birer ucu eşit biçimde ısıtılıyor. Diğer uçlardaki mumların düşme süresi ölçülüyor.",
+   "question": "Isıyı en hızlı ileten hangisidir?",
+   "options": [
+    "K",
+    "M",
+    "Üçü eşit",
+    "L"
+   ],
+   "answer": 3,
+   "explanation": "Mum en kısa sürede düşen çubuk en hızlı iletmiştir."
+  },
+  {
+   "id": 46,
+   "code": "FİZ.9.4.6",
+   "topic": "Isı İletim Hızı",
+   "image": "/sorular/9-fizik-4/q46.svg",
+   "alt": "K kısa L uzun Cins ve kesit alanı aynıdır.",
+   "scenario": "Aynı maddeden, aynı kalınlıkta iki çubuğun uçları arasında eşit sıcaklık farkı var.",
+   "question": "Hangisi birim zamanda daha çok ısı iletir?",
+   "options": [
+    "L",
+    "İkisi eşit iletir",
+    "İkisi de ısı iletmez",
+    "K"
+   ],
+   "answer": 3,
+   "explanation": "Isının aldığı yol kısaldıkça iletim hızlanır."
+  },
+  {
+   "id": 47,
+   "code": "FİZ.9.4.6",
+   "topic": "Isı İletim Hızı",
+   "image": "/sorular/9-fizik-4/q47.svg",
+   "alt": "K ince L kalın Cins ve uzunluk aynıdır.",
+   "scenario": "Aynı maddeden, aynı uzunlukta iki çubuğun uçları arasında eşit sıcaklık farkı var.",
+   "question": "Hangisi doğrudur?",
+   "options": [
+    "K, kesit alanı küçük olduğu için daha hızlı iletir.",
+    "L, kesit alanı büyük olduğu için daha hızlı iletir.",
+    "İkisinin iletim hızı eşittir.",
+    "L ısıyı hiç iletmez."
+   ],
+   "answer": 1,
+   "explanation": "Kesit alanı büyüdükçe iletim hızı artar."
+  },
+  {
+   "id": 48,
+   "code": "FİZ.9.4.6",
+   "topic": "Isı İletim Hızı",
+   "image": "/sorular/9-fizik-4/q48.svg",
+   "alt": "Çubuk Cins Uzunluk Kesit 1 Bakır 20 cm 1 cm² 2 Demir 20 cm 1 cm² 3 Bakır 40 cm 1 cm² 4 Demir 30 cm 2 cm²",
+   "scenario": "Bir öğrenci iletim hızına yalnız malzeme cinsinin etkisini araştırıyor.",
+   "question": "Hangi iki çubuğu seçmelidir?",
+   "options": [
+    "1 ve 3",
+    "2 ve 4",
+    "3 ve 4",
+    "1 ve 2"
+   ],
+   "answer": 3,
+   "explanation": "Yalnız cins değişmeli; uzunluk ve kesit aynı kalmalıdır."
+  },
+  {
+   "id": 49,
+   "code": "FİZ.9.4.6",
+   "topic": "Isı İletim Hızı",
+   "image": "/sorular/9-fizik-4/q49.svg",
+   "alt": "🏠 İçerisi 22 °C ❄️ Dışarısı 0 °C",
+   "scenario": "Evlerin dış duvarlarına yalıtım levhası kaplanıyor.",
+   "question": "Bunun kışın sağladığı yarar nedir?",
+   "options": [
+    "Duvarın ısı üretmesini sağlar.",
+    "Isı aktarımını soğuktan sıcağa çevirir.",
+    "Dışarıdaki havayı ısıtmayı hızlandırır.",
+    "Dışarıya ısı aktarım hızını azaltır."
+   ],
+   "answer": 3,
+   "explanation": "Yalıtkan tabaka iletimi yavaşlatır."
+  },
+  {
+   "id": 50,
+   "code": "FİZ.9.4.6",
+   "topic": "Isı İletim Hızı",
+   "image": "/sorular/9-fizik-4/q50.svg",
+   "alt": "Kaşık Ölçülen sıcaklık Metal 21 °C Tahta 21 °C",
+   "scenario": "Aynı odada uzun süre duran metal ve tahta kaşığa dokunan Efe, metali daha soğuk hissediyor.",
+   "question": "En doğru yorum hangisidir?",
+   "options": [
+    "Metalin sıcaklığı tahtadan düşüktür.",
+    "Tahta elden daha hızlı ısı çeker.",
+    "Metal, elden enerjiyi daha hızlı aktarır.",
+    "Metal ele soğukluk üretip gönderir."
+   ],
+   "answer": 2,
+   "explanation": "Sıcaklıklar eşittir; fark iletim hızından kaynaklanır."
+  }
+ ]
+}
