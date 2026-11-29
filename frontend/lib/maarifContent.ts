@@ -24,6 +24,8 @@ import unit87 from "@/content/maarif/8-unite-7.json";
 import unit76 from "@/content/maarif/7-unite-6.json";
 // 9. sinif Fizik 1. unite
 import unit91 from "@/content/maarif/9-fizik-unite-1.json";
+// 9. sinif Fizik 2. unite
+import unit92 from "@/content/maarif/9-fizik-unite-2.json";
 
 export type StaticSection = {
   type: "EXPLANATION" | "IMPORTANT_INFO" | "DAILY_LIFE";
@@ -64,7 +66,7 @@ export type StaticUnit = {
 };
 
 /** Türkiye Yüzyılı Maarif Modeli'ne göre hazırlanmış, kodla yönetilen üniteler. */
-export const STATIC_UNITS: StaticUnit[] = [unit51 as StaticUnit, unit52 as unknown as StaticUnit, unit53 as StaticUnit, unit54 as StaticUnit, unit55 as StaticUnit, unit56 as StaticUnit, unit57 as StaticUnit, unit61 as StaticUnit, unit62 as StaticUnit, unit63 as StaticUnit, unit64 as StaticUnit, unit65 as StaticUnit, unit66 as StaticUnit, unit67 as StaticUnit, unit71 as StaticUnit, unit72 as StaticUnit, unit73 as StaticUnit, unit74 as StaticUnit, unit75 as StaticUnit, unit76 as StaticUnit, unit77 as StaticUnit, unit87 as StaticUnit, unit91 as StaticUnit];
+export const STATIC_UNITS: StaticUnit[] = [unit51 as StaticUnit, unit52 as unknown as StaticUnit, unit53 as StaticUnit, unit54 as StaticUnit, unit55 as StaticUnit, unit56 as StaticUnit, unit57 as StaticUnit, unit61 as StaticUnit, unit62 as StaticUnit, unit63 as StaticUnit, unit64 as StaticUnit, unit65 as StaticUnit, unit66 as StaticUnit, unit67 as StaticUnit, unit71 as StaticUnit, unit72 as StaticUnit, unit73 as StaticUnit, unit74 as StaticUnit, unit75 as StaticUnit, unit76 as StaticUnit, unit77 as StaticUnit, unit87 as StaticUnit, unit91 as StaticUnit, unit92 as StaticUnit];
 
 export function getStaticUnit(level: number, unitSlug: string): StaticUnit | undefined {
   let slug = unitSlug;
