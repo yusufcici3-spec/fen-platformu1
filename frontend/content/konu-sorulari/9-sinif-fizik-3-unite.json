@@ -1,0 +1,858 @@
+{
+ "grade": 9,
+ "unit": 3,
+ "title": "Akışkanlar",
+ "slug": "akiskanlar",
+ "questions": [
+  {
+   "id": 1,
+   "code": "FİZ.9.3.1",
+   "topic": "Basınç",
+   "image": "/sorular/9-fizik-3/q01.svg",
+   "alt": "K geniş taban L orta taban M dar taban Ağırlıklar eşittir.",
+   "scenario": "Eşit ağırlıktaki üç kutu yatay zemine konuyor.",
+   "question": "Zemine en büyük basıncı hangi kutu yapar?",
+   "options": [
+    "K",
+    "L",
+    "Üçü eşit basınç yapar",
+    "M"
+   ],
+   "answer": 3,
+   "explanation": "Kuvvet aynıysa temas alanı en küçük olan en büyük basıncı yapar."
+  },
+  {
+   "id": 2,
+   "code": "FİZ.9.3.1",
+   "topic": "Basınç",
+   "image": "/sorular/9-fizik-3/q02.svg",
+   "alt": "Kutu A = 0,2 m² Ağırlık: 60 N",
+   "scenario": "Ağırlığı 60 N olan bir kutunun zemine değen taban alanı 0,2 m²'dir.",
+   "question": "Kutunun zemine yaptığı basınç kaç Pa'dır?",
+   "options": [
+    "300",
+    "12",
+    "1200",
+    "120"
+   ],
+   "answer": 0,
+   "explanation": "P = F ÷ A = 60 ÷ 0,2 = 300 Pa."
+  },
+  {
+   "id": 3,
+   "code": "FİZ.9.3.1",
+   "topic": "Basınç",
+   "image": "/sorular/9-fizik-3/q03.svg",
+   "alt": "Kuvvet Temas alanı Batma 5 N Aynı 1 mm 10 N Aynı 2 mm 15 N Aynı 3 mm",
+   "scenario": "Bir öğrenci aynı süngerin üstüne farklı ağırlıklar koyup batma miktarını ölçüyor.",
+   "question": "Bu verilerden hangi çıkarım yapılır?",
+   "options": [
+    "Kuvvet arttıkça basınç azalır.",
+    "Temas alanı sabitken dik kuvvet arttıkça basınç artar.",
+    "Temas alanı büyüdükçe basınç artar.",
+    "Basınç kuvvete bağlı değildir."
+   ],
+   "answer": 1,
+   "explanation": "Alan sabit tutulmuş, yalnız kuvvet değiştirilmiştir."
+  },
+  {
+   "id": 4,
+   "code": "FİZ.9.3.1",
+   "topic": "Basınç",
+   "image": "/sorular/9-fizik-3/q04.svg",
+   "alt": "Düzenek Kuvvet Temas alanı 1 20 N 100 cm² 2 40 N 100 cm² 3 20 N 50 cm² 4 60 N 200 cm²",
+   "scenario": "Elif, basıncın temas alanına bağlılığını incelemek istiyor.",
+   "question": "Hangi iki düzeneği karşılaştırmalıdır?",
+   "options": [
+    "1 ve 3",
+    "1 ve 2",
+    "2 ve 4",
+    "3 ve 4"
+   ],
+   "answer": 0,
+   "explanation": "Yalnız alan değişmeli, kuvvet sabit kalmalıdır."
+  },
+  {
+   "id": 5,
+   "code": "FİZ.9.3.1",
+   "topic": "Basınç",
+   "image": "/sorular/9-fizik-3/q05.svg",
+   "alt": "🥾 Bot küçük temas alanı 🎿 Kar ayakkabısı büyük temas alanı",
+   "scenario": "Karda yürüyen biri kar ayakkabısı takıyor.",
+   "question": "Kar ayakkabısı batmayı nasıl azaltır?",
+   "options": [
+    "Alanı büyüterek basıncı azaltır.",
+    "Kişinin ağırlığını sıfırlar.",
+    "Alanı küçülterek basıncı azaltır.",
+    "Kuvveti artırarak basıncı azaltır."
+   ],
+   "answer": 0,
+   "explanation": "Aynı ağırlık daha geniş alana yayılır."
+  },
+  {
+   "id": 6,
+   "code": "FİZ.9.3.1",
+   "topic": "Basınç",
+   "image": "/sorular/9-fizik-3/q06.svg",
+   "alt": "Konum Taban alanı 1 200 cm² 2 100 cm² 3 50 cm²",
+   "scenario": "Bir tuğla üç farklı yüzü üzerine sırayla yatırılıyor.",
+   "question": "Basınçların büyükten küçüğe sıralaması nedir?",
+   "options": [
+    "1 > 2 > 3",
+    "3 > 2 > 1",
+    "2 > 1 > 3",
+    "1 = 2 = 3"
+   ],
+   "answer": 1,
+   "explanation": "Ağırlık aynı; alan küçüldükçe basınç artar."
+  },
+  {
+   "id": 7,
+   "code": "FİZ.9.3.1",
+   "topic": "Basınç",
+   "image": "/sorular/9-fizik-3/q07.svg",
+   "alt": "Kuvvet Alan Basınç 100 N 0,5 m² 200 Pa 200 N 0,5 m² ?",
+   "scenario": "Tabloda bir cismin farklı yüzeylerdeki ölçümleri var.",
+   "question": "200 N'luk kuvvet 0,5 m² alana dik uygulanırsa basınç kaç Pa olur?",
+   "options": [
+    "100",
+    "400",
+    "200",
+    "700"
+   ],
+   "answer": 1,
+   "explanation": "200 ÷ 0,5 = 400 Pa; kuvvet iki katına çıkınca basınç da iki katına çıkar."
+  },
+  {
+   "id": 8,
+   "code": "FİZ.9.3.1",
+   "topic": "Basınç",
+   "image": "/sorular/9-fizik-3/q08.svg",
+   "alt": "Tek küp: ağırlık G, taban alanı A Üzerine özdeş bir küp daha konur",
+   "scenario": "Özdeş iki küp üst üste konuyor.",
+   "question": "Zemindeki basınç tek küpün basıncının kaç katı olur?",
+   "options": [
+    "2",
+    "1",
+    "4",
+    "Yarısı"
+   ],
+   "answer": 0,
+   "explanation": "Ağırlık iki katına çıkar, temas alanı değişmez."
+  },
+  {
+   "id": 9,
+   "code": "FİZ.9.3.2",
+   "topic": "Durgun Sıvılarda Basınç",
+   "image": "/sorular/9-fizik-3/q09.svg",
+   "alt": "K 10 cm L 25 cm M 40 cm Derinlikler su yüzeyinden ölçülmüştür.",
+   "scenario": "Bir kaptaki suyun içinde K, L ve M noktaları işaretlenmiş.",
+   "question": "Noktalardaki sıvı basınçlarının büyükten küçüğe sıralaması nedir?",
+   "options": [
+    "M > L > K",
+    "K > L > M",
+    "L > M > K",
+    "K = L = M"
+   ],
+   "answer": 0,
+   "explanation": "Aynı sıvıda derinlik arttıkça basınç artar."
+  },
+  {
+   "id": 10,
+   "code": "FİZ.9.3.2",
+   "topic": "Durgun Sıvılarda Basınç",
+   "image": "/sorular/9-fizik-3/q10.svg",
+   "alt": "X 25 cm yağ Y 25 cm su Z 25 cm cıva Sıvı yükseklikleri eşittir.",
+   "scenario": "Üç kapta aynı yükseklikte farklı sıvılar var. Yoğunluklar: cıva > su > zeytinyağı.",
+   "question": "Kap tabanlarındaki sıvı basıncı en büyük olan hangisidir?",
+   "options": [
+    "X",
+    "Z",
+    "Y",
+    "Üçü eşittir"
+   ],
+   "answer": 1,
+   "explanation": "Derinlik aynıyken yoğunluğu büyük sıvının basıncı büyüktür."
+  },
+  {
+   "id": 11,
+   "code": "FİZ.9.3.2",
+   "topic": "Durgun Sıvılarda Basınç",
+   "image": "/sorular/9-fizik-3/q11.svg",
+   "alt": "h = 0,3 m d = 1000 kg/m³ ve g = 10 N/kg P = h · d · g = ?",
+   "scenario": "Bir havuzda 0,3 m derinlikteki nokta inceleniyor. (d = 1000 kg/m³, g = 10 N/kg)",
+   "question": "Bu noktadaki sıvı basıncı kaç Pa'dır?",
+   "options": [
+    "300",
+    "3000",
+    "30 000",
+    "1300"
+   ],
+   "answer": 1,
+   "explanation": "0,3 × 1000 × 10 = 3000 Pa."
+  },
+  {
+   "id": 12,
+   "code": "FİZ.9.3.2",
+   "topic": "Durgun Sıvılarda Basınç",
+   "image": "/sorular/9-fizik-3/q12.svg",
+   "alt": "Derinlik Sıvı basıncı 10 cm 1000 Pa 20 cm 2000 Pa 30 cm 3000 Pa 40 cm ?",
+   "scenario": "Öğrenciler suda basınç ölçüyor.",
+   "question": "Tabloya göre 40 cm derinlikte basınç kaç Pa olur?",
+   "options": [
+    "4000",
+    "3500",
+    "5000",
+    "8000"
+   ],
+   "answer": 0,
+   "explanation": "Basınç derinlikle doğru orantılı artmaktadır."
+  },
+  {
+   "id": 13,
+   "code": "FİZ.9.3.2",
+   "topic": "Durgun Sıvılarda Basınç",
+   "image": "/sorular/9-fizik-3/q13.svg",
+   "alt": "Kap Sıvı Yükseklik Taban alanı 1 Su 20 cm 100 cm² 2 Yağ 20 cm 100 cm² 3 Su 40 cm 100 cm² 4 Yağ 30 cm 200 cm²",
+   "scenario": "Taban basıncını etkileyen değişkenler için bir deney yapılacak.",
+   "question": "Basıncın yalnız derinliğe bağlılığı için hangi iki kap seçilmelidir?",
+   "options": [
+    "1 ve 2",
+    "1 ve 3",
+    "2 ve 4",
+    "3 ve 4"
+   ],
+   "answer": 1,
+   "explanation": "Sıvı cinsi aynı kalmalı, yalnız yükseklik değişmelidir."
+  },
+  {
+   "id": 14,
+   "code": "FİZ.9.3.2",
+   "topic": "Durgun Sıvılarda Basınç",
+   "image": "/sorular/9-fizik-3/q14.svg",
+   "alt": "K su L su M su Su yükseklikleri eşit, taban alanları farklıdır.",
+   "scenario": "Farklı genişlikteki kaplara aynı yükseklikte su dolduruluyor.",
+   "question": "Taban basınçları için ne söylenir?",
+   "options": [
+    "Tabanı en geniş olanda en büyüktür.",
+    "Üçünde de eşittir.",
+    "Tabanı en dar olanda en büyüktür.",
+    "Su miktarı en çok olanda en büyüktür."
+   ],
+   "answer": 1,
+   "explanation": "Sıvı basıncı derinlik ve yoğunluğa bağlıdır; taban alanına bağlı değildir."
+  },
+  {
+   "id": 15,
+   "code": "FİZ.9.3.2",
+   "topic": "Durgun Sıvılarda Basınç",
+   "image": "/sorular/9-fizik-3/q15.svg",
+   "alt": "Kap h = 0,5 m d = 800 kg/m³",
+   "scenario": "Yoğunluğu 800 kg/m³ olan sıvı 0,5 m yüksekliğe kadar dolduruluyor. (g = 10 N/kg)",
+   "question": "Tabandaki sıvı basıncı kaç Pa'dır?",
+   "options": [
+    "400",
+    "8000",
+    "4000",
+    "1600"
+   ],
+   "answer": 2,
+   "explanation": "0,5 × 800 × 10 = 4000 Pa."
+  },
+  {
+   "id": 16,
+   "code": "FİZ.9.3.2",
+   "topic": "Durgun Sıvılarda Basınç",
+   "image": "/sorular/9-fizik-3/q16.svg",
+   "alt": "🏞️ Üst kısım su derinliği az 🧱 Alt kısım su derinliği fazla",
+   "scenario": "Baraj duvarları alta doğru kalınlaştırılarak yapılır.",
+   "question": "Bunun temel nedeni nedir?",
+   "options": [
+    "Derinlik arttıkça suyun basıncı azalır.",
+    "Alttaki suyun ağırlığı yoktur.",
+    "Sıvı basıncı yalnız yukarı doğru etki eder.",
+    "Derinlik arttıkça sıvı basıncı artar."
+   ],
+   "answer": 3,
+   "explanation": "Alt kısımlar daha büyük basınca dayanmalıdır."
+  },
+  {
+   "id": 17,
+   "code": "FİZ.9.3.3",
+   "topic": "Günlük Hayatta Sıvı Basıncı",
+   "image": "/sorular/9-fizik-3/q17.svg",
+   "alt": "Piston Alan Kuvvet Küçük 0,002 m² 100 N Büyük 0,04 m² ?",
+   "scenario": "Hidrolik liftte küçük pistona kuvvet uygulanıyor. Pistonlar aynı seviyededir, ağırlıkları önemsizdir.",
+   "question": "Büyük piston en fazla kaç N'luk yükü dengeler?",
+   "options": [
+    "100",
+    "200",
+    "2000",
+    "5"
+   ],
+   "answer": 2,
+   "explanation": "F₁/A₁ = F₂/A₂ olduğundan 100 × 20 = 2000 N."
+  },
+  {
+   "id": 18,
+   "code": "FİZ.9.3.3",
+   "topic": "Günlük Hayatta Sıvı Basıncı",
+   "image": "/sorular/9-fizik-3/q18.svg",
+   "alt": "Pedala kuvvet uygulanır Fren sıvısında basınç artar Artış tekerlek pistonlarına iletilir",
+   "scenario": "Bir arabanın fren sisteminde pedala basılınca tekerleklerdeki pistonlar hareket ediyor.",
+   "question": "Bu sistem hangi özelliğe dayanır?",
+   "options": [
+    "Sıvılar kolayca sıkıştırılır.",
+    "Basınç yalnız aşağı yönde iletilir.",
+    "Kapalı kaptaki sıvı, basınç değişimini her yöne iletir.",
+    "Sıvı kuvveti her zaman azaltır."
+   ],
+   "answer": 2,
+   "explanation": "Bu, Pascal ilkesidir."
+  },
+  {
+   "id": 19,
+   "code": "FİZ.9.3.3",
+   "topic": "Günlük Hayatta Sıvı Basıncı",
+   "image": "/sorular/9-fizik-3/q19.svg",
+   "alt": "🗼 Depo tepede 🏠 Evler aşağıda",
+   "scenario": "Su deposu evlerden yüksekteki bir tepeye kuruluyor.",
+   "question": "Bunun amacı nedir?",
+   "options": [
+    "Suyun yoğunluğunu artırmak",
+    "Suyun kaynama noktasını yükseltmek",
+    "Borulardaki suyu sıkıştırıp az yer kaplatmak",
+    "Yükseklik farkıyla musluklarda yeterli basınç sağlamak"
+   ],
+   "answer": 3,
+   "explanation": "Depo ile musluk arasındaki yükseklik farkı basınç oluşturur."
+  },
+  {
+   "id": 20,
+   "code": "FİZ.9.3.3",
+   "topic": "Günlük Hayatta Sıvı Basıncı",
+   "image": "/sorular/9-fizik-3/q20.svg",
+   "alt": "1. kol 2. kol 3. kol Kollar alttan birbirine bağlıdır; üstleri açıktır.",
+   "scenario": "Birleşik kaplara su dökülüyor. Kolların kesitleri farklı, üstleri açıktır.",
+   "question": "Su dengelendiğinde kollardaki seviyeler nasıl olur?",
+   "options": [
+    "En dar kolda en yüksek",
+    "En geniş kolda en yüksek",
+    "Hepsinde aynı yükseklikte",
+    "Rastgele yüksekliklerde"
+   ],
+   "answer": 2,
+   "explanation": "Açık birleşik kaplarda aynı sıvı aynı seviyede dengelenir."
+  },
+  {
+   "id": 21,
+   "code": "FİZ.9.3.3",
+   "topic": "Günlük Hayatta Sıvı Basıncı",
+   "image": "/sorular/9-fizik-3/q21.svg",
+   "alt": "Piston Kuvvet Aldığı yol Küçük 100 N 20 cm Büyük 2000 N 1 cm",
+   "scenario": "Bir öğrenci “Hidrolik sistemler enerjiyi yoktan çoğaltır.” bilgisini internette görüyor.",
+   "question": "Bu bilgiyi doğru değerlendiren ifade hangisidir?",
+   "options": [
+    "Doğrudur; kuvvet büyüdüğü için enerji de büyür.",
+    "Doğrudur; iki piston aynı yolu alır.",
+    "Yanlıştır; kuvvet büyürken alınan yol küçülür.",
+    "Yanlıştır; hidrolik sistem kuvveti büyütemez."
+   ],
+   "answer": 2,
+   "explanation": "İdeal sistemde 100 × 20 = 2000 × 1 olur."
+  },
+  {
+   "id": 22,
+   "code": "FİZ.9.3.3",
+   "topic": "Günlük Hayatta Sıvı Basıncı",
+   "image": "/sorular/9-fizik-3/q22.svg",
+   "alt": "Yüzey 5 m derinlik 15 m derinlik",
+   "scenario": "Dalgıç derine indikçe kulaklarında baskı hissediyor.",
+   "question": "Bu durumun nedeni nedir?",
+   "options": [
+    "Derinlikle birlikte su basıncının artması",
+    "Derinde suyun basıncının yok olması",
+    "Kulağın yüzey alanının sürekli büyümesi",
+    "Derinde yalnız açık hava basıncının etkili olması"
+   ],
+   "answer": 0,
+   "explanation": "Dalgıcın üzerindeki su sütunu uzadıkça basınç artar."
+  },
+  {
+   "id": 23,
+   "code": "FİZ.9.3.4",
+   "topic": "Açık Hava Basıncı",
+   "image": "/sorular/9-fizik-3/q23.svg",
+   "alt": "Yer Cıva yüksekliği Deniz seviyesi 76 cm Yüksek dağ ?",
+   "scenario": "Torricelli deneyi deniz seviyesinde ve yüksek bir dağda yapılıyor.",
+   "question": "Dağdaki cıva sütunu için hangisi beklenir?",
+   "options": [
+    "76 cm'den uzun olur.",
+    "Her yerde 76 cm kalır.",
+    "Tüpün tamamını doldurur.",
+    "76 cm'den kısa olur."
+   ],
+   "answer": 3,
+   "explanation": "Yükseldikçe açık hava basıncı azalır."
+  },
+  {
+   "id": 24,
+   "code": "FİZ.9.3.4",
+   "topic": "Açık Hava Basıncı",
+   "image": "/sorular/9-fizik-3/q24.svg",
+   "alt": "Tüp Kesit 1 Dar 2 Orta 3 Geniş",
+   "scenario": "Aynı yerde Torricelli deneyi farklı kalınlıkta tüplerle yapılıyor (kılcallık önemsiz).",
+   "question": "Cıva yükseklikleri için ne söylenir?",
+   "options": [
+    "Dar tüpte en küçüktür.",
+    "Geniş tüpte en küçüktür.",
+    "Kesitle doğru orantılıdır.",
+    "Üç tüpte de eşittir."
+   ],
+   "answer": 3,
+   "explanation": "Cıva yüksekliği tüpün kesitine bağlı değildir."
+  },
+  {
+   "id": 25,
+   "code": "FİZ.9.3.4",
+   "topic": "Açık Hava Basıncı",
+   "image": "/sorular/9-fizik-3/q25.svg",
+   "alt": "Bardağı suyla doldur Ağzına karton koy Ters çevir: karton düşmüyor",
+   "scenario": "Su dolu bardağın ağzı kartonla kapatılıp ters çevriliyor ve su dökülmüyor.",
+   "question": "Kartonu tutan temel etki nedir?",
+   "options": [
+    "Suyun ağırlığının kaybolması",
+    "Kartona alttan etki eden açık hava basıncı",
+    "Kartonun mıknatıslanması",
+    "Suyun yukarı doğru akması"
+   ],
+   "answer": 1,
+   "explanation": "Hava, kartona yukarı yönlü kuvvet uygular."
+  },
+  {
+   "id": 26,
+   "code": "FİZ.9.3.4",
+   "topic": "Açık Hava Basıncı",
+   "image": "/sorular/9-fizik-3/q26.svg",
+   "alt": "🥤 Pipetin içi basınç azalır 🌬️ Sıvı yüzeyi açık hava basıncı etki eder",
+   "scenario": "Pipetle meyve suyu içen biri ağzındaki havayı çekiyor.",
+   "question": "Meyve suyunun yükselmesini ne sağlar?",
+   "options": [
+    "Dışarıdaki hava basıncının pipet içindekinden büyük olması",
+    "Pipetin sıvıyı çekim kuvvetiyle çekmesi",
+    "Sıvının yoğunluğunun sıfırlanması",
+    "Pipet içindeki basıncın dışarıdakinden büyük olması"
+   ],
+   "answer": 0,
+   "explanation": "Basınç farkı sıvıyı pipette yukarı iter."
+  },
+  {
+   "id": 27,
+   "code": "FİZ.9.3.4",
+   "topic": "Açık Hava Basıncı",
+   "image": "/sorular/9-fizik-3/q27.svg",
+   "alt": "🏖️ Deniz kıyısı paket normal ⛰️ Yayla dış basınç daha az",
+   "scenario": "Deniz seviyesinde şişirilip ağzı sıkıca kapatılan esnek bir paket yüksek bir yaylaya götürülüyor.",
+   "question": "Paket için hangisi beklenir? (Sıcaklık sabit)",
+   "options": [
+    "Büzülür.",
+    "Hiç değişmez.",
+    "Biraz daha şişer.",
+    "İçindeki gaz yok olur."
+   ],
+   "answer": 2,
+   "explanation": "Dış basınç azalınca içteki gaz paketi genişletir."
+  },
+  {
+   "id": 28,
+   "code": "FİZ.9.3.4",
+   "topic": "Açık Hava Basıncı",
+   "image": "/sorular/9-fizik-3/q28.svg",
+   "alt": "Özellik Sıvı Hava Akışkan mı? Evet Evet Ağırlığı var mı? Evet Evet",
+   "scenario": "Sıvı basıncı ile açık hava basıncı karşılaştırılıyor.",
+   "question": "Aşağıdakilerden hangisi ortak özellikleridir?",
+   "options": [
+    "İkisi de yalnız aşağı yönde etki eder.",
+    "İkisi de derine inildikçe azalır.",
+    "İkisi de akışkanın ağırlığıyla ilişkilidir ve her yöne etki eder.",
+    "İkisi de yalnız katı yüzeylerde oluşmaz ve ölçülemez."
+   ],
+   "answer": 2,
+   "explanation": "Her iki akışkan da temas ettiği yüzeylere dik kuvvet uygular."
+  },
+  {
+   "id": 29,
+   "code": "FİZ.9.3.4",
+   "topic": "Açık Hava Basıncı",
+   "image": "/sorular/9-fizik-3/q29.svg",
+   "alt": "Yükseklik Basınç (cmHg) 0 m 76 1000 m 67 2000 m 60",
+   "scenario": "Bir dağcı yükseklik arttıkça barometre değerlerini kaydediyor.",
+   "question": "Tabloya göre hangi önerme desteklenir?",
+   "options": [
+    "Yükseklik arttıkça açık hava basıncı azalmaktadır.",
+    "Yükseklik arttıkça açık hava basıncı artmaktadır.",
+    "Basınç yükseklikten bağımsızdır.",
+    "2000 m'de açık hava yoktur."
+   ],
+   "answer": 0,
+   "explanation": "Ölçümler yükseklikle azalan basınç göstermektedir."
+  },
+  {
+   "id": 30,
+   "code": "FİZ.9.3.5",
+   "topic": "Kaldırma Kuvveti",
+   "image": "/sorular/9-fizik-3/q30.svg",
+   "alt": "Ölçüm Dinamometre Havada 12 N Suda 7 N",
+   "scenario": "Bir cisim dinamometreyle önce havada, sonra tamamen suya batırılarak tartılıyor.",
+   "question": "Cisme etki eden kaldırma kuvveti kaç N'dur?",
+   "options": [
+    "5",
+    "7",
+    "12",
+    "19"
+   ],
+   "answer": 0,
+   "explanation": "12 − 7 = 5 N."
+  },
+  {
+   "id": 31,
+   "code": "FİZ.9.3.5",
+   "topic": "Kaldırma Kuvveti",
+   "image": "/sorular/9-fizik-3/q31.svg",
+   "alt": "Batan hacim Kaldırma kuvveti 100 cm³ 1 N 200 cm³ 2 N 300 cm³ 3 N",
+   "scenario": "Kaldırma kuvvetinin batan hacme bağlılığı inceleniyor. Sıvı ve cisim aynıdır.",
+   "question": "Hangi sonuca ulaşılır?",
+   "options": [
+    "Batan hacim arttıkça kaldırma kuvveti artar.",
+    "Batan hacim arttıkça kaldırma kuvveti azalır.",
+    "Kaldırma kuvveti hacimden bağımsızdır.",
+    "Yalnız cismin rengi etkilidir."
+   ],
+   "answer": 0,
+   "explanation": "Veriler doğru orantı göstermektedir."
+  },
+  {
+   "id": 32,
+   "code": "FİZ.9.3.5",
+   "topic": "Kaldırma Kuvveti",
+   "image": "/sorular/9-fizik-3/q32.svg",
+   "alt": "Sıvı Yoğunluk (g/cm³) K 0,8 L 1,0 M 1,2",
+   "scenario": "Aynı cisim farklı sıvılara tamamen batırılıyor.",
+   "question": "Kaldırma kuvvetinin en büyük olduğu sıvı hangisidir?",
+   "options": [
+    "K",
+    "L",
+    "M",
+    "Üçünde eşittir"
+   ],
+   "answer": 2,
+   "explanation": "Batan hacim aynıyken yoğunluk arttıkça kuvvet artar."
+  },
+  {
+   "id": 33,
+   "code": "FİZ.9.3.5",
+   "topic": "Kaldırma Kuvveti",
+   "image": "/sorular/9-fizik-3/q33.svg",
+   "alt": "Deney Sıvı Batan hacim 1 Su 100 cm³ 2 Tuzlu su 100 cm³ 3 Su 200 cm³ 4 Yağ 300 cm³",
+   "scenario": "Kaldırma kuvvetinin sıvı yoğunluğuna bağlı olup olmadığı test edilecek.",
+   "question": "Hangi iki deney karşılaştırılmalıdır?",
+   "options": [
+    "1 ve 2",
+    "1 ve 3",
+    "2 ve 3",
+    "3 ve 4"
+   ],
+   "answer": 0,
+   "explanation": "Batan hacim sabit, sıvı farklı olmalıdır."
+  },
+  {
+   "id": 34,
+   "code": "FİZ.9.3.5",
+   "topic": "Kaldırma Kuvveti",
+   "image": "/sorular/9-fizik-3/q34.svg",
+   "alt": "⚙️ Demir küp hacim V 🪨 Alüminyum küp hacim V",
+   "scenario": "Hacimleri eşit, kütleleri farklı iki cisim suya tamamen batırılmış hâlde tutuluyor.",
+   "question": "Kaldırma kuvvetleri için ne söylenir?",
+   "options": [
+    "Demirde daha büyüktür.",
+    "Alüminyumda daha büyüktür.",
+    "İkisinde de sıfırdır.",
+    "Eşittir."
+   ],
+   "answer": 3,
+   "explanation": "Aynı sıvıda batan hacimler eşittir."
+  },
+  {
+   "id": 35,
+   "code": "FİZ.9.3.5",
+   "topic": "Kaldırma Kuvveti",
+   "image": "/sorular/9-fizik-3/q35.svg",
+   "alt": "V = 0,002 m³ d = 1000 kg/m³ ve g = 10 N/kg Fk = V · d · g = ?",
+   "scenario": "Hacmi 0,002 m³ olan cisim tamamen suya batıyor. (d = 1000 kg/m³, g = 10 N/kg)",
+   "question": "Kaldırma kuvveti kaç N'dur?",
+   "options": [
+    "2",
+    "200",
+    "2000",
+    "20"
+   ],
+   "answer": 3,
+   "explanation": "0,002 × 1000 × 10 = 20 N."
+  },
+  {
+   "id": 36,
+   "code": "FİZ.9.3.5",
+   "topic": "Kaldırma Kuvveti",
+   "image": "/sorular/9-fizik-3/q36.svg",
+   "alt": "1 10 cm 2 35 cm Cisim 1 konumundan 2 konumuna indiriliyor.",
+   "scenario": "Tamamen batmış bir cisim, dibe değmeden daha derine indiriliyor. Sıvının yoğunluğu her yerde aynıdır.",
+   "question": "Kaldırma kuvveti nasıl değişir?",
+   "options": [
+    "Artar.",
+    "Azalır.",
+    "Sıfır olur.",
+    "Değişmez."
+   ],
+   "answer": 3,
+   "explanation": "Batan hacim ve sıvı yoğunluğu aynı kalır."
+  },
+  {
+   "id": 37,
+   "code": "FİZ.9.3.6",
+   "topic": "Kaldırma Kuvveti ve Basınç",
+   "image": "/sorular/9-fizik-3/q37.svg",
+   "alt": "Kap ağzına kadar su dolu Cisim bırakılır Taşan suyun ağırlığı: 8 N",
+   "scenario": "Taşırma kabına bırakılan cisim bir miktar su taşırıyor. Taşan suyun ağırlığı 8 N ölçülüyor. Kap başlangıçta ağzına kadar doludur.",
+   "question": "Cisme etki eden kaldırma kuvveti kaç N'dur?",
+   "options": [
+    "4",
+    "16",
+    "8",
+    "0"
+   ],
+   "answer": 2,
+   "explanation": "Kaldırma kuvveti yer değiştiren sıvının ağırlığına eşittir."
+  },
+  {
+   "id": 38,
+   "code": "FİZ.9.3.6",
+   "topic": "Kaldırma Kuvveti ve Basınç",
+   "image": "/sorular/9-fizik-3/q38.svg",
+   "alt": "Yüzey Basınç kuvveti Üst 15 N aşağı Alt 24 N yukarı",
+   "scenario": "Sudaki bir küpün üst yüzeyine aşağı yönde 15 N, alt yüzeyine yukarı yönde 24 N sıvı basınç kuvveti etki ediyor.",
+   "question": "Kaldırma kuvveti kaç N ve hangi yöndedir?",
+   "options": [
+    "9 N aşağı",
+    "9 N yukarı",
+    "39 N yukarı",
+    "24 N yukarı"
+   ],
+   "answer": 1,
+   "explanation": "24 − 15 = 9 N yukarı. Yan yüzeylerdeki kuvvetler birbirini dengeler."
+  },
+  {
+   "id": 39,
+   "code": "FİZ.9.3.6",
+   "topic": "Kaldırma Kuvveti ve Basınç",
+   "image": "/sorular/9-fizik-3/q39.svg",
+   "alt": "üst 10 cm alt 30 cm Cismin üst ve alt yüzeylerinin derinlikleri",
+   "scenario": "Bir öğrenci kaldırma kuvvetinin nedenini açıklıyor.",
+   "question": "Hangi açıklama doğrudur?",
+   "options": [
+    "Üst yüzeydeki basınç alt yüzeydekinden büyüktür.",
+    "Alt ve üst yüzeydeki basınçlar eşittir.",
+    "Alt yüzey daha derinde olduğundan oradaki basınç daha büyüktür.",
+    "Kaldırma kuvveti yalnız yan yüzeylerden doğar."
+   ],
+   "answer": 2,
+   "explanation": "Basınç farkı net yukarı yönlü kuvvet oluşturur."
+  },
+  {
+   "id": 40,
+   "code": "FİZ.9.3.6",
+   "topic": "Kaldırma Kuvveti ve Basınç",
+   "image": "/sorular/9-fizik-3/q40.svg",
+   "alt": "tahta Tahta blok yüzeyde dengededir; ağırlığı 6 N.",
+   "scenario": "Tahta bir blok su yüzeyinde hareketsiz yüzüyor. Ağırlığı 6 N'dur.",
+   "question": "Kaldırma kuvveti ve taşırdığı suyun ağırlığı sırasıyla kaç N'dur?",
+   "options": [
+    "0 ve 6",
+    "6 ve 6",
+    "6 ve 0",
+    "12 ve 6"
+   ],
+   "answer": 1,
+   "explanation": "Yüzen cisimde kaldırma kuvveti ağırlığa ve yer değiştiren sıvının ağırlığına eşittir."
+  },
+  {
+   "id": 41,
+   "code": "FİZ.9.3.6",
+   "topic": "Kaldırma Kuvveti ve Basınç",
+   "image": "/sorular/9-fizik-3/q41.svg",
+   "alt": "Cisim Ağırlık Kaldırma kuvveti K 10 N 12 N L 10 N 10 N M 10 N 7 N",
+   "scenario": "Sıvı içinde serbest bırakılan K, L ve M cisimlerinin ağırlıkları ve kendilerine etki eden kaldırma kuvvetleri (tam batık iken) veriliyor.",
+   "question": "Başlangıçta dibe doğru hareket edecek cisim hangisidir?",
+   "options": [
+    "K",
+    "M",
+    "L",
+    "K ve L"
+   ],
+   "answer": 1,
+   "explanation": "Ağırlığı kaldırma kuvvetinden büyük olan batar."
+  },
+  {
+   "id": 42,
+   "code": "FİZ.9.3.6",
+   "topic": "Kaldırma Kuvveti ve Basınç",
+   "image": "/sorular/9-fizik-3/q42.svg",
+   "alt": "Taşan suyun ağırlığı Kaldırma kuvveti 2 N 2 N 3,5 N 3,5 N 5 N 5 N",
+   "scenario": "Kaldırma kuvveti deneyi sonuçları tabloda verilmiş.",
+   "question": "Verilerden hangi matematiksel ilişki çıkar?",
+   "options": [
+    "Kaldırma kuvveti = cismin havadaki ağırlığı",
+    "Kaldırma kuvveti = taşan suyun ağırlığının 2 katı",
+    "Kaldırma kuvveti taşan sudan bağımsızdır",
+    "Kaldırma kuvveti = yer değiştiren sıvının ağırlığı"
+   ],
+   "answer": 3,
+   "explanation": "Her ölçümde iki değer eşittir."
+  },
+  {
+   "id": 43,
+   "code": "FİZ.9.3.6",
+   "topic": "Kaldırma Kuvveti ve Basınç",
+   "image": "/sorular/9-fizik-3/q43.svg",
+   "alt": "📏 Sıvı basıncı P = h · d · g 🛟 Kaldırma kuvveti Fk = V · d · g",
+   "scenario": "Sıvı basıncı P = h·d·g ve kaldırma kuvveti Fk = V·d·g modelleri karşılaştırılıyor.",
+   "question": "İki modelde ortak olan değişkenler hangileridir?",
+   "options": [
+    "Derinlik ve batan hacim",
+    "Sıvının yoğunluğu ve g",
+    "Taban alanı ve cismin kütlesi",
+    "Yalnız cismin hacmi"
+   ],
+   "answer": 1,
+   "explanation": "İki bağıntıda da d ve g bulunur."
+  },
+  {
+   "id": 44,
+   "code": "FİZ.9.3.7",
+   "topic": "Bernoulli İlkesi",
+   "image": "/sorular/9-fizik-3/q44.svg",
+   "alt": "K L M K ve M geniş, L dar kesitlidir. Akış: K → M",
+   "scenario": "Su, kesiti değişen yatay borudan K'den M'ye doğru kesintisiz akıyor.",
+   "question": "Suyun en hızlı aktığı bölüm hangisidir?",
+   "options": [
+    "K",
+    "M",
+    "Her yerde aynıdır",
+    "L"
+   ],
+   "answer": 3,
+   "explanation": "Kesit daralınca aynı sürede aynı miktar su geçmesi için sürat artar."
+  },
+  {
+   "id": 45,
+   "code": "FİZ.9.3.7",
+   "topic": "Bernoulli İlkesi",
+   "image": "/sorular/9-fizik-3/q45.svg",
+   "alt": "K L M Yatay boru, L bölümü dardır.",
+   "scenario": "Aynı yatay boruda ideal bir akışkanın düzgün akışı inceleniyor.",
+   "question": "Boru çeperine yapılan basıncın en küçük olduğu bölüm hangisidir?",
+   "options": [
+    "K",
+    "L",
+    "M",
+    "K ve M"
+   ],
+   "answer": 1,
+   "explanation": "Süratin arttığı yerde basınç azalır."
+  },
+  {
+   "id": 46,
+   "code": "FİZ.9.3.7",
+   "topic": "Bernoulli İlkesi",
+   "image": "/sorular/9-fizik-3/q46.svg",
+   "alt": "İki kâğıt yan yana tutulur Aralarına hızlıca üflenir",
+   "scenario": "İki kâğıt şeridin arasına hızlıca üfleniyor.",
+   "question": "Ne gözlenir ve neden?",
+   "options": [
+    "Kâğıtlar uzaklaşır; aradaki basınç azalır.",
+    "Kâğıtlar yaklaşır; aradaki basınç artar.",
+    "Kâğıtlar hareket etmez; basınç değişmez.",
+    "Kâğıtlar yaklaşır; aradaki basınç azalır."
+   ],
+   "answer": 3,
+   "explanation": "Dıştaki daha büyük basınç kâğıtları içeri iter."
+  },
+  {
+   "id": 47,
+   "code": "FİZ.9.3.7",
+   "topic": "Bernoulli İlkesi",
+   "image": "/sorular/9-fizik-3/q47.svg",
+   "alt": "🌪️ Çatının üstü hava hızlı akıyor 🏠 Çatının altı hava neredeyse durgun",
+   "scenario": "Kuvvetli rüzgârda bazı binaların çatıları yukarı kalkabiliyor.",
+   "question": "Bu olay nasıl açıklanır?",
+   "options": [
+    "Üstteki basınç alttakinden büyük olur.",
+    "Rüzgâr çatının ağırlığını sıfırlar.",
+    "Üstteki basınç alttakinden küçük olur.",
+    "Durgun havanın basıncı yoktur."
+   ],
+   "answer": 2,
+   "explanation": "Basınç farkı çatıya yukarı yönlü kuvvet uygular."
+  },
+  {
+   "id": 48,
+   "code": "FİZ.9.3.7",
+   "topic": "Bernoulli İlkesi",
+   "image": "/sorular/9-fizik-3/q48.svg",
+   "alt": "Nokta Sürat X 2 m/s Y 6 m/s Z 4 m/s",
+   "scenario": "Ölçümlerde yatay bir borunun üç noktasındaki akış sürati veriliyor.",
+   "question": "Basınçların büyükten küçüğe sıralaması nedir? (İdeal, düzgün akış)",
+   "options": [
+    "Y > Z > X",
+    "Z > X > Y",
+    "X > Z > Y",
+    "X = Y = Z"
+   ],
+   "answer": 2,
+   "explanation": "Sürat arttıkça basınç azalır."
+  },
+  {
+   "id": 49,
+   "code": "FİZ.9.3.7",
+   "topic": "Bernoulli İlkesi",
+   "image": "/sorular/9-fizik-3/q49.svg",
+   "alt": "Hortum ucu açık: su yakına düşer Uç daraltılır: su uzağa gider",
+   "scenario": "Bahçe hortumunun ucunu parmağıyla daraltan biri suyun daha uzağa fışkırdığını görüyor.",
+   "question": "Bu gözlemin en uygun açıklaması hangisidir?",
+   "options": [
+    "Daralan kesitten çıkan suyun sürati artar.",
+    "Dar kesitte suyun sürati azalır.",
+    "Parmak suyun yoğunluğunu artırır.",
+    "Suyun kütlesi çıkışta artar."
+   ],
+   "answer": 0,
+   "explanation": "Kesit küçülünce çıkış sürati artar."
+  },
+  {
+   "id": 50,
+   "code": "FİZ.9.3.7",
+   "topic": "Bernoulli İlkesi",
+   "image": "/sorular/9-fizik-3/q50.svg",
+   "alt": "🚆 Trene yakın taraf hava hızlanır 🧍 Yolcunun arkası hava daha yavaş",
+   "scenario": "Metro istasyonunda hızlı bir tren geçerken sarı çizginin gerisinde durulması isteniyor.",
+   "question": "Bernoulli ilkesine göre risk nedir?",
+   "options": [
+    "Basınç farkı kişiyi her zaman yukarı kaldırır.",
+    "Trene yakın tarafta basınç çok artar.",
+    "Hava hareketinin basınca etkisi yoktur.",
+    "Basınç farkı kişiyi trene doğru itebilir."
+   ],
+   "answer": 3,
+   "explanation": "Hızlı havanın olduğu tarafta basınç düşer."
+  }
+ ]
+}
