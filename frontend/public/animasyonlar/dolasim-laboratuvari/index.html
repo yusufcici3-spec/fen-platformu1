@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8"><meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dolaşım Laboratuvarı (Deneme)</title>
+<style>
+*{box-sizing:border-box;margin:0}
+body{background:radial-gradient(circle at 50% 30%,#1d4f91,#08152e 75%);color:#eaf6ff;font-family:system-ui,sans-serif;min-height:100vh;display:flex;flex-direction:column;align-items:center;padding:10px;gap:8px}
+header,.bar{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;align-items:center}
+h1{font-size:18px;width:100%;text-align:center}
+button{font:inherit;font-weight:600;color:#eaf6ff;background:#ffffff18;border:1px solid #7fe3ff66;border-radius:99px;padding:8px 14px;cursor:pointer}
+button.on{background:#4fd8ee;color:#062038}
+svg{width:100%;max-width:640px;height:min(55vh,720px);touch-action:manipulation}
+#info{width:100%;max-width:640px;background:#ffffff14;border:1px solid #7fe3ff44;border-radius:16px;padding:12px;line-height:1.45;min-height:84px}
+text{fill:#fff;font-size:13px;font-weight:600;text-anchor:middle;pointer-events:none}
+.tag rect{fill:#0b2547e6;stroke:#7fe3ff;stroke-width:1.2}
+.hot{cursor:pointer}
+.pulse{animation:p 1.4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.beat{animation:p 1s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes p{50%{transform:scale(1.08)}}
+.view{transition:transform .7s ease,opacity .5s ease}
+.off{opacity:0;pointer-events:none}
+.noname .tag{display:none}
+.ch{fill:transparent;cursor:pointer}.ch.sel{stroke:#ffe66d;stroke-width:3;filter:drop-shadow(0 0 8px #ffe66d)}
+.org{cursor:pointer;opacity:0;pointer-events:all;transition:opacity .3s}.org.lit{opacity:1;filter:drop-shadow(0 0 5px #ffe66d);animation:g 1.2s ease-in-out infinite}
+@keyframes g{50%{opacity:.6}}
+.org text{paint-order:stroke;stroke:#000d}
+#steps{display:none;max-width:640px}#steps button{padding:7px 12px;font-size:14px}
+</style>
+</head>
+<body>
+<h1>Dolaşım Laboratuvarı</h1>
+<header>
+<button data-go="0">Vücut</button><button data-go="1">Kalp</button><button data-go="2">Kalbin içi</button><button data-go="3">Küçük dolaşım</button><button data-go="4">Büyük dolaşım</button><button id="names" class="on">Adlar</button>
+</header>
+<svg id="s" viewBox="0 0 400 460" role="img" aria-label="Dolaşım sistemi">
+<defs><filter id="f" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation=".04"/></filter><mask id="m" maskContentUnits="objectBoundingBox"><rect x=".07" y=".07" width=".86" height=".86" fill="#fff" filter="url(#f)"/></mask></defs>
+<g class="view" id="v0">
+<image href="vucut.jpg" x="0" y="11" width="400" height="437" mask="url(#m)"/>
+<g class="hot" data-go="1" tabindex="0" role="button" aria-label="Kalbi büyüt">
+<circle class="pulse" cx="206" cy="127" r="24" fill="transparent" stroke="#7fffff" stroke-width="3"/>
+<path d="M230 127H290" stroke="#4fd8ee" stroke-width="2"/><rect x="290" y="111" width="100" height="32" rx="16" fill="#4fd8ee"/><text x="340" y="132" style="fill:#062038">🔍 Kalp</text></g>
+</g>
+<g class="view off" id="v1">
+<g class="hot" data-go="2" tabindex="0" role="button" aria-label="Kalbin içini aç">
+<image href="kalp.jpg" x="0" y="25" width="400" height="400" mask="url(#m)"/>
+<g class="pulse"><rect x="125" y="425" width="150" height="32" rx="16" fill="#4fd8ee"/><text x="200" y="446" style="fill:#062038">🔍 İçine bak</text></g></g>
+<g class="tag"><path d="M90 62L139 92" stroke="#7fe3ff" stroke-width="1.5"/><circle cx="139" cy="92" r="3" fill="#fff"/></g><g class="tag"><rect x="2" y="50" width="130" height="24" rx="12"/><text x="67.0" y="67">Toplardamar</text></g><g class="tag"><path d="M290 42L228 76" stroke="#7fe3ff" stroke-width="1.5"/><circle cx="228" cy="76" r="3" fill="#fff"/></g><g class="tag"><rect x="290" y="30" width="60" height="24" rx="12"/><text x="320.0" y="47">Aort</text></g><g class="tag"><path d="M335 92L285 122" stroke="#7fe3ff" stroke-width="1.5"/><circle cx="285" cy="122" r="3" fill="#fff"/></g><g class="tag"><rect x="262" y="80" width="136" height="24" rx="12"/><text x="330.0" y="97">Akciğer atardamarı</text></g><g class="tag"><path d="M335 350L260 300" stroke="#7fe3ff" stroke-width="1.5"/><circle cx="260" cy="300" r="3" fill="#fff"/></g><g class="tag"><rect x="274" y="350" width="122" height="24" rx="12"/><text x="335.0" y="367">Kalp damarları</text></g>
+</g>
+<g class="view off" id="v2"><image href="kesit.jpg" x="0" y="30" width="400" height="400" mask="url(#m)"/><ellipse class="ch" data-i="ra" cx="128" cy="180" rx="36" ry="36"/><ellipse class="ch" data-i="rv" cx="135" cy="280" rx="34" ry="48"/><ellipse class="ch" data-i="la" cx="257" cy="180" rx="34" ry="36"/><ellipse class="ch" data-i="lv" cx="247" cy="280" rx="34" ry="48"/><g id="dots" transform="translate(0 30) scale(.319)"></g><g style="font-size:11px;paint-order:stroke;stroke:#000a;stroke-width:3px"><text x="128" y="178">Sağ</text><text x="128" y="191">kulakçık</text><text x="132" y="283">Sağ</text><text x="132" y="296">karıncık</text><text x="257" y="178">Sol</text><text x="257" y="191">kulakçık</text><text x="248" y="283">Sol</text><text x="248" y="296">karıncık</text></g><g class="tag"><path d="M70 62L114 90" stroke="#7fe3ff" stroke-width="1.2"/><circle cx="114" cy="90" r="2.5" fill="#fff"/><rect x="2" y="40" width="112" height="22" rx="11"/><text x="58.0" y="56">Üst toplardamar</text></g><g class="tag"><path d="M160 28L155 100" stroke="#7fe3ff" stroke-width="1.2"/><circle cx="155" cy="100" r="2.5" fill="#fff"/><rect x="96" y="6" width="126" height="22" rx="11"/><text x="159.0" y="22">Akciğer atardamarı</text></g><g class="tag"><path d="M315 50L272 70" stroke="#7fe3ff" stroke-width="1.2"/><circle cx="272" cy="70" r="2.5" fill="#fff"/><rect x="305" y="34" width="52" height="22" rx="11"/><text x="331.0" y="50">Aort</text></g><g class="tag"><path d="M345 126L322 150" stroke="#7fe3ff" stroke-width="1.2"/><circle cx="322" cy="150" r="2.5" fill="#fff"/><rect x="288" y="104" width="110" height="22" rx="11"/><text x="343.0" y="120">Akciğerden</text></g><g class="tag"><path d="M70 400L106 375" stroke="#7fe3ff" stroke-width="1.2"/><circle cx="106" cy="375" r="2.5" fill="#fff"/><rect x="2" y="400" width="112" height="22" rx="11"/><text x="58.0" y="416">Alt toplardamar</text></g></g>
+<g class="view off" id="v3"></g><g class="view off" id="v4"></g>
+</svg>
+<div class="bar" id="sides"><button data-side="all" class="on">İki taraf</button><button data-side="r">Sağ taraf</button><button data-side="l">Sol taraf</button></div>
+<div class="bar" id="steps"></div>
+<div id="info" aria-live="polite"></div>
+<script>
+const $=q=>document.querySelector(q),$$=q=>[...document.querySelectorAll(q)];
+const views=[0,1,2,3,4].map(i=>$('#v'+i)),origin=['206px 127px','200px 270px','200px 270px','200px 230px','200px 230px'];
+const texts=['<b>Dolaşım sistemi</b><br>Kalp, damarlar ve kandan oluşur. Büyütmek için kalbe dokun.','<b>Kalp</b><br>Kanı vücuda pompalayan, kastan yapılmış organdır. İçini görmek için kalbe dokun.','<b>Kalbin içi</b><br>Kalp dört odacıklıdır. Bir odacığa dokun veya bir taraf seç.','<b>Küçük kan dolaşımı</b><br>Kalp ile akciğerler arasındadır. Bir adıma veya organa dokun.','<b>Büyük kan dolaşımı</b><br>Kalp ile vücut arasındadır. Bir adıma veya organa dokun.'];
+const ch={ra:'<b>Sağ kulakçık</b><br>Vücuttan gelen, oksijence fakir kan buraya dolar.',rv:'<b>Sağ karıncık</b><br>Kanı akciğer atardamarıyla akciğerlere pompalar.',la:'<b>Sol kulakçık</b><br>Akciğerlerden gelen, oksijence zengin kan buraya dolar.',lv:'<b>Sol karıncık</b><br>Kanı aort ile tüm vücuda pompalar. Duvarı en kalın odacıktır.'};
+let cur=0,side='all';
+function go(n){
+ views.forEach((v,i)=>{v.classList.toggle('off',i!==n);v.style.transformOrigin=origin[i];v.style.transform=i<n?'scale(3)':i>n?'scale(.35)':'none';v.querySelectorAll('[tabindex]').forEach(e=>e.setAttribute('tabindex',i===n?0:-1))});
+ cur=n;$('#info').innerHTML=texts[n];$('#sides').style.display=n===2?'flex':'none';stopPlay();showSteps(n);
+ $$('header [data-go]').forEach(b=>b.classList.toggle('on',+b.dataset.go===n));
+}
+$$('[data-go]').forEach(e=>{e.onclick=()=>go(+e.dataset.go);e.onkeydown=k=>{if(e.tagName!=='BUTTON'&&(k.key==='Enter'||k.key===' ')){k.preventDefault();go(+e.dataset.go)}}});
+$('#names').onclick=e=>{e.target.classList.toggle('on');$('#s').classList.toggle('noname')};
+$$('.ch').forEach(p=>p.onclick=()=>{$$('.ch').forEach(x=>x.classList.toggle('sel',x===p));$('#info').innerHTML=ch[p.dataset.i]});
+$$('[data-side]').forEach(b=>b.onclick=()=>{side=b.dataset.side;$$('[data-side]').forEach(x=>x.classList.toggle('on',x===b));
+ $('#info').innerHTML=side==='r'?'<b>Sağ taraf</b><br>Vücuttan gelen oksijence fakir kan sağ tarafa girer ve akciğerlere pompalanır.':side==='l'?'<b>Sol taraf</b><br>Akciğerlerden gelen oksijence zengin kan sol tarafa girer ve vücuda pompalanır.':texts[2]});
+const NS='http://www.w3.org/2000/svg';
+const R='M365 170V330Q370 440 420 490Q455 560 455 680Q455 800 500 850Q545 780 545 640Q545 500 540 400Q550 270 530 245Q500 215 455 200';
+const L='M730 585Q730 720 720 800Q700 880 690 800Q630 650 620 540Q625 450 650 350Q700 190 800 150Q900 160 900 240';
+const routes=[['r','#e4f1ff',R],['r','#e4f1ff','M335 1140V600Q345 500 420 490Q455 560 455 680Q455 800 500 850Q545 780 545 640Q545 500 540 400Q550 270 530 245Q500 215 455 200'],['l','#fff0f2','M1000 385Q880 420 790 480Q730 520 '+L.slice(1)],['l','#fff0f2','M1020 495Q900 500 790 480Q730 520 '+L.slice(1)]];
+const dots=[];
+routes.forEach(([s,color,d])=>{const p=document.createElementNS(NS,'path');p.setAttribute('d',d);p.setAttribute('fill','none');$('#dots').appendChild(p);const len=p.getTotalLength();
+ for(let i=0;i<9;i++){const c=document.createElementNS(NS,'circle');c.setAttribute('r',13);c.setAttribute('fill',color);c.style.pointerEvents='none';$('#dots').appendChild(c);dots.push({c,p,len,s,o:i/9})}});
+(function tick(t){if(cur===2)dots.forEach(d=>{const q=d.p.getPointAtLength(((t/4500+d.o)%1)*d.len);d.c.setAttribute('cx',q.x);d.c.setAttribute('cy',q.y);d.c.style.opacity=side==='all'||side===d.s?1:.1});requestAnimationFrame(tick)})(0);
+
+// dolaşım turları: koordinatlar vucut.jpg pikselleriyle aynıdır
+const P=(d,c,w)=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/><path d="${d}" fill="none" stroke="#fff3a0" stroke-width="${w/3}" stroke-linecap="round" stroke-linejoin="round"/>`;
+const F=(d,c)=>`<path d="${d}" fill="#ffe100" fill-opacity=".8" stroke="${c}" stroke-width="3"/>`;
+const O=(i,shape,name,x,y,size,px,py)=>`<g class="org" data-s="${i}">${shape}<path d="M${x} ${y-size/3}L${px} ${py}" stroke="#ffe66d" stroke-width="${size/9}"/><text x="${x}" y="${y}" style="font-size:${size}px;stroke-width:${size/4}px">${name}</text></g>`;
+const RED='#ff2d48',BLUE='#2f8cff';
+const tours={
+3:{box:'458 180 320 368',
+ steps:[['Sağ karıncık','Kirli kanı akciğerlere pompalar.'],['Akciğer atardamarı','Oksijence fakir kanı akciğerlere taşır.'],['Akciğerler','Kan karbondioksit bırakır, oksijen alır.'],['Akciğer toplardamarı','Oksijence zengin kanı kalbe getirir.'],['Sol kulakçık','Temizlenen kan kalbe geri döner.']],
+ svg:()=>O(2,F('M575 270C535 265 500 320 490 385Q486 420 505 415Q545 392 575 398Q590 340 575 270ZM645 270C690 265 718 325 726 385Q730 420 710 415Q680 395 662 398Q668 340 645 318Z','#ff8fb0'),'Akciğerler',618,225,14,690,285)
+ +O(1,P('M612 362Q620 335 612 318Q590 315 545 335M612 318Q640 312 685 335',BLUE,7),'Akciğer atardamarı',540,235,13,560,328)
+ +O(3,P('M690 365Q665 345 642 340M535 365Q570 330 642 340',RED,7),'Akciğer toplardamarı',690,465,13,680,358)
+ +O(0,F('M590 368Q612 358 645 398Q620 408 600 392Z',BLUE),'Sağ karıncık',545,460,13,612,388)
+ +O(4,F('M630 324Q652 322 653 345Q640 352 630 342Z',RED),'Sol kulakçık',700,255,13,645,332),
+ path:'M618 388Q608 362 612 318Q590 315 545 335Q500 360 535 385Q570 330 642 340'},
+4:{box:'270 0 660 1312',
+ steps:[['Sol karıncık','Temiz kanı büyük bir basınçla vücuda pompalar.'],['Atardamarlar','Aort ve kolları oksijence zengin kanı taşır.'],['Vücut dokuları','Hücrelere oksijen verilir, karbondioksit alınır.'],['Toplardamarlar','Oksijence fakir kanı kalbe geri getirir.'],['Sağ kulakçık','Vücuttan dönen kan kalbe girer.']],
+ svg:()=>O(2,['600,90,45,55','603,490,70,75','345,675,32,45','858,675,32,45','545,850,35,140','655,850,35,140'].map(e=>{const[x,y,a,b]=e.split(',');return `<ellipse cx="${x}" cy="${y}" rx="${a}" ry="${b}" fill="#ffd84d" fill-opacity=".35"/>`}).join(''),'Vücut dokuları',830,480,30,665,495)
+ +O(1,P('M632 385Q640 300 615 290Q600 300 612 340V520M612 520L650 600L662 760L668 900L650 1090L658 1200M612 520L570 600L545 750L538 900L545 1090L525 1205M615 290Q680 250 715 290L745 380L775 480L835 640L862 690M610 290L585 245L582 130',RED,8),'Atardamarlar',840,320,30,745,380)
+ +O(3,P('M592 345V510L555 590L525 750L522 900L530 1090L510 1210M592 510L635 590L645 760L652 900L636 1090L645 1200M590 290Q520 250 480 295L450 380L425 480L370 640L340 690M595 290L622 245L620 130',BLUE,8),'Toplardamarlar',390,320,30,455,372)
+ +O(0,F('M628 352Q660 350 660 395Q650 405 640 395Z',RED),'Sol karıncık',690,455,14,645,385)
+ +O(4,F('M578 325Q603 320 598 372Q575 370 578 325Z',BLUE),'Sağ kulakçık',545,265,14,584,340),
+ path:'M642 385Q640 300 615 290Q600 300 612 340V520L650 600L662 760L668 900L650 1090L658 1200L645 1200L636 1090L652 900L645 760L635 590L592 510V345'}};
+let timer;
+function light(n,i){$$(`#v${n} .org`).forEach(e=>e.classList.toggle('lit',e.dataset.s==i));$$('#steps [data-i]').forEach(b=>b.classList.toggle('on',+b.dataset.i===i));const s=tours[n].steps[i];if(n===4){const z=i===0||i===4;$('#v4 svg').setAttribute('viewBox',z?tours[3].box:tours[4].box);$('#v4 .blood').setAttribute('r',z?5:10)}$('#info').innerHTML=`<b>${i+1}. ${s[0]}</b><br>${s[1]}`}
+function stopPlay(){clearInterval(timer);timer=null}
+function showSteps(n){const box=$('#steps'),t=tours[n];box.style.display=t?'flex':'none';$$('.org').forEach(e=>e.classList.remove('lit'));if(!t)return;$(`#v${n} svg`).setAttribute('viewBox',t.box);
+ box.innerHTML='<button data-play>▶ Sırayla izle</button>'+t.steps.map((s,i)=>`<button data-i="${i}">${i+1}</button>`).join('');
+ box.querySelectorAll('[data-i]').forEach(b=>b.onclick=()=>{stopPlay();light(n,+b.dataset.i)});
+ box.querySelector('[data-play]').onclick=()=>{stopPlay();let i=0;light(n,0);timer=setInterval(()=>{if(++i>4)return stopPlay();light(n,i)},2500)}}
+[3,4].forEach(n=>{const v=$('#v'+n),t=tours[n];v.innerHTML=`<svg x="0" y="0" width="400" height="460" viewBox="${t.box}"><image href="vucut.jpg" width="1200" height="1312"/>${t.svg()}<path class="route" d="${t.path}" fill="none"/><circle class="blood" r="${n===3?5:10}" fill="#ffe66d" style="pointer-events:none"/></svg>`;
+ v.querySelectorAll('[data-s]').forEach(e=>e.onclick=()=>{stopPlay();light(n,+e.dataset.s)})});
+(function move(ms){if(cur>2){const v=$('#v'+cur),p=v.querySelector('.route'),q=p.getPointAtLength((ms/7000%1)*p.getTotalLength()),c=v.querySelector('.blood');c.setAttribute('cx',q.x);c.setAttribute('cy',q.y)}requestAnimationFrame(move)})(0);
+go(0);
+</script>
+</body>
+</html>

@@ -16,8 +16,8 @@ export default function CirculatoryLabPage() {
       </nav>
       <header className="mb-6">
         <span className="font-mono text-xs font-semibold uppercase tracking-wide text-beaker-dark">7. SINIF · VÜCUDUMUZDAKİ SİSTEMLER</span>
-        <h1 className="mt-2 text-3xl font-black text-slate-900 dark:text-white sm:text-4xl">3D Dolaşım Sistemi Laboratuvarı</h1>
-        <p className="mt-3 max-w-3xl text-sm leading-6 text-lab-inkMuted dark:text-slate-300">Yeni ve bağımsız etkileşimli laboratuvar. Mevcut Dolaşım Sistemi animasyonu korunmuştur; bu sürüm ayrı bir bağlantıdan açılır.</p>
+        <h1 className="mt-2 text-3xl font-black text-slate-900 dark:text-white sm:text-4xl">Dolaşım Sistemi Laboratuvarı</h1>
+        <p className="mt-3 max-w-3xl text-sm leading-6 text-lab-inkMuted dark:text-slate-300">Organlara dokunarak yakınlaş; küçük ve büyük kan dolaşımını vücudun üzerinde adım adım izle.</p>
       </header>
       <CirculatoryLab />
       <div className="mt-7 flex flex-wrap justify-between gap-4 text-sm font-semibold text-beaker">
