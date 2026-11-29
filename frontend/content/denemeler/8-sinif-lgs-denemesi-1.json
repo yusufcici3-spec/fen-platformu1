@@ -1,0 +1,375 @@
+{
+  "id": "8-sinif-lgs-denemesi-1",
+  "slug": "8-sinif-lgs-denemesi-1",
+  "title": "LGS Denemesi 1",
+  "description": "FenveBilimKulübü LGS Denemesi 1: Mevsimler ve İklim ile DNA ve Genetik Kod ünitelerinden 20 görselli soru.",
+  "classLevel": 8,
+  "durationMin": 40,
+  "units": [
+    "Mevsimler ve İklim",
+    "DNA ve Genetik Kod"
+  ],
+  "source": "FenveBilimKulübü 8. Sınıf LGS Denemesi 1",
+  "questions": [
+    {
+      "no": 1,
+      "unit": "Mevsimler ve İklim",
+      "outcome": "",
+      "skill": "",
+      "scenario": "Ekin, fen bilimleri projesi için Dünya’nın Güneş etrafındaki dolanımı sırasında dört farklı konumdaki durumunu aşağıdaki modelle göstermiştir. Dünya’nın ekseni, yörünge düzlemine her konumda aynı eğiklikle durmaktadır.\n\nBilgi: Dünya’nın eksen eğikliği (≈ 23,5°) ve Güneş etrafındaki dolanımı, mevsimlerin oluşmasının temel nedenidir.",
+      "image": "/denemeler/8-lgs-1/q01.webp",
+      "imageAlt": "Dünya'nın Güneş çevresinde K, L, M, N konumları",
+      "stem": "Buna göre, modelle ilgili aşağıdaki yorumlardan hangisi doğrudur?",
+      "options": [
+        "K konumunda Kuzey Yarım Küre’de yaz, Güney Yarım Küre’de kış mevsimi yaşanır.",
+        "L konumunda Kuzey Yarım Küre’de gündüz süresi, N konumuna göre daha uzundur.",
+        "M konumunda, her iki yarım kürede de ilkbahar mevsimi yaşanır.",
+        "N ve L konumlarında, Güneş ışınları Ekvator’a aynı açıyla gelir."
+      ],
+      "answer": 3,
+      "explanation": "N ve L gün dönümü konumlarıdır; bu iki tarihte Güneş ışınları Ekvator’a aynı açıyla düşer. K ve M ekinoks konumlarıdır."
+    },
+    {
+      "no": 2,
+      "unit": "Mevsimler ve İklim",
+      "outcome": "",
+      "skill": "",
+      "scenario": "Aşağıdaki grafikte, K şehrinin yıl içinde öğle vakti Güneş ışınlarının yer yüzüne geliş açısının aylara göre değişimi verilmiştir.\n\nI. Yıl içinde en sıcak aylar yaz mevsimindedir.\nII. Aralık ayında Güneş ışınları daha eğik açıyla gelir.\nIII. Haziran–Temmuz aylarında gündüz süresi, gece süresinden kısadır.",
+      "image": "/denemeler/8-lgs-1/q02.webp",
+      "imageAlt": "K şehri ve Güneş ışınlarının aylara göre geliş açısı grafiği",
+      "stem": "Buna göre K şehri ile ilgili ifadelerden hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "I ve II",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "answer": 1,
+      "explanation": "Geliş açısı yazın en büyük, aralıkta en küçüktür (I ve II doğru). Haziran–Temmuz’da gündüzler gecelerden uzundur (III yanlış)."
+    },
+    {
+      "no": 3,
+      "unit": "Mevsimler ve İklim",
+      "outcome": "",
+      "skill": "",
+      "scenario": "Mete, hafta sonu tatilinde gittiği iki farklı şehrin hava durumu ve iklim özellikleriyle ilgili aşağıdaki bilgilere ulaşmıştır.",
+      "image": "/denemeler/8-lgs-1/q03.webp",
+      "imageAlt": "Rize ve Konya iklim özellikleri ve günlük hava durumu",
+      "stem": "Buna göre, aşağıdaki yorumlardan hangisi doğrudur?",
+      "options": [
+        "Rize’de yağmur görülmesi, Rize’nin ikliminin yağışlı olduğunu kanıtlar.",
+        "Konya’da yazların sıcak ve kurak geçmesi, günlük hava olaylarının sonucudur.",
+        "Hava durumu kısa sürede değişebilir; iklim ise uzun yıllar boyunca benzer özellikler gösterir.",
+        "Rize’deki yüksek nem oranı, o günkü hava olaylarından etkilenerek oluşur."
+      ],
+      "answer": 2,
+      "explanation": "Hava olayları kısa süreli ve değişkendir; iklim uzun yılların ortalama özelliklerini anlatır."
+    },
+    {
+      "no": 4,
+      "unit": "DNA ve Genetik Kod",
+      "outcome": "",
+      "skill": "",
+      "scenario": "Bir araştırmada, vücut hücresine ait genetik yapılar şematik olarak numaralanıp büyüklük ilişkilerine göre modellenmiştir.\n\nI. I numaralı yapı, kalıtsal özellikleri taşıyan genleri bulundurur.\nII. II numaralı yapı, belirli bir özelliğin oluşumundan sorumlu olan genlerin tamamıdır.\nIII. III numaralı yapı, DNA’nın yapı birimidir ve çeşitleri (A, T, G, C) vardır.",
+      "image": "/denemeler/8-lgs-1/q04.webp",
+      "imageAlt": "Hücre, I, II ve III numaralı genetik yapılar",
+      "stem": "Buna göre, numaralı yapılarla ilgili ifadelerden hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "I ve III",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "answer": 1,
+      "explanation": "I kromozom, II DNA, III nükleotittir. DNA’nın yalnızca belirli bölümleri gendir; II. ifade yanlıştır."
+    },
+    {
+      "no": 5,
+      "unit": "Mevsimler ve İklim",
+      "outcome": "",
+      "skill": "",
+      "scenario": "Meteoroloji, aynı gün Türkiye haritası için hava basıncı dağılımını aşağıdaki gibi raporlamıştır. Haritada mavi renkle gösterilen A bölgesinde 1030 hPa, kırmızı renkle gösterilen B bölgesinde 1000 hPa hava basıncı ölçülmüştür.",
+      "image": "/denemeler/8-lgs-1/q05.webp",
+      "imageAlt": "Türkiye haritasında A yüksek ve B alçak basınç alanları",
+      "stem": "Buna göre A (yüksek basınç) ve B (alçak basınç) alanlarıyla ilgili aşağıdaki yorumlardan hangisi doğrudur?",
+      "options": [
+        "A: Hava yükselici hareket yapar. — B: Hava alçalıcı hareket yapar.",
+        "A: Hava genellikle açıktır. — B: Hava genellikle bulutlu ve yağışlıdır.",
+        "A: Rüzgârlar çevreden merkeze doğru eser. — B: Rüzgârlar merkezden çevreye doğru eser.",
+        "A: Hava yoğunluğu düşüktür. — B: Hava yoğunluğu yüksektir."
+      ],
+      "answer": 1,
+      "explanation": "Yüksek basınçta hava alçalır ve genellikle açıktır; alçak basınçta hava yükselir, bulut ve yağış görülür."
+    },
+    {
+      "no": 6,
+      "unit": "Mevsimler ve İklim",
+      "outcome": "",
+      "skill": "",
+      "scenario": "Sahil kasabasında yaşayan Ali, bir gün içinde rüzgârın yön değiştirdiğini fark ediyor ve bunun nedenini araştırıyor. Aşağıda, aynı bölge için gün içinde oluşan rüzgâr hareketleri şematik olarak verilmiştir.",
+      "image": "/denemeler/8-lgs-1/q06.webp",
+      "imageAlt": "Deniz ve kara meltemi",
+      "stem": "Buna göre, Ali’nin ulaştığı aşağıdaki sonuçlardan hangisi doğrudur?",
+      "options": [
+        "Rüzgâr, her iki durumda da karadan denize doğru eser.",
+        "Deniz ve kara meltemlerinin temel nedeni, kara ve denizin farklı ısınma ve soğuma hızlarıdır.",
+        "Gündüz, kara daha serin olduğu için rüzgâr karadan denize doğru eser.",
+        "Gece, deniz daha soğuk olduğundan rüzgâr denizden karaya doğru eser."
+      ],
+      "answer": 1,
+      "explanation": "Kara denizden daha hızlı ısınıp soğur; oluşan basınç farkı meltemleri meydana getirir."
+    },
+    {
+      "no": 7,
+      "unit": "DNA ve Genetik Kod",
+      "outcome": "",
+      "skill": "",
+      "scenario": "Arda, bezelyelerde mor çiçek renginin beyaz çiçek rengine baskın (dominant) olduğunu biliyor. Mor çiçekli iki bezelye bitkisini çaprazlayarak elde ettiği yavruların çiçek renklerini tabloda göstermiştir.",
+      "image": "/denemeler/8-lgs-1/q07.webp",
+      "imageAlt": "Mor çiçekli bezelyelerin çaprazlaması ve seçeneklerdeki Punnett kareleri",
+      "stem": "Buna göre, çaprazlanan mor çiçekli bezelyelerin genotipleri ve uygun Punnett karesi aşağıdakilerden hangisinde doğru verilmiştir? (M: Mor, m: Beyaz)",
+      "options": [
+        "MM × MM",
+        "MM × Mm",
+        "Mm × Mm",
+        "Mm × mm"
+      ],
+      "answer": 2,
+      "explanation": "Beyaz (mm) yavru oluşması için iki ebeveyn de m taşımalıdır. Mm × Mm çaprazlamasında 3 mor : 1 beyaz oranı beklenir."
+    },
+    {
+      "no": 8,
+      "unit": "DNA ve Genetik Kod",
+      "outcome": "",
+      "skill": "",
+      "scenario": "Aşağıdaki soy ağacında, kıvırcık saç (K) özelliği düz saç (k) özelliğine baskındır. Ailedeki bireylerin saç yapıları şekilde gösterilmiştir.",
+      "image": "/denemeler/8-lgs-1/q08.webp",
+      "imageAlt": "Saç yapısı soy ağacı",
+      "stem": "Buna göre, bu aileyle ilgili aşağıdaki yargılardan hangisi doğrudur?",
+      "options": [
+        "Baba homozigot baskın (KK) genotiplidir.",
+        "Anne heterozigot (Kk) genotiplidir.",
+        "Deniz ve Mert’in genotipi kesin olarak Kk’dır.",
+        "Ece’nin genotipi kk, babanın genotipi KK’dır."
+      ],
+      "answer": 2,
+      "explanation": "Anne kk olduğundan her çocuğa k aleli verir. Kıvırcık saçlı Deniz ve Mert bu yüzden kesin olarak Kk’dır."
+    },
+    {
+      "no": 9,
+      "unit": "DNA ve Genetik Kod",
+      "outcome": "",
+      "skill": "",
+      "scenario": "Araştırmacılar, farklı yaşam ortamlarında bulunan bazı canlıların, bulundukları çevreye uyum (adaptasyon) sağlayan özelliklerini incelemiş ve aşağıdaki örnekleri belirlemiştir.\n\nBilgi: Adaptasyon, canlıların yaşadıkları ortamda yaşamlarını sürdürebilmelerini sağlayan kalıtsal (genetik) özelliklerdir.",
+      "image": "/denemeler/8-lgs-1/q09.webp",
+      "imageAlt": "Kutup ayısı, deve, kaktüs ve penguenin uyum özellikleri",
+      "stem": "Buna göre, aşağıdaki yorumlardan hangisi yanlıştır?",
+      "options": [
+        "Kutup ayısının kalın yağ tabakası, soğuk ortamda ısı kaybını azaltarak yaşamasını sağlar.",
+        "Devede görülen hörgüç, su depolama adaptasyonudur.",
+        "Kaktüsün yapraklarının dikenleşmesi, su kaybını azaltmaya yöneliktir.",
+        "Penguenin sık tüyleri, vücut ısısının korunmasına yardımcı olur."
+      ],
+      "answer": 1,
+      "explanation": "Devenin hörgücünde su değil yağ depolanır."
+    },
+    {
+      "no": 10,
+      "unit": "DNA ve Genetik Kod",
+      "outcome": "",
+      "skill": "",
+      "scenario": "Bir araştırmada, aynı türdeki meyve sineklerinden (Drosophila) bazıları radyasyona maruz bırakılmıştır. Bir süre sonra radyasyona maruz kalan sineklerin bir kısmında kanat yapısının normalden farklı olduğu gözlenmiştir.\n\nBilgi: Mutasyon, DNA’nın yapısında meydana gelen, kalıtsal değişikliklere yol açan ve genellikle ani ortaya çıkan değişimlerdir.",
+      "image": "/denemeler/8-lgs-1/q10.webp",
+      "imageAlt": "Normal ve radyasyona maruz kalan meyve sineği",
+      "stem": "Bu çalışma ile ilgili aşağıdaki çıkarımlardan hangisi doğrudur?",
+      "options": [
+        "Radyasyon, DNA’da değişikliğe neden olmuş ve bu durum mutasyona yol açmıştır.",
+        "Meyve sineklerindeki kanat değişimi çevre koşullarına uyum sağlamak için gelişmiştir.",
+        "Radyasyona maruz kalan sineklerde görülen değişim geçicidir ve kalıtsal değildir.",
+        "Mutasyonlar yalnızca yararlı özelliklerin ortaya çıkmasına neden olur."
+      ],
+      "answer": 0,
+      "explanation": "Radyasyon DNA yapısını değiştirebilen bir mutasyon etkenidir."
+    },
+    {
+      "no": 11,
+      "unit": "DNA ve Genetik Kod",
+      "outcome": "",
+      "skill": "",
+      "scenario": "1996 yılında, Dolly (Doli) adlı koyun, klonlama yöntemiyle elde edilen ilk memeli canlı olarak bilim dünyasında büyük yankı uyandırmıştır. Dolly’nin klonlanma süreci aşağıda şematik olarak gösterilmiştir.",
+      "image": "/denemeler/8-lgs-1/q11.webp",
+      "imageAlt": "Dolly'nin klonlanma şeması",
+      "stem": "Buna göre, Dolly’nin klonlanma süreciyle ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+      "options": [
+        "Dolly, B koyunundan aldığı genetik bilgiyle oluşmuştur.",
+        "Klonlama sürecinde A koyununun vücut hücresinin çekirdeği kullanılmıştır.",
+        "Dolly’nin genetik yapısı, C koyunu ile aynıdır.",
+        "Yumurta hücresinin çekirdeği, A koyunundan alınmıştır."
+      ],
+      "answer": 1,
+      "explanation": "A koyununun vücut hücresinin çekirdeği, B’nin çekirdeği çıkarılmış yumurtasına aktarılır."
+    },
+    {
+      "no": 12,
+      "unit": "Mevsimler ve İklim",
+      "outcome": "",
+      "skill": "",
+      "scenario": "Dünya’nın ortalama sıcaklığının yaşam için uygun değerlerde olmasında doğal sera etkisi önemli bir rol oynar. Aşağıdaki şekilde, atmosfere gelen Güneş ışınlarının bir kısmının Dünya yüzeyi tarafından tutulması ve bir kısmının tekrar uzaya yansıtılması gösterilmiştir.",
+      "image": "/denemeler/8-lgs-1/q12.webp",
+      "imageAlt": "Doğal sera etkisi şeması",
+      "stem": "Buna göre, doğal sera etkisi ile ilgili aşağıdaki yorumlardan hangisi doğrudur?",
+      "options": [
+        "III numaralı olay, Dünya’nın aşırı soğumasını engeller ve yaşamın sürmesini sağlar.",
+        "II numaralı olay olmasaydı, Dünya’nın sıcaklığı sürekli artardı.",
+        "Sera gazlarının miktarındaki artış, doğal sera etkisini azaltır.",
+        "Doğal sera etkisi, yalnızca Güneş’ten gelen ışınların tamamının Dünya’ya ulaşmasını sağlar."
+      ],
+      "answer": 0,
+      "explanation": "Sera gazları ısının bir kısmını tutarak Dünya’nın aşırı soğumasını engeller."
+    },
+    {
+      "no": 13,
+      "unit": "DNA ve Genetik Kod",
+      "outcome": "",
+      "skill": "",
+      "scenario": "Aynı bitki türünden alınan üç bitki fidesi, farklı çevre koşullarında büyütülmüştür. 6 hafta sonra bitkilerde gözlenen değişimler aşağıda verilmiştir.\n\nBilgi: Modifikasyon, çevre koşullarının etkisiyle ortaya çıkan, kalıtsal olmayan ve geçici özellik değişikliğidir.",
+      "image": "/denemeler/8-lgs-1/q13.webp",
+      "imageAlt": "Farklı ortamlarda büyüyen üç bitki",
+      "stem": "Buna göre, bu olayla ilgili aşağıdaki yorumlardan hangisi doğrudur?",
+      "options": [
+        "Bitkilerdeki boy, yaprak rengi ve yaprak büyüklüğü farklılıkları modifikasyona örnektir.",
+        "Oluşan farklılıklar, bitkilerin gen yapısındaki değişimden kaynaklanmıştır.",
+        "Bu değişimler kalıtsaldır ve bitkilerin yavrularında da aynı şekilde görülür.",
+        "I. bitkinin daha uzun olması, genlerinin uzamayı sağlayan yeni bir özellik kazanmasındandır."
+      ],
+      "answer": 0,
+      "explanation": "Farklılıklar çevre koşullarından kaynaklanır, genlerin yapısı değişmez."
+    },
+    {
+      "no": 14,
+      "unit": "Mevsimler ve İklim",
+      "outcome": "",
+      "skill": "",
+      "scenario": "Bir öğrenci, Güneş ışınlarının yere geliş açısının gölge boyuna etkisini incelemek için özdeş çubukları, yıl içinde Güneş’in farklı konumlarında ölçüm yaparak aşağıdaki sonuçları elde etmiştir.",
+      "image": "/denemeler/8-lgs-1/q14.webp",
+      "imageAlt": "Gölge boyu deneyi ve ölçüm tablosu",
+      "stem": "Buna göre, deney sonuçları ve Güneş’in yeryüzündeki etkileriyle ilgili aşağıdakilerden hangisi söylenemez?",
+      "options": [
+        "Güneş ışınlarının geliş açısı küçüldükçe gölge boyu uzamaktadır.",
+        "Yaz mevsiminde Güneş ışınlarının geliş açısı daha büyüktür.",
+        "III. ölçüm, kış mevsiminde yapılan bir ölçüm olabilir.",
+        "Güneş ışınlarının geliş açısı arttıkça, birim yüzeye düşen enerji miktarı azalır."
+      ],
+      "answer": 3,
+      "explanation": "Işınlar dikleştikçe birim yüzeye düşen enerji artar."
+    },
+    {
+      "no": 15,
+      "unit": "DNA ve Genetik Kod",
+      "outcome": "",
+      "skill": "",
+      "scenario": "Bilim insanları, böceklerden zarar gören mısır bitkilerini korumak için Bacillus thuringiensis (Bt) adlı bakteriden alınan bir geni, mısır bitkisinin DNA’sına aktararak böceklere dayanıklı mısır elde etmiştir.",
+      "image": "/denemeler/8-lgs-1/q15.webp",
+      "imageAlt": "Bt bakterisinden mısıra gen aktarımı",
+      "stem": "Buna göre, bu uygulama ile ilgili aşağıdaki yorumlardan hangisi doğrudur?",
+      "options": [
+        "Mısır bitkisinin çevre koşullarına uyum sağlamasını sağlayan modifikasyondur.",
+        "Başka bir canlıdan gen alınarak yeni özellik kazandırıldığı için gen aktarımı (biyoteknoloji) örneğidir.",
+        "Mısırın gen sayısı artmış, bu durum mutasyona yol açmıştır.",
+        "Bu yöntemle elde edilen mısır, klonlama yöntemiyle çoğaltılmıştır."
+      ],
+      "answer": 1,
+      "explanation": "Bir canlıya başka türden gen eklenmesi gen aktarımıdır."
+    },
+    {
+      "no": 16,
+      "unit": "DNA ve Genetik Kod",
+      "outcome": "",
+      "skill": "",
+      "scenario": "Bezelyelerde düzgün tohum (D) aleli, buruşuk tohum (d) aleline baskındır. Düzgün tohumlu iki bezelye bitkisi çaprazlanmış ve oluşan yavruların fenotip oranı grafikte verilmiştir.",
+      "image": "/denemeler/8-lgs-1/q16.webp",
+      "imageAlt": "Tohum şekli ve yavruların fenotip oranı grafiği",
+      "stem": "Buna göre, çaprazlanan iki bezelye bitkisinin genotipleri aşağıdakilerden hangisidir?",
+      "options": [
+        "DD × DD",
+        "DD × Dd",
+        "Dd × Dd",
+        "Dd × dd"
+      ],
+      "answer": 2,
+      "explanation": "%75 düzgün, %25 buruşuk oranı Dd × Dd çaprazlamasında görülür."
+    },
+    {
+      "no": 17,
+      "unit": "DNA ve Genetik Kod",
+      "outcome": "",
+      "skill": "",
+      "scenario": "Bir araştırmacı, farklı canlı türlerinin vücut hücrelerindeki kromozom sayılarını inceleyerek aşağıdaki tabloyu oluşturmuştur.\n\nBilgi: Aynı tür canlıların tüm vücut hücrelerindeki kromozom sayısı aynıdır. Kromozom sayısı, canlı türlerine göre değişebilir.",
+      "image": "/denemeler/8-lgs-1/q17.webp",
+      "imageAlt": "İnsan, kedi, mısır ve kurbağanın kromozom sayıları",
+      "stem": "Buna göre aşağıdaki yorumlardan hangisi doğrudur?",
+      "options": [
+        "Kromozom sayısı tüm canlılarda aynıdır.",
+        "Farklı tür canlıların kromozom sayıları farklı olabilir.",
+        "Kromozom sayısı, canlının gelişmişlik düzeyini her zaman belirler.",
+        "Aynı tür canlıların kromozom sayısı, ortam koşullarına göre değişebilir."
+      ],
+      "answer": 1,
+      "explanation": "Tablodaki farklı türlerin kromozom sayıları birbirinden farklıdır."
+    },
+    {
+      "no": 18,
+      "unit": "DNA ve Genetik Kod",
+      "outcome": "",
+      "skill": "",
+      "scenario": "Aynı genotipe sahip iki sardunya bitkisinden biri 15 °C’de, diğeri 30 °C’de yetiştirilmiştir. Bir süre sonra bitkilerin çiçek renklerinin farklı olduğu gözlemlenmiştir. Araştırmacılar başka bir sardunya bitkisinde ise kalıcı olarak çiçek renginin beyaza döndüğünü tespit etmiştir.",
+      "image": "/denemeler/8-lgs-1/q18.webp",
+      "imageAlt": "Farklı sıcaklıklarda yetişen ve mutasyon geçiren sardunyalar",
+      "stem": "Buna göre bu durumlarla ilgili aşağıdaki karşılaştırmalardan hangisi doğrudur?",
+      "options": [
+        "Sıcaklığa bağlı çiçek rengi değişimi modifikasyondur ve kalıtsaldır.",
+        "Mutasyonla oluşan çiçek rengi değişimi çevre koşullarına bağlıdır.",
+        "Modifikasyon geçici, mutasyon ise kalıcı bir değişimdir.",
+        "Her iki durumda da DNA’nın yapısı değişir ve yeni bir özellik oluşur."
+      ],
+      "answer": 2,
+      "explanation": "Modifikasyonda DNA yapısı değişmez ve etki geçicidir; mutasyonda DNA değişir."
+    },
+    {
+      "no": 19,
+      "unit": "Mevsimler ve İklim",
+      "outcome": "",
+      "skill": "",
+      "scenario": "Bir öğrenci, yaşadığı bölgede bir hafta boyunca hava olaylarını gözlemleyerek not etmiştir. Ardından bu bölgede uzun yıllar boyunca ölçülen iklim verilerini inceleyerek aşağıdaki grafiği oluşturmuştur.",
+      "image": "/denemeler/8-lgs-1/q19.webp",
+      "imageAlt": "Haftalık hava olayları ve yıllık iklim grafiği",
+      "stem": "Buna göre, hava olayı ve iklim ile ilgili aşağıdakilerden hangisi doğru bir yorumdur?",
+      "options": [
+        "Hava olayları kısa sürede değişir, iklim ise uzun yıllar boyunca benzer özellikler gösterir.",
+        "Hava olayları, bir bölgenin iklimini kesin olarak belirler.",
+        "İklim, bir haftalık hava olaylarının ortalaması alınarak belirlenir.",
+        "Her iki veri de aynı zaman aralığında değiştiği için iklim ve hava olayı aynı kavramlardır."
+      ],
+      "answer": 0,
+      "explanation": "İklim uzun yılların verilerine, hava olayı kısa süreli duruma dayanır."
+    },
+    {
+      "no": 20,
+      "unit": "DNA ve Genetik Kod",
+      "outcome": "",
+      "skill": "",
+      "scenario": "Bir DNA molekülünün bir bölümündeki nükleotit dizilimi aşağıdaki gibidir.\n\nBilgi: DNA’da nükleotitlerin eşleşme kuralına göre A ile T, G ile C karşılıklı olarak eşleşir.",
+      "image": "/denemeler/8-lgs-1/q20.webp",
+      "imageAlt": "Eşleri soru işaretiyle gösterilen DNA bölümü",
+      "stem": "Buna göre, “?” ile gösterilen nükleotitlerin doğru dizilimi aşağıdakilerden hangisidir?",
+      "options": [
+        "T A C G T",
+        "T A G C T",
+        "A T C G A",
+        "T A C G A"
+      ],
+      "answer": 0,
+      "explanation": "A–T, T–A, G–C, C–G, A–T eşleşir: T A C G T."
+    }
+  ]
+}
