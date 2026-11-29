@@ -8,7 +8,7 @@ export default function AnimationsSection() {
       <div className="mt-5 grid grid-cols-2 items-start gap-3 sm:gap-4 lg:grid-cols-4">
         {[5, 6, 7, 8, 9].map((g) => (
           <Link key={g} href={`/animasyonlar/${g}`} className="overflow-hidden rounded-2xl shadow-lg transition hover:-translate-y-1 hover:shadow-xl">
-            <img src={g === 9 ? "/tasarim/animasyon-9.svg" : `/tasarim/animasyon-${g}.jpg`} alt={`${g}. sınıf animasyonlarını aç`} width={708} height={678} loading="lazy" className="h-auto w-full" />
+            <img src={`/tasarim/animasyon-${g}.jpg`} alt={`${g}. sınıf animasyonlarını aç`} width={708} height={g === 9 ? 1258 : 678} loading="lazy" className="h-auto w-full" />
           </Link>
         ))}
       </div>
