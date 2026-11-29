@@ -2,14 +2,19 @@
 import Link from "next/link";
 import { useState } from "react";
 import { recordAnswers } from "@/lib/recordAnswers";
-import bank from "@/content/konu-sorulari/9-sinif-fizik-1-unite.json";
+import bank1 from "@/content/konu-sorulari/9-sinif-fizik-1-unite.json";
+import bank2 from "@/content/konu-sorulari/9-sinif-fizik-2-unite.json";
+
+const BANKS = [bank1, bank2];
 
 export default function Grade9QuizPage({ params }: { params: { unitSlug: string } }) {
+  const found = BANKS.find((b) => b.slug === params.unitSlug);
+  const bank = found ?? bank1;
   const total = bank.questions.length;
   const [index, setIndex] = useState(0);
   const [answers, setAnswers] = useState<(number | null)[]>(() => Array(total).fill(null));
   const [finished, setFinished] = useState(false);
-  if (params.unitSlug !== bank.slug)
+  if (!found)
     return <main className="mx-auto max-w-3xl p-8"><h1 className="text-2xl font-bold">Soru bankası bulunamadı</h1><Link href="/sinif/9">9. sınıf ünitelerine dön</Link></main>;
   const q = bank.questions[index];
   const selected = answers[index];
@@ -24,7 +29,7 @@ export default function Grade9QuizPage({ params }: { params: { unitSlug: string 
     <main className="mx-auto max-w-3xl px-4 py-8 sm:px-6">
       <Link href={`/sinif/9/${bank.slug}`} className="text-sm font-semibold text-beaker hover:underline">← Ünite içeriğine dön</Link>
       <header className="mt-5 rounded-3xl bg-gradient-to-br from-indigo-950 via-blue-900 to-cyan-800 p-6 text-white">
-        <p className="text-sm font-bold text-cyan-200">9. SINIF FİZİK · 1. ÜNİTE</p>
+        <p className="text-sm font-bold text-cyan-200">9. SINIF FİZİK · {bank.unit}. ÜNİTE</p>
         <h1 className="mt-2 text-2xl font-extrabold">{bank.title}</h1>
         <p className="mt-2 text-white/80">{total} görselli, senaryolu yeni nesil soru</p>
       </header>

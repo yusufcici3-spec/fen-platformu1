@@ -1,0 +1,858 @@
+{
+ "grade": 9,
+ "unit": 2,
+ "title": "Kuvvet ve Hareket",
+ "slug": "kuvvet-ve-hareket",
+ "questions": [
+  {
+   "id": 1,
+   "code": "FİZ.9.2.1",
+   "topic": "Temel ve Türetilmiş Nicelikler",
+   "image": "/sorular/9-fizik-2/q01.svg",
+   "alt": "Ölçüm Değer Kütle 3 kg Hacim 0,02 m³ Uzunluk 0,5 m Yoğunluk 150 kg/m³",
+   "scenario": "Bir kargo görevlisi paket üzerindeki ölçümleri not ediyor.",
+   "question": "Tablodaki niceliklerden hangileri SI sisteminde temel niceliktir?",
+   "options": [
+    "Kütle ve hacim",
+    "Hacim ve yoğunluk",
+    "Uzunluk ve yoğunluk",
+    "Kütle ve uzunluk"
+   ],
+   "answer": 3,
+   "explanation": "Kütle ve uzunluk temel; hacim ve yoğunluk türetilmiş niceliktir."
+  },
+  {
+   "id": 2,
+   "code": "FİZ.9.2.1",
+   "topic": "Temel ve Türetilmiş Nicelikler",
+   "image": "/sorular/9-fizik-2/q02.svg",
+   "alt": "Kutu Birim 1 newton (N) 2 amper (A) 3 joule (J) 4 kelvin (K)",
+   "scenario": "Öğrenciler yapılandırılmış gridde SI birimlerini inceliyor.",
+   "question": "Hangi iki kutudaki birimlerin ikisi de temel niceliğe aittir?",
+   "options": [
+    "1 ve 2",
+    "1 ve 3",
+    "3 ve 4",
+    "2 ve 4"
+   ],
+   "answer": 3,
+   "explanation": "Amper elektrik akımının, kelvin sıcaklığın temel birimidir."
+  },
+  {
+   "id": 3,
+   "code": "FİZ.9.2.1",
+   "topic": "Temel ve Türetilmiş Nicelikler",
+   "image": "/sorular/9-fizik-2/q03.svg",
+   "alt": "Kütle ölçülür: kg Hacim ölçülür: m³ Yoğunluk = kütle ÷ hacim, birimi: ?",
+   "scenario": "Bir cismin yoğunluğu bulunurken şema izleniyor.",
+   "question": "Şemada ? yerine hangi birim gelmelidir?",
+   "options": [
+    "kg/m³",
+    "kg·m³",
+    "m³/kg",
+    "kg/m²"
+   ],
+   "answer": 0,
+   "explanation": "Kütle birimi hacim birimine bölünür."
+  },
+  {
+   "id": 4,
+   "code": "FİZ.9.2.1",
+   "topic": "Temel ve Türetilmiş Nicelikler",
+   "image": "/sorular/9-fizik-2/q04.svg",
+   "alt": "⚖️ Ölçüm 1 500 gram ⏱️ Ölçüm 2 90 saniye 🌡️ Ölçüm 3 25 °C 📏 Ölçüm 4 12 santimetre",
+   "scenario": "Bir laboratuvar raporunda dört ölçüm SI dışı veya SI birimiyle yazılmış.",
+   "question": "Hangi ölçüm SI temel birimiyle yazılmıştır?",
+   "options": [
+    "Ölçüm 2",
+    "Ölçüm 1",
+    "Ölçüm 3",
+    "Ölçüm 4"
+   ],
+   "answer": 0,
+   "explanation": "Saniye SI temel birimidir; kütlede kg, sıcaklıkta K, uzunlukta m temeldir."
+  },
+  {
+   "id": 5,
+   "code": "FİZ.9.2.1",
+   "topic": "Temel ve Türetilmiş Nicelikler",
+   "image": "/sorular/9-fizik-2/q05.svg",
+   "alt": "Kütle birimi: kg İvme birimi: m/s² Kuvvet birimi: N = ?",
+   "scenario": "Kuvvetin birimi temel birimlerle açılıyor: kuvvet = kütle × ivme.",
+   "question": "İvmenin birimi m/s² olduğuna göre 1 newton neye eşittir?",
+   "options": [
+    "kg·m/s",
+    "kg/(m·s²)",
+    "kg·m/s²",
+    "kg·m²/s²"
+   ],
+   "answer": 2,
+   "explanation": "kg ile m/s² çarpılır."
+  },
+  {
+   "id": 6,
+   "code": "FİZ.9.2.1",
+   "topic": "Temel ve Türetilmiş Nicelikler",
+   "image": "/sorular/9-fizik-2/q06.svg",
+   "alt": "Temel sepeti Türetilmiş sepeti Zaman Alan Kuvvet Hız Madde miktarı Enerji Işık şiddeti Basınç",
+   "scenario": "Bir öğrenci nicelikleri iki sepete ayırıyor.",
+   "question": "Yanlış sepete konan nicelik hangisidir?",
+   "options": [
+    "Zaman",
+    "Alan",
+    "Işık şiddeti",
+    "Kuvvet"
+   ],
+   "answer": 3,
+   "explanation": "Kuvvet türetilmiş bir niceliktir."
+  },
+  {
+   "id": 7,
+   "code": "FİZ.9.2.1",
+   "topic": "Temel ve Türetilmiş Nicelikler",
+   "image": "/sorular/9-fizik-2/q07.svg",
+   "alt": "↔️ En 0,4 m ↕️ Boy 0,5 m ⬆️ Yükseklik 0,3 m",
+   "scenario": "Dikdörtgen prizma biçimli bir akvaryumun boyutları ölçülüyor.",
+   "question": "Hacim hesabı için hangisi doğrudur?",
+   "options": [
+    "0,06 m³; hacim türetilmiş niceliktir.",
+    "0,06 m; hacim temel niceliktir.",
+    "1,2 m³; hacim temel niceliktir.",
+    "0,6 m²; hacim türetilmiş niceliktir."
+   ],
+   "answer": 0,
+   "explanation": "0,4 × 0,5 × 0,3 = 0,06 m³. Hacim üç uzunluğun çarpımıyla elde edilir."
+  },
+  {
+   "id": 8,
+   "code": "FİZ.9.2.2",
+   "topic": "Skaler ve Vektörel Nicelikler",
+   "image": "/sorular/9-fizik-2/q08.svg",
+   "alt": "🌡️ Bilgi 1 Hava −3 °C ⏱️ Bilgi 2 2 saattir yürüyoruz 🧭 Bilgi 3 Kamptan 800 m kuzeydeyiz 🎒 Bilgi 4 Çantam 9 kg",
+   "scenario": "Bir dağcının telsiz mesajında dört bilgi bulunuyor.",
+   "question": "Hangi bilgi vektörel bir niceliği anlatır?",
+   "options": [
+    "Bilgi 1",
+    "Bilgi 3",
+    "Bilgi 2",
+    "Bilgi 4"
+   ],
+   "answer": 1,
+   "explanation": "Konum hem uzaklık hem yön içerir."
+  },
+  {
+   "id": 9,
+   "code": "FİZ.9.2.2",
+   "topic": "Skaler ve Vektörel Nicelikler",
+   "image": "/sorular/9-fizik-2/q09.svg",
+   "alt": "Sıra Nicelik Türü 1 Sürat Skaler 2 İvme Vektörel 3 Ağırlık Skaler 4 Enerji Skaler",
+   "scenario": "Nicelikler tabloda sınıflandırılmış.",
+   "question": "Tablodaki hangi sırada hata vardır?",
+   "options": [
+    "1",
+    "3",
+    "2",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "Ağırlık bir kuvvettir, vektöreldir."
+  },
+  {
+   "id": 10,
+   "code": "FİZ.9.2.2",
+   "topic": "Skaler ve Vektörel Nicelikler",
+   "image": "/sorular/9-fizik-2/q10.svg",
+   "alt": "Ortak özellik? 🔢 Skaler ➡️ Vektörel",
+   "scenario": "Venn şemasının ortak bölümüne skaler ve vektörel niceliklerin benzerliği yazılacak.",
+   "question": "Ortak bölüme hangisi yazılabilir?",
+   "options": [
+    "İkisinin de yönü vardır.",
+    "İkisi de okla gösterilmelidir.",
+    "İkisi de yalnız cebirsel olarak toplanır.",
+    "Sayı ve birimle belirtilen büyüklükleri vardır."
+   ],
+   "answer": 3,
+   "explanation": "Her iki türde de ölçülebilen bir büyüklük bulunur."
+  },
+  {
+   "id": 11,
+   "code": "FİZ.9.2.2",
+   "topic": "Skaler ve Vektörel Nicelikler",
+   "image": "/sorular/9-fizik-2/q11.svg",
+   "alt": "🛵 Ekran A 40 km/h 🗺️ Ekran B 40 km/h, doğuya",
+   "scenario": "Bir kuryenin ekranında iki farklı bilgi görünüyor.",
+   "question": "İki bilgi arasındaki temel fark nedir?",
+   "options": [
+    "B yön de belirttiği için vektörel hız bilgisidir.",
+    "A vektörel, B skalerdir.",
+    "İkisi de yalnız yer değiştirmeyi gösterir.",
+    "B'nin birimi farklıdır."
+   ],
+   "answer": 0,
+   "explanation": "A sürat, B hız bilgisidir."
+  },
+  {
+   "id": 12,
+   "code": "FİZ.9.2.2",
+   "topic": "Skaler ve Vektörel Nicelikler",
+   "image": "/sorular/9-fizik-2/q12.svg",
+   "alt": "🍎 Durum 1 3 kg + 4 kg = 7 kg 💪 Durum 2 3 N doğu ve 4 N kuzey",
+   "scenario": "Bir sınıfta iki ayrı toplama yapılıyor.",
+   "question": "İkinci durumda sonucun yalnız 3 + 4 işlemiyle bulunamamasının nedeni nedir?",
+   "options": [
+    "Kuvvetin birimi yoktur.",
+    "Kuvvet vektörel olduğu için yön dikkate alınır.",
+    "Kütle vektörel olduğu için toplanır.",
+    "Kuvvet temel nicelik olduğu için toplanamaz."
+   ],
+   "answer": 1,
+   "explanation": "Dik iki kuvvetin bileşkesi 5 N'dur."
+  },
+  {
+   "id": 13,
+   "code": "FİZ.9.2.2",
+   "topic": "Skaler ve Vektörel Nicelikler",
+   "image": "/sorular/9-fizik-2/q13.svg",
+   "alt": "Nicelik Kütle Yer değiştirme Sıcaklık Kuvvet Zaman Hız",
+   "scenario": "Aşağıdaki listede dört nicelik vardır.",
+   "question": "Listede kaç tane vektörel nicelik vardır?",
+   "options": [
+    "3",
+    "2",
+    "4",
+    "5"
+   ],
+   "answer": 0,
+   "explanation": "Yer değiştirme, kuvvet ve hız vektöreldir."
+  },
+  {
+   "id": 14,
+   "code": "FİZ.9.2.2",
+   "topic": "Skaler ve Vektörel Nicelikler",
+   "image": "/sorular/9-fizik-2/q14.svg",
+   "alt": "Nicelik Temel / türetilmiş Skaler / vektörel Enerji Türetilmiş Skaler Hız Türetilmiş Vektörel Kütle Temel Skaler Uzunluk Temel Skaler",
+   "scenario": "Bir öğrenci “Her türetilmiş nicelik vektöreldir.” diyor.",
+   "question": "Bu iddiayı çürüten örnek hangisidir?",
+   "options": [
+    "Hız",
+    "Kütle",
+    "Enerji",
+    "Uzunluk"
+   ],
+   "answer": 2,
+   "explanation": "Enerji türetilmiş olduğu hâlde skalerdir."
+  },
+  {
+   "id": 15,
+   "code": "FİZ.9.2.3",
+   "topic": "Aynı Doğrultudaki Vektörler",
+   "image": "/sorular/9-fizik-2/q15.svg",
+   "alt": "K L M N",
+   "scenario": "Kareli düzlemde K, L, M ve N vektörleri çizilmiş.",
+   "question": "K vektörüne eşit olan vektör hangisidir?",
+   "options": [
+    "L",
+    "M",
+    "N",
+    "M ve N"
+   ],
+   "answer": 0,
+   "explanation": "L ile K'nın büyüklüğü ve yönü aynıdır."
+  },
+  {
+   "id": 16,
+   "code": "FİZ.9.2.3",
+   "topic": "Aynı Doğrultudaki Vektörler",
+   "image": "/sorular/9-fizik-2/q16.svg",
+   "alt": "K L M N",
+   "scenario": "Kareli düzlemde dört vektör verilmiş.",
+   "question": "K vektörünün zıt vektörü hangisidir?",
+   "options": [
+    "M",
+    "L",
+    "N",
+    "L ve N"
+   ],
+   "answer": 0,
+   "explanation": "M aynı büyüklükte, ters yönlüdür."
+  },
+  {
+   "id": 17,
+   "code": "FİZ.9.2.3",
+   "topic": "Aynı Doğrultudaki Vektörler",
+   "image": "/sorular/9-fizik-2/q17.svg",
+   "alt": "A B Sağ: doğu",
+   "scenario": "Her kare 1 birimdir. A vektörü doğu yönündedir.",
+   "question": "B vektörü A cinsinden nasıl yazılır?",
+   "options": [
+    "B = −3A",
+    "B = 3A",
+    "B = −2A",
+    "B = A/3"
+   ],
+   "answer": 0,
+   "explanation": "A 2 birim, B ise ters yönde 6 birimdir."
+  },
+  {
+   "id": 18,
+   "code": "FİZ.9.2.3",
+   "topic": "Aynı Doğrultudaki Vektörler",
+   "image": "/sorular/9-fizik-2/q18.svg",
+   "alt": "18 N 30 N sandık Sağ: doğu",
+   "scenario": "Bir sandığa aynı doğrultuda iki kuvvet uygulanıyor.",
+   "question": "Bileşke kuvvet nedir?",
+   "options": [
+    "48 N doğu",
+    "12 N batı",
+    "12 N doğu",
+    "48 N batı"
+   ],
+   "answer": 2,
+   "explanation": "30 − 18 = 12 N, büyük kuvvetin yönünde."
+  },
+  {
+   "id": 19,
+   "code": "FİZ.9.2.3",
+   "topic": "Aynı Doğrultudaki Vektörler",
+   "image": "/sorular/9-fizik-2/q19.svg",
+   "alt": "Oyuncu Kuvvet Ali 200 N batı Ece 150 N batı Can 180 N doğu Su 170 N doğu",
+   "scenario": "Halat çekme oyununda kuvvetler tabloda verilmiş.",
+   "question": "Halata uygulanan bileşke kuvvet nedir?",
+   "options": [
+    "Sıfır",
+    "20 N batı",
+    "700 N doğu",
+    "50 N doğu"
+   ],
+   "answer": 0,
+   "explanation": "Batı: 350 N, doğu: 350 N."
+  },
+  {
+   "id": 20,
+   "code": "FİZ.9.2.3",
+   "topic": "Aynı Doğrultudaki Vektörler",
+   "image": "/sorular/9-fizik-2/q20.svg",
+   "alt": "Vektör −2 ile çarpımı 3 birim kuzey 6 birim güney 5 birim doğu 10 birim batı 1 birim batı 2 birim doğu",
+   "scenario": "Bir öğrenci vektör kartlarıyla veri topluyor.",
+   "question": "Tabloya göre hangi genelleme doğrudur?",
+   "options": [
+    "Büyüklük yarıya iner, yön aynı kalır.",
+    "Büyüklük aynı kalır, yön ters döner.",
+    "Büyüklük iki katına çıkar, yön ters döner.",
+    "Büyüklük iki katına çıkar, yön aynı kalır."
+   ],
+   "answer": 2,
+   "explanation": "Negatif sayı yönü ters çevirir, 2 büyüklüğü katlar."
+  },
+  {
+   "id": 21,
+   "code": "FİZ.9.2.3",
+   "topic": "Aynı Doğrultudaki Vektörler",
+   "image": "/sorular/9-fizik-2/q21.svg",
+   "alt": "Kuvvet Büyüklük ve yön F1 25 N doğu F2 40 N batı F3 35 N doğu F4 ?",
+   "scenario": "Aynı doğrultuda üç kuvvet bir arabaya uygulanıyor.",
+   "question": "Bileşkenin sıfır olması için dördüncü kuvvet ne olmalıdır?",
+   "options": [
+    "20 N doğu",
+    "20 N batı",
+    "100 N batı",
+    "50 N batı"
+   ],
+   "answer": 1,
+   "explanation": "İlk üçünün bileşkesi 25 + 35 − 40 = 20 N doğudur."
+  },
+  {
+   "id": 22,
+   "code": "FİZ.9.2.4",
+   "topic": "Vektörlerin Toplanması",
+   "image": "/sorular/9-fizik-2/q22.svg",
+   "alt": "başlangıç son",
+   "scenario": "Bir robot önce 4 birim doğuya, sonra 3 birim kuzeye gidiyor.",
+   "question": "Yer değiştirmesinin büyüklüğü kaç birimdir?",
+   "options": [
+    "7",
+    "5",
+    "1",
+    "12"
+   ],
+   "answer": 1,
+   "explanation": "4² + 3² = 25, büyüklük 5 birim."
+  },
+  {
+   "id": 23,
+   "code": "FİZ.9.2.4",
+   "topic": "Vektörlerin Toplanması",
+   "image": "/sorular/9-fizik-2/q23.svg",
+   "alt": "K L M",
+   "scenario": "Üç vektör uç uca eklenmiş ve son uç ilk başlangıca dönmüştür.",
+   "question": "Bu üç vektörün bileşkesi nedir?",
+   "options": [
+    "K kadar",
+    "K + L kadar",
+    "M'nin iki katı",
+    "Sıfır vektör"
+   ],
+   "answer": 3,
+   "explanation": "Kapalı şekil oluşturan uç uca vektörlerin bileşkesi sıfırdır."
+  },
+  {
+   "id": 24,
+   "code": "FİZ.9.2.4",
+   "topic": "Vektörlerin Toplanması",
+   "image": "/sorular/9-fizik-2/q24.svg",
+   "alt": "K L",
+   "scenario": "K ve L vektörleri kareli düzlemde verilmiş.",
+   "question": "K + L vektörü başlangıçtan kaç birim sağa, kaç birim yukarıdadır?",
+   "options": [
+    "3 sağ, 4 yukarı",
+    "4 sağ, 5 yukarı",
+    "2 sağ, 3 yukarı",
+    "5 sağ, 4 yukarı"
+   ],
+   "answer": 1,
+   "explanation": "K = (3 sağ, 1 yukarı), L = (1 sağ, 4 yukarı)."
+  },
+  {
+   "id": 25,
+   "code": "FİZ.9.2.4",
+   "topic": "Vektörlerin Toplanması",
+   "image": "/sorular/9-fizik-2/q25.svg",
+   "alt": "F Her kare: 2 N",
+   "scenario": "F kuvveti birbirine dik x ve y bileşenlerine ayrılacak.",
+   "question": "Her kare 2 N ise bileşenler hangisidir?",
+   "options": [
+    "x: 4 N, y: 3 N",
+    "x: 6 N, y: 8 N",
+    "x: 10 N, y: 10 N",
+    "x: 8 N, y: 6 N"
+   ],
+   "answer": 3,
+   "explanation": "F 4 kare sağa, 3 kare yukarı gider."
+  },
+  {
+   "id": 26,
+   "code": "FİZ.9.2.4",
+   "topic": "Vektörlerin Toplanması",
+   "image": "/sorular/9-fizik-2/q26.svg",
+   "alt": "12 N 5 N Kuvvetler birbirine diktir (ölçeksiz)",
+   "scenario": "Bir cisme birbirine dik iki kuvvet uygulanıyor.",
+   "question": "Bileşke kuvvetin büyüklüğü kaç N'dur?",
+   "options": [
+    "13",
+    "17",
+    "7",
+    "60"
+   ],
+   "answer": 0,
+   "explanation": "12² + 5² = 169, bileşke 13 N."
+  },
+  {
+   "id": 27,
+   "code": "FİZ.9.2.4",
+   "topic": "Vektörlerin Toplanması",
+   "image": "/sorular/9-fizik-2/q27.svg",
+   "alt": "Kuvvet Büyüklük F1 6 N F2 10 N Aradaki açı 0° ile 180° arası",
+   "scenario": "Büyüklükleri 6 N ve 10 N olan iki kuvvetin arasındaki açı değiştiriliyor.",
+   "question": "Aşağıdakilerden hangisi bileşkenin büyüklüğü olamaz?",
+   "options": [
+    "4 N",
+    "11 N",
+    "16 N",
+    "2 N"
+   ],
+   "answer": 3,
+   "explanation": "Bileşke 10 − 6 = 4 N ile 10 + 6 = 16 N arasındadır."
+  },
+  {
+   "id": 28,
+   "code": "FİZ.9.2.4",
+   "topic": "Vektörlerin Toplanması",
+   "image": "/sorular/9-fizik-2/q28.svg",
+   "alt": "Aradaki açı Bileşke (F = 10 N) 0° 20 N 90° yaklaşık 14 N 120° 10 N",
+   "scenario": "Paralelkenar yöntemiyle iki eşit büyüklükte kuvvet toplanıyor.",
+   "question": "Aradaki açı büyütülürse (180°'den küçük kalmak üzere) bileşke nasıl değişir?",
+   "options": [
+    "Büyüklüğü artar.",
+    "Hiç değişmez.",
+    "Her açıda sıfır olur.",
+    "Büyüklüğü azalır."
+   ],
+   "answer": 3,
+   "explanation": "Verilere göre açı büyüdükçe bileşke küçülür."
+  },
+  {
+   "id": 29,
+   "code": "FİZ.9.2.4",
+   "topic": "Vektörlerin Toplanması",
+   "image": "/sorular/9-fizik-2/q29.svg",
+   "alt": "Vektör Doğu-batı Kuzey-güney A 3 doğu 2 kuzey B 1 batı 4 kuzey A + B ? ?",
+   "scenario": "A = 3 birim doğu + 2 birim kuzey, B = 1 birim batı + 4 birim kuzeydir.",
+   "question": "A + B vektörünün bileşenleri hangisidir?",
+   "options": [
+    "4 doğu, 6 kuzey",
+    "2 doğu, 6 kuzey",
+    "2 batı, 2 güney",
+    "4 doğu, 2 kuzey"
+   ],
+   "answer": 1,
+   "explanation": "Yatay: 3 − 1 = 2 doğu; düşey: 2 + 4 = 6 kuzey."
+  },
+  {
+   "id": 30,
+   "code": "FİZ.9.2.5",
+   "topic": "Temel Kuvvetler",
+   "image": "/sorular/9-fizik-2/q30.svg",
+   "alt": "➕ Proton pozitif yüklü ➕ Proton pozitif yüklü",
+   "scenario": "Atom çekirdeğindeki protonlar aynı işaretli yüklere sahiptir.",
+   "question": "Protonlar birbirini ittiği hâlde çekirdeğin dağılmamasını sağlayan kuvvet hangisidir?",
+   "options": [
+    "Kütle çekim kuvveti",
+    "Zayıf nükleer kuvvet",
+    "Güçlü nükleer kuvvet",
+    "Elektromanyetik kuvvet"
+   ],
+   "answer": 2,
+   "explanation": "Güçlü nükleer kuvvet çok kısa mesafede baskındır."
+  },
+  {
+   "id": 31,
+   "code": "FİZ.9.2.5",
+   "topic": "Temel Kuvvetler",
+   "image": "/sorular/9-fizik-2/q31.svg",
+   "alt": "🌊 Olay 1 Gelgit 🧲 Olay 2 Mıknatısın çiviyi çekmesi ⚡ Olay 3 Şimşek ☢️ Olay 4 Beta bozunması",
+   "scenario": "Dört olay kartlara yazılmış.",
+   "question": "Hangi olayda temel etki kütle çekim kuvvetidir?",
+   "options": [
+    "Olay 2",
+    "Olay 3",
+    "Olay 4",
+    "Olay 1"
+   ],
+   "answer": 3,
+   "explanation": "Gelgit, Ay ve Güneş'in kütle çekimiyle oluşur."
+  },
+  {
+   "id": 32,
+   "code": "FİZ.9.2.5",
+   "topic": "Temel Kuvvetler",
+   "image": "/sorular/9-fizik-2/q32.svg",
+   "alt": "Özellik X Y Menzil Sınırsız Sınırsız Çekme Var Var İtme Yok Var",
+   "scenario": "X ve Y temel kuvvetlerinin özellikleri tabloda verilmiş.",
+   "question": "X ve Y sırasıyla hangileri olabilir?",
+   "options": [
+    "Elektromanyetik - Kütle çekim",
+    "Güçlü nükleer - Zayıf nükleer",
+    "Kütle çekim - Elektromanyetik",
+    "Zayıf nükleer - Elektromanyetik"
+   ],
+   "answer": 2,
+   "explanation": "Kütle çekim yalnız çeker; elektromanyetik hem çeker hem iter."
+  },
+  {
+   "id": 33,
+   "code": "FİZ.9.2.5",
+   "topic": "Temel Kuvvetler",
+   "image": "/sorular/9-fizik-2/q33.svg",
+   "alt": "Temel kuvvetler 1️⃣ Kütle çekim 2️⃣ Güçlü nükleer 3️⃣ Zayıf nükleer 4️⃣ Elektro-manyetik",
+   "scenario": "Temel kuvvetlerin atom altı ölçekteki büyüklük sırası inceleniyor.",
+   "question": "Büyükten küçüğe doğru sıralama hangisidir?",
+   "options": [
+    "Kütle çekim, zayıf, elektromanyetik, güçlü",
+    "Güçlü, elektromanyetik, zayıf, kütle çekim",
+    "Güçlü, zayıf, elektromanyetik, kütle çekim",
+    "Elektromanyetik, güçlü, kütle çekim, zayıf"
+   ],
+   "answer": 1,
+   "explanation": "En güçlü güçlü nükleer, en zayıf kütle çekimdir."
+  },
+  {
+   "id": 34,
+   "code": "FİZ.9.2.5",
+   "topic": "Temel Kuvvetler",
+   "image": "/sorular/9-fizik-2/q34.svg",
+   "alt": "Kitabın atomları Masanın atomlarına çok yaklaşır Elektron bulutları arasında etkileşim oluşur",
+   "scenario": "Masadaki kitaba yüzeyin uyguladığı tepki kuvveti inceleniyor.",
+   "question": "Bu temas kuvvetinin kaynağı hangi temel kuvvettir?",
+   "options": [
+    "Güçlü nükleer kuvvet",
+    "Zayıf nükleer kuvvet",
+    "Elektromanyetik kuvvet",
+    "Kütle çekim kuvveti"
+   ],
+   "answer": 2,
+   "explanation": "Temas kuvvetleri atomlar arası elektromanyetik etkileşimlerden doğar."
+  },
+  {
+   "id": 35,
+   "code": "FİZ.9.2.5",
+   "topic": "Temel Kuvvetler",
+   "image": "/sorular/9-fizik-2/q35.svg",
+   "alt": "Kuvvet Taşıyıcı parçacık Kütle çekim Graviton (kuramsal) Elektromanyetik Foton Güçlü nükleer Gluon Zayıf nükleer W ve Z",
+   "scenario": "İki temel kuvvet yalnız atom çekirdeği ölçeğinde etkilidir.",
+   "question": "Kısa menzilli kuvvet çifti hangisidir?",
+   "options": [
+    "Kütle çekim ve elektromanyetik",
+    "Elektromanyetik ve güçlü nükleer",
+    "Kütle çekim ve zayıf nükleer",
+    "Güçlü ve zayıf nükleer"
+   ],
+   "answer": 3,
+   "explanation": "Nükleer kuvvetlerin menzili çok kısadır."
+  },
+  {
+   "id": 36,
+   "code": "FİZ.9.2.5",
+   "topic": "Temel Kuvvetler",
+   "image": "/sorular/9-fizik-2/q36.svg",
+   "alt": "🌍 Kütle çekim büyük ölçekte baskın 🧲 Elektromanyetik yükler arası ⚛️ Güçlü nükleer çekirdekte ☢️ Zayıf nükleer bozunmalarda",
+   "scenario": "Bir öğrenci dört temel kuvvetin ortak yönünü arıyor.",
+   "question": "Hangisi dördünün de ortak özelliğidir?",
+   "options": [
+    "Hepsinin menzili sınırsızdır.",
+    "Cisimler veya parçacıklar temas etmeden etkileşebilir.",
+    "Hepsi hem iter hem çeker diye tanımlanır.",
+    "Hepsi yalnız yüklü parçacıklara etki eder."
+   ],
+   "answer": 1,
+   "explanation": "Dört temel kuvvet de alan yoluyla etki eder."
+  },
+  {
+   "id": 37,
+   "code": "FİZ.9.2.6",
+   "topic": "Hareketin Kavramları",
+   "image": "/sorular/9-fizik-2/q37.svg",
+   "alt": "60 m 80 m A C Her kare: 20 m",
+   "scenario": "Bir yürüyüşçü A'dan B'ye 60 m doğuya, B'den C'ye 80 m kuzeye yürüyor.",
+   "question": "Alınan yol ve yer değiştirmenin büyüklüğü sırasıyla kaç metredir?",
+   "options": [
+    "100 ve 140",
+    "140 ve 100",
+    "140 ve 140",
+    "20 ve 100"
+   ],
+   "answer": 1,
+   "explanation": "Yol 60 + 80 = 140 m; yer değiştirme √(60² + 80²) = 100 m."
+  },
+  {
+   "id": 38,
+   "code": "FİZ.9.2.6",
+   "topic": "Hareketin Kavramları",
+   "image": "/sorular/9-fizik-2/q38.svg",
+   "alt": "Gidiş: 50 m Dönüş: 50 m Toplam süre: 80 s",
+   "scenario": "Bir yüzücü 50 m'lik havuzda bir kez gidip başladığı yere dönüyor. Toplam süre 80 s'dir.",
+   "question": "Ortalama sürati ve ortalama hızının büyüklüğü sırasıyla nedir?",
+   "options": [
+    "1,25 m/s ve 0",
+    "0 ve 1,25 m/s",
+    "1,25 m/s ve 1,25 m/s",
+    "0,625 m/s ve 0"
+   ],
+   "answer": 0,
+   "explanation": "Yol 100 m, yer değiştirme sıfır: 100 ÷ 80 = 1,25 m/s."
+  },
+  {
+   "id": 39,
+   "code": "FİZ.9.2.6",
+   "topic": "Hareketin Kavramları",
+   "image": "/sorular/9-fizik-2/q39.svg",
+   "alt": "Yer Konum Park +120 m Okul 0 Kütüphane −80 m",
+   "scenario": "Referans noktası okuldur. Doğu yönü pozitif seçilmiştir.",
+   "question": "Park ile kütüphane arasında yürüyen Efe'nin yer değiştirmesi nedir? (Parktan kütüphaneye)",
+   "options": [
+    "40 m doğu",
+    "200 m doğu",
+    "200 m batı",
+    "40 m batı"
+   ],
+   "answer": 2,
+   "explanation": "−80 − (+120) = −200 m."
+  },
+  {
+   "id": 40,
+   "code": "FİZ.9.2.6",
+   "topic": "Hareketin Kavramları",
+   "image": "/sorular/9-fizik-2/q40.svg",
+   "alt": "🚌 Mina otobüste oturuyor 🧑 Arkadaşı yanında oturuyor 🌳 Ağaç yol kenarında",
+   "scenario": "Otobüste oturan Mina, yanındaki arkadaşına ve duraktaki ağaca bakıyor.",
+   "question": "Hareket eden otobüs için hangisi doğrudur?",
+   "options": [
+    "Mina her referansa göre duruyordur.",
+    "Mina arkadaşına göre hareketli, ağaca göre duruyordur.",
+    "Mina arkadaşına göre duruyor, ağaca göre hareketlidir.",
+    "Hareket referans noktasından bağımsızdır."
+   ],
+   "answer": 2,
+   "explanation": "Hareket seçilen referansa göre tanımlanır."
+  },
+  {
+   "id": 41,
+   "code": "FİZ.9.2.6",
+   "topic": "Hareketin Kavramları",
+   "image": "/sorular/9-fizik-2/q41.svg",
+   "alt": "Bölüm Yol Süre 1 100 m 10 s 2 200 m 10 s 3 300 m 20 s",
+   "scenario": "Bir araç yolun üç bölümünü farklı sürelerde alıyor.",
+   "question": "Aracın tüm yolculuktaki ortalama sürati kaç m/s'dir?",
+   "options": [
+    "15",
+    "20",
+    "10",
+    "40"
+   ],
+   "answer": 0,
+   "explanation": "Toplam 600 m ÷ 40 s = 15 m/s."
+  },
+  {
+   "id": 42,
+   "code": "FİZ.9.2.6",
+   "topic": "Hareketin Kavramları",
+   "image": "/sorular/9-fizik-2/q42.svg",
+   "alt": "🚗 Gösterge 90 km/h",
+   "scenario": "Bir trafik levhasında hız sınırı verilmiş. Aracın göstergesi 90 km/h değerini gösteriyor.",
+   "question": "Bu değer kaç m/s'dir?",
+   "options": [
+    "90",
+    "324",
+    "15",
+    "25"
+   ],
+   "answer": 3,
+   "explanation": "90 ÷ 3,6 = 25 m/s."
+  },
+  {
+   "id": 43,
+   "code": "FİZ.9.2.6",
+   "topic": "Hareketin Kavramları",
+   "image": "/sorular/9-fizik-2/q43.svg",
+   "alt": "Araç Hareket K Düz yolda hızlanıyor L Sabit süratle viraj alıyor M Düz yolda sabit hızla gidiyor N Fren yapıyor",
+   "scenario": "Dört aracın hareketi anlatılıyor.",
+   "question": "Hangi aracın ivmesi sıfırdır?",
+   "options": [
+    "K",
+    "L",
+    "M",
+    "N"
+   ],
+   "answer": 2,
+   "explanation": "Hızın büyüklüğü ve yönü değişmiyorsa ivme sıfırdır."
+  },
+  {
+   "id": 44,
+   "code": "FİZ.9.2.6",
+   "topic": "Hareketin Kavramları",
+   "image": "/sorular/9-fizik-2/q44.svg",
+   "alt": "Sürat göstergesi hep aynı değeri gösterir Hareket yönü sürekli değişir",
+   "scenario": "Bir bisikletçi dairesel pistte sabit süratle dolanıyor.",
+   "question": "Hangisi doğrudur?",
+   "options": [
+    "Hem sürati hem hızı sabittir.",
+    "Sürati sabittir ama hız vektörü değişir.",
+    "İvmesi sıfırdır.",
+    "Sürati sürekli artar."
+   ],
+   "answer": 1,
+   "explanation": "Yön değiştiği için hız değişir, ivme vardır."
+  },
+  {
+   "id": 45,
+   "code": "FİZ.9.2.7",
+   "topic": "Hareket Türleri",
+   "image": "/sorular/9-fizik-2/q45.svg",
+   "alt": "🎡 Dönme dolap tekerlek biçimli gövde 🚂 Mini tren düz rayda gidiyor 🛝 Kaydıraktaki çocuk dönmeden kayıyor 🪀 Yaylı oyuncak aşağı yukarı gidiyor",
+   "scenario": "Lunaparktaki dört hareket gözleniyor.",
+   "question": "Yalnız dönme hareketine en uygun örnek hangisidir?",
+   "options": [
+    "Mini tren",
+    "Dönme dolabın gövdesi",
+    "Kaydıraktaki çocuk",
+    "Yaylı oyuncak"
+   ],
+   "answer": 1,
+   "explanation": "Dönme dolap gövdesi sabit bir eksen etrafında döner."
+  },
+  {
+   "id": 46,
+   "code": "FİZ.9.2.7",
+   "topic": "Hareket Türleri",
+   "image": "/sorular/9-fizik-2/q46.svg",
+   "alt": "🎸 Gitar teli ses çıkarıyor 🥁 Davul zarı vurulunca 🕰️ Sarkaç sağa sola",
+   "scenario": "Üç olay aynı gruba konmuş.",
+   "question": "Bu grubun adı ne olmalıdır?",
+   "options": [
+    "Öteleme hareketi",
+    "Dönme hareketi",
+    "Titreşim hareketi",
+    "Dairesel öteleme"
+   ],
+   "answer": 2,
+   "explanation": "Hepsi denge konumu çevresinde tekrarlanan hareket yapar."
+  },
+  {
+   "id": 47,
+   "code": "FİZ.9.2.7",
+   "topic": "Hareket Türleri",
+   "image": "/sorular/9-fizik-2/q47.svg",
+   "alt": "🚲 Bisiklet ileri gidiyor, tekerlek kendi ekseninde dönüyor",
+   "scenario": "Düz yolda giden bir bisikletin tekerleği inceleniyor.",
+   "question": "Tekerlek hangi hareketleri birlikte yapar?",
+   "options": [
+    "Yalnız öteleme",
+    "Dönme ve titreşim",
+    "Yalnız titreşim",
+    "Öteleme ve dönme"
+   ],
+   "answer": 3,
+   "explanation": "Eksen ileri taşınırken tekerlek döner."
+  },
+  {
+   "id": 48,
+   "code": "FİZ.9.2.7",
+   "topic": "Hareket Türleri",
+   "image": "/sorular/9-fizik-2/q48.svg",
+   "alt": "Öteleme Dönme Asansör Vantilatör pervanesi Buzda kayan disk Rüzgâr gülü Salıncak Dönen topaç",
+   "scenario": "Hareketler iki gruba ayrılmış.",
+   "question": "Hangi örnek yanlış gruptadır?",
+   "options": [
+    "Salıncak",
+    "Asansör",
+    "Rüzgâr gülü",
+    "Dönen topaç"
+   ],
+   "answer": 0,
+   "explanation": "Salıncak denge konumu çevresinde salınım (titreşim) yapar."
+  },
+  {
+   "id": 49,
+   "code": "FİZ.9.2.7",
+   "topic": "Hareket Türleri",
+   "image": "/sorular/9-fizik-2/q49.svg",
+   "alt": "Uç kendi ekseninde döner Uç duvarın içine ilerler Gövde hızlıca ileri geri sarsılır",
+   "scenario": "Bir matkap duvarı delerken ucu hem dönüyor hem ileri giriyor. Aynı anda gövdesi sarsılıyor.",
+   "question": "Bu olayda hangi hareket türleri görülür?",
+   "options": [
+    "Yalnız dönme",
+    "Dönme, öteleme ve titreşim",
+    "Öteleme ve dönme",
+    "Dönme ve titreşim"
+   ],
+   "answer": 1,
+   "explanation": "Üç hareket türü aynı anda görülür."
+  },
+  {
+   "id": 50,
+   "code": "FİZ.9.2.7",
+   "topic": "Hareket Türleri",
+   "image": "/sorular/9-fizik-2/q50.svg",
+   "alt": "Cisim Gözlem Asansör kabini Bütün noktalar aynı miktarda yükselir Çekmece Bütün noktalar aynı miktarda ilerler",
+   "scenario": "Bir öğrenci cisimlerin her noktasının izlediği yolu inceliyor.",
+   "question": "Öteleme hareketinin ayırt edici özelliği hangisidir?",
+   "options": [
+    "Cisim sabit bir eksen etrafında döner.",
+    "Cisim denge konumu çevresinde gidip gelir.",
+    "Cismin bütün noktaları aynı yönde, aynı miktarda yer değiştirir.",
+    "Yalnız cismin tek bir noktası hareket eder."
+   ],
+   "answer": 2,
+   "explanation": "Gözlemlerin ortak yönü bütün noktaların aynı yer değiştirmeyi yapmasıdır."
+  }
+ ]
+}
