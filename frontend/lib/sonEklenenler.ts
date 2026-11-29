@@ -11,6 +11,7 @@ export type SonEklenen = {
 };
 
 export const SON_EKLENENLER: SonEklenen[] = [
+  { id: "konu-9-4", title: "9. Sınıf Fizik: Enerji", type: "Konu", label: "Konu Anlatımı", createdAt: "2026-11-29", href: "/sinif/9/enerji", classLevel: 9 },
   { id: "soru-9-3", title: "9. Sınıf Fizik 3. Ünite: 50 Görselli Yeni Nesil Soru", type: "Soru", label: "Soru Çöz", createdAt: "2026-11-29", href: "/sinif/9/akiskanlar/soru-coz", classLevel: 9 },
   { id: "konu-9-3", title: "9. Sınıf Fizik: Akışkanlar", type: "Konu", label: "Konu Anlatımı", createdAt: "2026-11-29", href: "/sinif/9/akiskanlar", classLevel: 9 },
   { id: "soru-9-2", title: "9. Sınıf Fizik 2. Ünite: 50 Görselli Yeni Nesil Soru", type: "Soru", label: "Soru Çöz", createdAt: "2026-11-29", href: "/sinif/9/kuvvet-ve-hareket/soru-coz", classLevel: 9 },
