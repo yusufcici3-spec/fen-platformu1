@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="708" height="678" viewBox="0 0 708 678">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#06133f"/><stop offset=".55" stop-color="#092d86"/><stop offset="1" stop-color="#5316a5"/></linearGradient><linearGradient id="gold" x2="1" y2="1"><stop stop-color="#ffe45c"/><stop offset="1" stop-color="#ff8b00"/></linearGradient><linearGradient id="cyan" x2="1" y2="1"><stop stop-color="#baf7ff"/><stop offset="1" stop-color="#26a9ff"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect width="708" height="678" rx="34" fill="url(#bg)"/>
+<g fill="none" stroke="#42dfff" opacity=".45"><path d="M0 105 Q180 40 350 110T708 75" stroke-width="3"/><circle cx="105" cy="135" r="58"/><circle cx="105" cy="135" r="24"/><ellipse cx="105" cy="135" rx="75" ry="28" transform="rotate(-35 105 135)"/><path d="M555 65l50 75h-100z" stroke-width="5"/></g>
+<g filter="url(#glow)"><circle cx="105" cy="135" r="15" fill="#ffd33d"/><circle cx="165" cy="108" r="9" fill="#fb62d0"/><circle cx="50" cy="160" r="8" fill="#43e7ff"/></g>
+<g transform="translate(480 112)" fill="none" stroke="#b5f7ff" stroke-width="6"><path d="M0 0q90 40 0 80q-90-40 0-80z"/><path d="M0 0q-40 90 0 80q40-90 0-80z"/><circle r="12" fill="#ffcc35" stroke="#fff"/></g>
+<rect x="26" y="205" width="656" height="128" rx="28" fill="url(#gold)" stroke="#fff" stroke-width="5"/>
+<text x="354" y="282" text-anchor="middle" font-family="Arial,sans-serif" font-size="76" font-weight="900" fill="#081b50" stroke="#fff" stroke-width="2" paint-order="stroke">9. SINIF</text>
+<rect x="58" y="343" width="592" height="78" rx="25" fill="#f8fdff" stroke="#42dfff" stroke-width="5"/>
+<text x="354" y="397" text-anchor="middle" font-family="Arial,sans-serif" font-size="48" font-weight="900" fill="#09245e">ANİMASYONLAR</text>
+<g transform="translate(0 8)">
+<circle cx="242" cy="493" r="62" fill="#ff344f" stroke="#fff" stroke-width="7" filter="url(#glow)"/><path d="M228 461l48 32-48 32z" fill="#fff"/>
+<g transform="translate(70 430)"><circle cx="55" cy="34" r="34" fill="#f5bd91"/><path d="M20 31q4-45 54-36q30 5 25 38q-14-23-33-22q-23 3-46 20" fill="#60351f"/><path d="M12 128q2-68 44-68q46 0 50 68" fill="#f8fbff" stroke="#5ccfff" stroke-width="5"/><circle cx="45" cy="36" r="5" fill="#17234a"/><circle cx="69" cy="36" r="5" fill="#17234a"/><path d="M47 52q12 12 24 0" fill="none" stroke="#9b3b37" stroke-width="4"/></g>
+<g transform="translate(480 430)"><circle cx="55" cy="34" r="34" fill="#f5bd91"/><path d="M20 31q4-45 54-36q30 5 25 38q-14-23-33-22q-23 3-46 20" fill="#40251e"/><path d="M12 128q2-68 44-68q46 0 50 68" fill="#f8fbff" stroke="#5ccfff" stroke-width="5"/><circle cx="45" cy="36" r="5" fill="#17234a"/><circle cx="69" cy="36" r="5" fill="#17234a"/><path d="M47 52q12 12 24 0" fill="none" stroke="#9b3b37" stroke-width="4"/></g>
+</g>
+<rect x="30" y="586" width="648" height="70" rx="24" fill="url(#cyan)" stroke="#fff" stroke-width="4"/>
+<text x="354" y="632" text-anchor="middle" font-family="Arial,sans-serif" font-size="36" font-weight="900" fill="#061b50">Animasyonları Aç →</text>
+</svg>
