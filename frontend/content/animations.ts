@@ -56,7 +56,6 @@ export const ANIMATIONS_7 = [
 ];
 
 export const ANIMATIONS_8 = [
-  { title: "Sıvıların Kaldırma Kuvveti", href: "/animasyonlar/8/kaldirma-kuvveti", icon: "🛟", description: "Yoğunluğu değiştirerek batma, yüzme ve askıda kalma durumlarını keşfet; ağırlık ve kaldırma kuvvetini karşılaştır.", category: "BASINÇ VE KALDIRMA KUVVETİ" },
   { title: "Mevsimler ve İklim Simülatörü", href: "/animasyonlar/8/mevsimler", icon: "🌎", description: "Güneş ışınlarının geliş açısını ve mevsimleri keşfet.", category: "MEVSİMLER VE İKLİM" },
   { title: "Fotosentez Laboratuvarı", href: "/animasyonlar/8/fotosentez", icon: "🌿", description: "Işık, su ve karbondioksit miktarını değiştirerek fotosentezi gözlemle.", category: "ENERJİ DÖNÜŞÜMLERİ VE ÇEVRE BİLİMİ" },
   { title: "Deniz ve Kara Meltemleri", href: "/animasyonlar/8/deniz-kara-meltemi", icon: "🌊", description: "Gündüz ve geceyi değiştir; sıcaklık, basınç ve rüzgâr yönü ilişkisini keşfet.", category: "MEVSİMLER VE İKLİM" },
