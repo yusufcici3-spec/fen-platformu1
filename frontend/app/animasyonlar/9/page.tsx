@@ -8,6 +8,7 @@ export const metadata = {
 const items = [
   { title: "Vektörleri Keşfet", href: "/animasyonlar/9/vektorler", icon: "🧭", category: "FİZİK", description: "Vektörlerin yönünü ve büyüklüğünü değiştir; vektör toplamayı, çıkarmayı ve bileşenleri keşfet." },
   { title: "Sıvıların Kaldırma Kuvveti", href: "/animasyonlar/9/kaldirma-kuvveti", icon: "🛟", category: "FİZİK", description: "Yoğunlukları değiştirerek batma, yüzme ve askıda kalma durumlarını; ağırlık ve kaldırma kuvveti ilişkisini keşfet." },
+  { title: "Hâl Değişimi Laboratuvarı", href: "/animasyonlar/9/hal-degisimi", icon: "🧊", category: "KİMYA", description: "Maddeye ısı ver veya maddeden ısı al; erime, donma, kaynama ve yoğuşma süreçlerini tanecik modeliyle gözlemle." },
 ];
 
 export default function NinthGradeAnimationsPage() {
