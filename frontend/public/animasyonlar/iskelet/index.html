@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>İskelet Sistemi</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#020654;color:#fff;font-family:system-ui,sans-serif;padding:12px;text-align:center}
+nav{display:flex;gap:8px;justify-content:center;margin-bottom:10px}
+button{font:inherit;cursor:pointer;color:#fff;border:2px solid #7fe3ff;background:#0a1a78;border-radius:99px;padding:8px 14px;font-weight:700}
+button.on{background:#ffd60a;border-color:#ffd60a;color:#06104f}
+.hint{font-size:14px;color:#b9d6ff;margin:6px}
+#stage{position:relative;max-width:460px;margin:0 auto;overflow:hidden;border-radius:16px}
+#body{position:relative;transition:transform .45s ease}
+#body img{display:block;width:100%}
+.spot{position:absolute;transform:translate(-50%,-50%);width:30px;height:30px;border-radius:50%;border:3px solid #ffd60a;background:#ffd60a55;padding:0;animation:p 1.4s infinite}
+.spot.dim{opacity:.15;animation:none}
+@keyframes p{50%{box-shadow:0 0 0 9px #ffd60a22}}
+.chips{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:12px auto;max-width:720px}
+.chips button{font-size:14px;padding:6px 12px}
+#info{max-width:640px;margin:8px auto;font-size:15px;line-height:1.5}
+#modal{position:fixed;inset:0;background:#000a2ef2;display:none;flex-direction:column;align-items:center;padding:12px;overflow:auto;z-index:5}
+#modal.open{display:flex}
+#modal>div{margin:auto;display:flex;flex-direction:column;align-items:center;gap:10px;max-width:900px;width:100%}
+#modal img{max-width:100%;max-height:68vh;border-radius:14px;animation:g .5s ease;cursor:zoom-in}
+#modal img.big{max-width:none;max-height:none;width:200%;cursor:zoom-out}
+.wrap{width:100%;overflow:auto;text-align:center}
+@keyframes g{from{transform:scale(.15);opacity:0}}
+.tag{background:#ffd60a;color:#06104f;border-radius:99px;padding:3px 12px;font-weight:800;font-size:14px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+<nav><button data-t="all" class="on">İskelet</button><button data-t="uzun">Uzun</button><button data-t="kisa">Kısa</button><button data-t="yassi">Yassı</button></nav>
+<p class="hint">Sarı noktalara ya da kemik adlarına dokun, kemik büyüsün!</p>
+<p id="info"></p>
+<div id="stage"><div id="body"><img src="iskelet.jpg" alt="İnsan iskeleti"></div></div>
+<div class="chips" id="chips"></div>
+<div id="modal" role="dialog" aria-modal="true"><div><button id="close">✕ Kapat</button><h2 id="mt"></h2><span class="tag" id="mg"></span><p id="md"></p><div class="wrap"><img id="mi" alt=""></div><p class="hint">Daha da büyütmek için resme dokun.</p></div></div>
+<script>
+const T={uzun:"Uzun kemik",kisa:"Kısa kemik",yassi:"Yassı kemik",grup:"El ve ayak: farklı kemik çeşitleri"};
+const INFO={all:"İskeletimiz vücuda şekil verir, iç organları korur ve kaslarla birlikte hareket etmemizi sağlar.",
+uzun:"<b>Uzun kemikler:</b> Boyu eninden belirgin biçimde uzundur. Kol ve bacaklarımızda bulunur. Örnek: uyluk, kaval, pazu kemiği.",
+kisa:"<b>Kısa kemikler:</b> Boyu, eni ve kalınlığı birbirine yakındır. Örnek: el ve ayak bilek kemikleri, omurlar.",
+yassi:"<b>Yassı kemikler:</b> Geniş ve incedir; çoğu organları korur. Örnek: kafatası, kaburga, kürek ve kalça kemiği."};
+// [resim, ad, tür, açıklama, x%, y%]
+const B=[
+["kafatasi","Kafatası","yassi","Beynimizi korur.",49.7,5],
+["kurek","Kürek Kemiği","yassi","Kolu gövdeye bağlayan, sırtta bulunan üçgen biçimli kemiktir.",36,19.5],
+["kaburga","Kaburga ve Göğüs Kemiği","yassi","Kalp ve akciğerleri korur.",57,22],
+["omurga","Omurga","kisa","Omurlardan oluşur; vücudu dik tutar ve omuriliği korur.",50,34],
+["dirsek","Dirsek (Pazu ve Ön Kol)","uzun","Pazu kemiği ile ön kol kemikleri dirsek ekleminde birleşir.",29,34],
+["bilek","El Bilek Kemikleri","kisa","El bileğinde 8 küçük kemik bulunur.",22,47],
+["el","El Kemikleri","grup","Bilek, tarak ve parmak kemiklerinden oluşur.",18.5,52],
+["kalca","Kalça Kemiği","yassi","Bacakları gövdeye bağlar, karın altındaki organları korur.",50,42],
+["uyluk","Uyluk Kemiği","uzun","Vücudumuzun en uzun kemiğidir.",40,55],
+["kaval","Kaval Kemiği","uzun","Diz ile ayak bileği arasındaki kalın kemiktir. Resimde iki görünümü var.",41.5,76],
+["ayak","Ayak Kemikleri","grup","Bilek, tarak ve parmak kemiklerinden oluşur.",57,94]];
+const $=id=>document.getElementById(id);
+const spots=[],chips=[];
+B.forEach(b=>{
+ const [img,name,type,desc,x,y]=b;
+ const s=document.createElement("button");s.className="spot";s.style.left=x+"%";s.style.top=y+"%";s.setAttribute("aria-label",name);s.onclick=()=>open(b);$("body").appendChild(s);spots.push(s);
+ const c=document.createElement("button");c.textContent=name;c.onclick=()=>open(b);$("chips").appendChild(c);chips.push(c);
+});
+let timer;
+function open([img,name,type,desc,x,y]){
+ clearTimeout(timer);
+ $("body").style.transformOrigin=x+"% "+y+"%";$("body").style.transform="scale(2.4)";
+ $("mi").src=img+".jpg";$("mi").alt=name;$("mi").className="";$("mt").textContent=name;$("mg").textContent=T[type];$("md").textContent=desc;
+ timer=setTimeout(()=>{$("modal").classList.add("open");$("modal").scrollTop=0;$("close").focus()},450);
+}
+function close(){clearTimeout(timer);$("modal").classList.remove("open");$("body").style.transform="";}
+$("close").onclick=close;
+addEventListener("keydown",e=>{if(e.key==="Escape")close()});
+$("mi").onclick=()=>$("mi").classList.toggle("big");
+function tab(t){
+ document.querySelectorAll("nav button").forEach(n=>n.classList.toggle("on",n.dataset.t===t));
+ $("info").innerHTML=INFO[t];
+ B.forEach((b,i)=>{const show=t==="all"||b[2]===t;spots[i].classList.toggle("dim",!show);chips[i].hidden=!show});
+}
+document.querySelectorAll("nav button").forEach(n=>n.onclick=()=>tab(n.dataset.t));
+tab("all");
+</script></body></html>

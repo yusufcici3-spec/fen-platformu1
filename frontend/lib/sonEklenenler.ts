@@ -11,6 +11,7 @@ export type SonEklenen = {
 };
 
 export const SON_EKLENENLER: SonEklenen[] = [
+  { id: "anim-5-iskelet", title: "İskelet Sistemi Animasyonu", type: "Konu", label: "Animasyon", createdAt: "2026-11-30", href: "/animasyonlar/5/iskelet-sistemi", classLevel: 5 },
   { id: "fas-9-2", title: "9. Sınıf Fizik 2. Ünite Fasikülü", type: "PDF", label: "Fasikül", createdAt: "2026-11-30", href: "/fasikuller?sinif=9", classLevel: 9 },
   { id: "soru-9-4", title: "9. Sınıf Fizik 4. Ünite: 50 Görselli Yeni Nesil Soru", type: "Soru", label: "Soru Çöz", createdAt: "2026-11-29", href: "/sinif/9/enerji/soru-coz", classLevel: 9 },
   { id: "konu-9-4", title: "9. Sınıf Fizik: Enerji", type: "Konu", label: "Konu Anlatımı", createdAt: "2026-11-29", href: "/sinif/9/enerji", classLevel: 9 },

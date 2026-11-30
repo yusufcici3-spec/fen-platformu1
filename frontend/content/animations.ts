@@ -11,7 +11,7 @@ export const ANIMATIONS_5 = [
   { title: "Eşit Kollu Terazi Simülasyonu", href: "/animasyonlar/5/esit-kollu-terazi", icon: "⚖️", description: "Kefelere kütle ekle, terazinin dengesini gözlemle.", category: "KÜTLE" },
   { title: "Bitki ve Hayvan Hücresi Laboratuvarı", href: "/animasyonlar/5/bitki-hayvan-hucresi", icon: "🧫", description: "Hücre türünü değiştir; organelleri seçerek görevlerini keşfet.", category: "CANLILAR" },
   { title: "Mikroskop Masası", href: "/animasyonlar/5/mikroskop", icon: "🔬", description: "Mikroskop parçalarını ve örnek incelemeyi keşfet.", category: "CANLILAR" },
-  { title: "İskelet Sistemi Animasyonu", href: "/laboratuvar/destek-hareket", icon: "🦴", description: "Destek ve hareket sistemini incele.", category: "VÜCUDUMUZ" },
+  { title: "İskelet Sistemi Animasyonu", href: "/animasyonlar/5/iskelet-sistemi", icon: "🦴", description: "Kemiklere dokunarak büyüt; uzun, kısa ve yassı kemikleri keşfet.", category: "VÜCUDUMUZ" },
   { title: "Fen Koşusu 5", href: "/animasyonlar/5/fen-kosusu5", icon: "🏃", description: "Fen sorularını çözerek parkuru tamamla.", category: "EĞİTİCİ OYUN" },
   { title: "Fen Yarışı 5", href: "/animasyonlar/5/fen-yarisi5", icon: "🏎️", description: "Soruları yanıtla ve yarışta ilerle.", category: "EĞİTİCİ OYUN" },
   { title: "MilyonerFen 5", href: "/animasyonlar/5/milyoner", icon: "🏆", description: "Fen bilgini çoktan seçmeli sorularla dene.", category: "EĞİTİCİ OYUN" },
