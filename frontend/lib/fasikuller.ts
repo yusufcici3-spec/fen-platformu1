@@ -7,7 +7,8 @@ const data: Record<number, Fasikul[]> = {
   8: [{ title: "Mevsimler ve İklim Fasikülü", file: "Mevsimler ve İklim Fasikülü.pdf" },
     { title: "DNA - Gen - Kromozom - Nükleotid Fasikülü", file: "DNA - Gen - Kromozom - Nükleotid Fasikülü.pdf" },
     { title: "Basınç Fasikülü", file: "Basınç Fasikülü.pdf" }],
-  9: [{ title: "Fizik 1. Ünite: Fizik Bilimi ve Kariyer Keşfi Fasikülü", file: "Fizik 1. Ünite Fizik Bilimi ve Kariyer Keşfi Fasikülü.pdf" }],
+  9: [{ title: "Fizik 1. Ünite: Fizik Bilimi ve Kariyer Keşfi Fasikülü", file: "Fizik 1. Ünite Fizik Bilimi ve Kariyer Keşfi Fasikülü.pdf" },
+    { title: "Fizik 2. Ünite: Kuvvet ve Hareket Fasikülü", file: "Fizik 2. Ünite Kuvvet ve Hareket Fasikülü.pdf" }],
 };
 export function getFasikuller(grade: number) {
   return (data[grade] ?? []).map((f) => ({ ...f, url: `/fasikuller/${grade}/${encodeURIComponent(f.file)}` }));
