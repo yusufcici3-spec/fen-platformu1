@@ -44,6 +44,7 @@ export const ANIMATIONS_7 = [
   { title: "Atom Modellerinin Tarihsel Gelişimi", href: "/animasyonlar/7/atom-modelleri", icon: "⚛️", description: "Demokritos’tan modern atom teorisine modelleri yıllara göre incele.", category: "ATOMUN YAPISI" },
   { title: "Atom, Molekül ve Bileşik Modelleme", href: "/animasyonlar/7/atom-molekul-bilesik", icon: "🧪", description: "Atomları birleştirerek model oluştur; atom, molekül ve bileşik ayrımını keşfet.", category: "SAF MADDELER" },
   { title: "Sindirim Sistemi", href: "/animasyonlar/7/sindirim-sistemi", icon: "🥗", category: "VÜCUDUMUZ" },
+  { title: "Sindirim Sistemi 3D", href: "/animasyonlar/7/sindirim-sistemi-3d", icon: "🍎", description: "Organlara yakınlaş, besinin yolunu izle ve organların görevlerini öğren.", category: "VÜCUDUMUZ" },
   { title: "Dolaşım Sistemi", href: "/animasyonlar/7/dolasim-sistemi", icon: "❤️", category: "VÜCUDUMUZ" },
   { title: "Dolaşım Sistemi Laboratuvarı", href: "/animasyonlar/7/dolasim-sistemi-laboratuvari", icon: "🫀", description: "Kalbin içine yakınlaş, küçük ve büyük kan dolaşımını vücut üzerinde izle.", category: "VÜCUDUMUZ · YENİ LABORATUVAR" },
   { title: "Solunum Sistemi", href: "/animasyonlar/7/solunum-sistemi", icon: "🫁", category: "VÜCUDUMUZ" },

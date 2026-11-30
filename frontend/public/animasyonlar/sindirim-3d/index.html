@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Sindirim Sistemi 3D</title>
+<style>
+*{box-sizing:border-box;margin:0}
+body{background:radial-gradient(circle at 50% 30%,#0b3a7d,#050c2c 75%);color:#eaf6ff;font-family:system-ui,sans-serif;min-height:100vh;display:flex;flex-direction:column;align-items:center;padding:10px;gap:8px}
+.bar{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;max-width:640px}
+h1{font-size:18px}
+button{font:inherit;font-size:14px;font-weight:600;color:#eaf6ff;background:#ffffff18;border:1px solid #7fe3ff66;border-radius:99px;padding:7px 12px;cursor:pointer}
+button.on{background:#4fd8ee;color:#062038}
+svg{width:100%;max-width:640px;height:min(48vh,720px);touch-action:manipulation}
+#info{width:100%;max-width:640px;background:#ffffff14;border:1px solid #7fe3ff44;border-radius:16px;padding:12px;line-height:1.45;min-height:112px;font-size:15px}
+.org{cursor:pointer;outline:none}
+.org .glow{fill:#ffe100;fill-opacity:0;stroke:#ffe100;stroke-width:5;stroke-opacity:0;stroke-linejoin:round;stroke-linecap:round}
+.org.lit .glow{fill-opacity:.4;stroke-opacity:1;animation:g 1.2s ease-in-out infinite}
+.org .line.glow{fill:none;stroke-width:14}
+.org.lit .line.glow{stroke-opacity:.8}
+.org:focus-visible .glow{stroke-opacity:1}
+@keyframes g{50%{opacity:.45}}
+text{fill:#fff;font-weight:700;paint-order:stroke;stroke:#000c;stroke-linejoin:round;pointer-events:none}
+.noname .tag{display:none}
+#info ul{padding-left:18px}#info li{margin-top:3px}
+</style>
+</head>
+<body>
+<h1>Sindirim Sistemi 3D</h1>
+<div class="bar" id="nav"></div>
+<svg id="s" role="img" aria-label="Sindirim sistemi"></svg>
+<div class="bar" id="steps"></div>
+<div id="info" aria-live="polite"></div>
+<script>
+const $=q=>document.querySelector(q),$$=q=>[...document.querySelectorAll(q)];
+// shape koordinatları vucut.jpg pikselleridir; tags: [yazı, yazıX, yazıY, hedefX, hedefY] organ resmi pikselleridir
+const organs={
+agiz:{name:'Ağız',size:[1536,1024],at:[600,160],shape:'<ellipse class="glow" cx="601" cy="158" rx="40" ry="34"/>',
+ text:'Dişler ve dil besini parçalar (mekanik sindirim). Tükürük ile karbonhidratların kimyasal sindirimi başlar.',
+ tags:[['Dişler',210,150,560,200],['Küçük dil',1330,300,775,390],['Dil',1330,720,900,620]]},
+yemekborusu:{name:'Yemek borusu',size:[1024,1536],at:[603,310],shape:'<path class="glow line" d="M601 205V330Q604 372 628 408"/>',
+ text:'Burada sindirim olmaz. Kaslar kasılıp gevşeyerek besini mideye iter.',
+ tags:[['Yemek borusu',770,500,470,600],['Mide',830,1100,700,1370]]},
+mide:{name:'Mide',size:[1254,1254],at:[650,465],shape:'<path class="glow" d="M628 425Q655 405 690 420Q712 455 692 490Q665 522 592 515Q570 500 590 482Q640 485 628 425Z"/>',
+ text:'Kaslı yapısıyla besini karıştırıp bulamaç hâline getirir. Proteinlerin kimyasal sindirimi burada başlar.',
+ tags:[['Yemek borusu',300,100,610,150],['Mide',250,500,880,560],['Onikiparmak bağırsağı',360,1200,160,900]]},
+karaciger:{name:'Karaciğer',size:[1536,1024],at:[560,445],shape:'<path class="glow" d="M494 445Q515 398 580 398L674 408Q640 450 588 465Q540 500 498 526Q488 485 494 445Z"/>',
+ text:'Safra üretir; safra, safra kesesinde depolanır. Safra yağları küçük damlacıklara ayırır (mekanik sindirim). Besin karaciğerin içinden geçmez.',
+ tags:[['Karaciğer',420,120,500,330],['Safra kesesi',330,960,430,730],['Safra kanalı',1100,820,700,760]]},
+pankreas:{name:'Pankreas',size:[1774,887],at:[628,528],shape:'<path class="glow" d="M573 540Q580 515 620 515Q660 515 688 498Q692 515 650 532Q620 560 585 548Z"/>',
+ text:'Salgıladığı öz su ince bağırsağa dökülür; karbonhidrat, protein ve yağların sindirimine yardım eder. Besin pankreasın içinden geçmez.',
+ tags:[['Pankreas',1300,620,1150,420],['Pankreas kanalı',1000,80,900,320],['Onikiparmak bağırsağı',430,860,300,700]]},
+ince:{name:'İnce bağırsak',size:[1254,1254],at:[600,635],shape:'<path class="glow" d="M528 595Q560 575 600 590Q650 575 672 600Q685 650 660 690Q630 675 600 700Q560 710 530 680Q515 640 528 595Z"/>',
+ text:'Yağların kimyasal sindirimi burada başlar. Tüm besinlerin sindirimi burada tamamlanır ve küçük parçalar villuslarla kana geçer (emilim).',
+ tags:[['İnce bağırsak',900,60,760,200]]},
+kalin:{name:'Kalın bağırsak',size:[1254,1254],at:[690,640],shape:'<path class="glow line" d="M518 668V548Q540 532 600 562Q650 568 685 528Q703 580 692 660Q690 705 640 695Q605 695 602 730V778"/>',
+ text:'Sindirim olmaz. Kalan atıktaki su ve mineraller emilir. Atıklar anüsten dışarı atılır.',
+ tags:[['Kalın bağırsak',627,520,627,320],['Apandis',250,1050,370,880],['Anüs',850,1180,615,1215]]}
+};
+const path=['agiz','yemekborusu','mide','ince','kalin'],full='300 40 600 790';
+const tasks={
+agiz:['Dişler besini koparır ve öğütür (mekanik sindirim).','Dil besini tükürükle karıştırır ve yutmaya yardım eder.','Karbonhidratların kimyasal sindirimi burada başlar.'],
+yemekborusu:['Besini ağızdan mideye taşır.','Kasları kasılıp gevşeyerek besini aşağı iter.','Burada sindirim olmaz.'],
+mide:['Besini çalkalayıp bulamaç hâline getirir (mekanik sindirim).','Proteinlerin kimyasal sindirimi burada başlar.'],
+karaciger:['Safra üretir; safra, safra kesesinde depolanır.','Safra yağları küçük damlacıklara ayırır (mekanik sindirim).','Besin karaciğerin içinden geçmez.'],
+pankreas:['Pankreas öz suyunu ince bağırsağa gönderir.','Bu öz su karbonhidrat, protein ve yağların sindirimine yardım eder.','Besin pankreasın içinden geçmez.'],
+ince:['Yağların kimyasal sindirimi burada başlar.','Tüm besinlerin sindirimi burada tamamlanır.','Sindirilen besinler villuslarla kana geçer (emilim).'],
+kalin:['Kalan atıktaki su ve mineralleri emer.','Atıkları anüse taşır.','Burada sindirim olmaz.'],
+anus:['Sindirilemeyen atıklar vücuttan dışarı atılır.']};
+const info=(k,title)=>$('#info').innerHTML=`<b>${title}</b><br><i>Görevleri:</i><ul>${tasks[k].map(t=>`<li>${t}</li>`).join('')}</ul>`;
+// besinin yolu: her bölüm vucut.jpg üzerinde bir çizgidir
+const stages=[
+['agiz','Ağız','M601 148Q612 160 601 180',3500],
+['yemekborusu','Yemek borusu','M601 180V330Q604 372 628 408',4000],
+['mide','Mide','M628 408Q655 415 678 432Q695 460 670 485Q640 500 590 500',4500],
+['ince','İnce bağırsak','M590 500Q560 505 562 535Q565 570 550 595H650Q675 610 650 625H545Q525 640 550 655H650Q670 672 640 685H560Q535 690 520 668',7000],
+['kalin','Kalın bağırsak','M520 668Q508 640 510 548Q540 535 600 565Q655 568 688 528Q700 545 696 640Q695 695 640 695Q605 692 602 730',6000],
+['anus','Anüs','M602 730V780',2500]];
+let cur='vucut',timer;
+const s=$('#s');
+const navItems=[['vucut','Vücut'],...Object.entries(organs).map(([k,o])=>[k,o.name])];
+$('#nav').innerHTML=navItems.map(([k,n])=>`<button data-v="${k}">${n}</button>`).join('')+'<button id="names" class="on">Adlar</button>';
+function body(){
+ s.setAttribute('viewBox',full);
+ s.innerHTML='<image href="vucut.jpg" width="1199" height="1312"/>'+['agiz','yemekborusu','karaciger','mide','pankreas','kalin','ince'].map(k=>`<g class="org" data-o="${k}" tabindex="0" role="button" aria-label="${organs[k].name}" style="pointer-events:all">${organs[k].shape}</g>`).join('')+'<g id="label" class="tag" style="pointer-events:none"></g><circle id="food" r="9" fill="#7dff6a" stroke="#fff" stroke-width="3" style="display:none"/>';
+ $$('.org').forEach(g=>{g.onclick=()=>zoom(g.dataset.o);g.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();zoom(g.dataset.o)}}});
+}
+function detail(k){
+ const o=organs[k],[W,H]=o.size,f=Math.max(W,H*.75)/24;
+ s.setAttribute('viewBox',`0 0 ${W} ${H}`);
+ s.innerHTML=`<image href="${k}.jpg" width="${W}" height="${H}"/>`+o.tags.map(([t,x,y,px,py])=>{const w=t.length*f*.58/2,cx=Math.min(Math.max(x,w+8),W-w-8);return `<g class="tag"><path d="M${cx} ${y-f/3}L${px} ${py}" stroke="#ffe66d" stroke-width="${f/8}" fill="none"/><circle cx="${px}" cy="${py}" r="${f/5}" fill="#ffe66d"/><text x="${cx}" y="${y}" text-anchor="middle" style="font-size:${f}px;stroke-width:${f/4}px">${t}</text></g>`}).join('');
+}
+let raf,zraf,run=0;
+function stop(){run++;cancelAnimationFrame(raf);cancelAnimationFrame(zraf);$$('#steps button').forEach(b=>b.classList.remove('on'))}
+function show(k){
+ stop();cur=k;
+ $$('#nav [data-v]').forEach(b=>b.classList.toggle('on',b.dataset.v===k));
+ if(k==='vucut'){body();$('#info').innerHTML='<b>Sindirim sistemi</b><br>Bir organa dokun, yakınlaşsın. "Besinin yolunu izle" ile ağızdan anüse kadar takip et.'}
+ else{detail(k);info(k,organs[k].name)}
+}
+// organa dokununca yumuşakça yaklaş, sonra yakın resmi aç
+function zoom(k){
+ if(cur!=='vucut')return show(k);
+ stop();const me=run,[x,y]=organs[k].at,from=s.getAttribute('viewBox').split(' ').map(Number),to=[x-90,y-110,180,220];let t0;
+ $$('.org').forEach(g=>g.classList.toggle('lit',g.dataset.o===k));info(k,organs[k].name);
+ const f=t=>{if(me!==run)return;t0??=t;const p=Math.min((t-t0)/900,1),e=p*p*(3-2*p);s.setAttribute('viewBox',from.map((v,i)=>v+(to[i]-v)*e).join(' '));
+  if(p<1)zraf=requestAnimationFrame(f);else{show(k);s.animate([{opacity:0,transform:'scale(.7)'},{opacity:1,transform:'none'}],{duration:400,easing:'ease-out'})}};
+ zraf=requestAnimationFrame(f);
+}
+// besinin yolculuğu
+function journey(first,single){
+ show('vucut');const me=run;
+ const NS='http://www.w3.org/2000/svg',food=$('#food');
+ const trails=stages.map(([, ,d])=>{const p=document.createElementNS(NS,'path');p.setAttribute('d',d);p.setAttribute('fill','none');p.setAttribute('stroke','#7dff6a');p.setAttribute('stroke-width',6);p.setAttribute('stroke-linecap','round');p.style.pointerEvents='none';s.insertBefore(p,$('#label'));const len=p.getTotalLength();p.style.strokeDasharray=len;p.style.strokeDashoffset=len;return[p,len]});
+ trails.slice(0,first).forEach(([p])=>p.style.strokeDashoffset=0);
+ food.style.display='';s.appendChild(food);
+ const go=i=>{
+  const [k,name,,ms]=stages[i],[p,len]=trails[i];
+  $$('.org').forEach(g=>g.classList.toggle('lit',g.dataset.o===k));
+  const m=p.getPointAtLength(len/2),tx=m.x>600?800:400;
+  $('#label').innerHTML=`<path d="M${tx} ${m.y-25}L${m.x} ${m.y}" stroke="#ffe66d" stroke-width="3"/><text x="${tx}" y="${m.y-30}" text-anchor="middle" style="font-size:26px;stroke-width:7px">${name}</text>`;
+  info(k,`${i+1}. ${name}`);$$('#steps [data-i]').forEach(b=>b.classList.toggle('on',+b.dataset.i===i));
+  let t0;const f=t=>{if(me!==run)return;t0??=t;const q=Math.min((t-t0)/ms,1),pt=p.getPointAtLength(q*len);food.setAttribute('cx',pt.x);food.setAttribute('cy',pt.y);p.style.strokeDashoffset=len*(1-q);
+   if(q<1)raf=requestAnimationFrame(f);else if(!single&&i<stages.length-1)go(i+1)};
+  raf=requestAnimationFrame(f)};
+ go(first);
+}
+$('#steps').innerHTML='<button data-play>▶ Besinin yolunu izle</button>'+stages.map((x,i)=>`<button data-i="${i}" aria-label="${x[1]}">${i+1}</button>`).join('');
+$$('#steps [data-i]').forEach(b=>b.onclick=()=>journey(+b.dataset.i,true));
+$('#steps [data-play]').onclick=()=>journey(0);
+$$('#nav [data-v]').forEach(b=>b.onclick=()=>b.dataset.v==='vucut'?show('vucut'):zoom(b.dataset.v));
+$('#names').onclick=e=>{e.target.classList.toggle('on');s.classList.toggle('noname')};
+show('vucut');
+</script>
+</body>
+</html>
