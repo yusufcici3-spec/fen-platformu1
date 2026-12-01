@@ -6,8 +6,9 @@ import bank1 from "@/content/konu-sorulari/9-sinif-fizik-1-unite.json";
 import bank2 from "@/content/konu-sorulari/9-sinif-fizik-2-unite.json";
 import bank3 from "@/content/konu-sorulari/9-sinif-fizik-3-unite.json";
 import bank4 from "@/content/konu-sorulari/9-sinif-fizik-4-unite.json";
+import kimya1 from "@/content/konu-sorulari/9-sinif-kimya-1-unite.json";
 
-const BANKS = [bank1, bank2, bank3, bank4];
+const BANKS = [bank1, bank2, bank3, bank4, kimya1];
 
 export default function Grade9QuizPage({ params }: { params: { unitSlug: string } }) {
   const found = BANKS.find((b) => b.slug === params.unitSlug);
@@ -18,12 +19,13 @@ export default function Grade9QuizPage({ params }: { params: { unitSlug: string 
   const [finished, setFinished] = useState(false);
   if (!found)
     return <main className="mx-auto max-w-3xl p-8"><h1 className="text-2xl font-bold">Soru bankası bulunamadı</h1><Link href="/sinif/9">9. sınıf ünitelerine dön</Link></main>;
+  const ders: string = (bank as { subject?: string }).subject ?? "Fizik";
   const q = bank.questions[index];
   const selected = answers[index];
   const score = answers.reduce<number>((n, a, i) => (a === bank.questions[i].answer ? n + 1 : n), 0);
   const choose = (n: number) => {
     if (selected !== null) return;
-    recordAnswers(`9. Sınıf Fizik: ${bank.title}`, [{ question: `${q.scenario}\n${q.question}`, options: q.options, selected: n, answer: q.answer }]);
+    recordAnswers(`9. Sınıf ${ders}: ${bank.title}`, [{ question: `${q.scenario}\n${q.question}`, options: q.options, selected: n, answer: q.answer }]);
     setAnswers((old) => old.map((v, i) => (i === index ? n : v)));
   };
   const restart = () => { setIndex(0); setAnswers(Array(total).fill(null)); setFinished(false); };
@@ -31,7 +33,7 @@ export default function Grade9QuizPage({ params }: { params: { unitSlug: string 
     <main className="mx-auto max-w-3xl px-4 py-8 sm:px-6">
       <Link href={`/sinif/9/${bank.slug}`} className="text-sm font-semibold text-beaker hover:underline">← Ünite içeriğine dön</Link>
       <header className="mt-5 rounded-3xl bg-gradient-to-br from-indigo-950 via-blue-900 to-cyan-800 p-6 text-white">
-        <p className="text-sm font-bold text-cyan-200">9. SINIF FİZİK · {bank.unit}. ÜNİTE</p>
+        <p className="text-sm font-bold text-cyan-200">9. SINIF {ders.toLocaleUpperCase("tr-TR")} · {bank.unit}. ÜNİTE</p>
         <h1 className="mt-2 text-2xl font-extrabold">{bank.title}</h1>
         <p className="mt-2 text-white/80">{total} görselli, senaryolu yeni nesil soru</p>
       </header>

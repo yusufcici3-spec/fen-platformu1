@@ -1,0 +1,859 @@
+{
+ "grade": 9,
+ "subject": "Kimya",
+ "unit": 1,
+ "title": "Etkileşim",
+ "slug": "etkilesim",
+ "questions": [
+  {
+   "id": 1,
+   "code": "KİM.9.1.1",
+   "topic": "Kimya Hayattır",
+   "image": "/sorular/9-kimya-1/q01.svg",
+   "alt": "Ürün Mavi turnusol Kırmızı turnusol K Kırmızıya döndü Değişmedi L Değişmedi Maviye döndü M Değişmedi Değişmedi",
+   "scenario": "Deniz, mutfaktaki üç ürünün turnusol kâğıdıyla yapılan ölçüm sonuçlarını inceliyor.",
+   "question": "Hangi ürün veya ürünler asidik özellik gösterir?",
+   "options": [
+    "Yalnız L",
+    "K ve M",
+    "Yalnız K",
+    "L ve M"
+   ],
+   "answer": 2,
+   "explanation": "Asitler mavi turnusolu kırmızıya çevirir."
+  },
+  {
+   "id": 2,
+   "code": "KİM.9.1.1",
+   "topic": "Kimya Hayattır",
+   "image": "/sorular/9-kimya-1/q02.svg",
+   "alt": "Su örneği alınır Nitrat tanınır ve miktarı ölçülür Sonuç raporlanır",
+   "scenario": "Bir laboratuvarda içme suyundaki nitrat miktarı ölçülüyor.",
+   "question": "Bu çalışma öncelikle hangi alt disiplinin alanındadır?",
+   "options": [
+    "Polimer kimyası",
+    "Analitik kimya",
+    "Biyokimya",
+    "Anorganik sentez"
+   ],
+   "answer": 1,
+   "explanation": "Maddeyi tanıma ve miktarını bulma analitik kimyanın işidir."
+  },
+  {
+   "id": 3,
+   "code": "KİM.9.1.1",
+   "topic": "Kimya Hayattır",
+   "image": "/sorular/9-kimya-1/q03.svg",
+   "alt": "🧵 Ürün uzun zincirli büyük moleküller 🌱 Hedef daha kolay parçalanma",
+   "scenario": "Bir araştırma grubu doğada daha kolay parçalanan yeni bir ambalaj plastiği geliştiriyor.",
+   "question": "Çalışma en çok hangi alanla ilgilidir?",
+   "options": [
+    "Polimer kimyası",
+    "Analitik kimya",
+    "Nükleer fizik",
+    "Jeoloji"
+   ],
+   "answer": 0,
+   "explanation": "Plastikler polimerdir."
+  },
+  {
+   "id": 4,
+   "code": "KİM.9.1.1",
+   "topic": "Kimya Hayattır",
+   "image": "/sorular/9-kimya-1/q04.svg",
+   "alt": "Ürün pH Kullanım Sirke ≈ 3 Salata, temizlik Sıvı sabun ≈ 9 El yıkama Saf su 7 İçerik hazırlama",
+   "scenario": "Etiketlerinden alınan bilgiler tabloya yazılmıştır.",
+   "question": "Verilere göre hangi çıkarım yapılabilir?",
+   "options": [
+    "Farklı nitelikteki ürünler farklı amaçlarla kullanılabilir.",
+    "Bütün temizlik ürünleri asidiktir.",
+    "pH'si büyük olan ürün daha asidiktir.",
+    "Saf su baziktir."
+   ],
+   "answer": 0,
+   "explanation": "Örneklerde pH ve kullanım amacı farklıdır; diğer genellemeler veriyle çelişir."
+  },
+  {
+   "id": 5,
+   "code": "KİM.9.1.1",
+   "topic": "Kimya Hayattır",
+   "image": "/sorular/9-kimya-1/q05.svg",
+   "alt": "Hamur + kabartma tozu Isıtılır, gaz açığa çıkar Hamur kabarır",
+   "scenario": "Hamura kabartma tozu eklenince pişerken gözenekli bir yapı oluşuyor.",
+   "question": "Bu örnek kimyanın hangi katkısını gösterir?",
+   "options": [
+    "Gıdalarda kimyasal olay gerçekleşmez.",
+    "Kimya yalnız fabrikalarda kullanılır.",
+    "Gaz oluşumu yalnız fiziksel bir şekil değişimidir.",
+    "Gıda üretiminde kimyasal değişimlerden yararlanılır."
+   ],
+   "answer": 3,
+   "explanation": "Kabartıcının tepkimesiyle gaz oluşur."
+  },
+  {
+   "id": 6,
+   "code": "KİM.9.1.1",
+   "topic": "Kimya Hayattır",
+   "image": "/sorular/9-kimya-1/q06.svg",
+   "alt": "Kimya ve kariyer 🧪 analiz 🏭 üretim 💊 ilaç 🍎 gıda",
+   "scenario": "Elif, ilaç geliştirme ve ilaçların etkileri üzerine çalışmak istiyor.",
+   "question": "Kimya bilgisini yoğun kullanan hangi meslek bu hedefe en uygundur?",
+   "options": [
+    "Harita mühendisi",
+    "Eczacı",
+    "Pilot",
+    "Mimar"
+   ],
+   "answer": 1,
+   "explanation": "Eczacılık ilaç bilimiyle ilgilenir."
+  },
+  {
+   "id": 7,
+   "code": "KİM.9.1.2",
+   "topic": "Kimyasal Maddeler ve Güvenlik",
+   "image": "/sorular/9-kimya-1/q07.svg",
+   "alt": "🔥",
+   "scenario": "Bir şişenin üzerinde alev resmi bulunan bir uyarı işareti var.",
+   "question": "Bu madde nereden uzak tutulmalıdır?",
+   "options": [
+    "Yalnız ışık geçirmeyen dolaplardan",
+    "Etiketli raflardan",
+    "Ateş ve ısı kaynaklarından",
+    "Kapalı kapaktan"
+   ],
+   "answer": 2,
+   "explanation": "Alev işareti yanıcılığı belirtir."
+  },
+  {
+   "id": 8,
+   "code": "KİM.9.1.2",
+   "topic": "Kimyasal Maddeler ve Güvenlik",
+   "image": "/sorular/9-kimya-1/q08.svg",
+   "alt": "💀",
+   "scenario": "Bir temizlik ürününün ambalajında kuru kafa işareti bulunuyor.",
+   "question": "İşaret neyi bildirir?",
+   "options": [
+    "Madde zehirlidir.",
+    "Madde yenilebilir.",
+    "Madde yalnız yanıcıdır.",
+    "Madde geri dönüştürülmüştür."
+   ],
+   "answer": 0,
+   "explanation": "Kuru kafa zehirlilik uyarısıdır."
+  },
+  {
+   "id": 9,
+   "code": "KİM.9.1.2",
+   "topic": "Kimyasal Maddeler ve Güvenlik",
+   "image": "/sorular/9-kimya-1/q09.svg",
+   "alt": "🧴 Çamaşır suyu temizlik ürünü 🧪 Tuz ruhu asitli ürün",
+   "scenario": "Banyoda biri, çamaşır suyuyla tuz ruhunu aynı kovada karıştırmayı öneriyor.",
+   "question": "En uygun davranış hangisidir?",
+   "options": [
+    "Sıcak suyla karıştırıp etkiyi artırmak",
+    "Kapıyı kapatıp karıştırmak",
+    "Karıştırmamak; çünkü zehirli gaz çıkabilir.",
+    "Az miktarda karıştırıp koklayarak denemek"
+   ],
+   "answer": 2,
+   "explanation": "Bu karışım klor gazı açığa çıkarabilir."
+  },
+  {
+   "id": 10,
+   "code": "KİM.9.1.2",
+   "topic": "Kimyasal Maddeler ve Güvenlik",
+   "image": "/sorular/9-kimya-1/q10.svg",
+   "alt": "Deterjan, meyve suyu şişesine konur Şişe dolaba bırakılır Etiket hâlâ meyve suyunu gösterir",
+   "scenario": "Mutfakta boş bir meyve suyu şişesine sıvı deterjan doldurulmuş.",
+   "question": "Bu durumdaki temel problem nedir?",
+   "options": [
+    "Deterjan daha hızlı temizler.",
+    "Şişe daha güvenli hâle gelir.",
+    "Deterjanın rengi mutlaka değişir.",
+    "Yanlışlıkla içilme riski oluşur."
+   ],
+   "answer": 3,
+   "explanation": "Kimyasallar kendi etiketli kabında saklanmalıdır."
+  },
+  {
+   "id": 11,
+   "code": "KİM.9.1.2",
+   "topic": "Kimyasal Maddeler ve Güvenlik",
+   "image": "/sorular/9-kimya-1/q11.svg",
+   "alt": "💧 Kap 1 su ⚠️ Kap 2 derişik asit",
+   "scenario": "Laboratuvarda derişik bir asidin seyreltilmesi gerekiyor.",
+   "question": "Yetkili kişinin izlemesi gereken doğru yöntem hangisidir?",
+   "options": [
+    "Suyu derişik aside bir anda dökmek",
+    "Asidi suya azar azar ekleyip karıştırmak",
+    "İkisini kapalı şişede çalkalamak",
+    "Karışımı koklayarak kontrol etmek"
+   ],
+   "answer": 1,
+   "explanation": "Asit suya yavaşça eklenir; açığa çıkan ısı daha güvenli dağılır."
+  },
+  {
+   "id": 12,
+   "code": "KİM.9.1.2",
+   "topic": "Kimyasal Maddeler ve Güvenlik",
+   "image": "/sorular/9-kimya-1/q12.svg",
+   "alt": "Kapalı oda Boya inceltici kullanımı Baş dönmesi",
+   "scenario": "Kapalı bir odada boya inceltici kullanan Can başının döndüğünü söylüyor.",
+   "question": "İlk yapılması uygun olan hangisidir?",
+   "options": [
+    "Odanın kapısını kapatıp çalışmaya devam etmek",
+    "Temiz havaya çıkıp bir yetişkinden yardım istemek",
+    "Ürünü daha yakından koklamak",
+    "Üzerine başka bir kimyasal dökmek"
+   ],
+   "answer": 1,
+   "explanation": "Maruziyet kesilmeli ve yardım istenmeli; şikâyet ağırsa 112 aranmalıdır."
+  },
+  {
+   "id": 13,
+   "code": "KİM.9.1.3",
+   "topic": "Atom Teorileri ve Atomun Yapısı",
+   "image": "/sorular/9-kimya-1/q13.svg",
+   "alt": "Gözlem α taneciklerinin davranışı 1 Çoğu sapmadan geçer 2 Bir kısmı sapar 3 Çok azı geri döner",
+   "scenario": "Altın levha deneyinin gözlemleri tabloda verilmiştir.",
+   "question": "Üçüncü gözlemden hangi sonuç çıkarılır?",
+   "options": [
+    "Atomun tamamı yoğun bir küredir.",
+    "Atomda elektron bulunmaz.",
+    "Atomda küçük, yoğun ve pozitif bir bölge vardır.",
+    "α tanecikleri yüksüzdür."
+   ],
+   "answer": 2,
+   "explanation": "Geri dönüş küçük ve yoğun pozitif çekirdekle açıklanır."
+  },
+  {
+   "id": 14,
+   "code": "KİM.9.1.3",
+   "topic": "Atom Teorileri ve Atomun Yapısı",
+   "image": "/sorular/9-kimya-1/q14.svg",
+   "alt": "n=1 n=2 n=3 K L Oklar elektron geçişlerini gösterir.",
+   "scenario": "Bohr modeline göre bir elektronun iki geçişi K ve L oklarıyla gösterilmiştir.",
+   "question": "K ve L için hangisi doğrudur?",
+   "options": [
+    "K'de enerji yayılır, L'de soğurulur.",
+    "İkisinde de enerji yayılır.",
+    "İkisinde de enerji değişmez.",
+    "K'de enerji soğurulur, L'de yayılır."
+   ],
+   "answer": 3,
+   "explanation": "Dışa geçiş absorpsiyon, içe geçiş emisyondur."
+  },
+  {
+   "id": 15,
+   "code": "KİM.9.1.3",
+   "topic": "Atom Teorileri ve Atomun Yapısı",
+   "image": "/sorular/9-kimya-1/q15.svg",
+   "alt": "Atom numarası Kütle numarası 17 35",
+   "scenario": "Nötr bir atomun sembol bilgisi verilmiştir.",
+   "question": "Nötron sayısı kaçtır?",
+   "options": [
+    "17",
+    "35",
+    "18",
+    "52"
+   ],
+   "answer": 2,
+   "explanation": "35 − 17 = 18."
+  },
+  {
+   "id": 16,
+   "code": "KİM.9.1.3",
+   "topic": "Atom Teorileri ve Atomun Yapısı",
+   "image": "/sorular/9-kimya-1/q16.svg",
+   "alt": "Parçacık Bağıl yük Yeri X +1 Çekirdek Y 0 Çekirdek Z −1 Çekirdek çevresi",
+   "scenario": "Üç atom altı parçacığın bağıl yükleri verilmiştir.",
+   "question": "X, Y ve Z sırasıyla hangileridir?",
+   "options": [
+    "Elektron, nötron, proton",
+    "Nötron, proton, elektron",
+    "Proton, elektron, nötron",
+    "Proton, nötron, elektron"
+   ],
+   "answer": 3,
+   "explanation": "Proton pozitif, nötron yüksüz, elektron negatiftir."
+  },
+  {
+   "id": 17,
+   "code": "KİM.9.1.3",
+   "topic": "Atom Teorileri ve Atomun Yapısı",
+   "image": "/sorular/9-kimya-1/q17.svg",
+   "alt": "1803 Dalton 1904 Thomson 1911 Rutherford 1913 Bohr",
+   "scenario": "Atom modelleri zaman içinde değişmiştir.",
+   "question": "Bu durum bilimsel bilgi hakkında neyi gösterir?",
+   "options": [
+    "Yeni kanıtlarla geliştirilebilir veya değiştirilebilir.",
+    "Bir kez ortaya konunca hiç değişmez.",
+    "Deneylerden bağımsız olarak değişir.",
+    "Eski modellerin hiçbir katkısı yoktur."
+   ],
+   "answer": 0,
+   "explanation": "Yeni veriler eski modelin sınırlarını gösterince model geliştirilir."
+  },
+  {
+   "id": 18,
+   "code": "KİM.9.1.3",
+   "topic": "Atom Teorileri ve Atomun Yapısı",
+   "image": "/sorular/9-kimya-1/q18.svg",
+   "alt": "☁️ Elektron bulutu olasılık gösterimi",
+   "scenario": "Modern atom teorisi anlatılırken “elektron bulutu” benzetmesi kullanılıyor.",
+   "question": "Orbital için en doğru ifade hangisidir?",
+   "options": [
+    "Elektronun izlediği kesin çember yoldur.",
+    "Elektronun bulunma olasılığının yüksek olduğu bölgedir.",
+    "Proton ve nötronların bulunduğu yerdir.",
+    "Elektronun hiç bulunamayacağı bölgedir."
+   ],
+   "answer": 1,
+   "explanation": "Orbital bir olasılık bölgesidir."
+  },
+  {
+   "id": 19,
+   "code": "KİM.9.1.3",
+   "topic": "Atom Teorileri ve Atomun Yapısı",
+   "image": "/sorular/9-kimya-1/q19.svg",
+   "alt": "Atom Proton Nötron K 6 6 L 6 8",
+   "scenario": "Aynı elementin iki atomu karşılaştırılıyor.",
+   "question": "K ve L atomları için hangisi doğrudur?",
+   "options": [
+    "İzotopturlar; kütle numaraları farklıdır.",
+    "Farklı elementlerdir.",
+    "Kütle numaraları eşittir.",
+    "L bir anyondur."
+   ],
+   "answer": 0,
+   "explanation": "Proton sayısı aynı, nötron sayısı farklıdır."
+  },
+  {
+   "id": 20,
+   "code": "KİM.9.1.4",
+   "topic": "Orbitaller ve Bağıl Enerjileri",
+   "image": "/sorular/9-kimya-1/q20.svg",
+   "alt": "X Y Noktalar çekirdeği gösterir.",
+   "scenario": "Şekilde iki orbital türü gösterilmiştir.",
+   "question": "X ve Y sırasıyla hangi tür orbitaldir?",
+   "options": [
+    "p ve s",
+    "d ve s",
+    "p ve d",
+    "s ve p"
+   ],
+   "answer": 3,
+   "explanation": "s orbitali küresel, p orbitali iki lobludur."
+  },
+  {
+   "id": 21,
+   "code": "KİM.9.1.4",
+   "topic": "Orbitaller ve Bağıl Enerjileri",
+   "image": "/sorular/9-kimya-1/q21.svg",
+   "alt": "Alt kabuk Orbital sayısı En çok elektron s 1 2 p 3 6 d ? 10",
+   "scenario": "Bir öğrenci alt kabukların kapasitelerini tabloya yazıyor.",
+   "question": "? yerine kaç gelmelidir?",
+   "options": [
+    "3",
+    "7",
+    "5",
+    "10"
+   ],
+   "answer": 2,
+   "explanation": "Her orbital 2 elektron alır: 10 ÷ 2 = 5."
+  },
+  {
+   "id": 22,
+   "code": "KİM.9.1.4",
+   "topic": "Orbitaller ve Bağıl Enerjileri",
+   "image": "/sorular/9-kimya-1/q22.svg",
+   "alt": "Orbital n l 3p 3 1 3d 3 2 4s 4 0",
+   "scenario": "Orbitallerin n + l değerleri hesaplanıyor.",
+   "question": "Nötr bir atomda dolma sırası hangisidir?",
+   "options": [
+    "3p, 3d, 4s",
+    "3p, 4s, 3d",
+    "4s, 3p, 3d",
+    "3d, 4s, 3p"
+   ],
+   "answer": 1,
+   "explanation": "n+l: 3p=4, 4s=4, 3d=5; eşitlikte n'si küçük olan önce dolar."
+  },
+  {
+   "id": 23,
+   "code": "KİM.9.1.4",
+   "topic": "Orbitaller ve Bağıl Enerjileri",
+   "image": "/sorular/9-kimya-1/q23.svg",
+   "alt": "n = 3 ⚪ 3s 🔷 3p 🔶 3d",
+   "scenario": "Üçüncü enerji düzeyi inceleniyor.",
+   "question": "Bu düzey en çok kaç elektron alır?",
+   "options": [
+    "8",
+    "9",
+    "18",
+    "32"
+   ],
+   "answer": 2,
+   "explanation": "2 + 6 + 10 = 18."
+  },
+  {
+   "id": 24,
+   "code": "KİM.9.1.4",
+   "topic": "Orbitaller ve Bağıl Enerjileri",
+   "image": "/sorular/9-kimya-1/q24.svg",
+   "alt": "Veri Değer Dolma sırası 1s 2s 2p 3s 3p 4s 3d p kapasitesi 6 elektron",
+   "scenario": "Bir tabloda dört önerme yer alıyor.",
+   "question": "Bilimsel veriyle çelişen önerme hangisidir?",
+   "options": [
+    "2p'nin enerjisi 2s'den yüksektir.",
+    "3s, 3p'den önce dolar.",
+    "Nötr atomda 3d, 4s'den önce dolar.",
+    "p alt kabuğu 6 elektron alır."
+   ],
+   "answer": 2,
+   "explanation": "Verilen sırada 4s, 3d'den öncedir."
+  },
+  {
+   "id": 25,
+   "code": "KİM.9.1.4",
+   "topic": "Orbitaller ve Bağıl Enerjileri",
+   "image": "/sorular/9-kimya-1/q25.svg",
+   "alt": "n Bulunan alt kabuk türü sayısı 1 1 2 2 3 3",
+   "scenario": "Alt kabuk adlarıyla enerji düzeyleri eşleştiriliyor.",
+   "question": "Hangi gösterim mümkün değildir?",
+   "options": [
+    "2d",
+    "1s",
+    "2p",
+    "3d"
+   ],
+   "answer": 0,
+   "explanation": "n = 2 düzeyinde yalnız s ve p alt kabukları vardır."
+  },
+  {
+   "id": 26,
+   "code": "KİM.9.1.5",
+   "topic": "Elektron Dizilimi",
+   "image": "/sorular/9-kimya-1/q26.svg",
+   "alt": "X ↑↓ 1s ↑↓ 2s ↑ ↑ ↑ 2p X nötr bir atomdur.",
+   "scenario": "Nötr bir atomun orbital şeması verilmiştir.",
+   "question": "Bu atomun atom numarası kaçtır?",
+   "options": [
+    "5",
+    "9",
+    "7",
+    "10"
+   ],
+   "answer": 2,
+   "explanation": "Toplam 2 + 2 + 3 = 7 elektron vardır."
+  },
+  {
+   "id": 27,
+   "code": "KİM.9.1.5",
+   "topic": "Elektron Dizilimi",
+   "image": "/sorular/9-kimya-1/q27.svg",
+   "alt": "I ↑ ↑ 2p II ↑↓ 2p Her kutu bir orbitaldir.",
+   "scenario": "Öğrenci karbon atomunun 2p orbitallerini iki farklı biçimde çiziyor.",
+   "question": "II. çizim hangi kurala uymaz?",
+   "options": [
+    "Hund kuralı",
+    "Pauli ilkesi",
+    "Kütlenin korunumu",
+    "Sabit oranlar"
+   ],
+   "answer": 0,
+   "explanation": "Eş enerjili orbitallere önce tek tek yerleşilmelidir."
+  },
+  {
+   "id": 28,
+   "code": "KİM.9.1.5",
+   "topic": "Elektron Dizilimi",
+   "image": "/sorular/9-kimya-1/q28.svg",
+   "alt": "? ↑↑ 2s Aynı orbitaldeki iki ok gösterilmiştir.",
+   "scenario": "Bir orbital için hatalı bir çizim yapılmıştır.",
+   "question": "Çizim hangi ilkeye aykırıdır?",
+   "options": [
+    "Hund kuralı",
+    "Pauli ilkesi",
+    "Aufbau ilkesi",
+    "Heisenberg ilkesi"
+   ],
+   "answer": 1,
+   "explanation": "Aynı orbitaldeki iki elektronun spinleri zıt olmalıdır."
+  },
+  {
+   "id": 29,
+   "code": "KİM.9.1.5",
+   "topic": "Elektron Dizilimi",
+   "image": "/sorular/9-kimya-1/q29.svg",
+   "alt": "Z = 17 Nötr atom",
+   "scenario": "Atom numarası 17 olan nötr atom inceleniyor.",
+   "question": "Elektron dizilimi hangisidir?",
+   "options": [
+    "1s² 2s² 2p⁶ 3s² 3p⁶",
+    "1s² 2s² 2p⁶ 3s² 3p⁵",
+    "1s² 2s² 2p⁸ 3s² 3p³",
+    "1s² 2s² 2p⁶ 3s¹ 3p⁶"
+   ],
+   "answer": 1,
+   "explanation": "17 elektron düşük enerjiden başlayarak yerleşir."
+  },
+  {
+   "id": 30,
+   "code": "KİM.9.1.5",
+   "topic": "Elektron Dizilimi",
+   "image": "/sorular/9-kimya-1/q30.svg",
+   "alt": "₁₈Ar soy gazdır ₁₉K'nin bir elektronu daha vardır",
+   "scenario": "₁₉K atomu için soy gazla kısa gösterim yazılacaktır.",
+   "question": "Doğru gösterim hangisidir?",
+   "options": [
+    "[Ar] 3d¹",
+    "[Ne] 4s¹",
+    "[Ar] 4s¹",
+    "[Ar] 3p¹"
+   ],
+   "answer": 2,
+   "explanation": "18 elektrondan sonra 4s dolmaya başlar."
+  },
+  {
+   "id": 31,
+   "code": "KİM.9.1.5",
+   "topic": "Elektron Dizilimi",
+   "image": "/sorular/9-kimya-1/q31.svg",
+   "alt": "₈O ? 1s ? 2s ? ? ? 2p Kutular doldurulacaktır.",
+   "scenario": "Atom numarası 8 olan oksijenin elektronları yerleştiriliyor.",
+   "question": "Temel hâlde kaç yarı dolu orbital vardır?",
+   "options": [
+    "2",
+    "1",
+    "3",
+    "4"
+   ],
+   "answer": 0,
+   "explanation": "2p⁴: bir orbital çift, iki orbital tek elektronludur."
+  },
+  {
+   "id": 32,
+   "code": "KİM.9.1.5",
+   "topic": "Elektron Dizilimi",
+   "image": "/sorular/9-kimya-1/q32.svg",
+   "alt": "⚛️ Krom atomu 24 elektron",
+   "scenario": "Krom atomunun dizilimi beklenen kalıptan farklıdır.",
+   "question": "₂₄Cr için doğru dizilim hangisidir?",
+   "options": [
+    "[Ar] 3d⁶",
+    "[Ar] 3d³ 4s² 4p¹",
+    "[Ar] 4s² 4p⁴",
+    "[Ar] 3d⁵ 4s¹"
+   ],
+   "answer": 3,
+   "explanation": "Yarı dolu 3d⁵ düzeni ek kararlılık sağlar."
+  },
+  {
+   "id": 33,
+   "code": "KİM.9.1.6",
+   "topic": "Periyodik Tabloda Yer Bulma",
+   "image": "/sorular/9-kimya-1/q33.svg",
+   "alt": "1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 X Y Z İlk dört periyot",
+   "scenario": "X, Y ve Z elementleri periyodik tabloda işaretlenmiştir.",
+   "question": "Hangisi 3. periyot, 17. gruptadır?",
+   "options": [
+    "X",
+    "Z",
+    "Y",
+    "X ve Z"
+   ],
+   "answer": 2,
+   "explanation": "Periyot satır, grup sütundur."
+  },
+  {
+   "id": 34,
+   "code": "KİM.9.1.6",
+   "topic": "Periyodik Tabloda Yer Bulma",
+   "image": "/sorular/9-kimya-1/q34.svg",
+   "alt": "1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 K L M Harfler gerçek element sembolü değildir.",
+   "scenario": "Aynı tabloda K, L ve M elementleri işaretlenmiştir.",
+   "question": "Hangi iki element aynı gruptadır?",
+   "options": [
+    "K ve L",
+    "L ve M",
+    "Hiçbiri",
+    "K ve M"
+   ],
+   "answer": 3,
+   "explanation": "K ve M aynı sütundadır."
+  },
+  {
+   "id": 35,
+   "code": "KİM.9.1.6",
+   "topic": "Periyodik Tabloda Yer Bulma",
+   "image": "/sorular/9-kimya-1/q35.svg",
+   "alt": "Son katman: 3s² 3p³",
+   "scenario": "Bir elementin elektron dizilimi 1s² 2s² 2p⁶ 3s² 3p³ şeklindedir.",
+   "question": "Periyodu ve grubu nedir?",
+   "options": [
+    "3. periyot, 3. grup",
+    "5. periyot, 13. grup",
+    "2. periyot, 15. grup",
+    "3. periyot, 15. grup"
+   ],
+   "answer": 3,
+   "explanation": "En büyük n = 3; grup 12 + 3 = 15."
+  },
+  {
+   "id": 36,
+   "code": "KİM.9.1.6",
+   "topic": "Periyodik Tabloda Yer Bulma",
+   "image": "/sorular/9-kimya-1/q36.svg",
+   "alt": "[Ar] 3d⁶ 4s² Aufbau sırasında son yerleşen: 3d",
+   "scenario": "Dizilimi [Ar] 3d⁶ 4s² olan element inceleniyor.",
+   "question": "Bloğu ve grubu hangisidir?",
+   "options": [
+    "d bloku, 8. grup",
+    "s bloku, 2. grup",
+    "d bloku, 6. grup",
+    "p bloku, 18. grup"
+   ],
+   "answer": 0,
+   "explanation": "d blokunda grup 6 + 2 = 8."
+  },
+  {
+   "id": 37,
+   "code": "KİM.9.1.6",
+   "topic": "Periyodik Tabloda Yer Bulma",
+   "image": "/sorular/9-kimya-1/q37.svg",
+   "alt": "Atom numarası Önceki soy gaz 20 Ar (18)",
+   "scenario": "Atom numarası 20 olan element için adres aranıyor.",
+   "question": "Doğru adres hangisidir?",
+   "options": [
+    "3. periyot, 2. grup",
+    "4. periyot, 2. grup",
+    "4. periyot, 12. grup",
+    "2. periyot, 4. grup"
+   ],
+   "answer": 1,
+   "explanation": "[Ar] 4s²."
+  },
+  {
+   "id": 38,
+   "code": "KİM.9.1.6",
+   "topic": "Periyodik Tabloda Yer Bulma",
+   "image": "/sorular/9-kimya-1/q38.svg",
+   "alt": "1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 X İlk dört periyot",
+   "scenario": "İşaretli X elementi son sütundadır.",
+   "question": "X'in ait olduğu grubun adı nedir?",
+   "options": [
+    "Soy gazlar",
+    "Halojenler",
+    "Alkali metaller",
+    "Toprak alkali metaller"
+   ],
+   "answer": 0,
+   "explanation": "18. grup soy gazlardır."
+  },
+  {
+   "id": 39,
+   "code": "KİM.9.1.7",
+   "topic": "İyon Oluşumu",
+   "image": "/sorular/9-kimya-1/q39.svg",
+   "alt": "11 p⁺ X Mavi noktalar elektronlardır.",
+   "scenario": "Çekirdeğinde 11 proton bulunan bir türün katman modeli verilmiştir.",
+   "question": "Bu tür hangi gösterimle ifade edilir?",
+   "options": [
+    "X⁻",
+    "X²⁺",
+    "Nötr X",
+    "X⁺"
+   ],
+   "answer": 3,
+   "explanation": "11 proton ve 10 elektron: yük +1."
+  },
+  {
+   "id": 40,
+   "code": "KİM.9.1.7",
+   "topic": "İyon Oluşumu",
+   "image": "/sorular/9-kimya-1/q40.svg",
+   "alt": "9 p⁺ Y Mavi noktalar elektronlardır.",
+   "scenario": "Çekirdeğinde 9 proton bulunan bir atom elektron alarak yandaki duruma gelmiştir.",
+   "question": "Oluşan tür hangisidir?",
+   "options": [
+    "Y⁻ anyonu",
+    "Y⁺ katyonu",
+    "Y²⁻ anyonu",
+    "Nötr Y atomu"
+   ],
+   "answer": 0,
+   "explanation": "9 proton ve 10 elektron: yük −1."
+  },
+  {
+   "id": 41,
+   "code": "KİM.9.1.7",
+   "topic": "İyon Oluşumu",
+   "image": "/sorular/9-kimya-1/q41.svg",
+   "alt": "₁₃Al 3 elektron verir Al³⁺",
+   "scenario": "₁₃Al atomu 3 elektron veriyor.",
+   "question": "Al³⁺ iyonunda kaç elektron vardır?",
+   "options": [
+    "13",
+    "16",
+    "3",
+    "10"
+   ],
+   "answer": 3,
+   "explanation": "13 − 3 = 10."
+  },
+  {
+   "id": 42,
+   "code": "KİM.9.1.7",
+   "topic": "İyon Oluşumu",
+   "image": "/sorular/9-kimya-1/q42.svg",
+   "alt": "Tür Atom numarası O²⁻ 8 Na⁺ 11 Mg²⁺ 12 Cl⁻ 17",
+   "scenario": "Dört tür karşılaştırılıyor.",
+   "question": "Hangisi diğerleriyle izoelektronik değildir?",
+   "options": [
+    "O²⁻",
+    "Na⁺",
+    "Mg²⁺",
+    "Cl⁻"
+   ],
+   "answer": 3,
+   "explanation": "Cl⁻ 18 elektronlu, diğerleri 10 elektronludur."
+  },
+  {
+   "id": 43,
+   "code": "KİM.9.1.7",
+   "topic": "İyon Oluşumu",
+   "image": "/sorular/9-kimya-1/q43.svg",
+   "alt": "Fe: [Ar] 3d⁶ 4s² 2 elektron uzaklaştırılır",
+   "scenario": "₂₆Fe atomunun dizilimi [Ar] 3d⁶ 4s² şeklindedir.",
+   "question": "Fe²⁺ iyonunun dizilimi hangisidir?",
+   "options": [
+    "[Ar] 3d⁴ 4s²",
+    "[Ar] 3d⁵ 4s¹",
+    "[Ar] 3d⁶",
+    "[Ar] 3d⁸"
+   ],
+   "answer": 2,
+   "explanation": "Elektronlar önce 4s'den ayrılır."
+  },
+  {
+   "id": 44,
+   "code": "KİM.9.1.7",
+   "topic": "İyon Oluşumu",
+   "image": "/sorular/9-kimya-1/q44.svg",
+   "alt": "Element Değerlik elektronu ₁₂Mg 2 ₈O 6",
+   "scenario": "Magnezyum ve oksijen atomlarının iyonlaşması inceleniyor.",
+   "question": "Genellikle hangi iyonlar oluşur?",
+   "options": [
+    "Mg²⁻ ve O²⁺",
+    "Mg²⁺ ve O²⁻",
+    "Mg⁺ ve O⁻",
+    "Mg⁶⁺ ve O⁶⁻"
+   ],
+   "answer": 1,
+   "explanation": "Mg iki elektron verir, O iki elektron alır."
+  },
+  {
+   "id": 45,
+   "code": "KİM.9.1.8",
+   "topic": "Periyodik Özellikler",
+   "image": "/sorular/9-kimya-1/q45.svg",
+   "alt": "1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 X Y Z Harfler gerçek element sembolü değildir.",
+   "scenario": "X, Y ve Z aynı grupta işaretlenmiştir.",
+   "question": "Atom yarıçapları büyükten küçüğe nasıl sıralanır?",
+   "options": [
+    "X > Y > Z",
+    "Y > Z > X",
+    "X = Y = Z",
+    "Z > Y > X"
+   ],
+   "answer": 3,
+   "explanation": "Grupta aşağı indikçe katman sayısı artar."
+  },
+  {
+   "id": 46,
+   "code": "KİM.9.1.8",
+   "topic": "Periyodik Özellikler",
+   "image": "/sorular/9-kimya-1/q46.svg",
+   "alt": "1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 K L M Harfler gerçek element sembolü değildir.",
+   "scenario": "K, L ve M aynı periyotta işaretlenmiştir.",
+   "question": "Atom yarıçapı en büyük olan genellikle hangisidir?",
+   "options": [
+    "K",
+    "L",
+    "M",
+    "Üçü eşittir"
+   ],
+   "answer": 0,
+   "explanation": "Periyotta sağa gidildikçe yarıçap genellikle azalır."
+  },
+  {
+   "id": 47,
+   "code": "KİM.9.1.8",
+   "topic": "Periyodik Özellikler",
+   "image": "/sorular/9-kimya-1/q47.svg",
+   "alt": "520 Li 900 Be 801 B 1086 C Soldan sağa atom numarası artar.",
+   "scenario": "Ardışık dört 2. periyot elementinin 1. iyonlaşma enerjileri verilmiştir (kJ/mol).",
+   "question": "Grafikte genel artış eğiliminden sapma hangi geçişte görülür?",
+   "options": [
+    "Li'den Be'ye",
+    "Be'den B'ye",
+    "B'den C'ye",
+    "Hiç sapma yoktur"
+   ],
+   "answer": 1,
+   "explanation": "Be'den B'ye geçişte enerji azalır."
+  },
+  {
+   "id": 48,
+   "code": "KİM.9.1.8",
+   "topic": "Periyodik Özellikler",
+   "image": "/sorular/9-kimya-1/q48.svg",
+   "alt": "🧲 Atom 1 bağ elektronlarını çeker 🧲 Atom 2 bağ elektronlarını çeker",
+   "scenario": "Bir bağda iki atomun ortak elektronları çekme eğilimi karşılaştırılıyor.",
+   "question": "Bu özelliğin adı nedir?",
+   "options": [
+    "İyonlaşma enerjisi",
+    "Elektronegatiflik",
+    "Kütle numarası",
+    "Atom numarası"
+   ],
+   "answer": 1,
+   "explanation": "Bağ elektronlarını çekme eğilimi elektronegatifliktir."
+  },
+  {
+   "id": 49,
+   "code": "KİM.9.1.8",
+   "topic": "Periyodik Özellikler",
+   "image": "/sorular/9-kimya-1/q49.svg",
+   "alt": "1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 K L M N Harfler gerçek element sembolü değildir.",
+   "scenario": "İşaretli elementlerin elektronegatiflikleri karşılaştırılıyor.",
+   "question": "En yüksek elektronegatiflik hangisinde beklenir?",
+   "options": [
+    "L",
+    "K",
+    "M",
+    "N"
+   ],
+   "answer": 0,
+   "explanation": "Elektronegatiflik genellikle sağa ve yukarı doğru artar."
+  },
+  {
+   "id": 50,
+   "code": "KİM.9.1.8",
+   "topic": "Periyodik Özellikler",
+   "image": "/sorular/9-kimya-1/q50.svg",
+   "alt": "Gaz hâlinde nötr X atomu Enerji verilir Bir elektron kopar",
+   "scenario": "X(g) + enerji → X⁺(g) + e⁻ olayı için enerji ölçülüyor.",
+   "question": "Ölçülen nicelik hangisidir?",
+   "options": [
+    "Elektronegatiflik",
+    "1. iyonlaşma enerjisi",
+    "Atom yarıçapı",
+    "Çekirdek enerjisi"
+   ],
+   "answer": 1,
+   "explanation": "Gaz hâlindeki atomdan ilk elektronu koparma enerjisidir."
+  }
+ ]
+}
