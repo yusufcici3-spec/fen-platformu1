@@ -50,6 +50,7 @@ export const ANIMATIONS_7 = [
   { title: "Solunum Sistemi", href: "/animasyonlar/7/solunum-sistemi", icon: "🫁", category: "VÜCUDUMUZ" },
   { title: "Solunum Sistemi 3D", href: "/animasyonlar/7/solunum-sistemi-3d", icon: "🌬️", description: "Organlara yakınlaş, havanın yolunu izle ve soluk alıp vermeyi gözlemle.", category: "VÜCUDUMUZ" },
   { title: "Boşaltım Sistemi", href: "/animasyonlar/7/bosaltim-sistemi", icon: "🫘", category: "VÜCUDUMUZ" },
+  { title: "Boşaltım Sistemi 3D", href: "/animasyonlar/7/bosaltim-sistemi-3d", icon: "💧", description: "Organlara yakınlaş, idrarın yolunu izle ve organların görevlerini öğren.", category: "VÜCUDUMUZ" },
   { title: "Elektroskop Laboratuvarı", href: "/animasyonlar/7/elektroskop", icon: "⚡", description: "Yükleri yaklaştır, dokundur ve etki ile elektriklenme basamaklarını uygula.", category: "ELEKTRİKLENME" },
   { title: "Passafenola 7", href: "/animasyonlar/7/passafenola7", icon: "🎯", category: "EĞİTİCİ OYUN" },
   { title: "Fen Futbolu 7", href: "/animasyonlar/7/fen-futbolu", icon: "⚽", category: "EĞİTİCİ OYUN" },

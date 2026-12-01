@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Boşaltım Sistemi 3D</title>
+<style>
+*{box-sizing:border-box;margin:0}
+body{background:radial-gradient(circle at 50% 30%,#0b3a7d,#050c2c 75%);color:#eaf6ff;font-family:system-ui,sans-serif;min-height:100vh;display:flex;flex-direction:column;align-items:center;padding:10px;gap:8px}
+.bar{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;max-width:640px}
+h1{font-size:18px}
+button{font:inherit;font-size:14px;font-weight:600;color:#eaf6ff;background:#ffffff18;border:1px solid #7fe3ff66;border-radius:99px;padding:7px 12px;cursor:pointer}
+button.on{background:#4fd8ee;color:#062038}
+svg{width:100%;max-width:640px;height:min(46vh,720px);touch-action:manipulation}
+#info{width:100%;max-width:640px;background:#ffffff14;border:1px solid #7fe3ff44;border-radius:16px;padding:12px;line-height:1.45;min-height:112px;font-size:15px}
+.org{cursor:pointer;outline:none}
+.org .glow{fill:#ffe100;fill-opacity:0;stroke:#ffe100;stroke-width:5;stroke-opacity:0;stroke-linejoin:round;stroke-linecap:round}
+.org.lit .glow{fill-opacity:.4;stroke-opacity:1;animation:g 1.2s ease-in-out infinite}
+.org .line.glow{fill:none;stroke-width:14}
+.org.lit .line.glow{stroke-opacity:.8}
+.org:focus-visible .glow{stroke-opacity:1}
+@keyframes g{50%{opacity:.45}}
+text{fill:#fff;font-weight:700;paint-order:stroke;stroke:#000c;stroke-linejoin:round;pointer-events:none}
+.noname .tag{display:none}
+#info ul{padding-left:18px}#info li{margin-top:3px}
+</style>
+</head>
+<body>
+<h1>Boşaltım Sistemi 3D</h1>
+<div class="bar" id="nav"></div>
+<svg id="s" role="img" aria-label="Boşaltım sistemi"></svg>
+<div class="bar" id="steps"></div>
+<div id="info" aria-live="polite"></div>
+<script>
+const $=q=>document.querySelector(q),$$=q=>[...document.querySelectorAll(q)];
+// shape koordinatları vucut.jpg pikselleridir; tags: [yazı, yazıX, yazıY, hedefX, hedefY] organ resmi pikselleridir
+const organs={
+bobrek:{name:'Böbrekler',size:[1536,1024],at:[599,520],shape:'<path class="glow" d="M491 520a36 56 0 1 0 72 0a36 56 0 1 0 -72 0ZM636 520a36 56 0 1 0 72 0a36 56 0 1 0 -72 0Z"/>',
+ tags:[['Böbrek üstü bezi',768,110,560,200],['Atardamar',768,330,645,445],['Toplardamar',768,690,665,535],['İdrar borusu',768,880,605,760],['Böbrek',190,960,300,720]]},
+ureter:{name:'İdrar borusu (üreter)',size:[1199,1312],at:[599,640],shape:'<path class="glow line" d="M553 528Q572 555 553 625Q530 690 568 712M646 528Q627 555 646 625Q668 690 630 712"/>',
+ tags:[['İdrar borusu',190,420,375,500],['İdrar borusu',1010,420,825,500],['İdrar kesesi',950,1230,700,1130]]},
+mesane:{name:'İdrar kesesi (mesane)',size:[1536,1024],at:[599,732],shape:'<ellipse class="glow" cx="599" cy="731" rx="41" ry="34"/>',
+ tags:[['İdrar borusu',180,150,385,130],['Kaslı duvar',1340,640,1115,450],['İdrar kesesi',230,700,600,450],['İdrar kanalı',1150,920,785,890]]},
+kanal:{name:'İdrar kanalı (üretra)',size:[1536,1024],at:[599,785],shape:'<path class="glow line" d="M599 765V803"/>',
+ tags:[['İdrar kesesi',260,420,600,300],['İdrar kanalı',1150,800,795,800]]}
+};
+const full='340 280 520 580';
+const tasks={
+kan:['Atık madde taşıyan kan, böbrek atardamarı ile böbreğe gelir.'],
+bobrek:['Kanı süzerek üre, fazla su ve tuz gibi maddeleri ayırır ve idrar oluşturur.','Süzme işini nefron adı verilen küçük birimler yapar.','Vücudun su ve mineral dengesini korumaya yardım eder.','Temizlenen kan toplardamarla böbrekten çıkar.','Üstündeki sarı yapı böbrek üstü bezidir; boşaltım sisteminin organı değildir.'],
+ureter:['Böbrekte oluşan idrarı idrar kesesine taşır.','Her böbrekten bir idrar borusu çıkar.'],
+mesane:['İdrarı dışarı atılana kadar depolar.','Dolunca idrar yapma isteği oluşur.'],
+kanal:['İdrarı idrar kesesinden vücut dışına atar.']};
+const info=(k,title)=>$('#info').innerHTML=`<b>${title}</b><br><i>Görevleri:</i><ul>${tasks[k].map(t=>`<li>${t}</li>`).join('')}</ul>`;
+// besinin yolu: her bölüm vucut.jpg üzerinde bir çizgidir
+const stages=[
+['kan','Kan gelir','M610 420V505L560 517',3000],
+['bobrek','Süzülme','M560 517Q535 485 512 505Q500 535 522 555Q545 555 553 530',4500],
+['ureter','İdrar borusu','M553 530Q572 555 553 625Q530 690 570 714',4000],
+['mesane','İdrar kesesi','M570 714Q640 715 625 740Q595 755 599 765',3500],
+['kanal','İdrar kanalı','M599 765V810',2500]];
+let cur='vucut',timer;
+const s=$('#s');
+const navItems=[['vucut','Vücut'],...Object.entries(organs).map(([k,o])=>[k,o.name])];
+$('#nav').innerHTML=navItems.map(([k,n])=>`<button data-v="${k}">${n}</button>`).join('')+'<button id="names" class="on">Adlar</button>';
+function body(){
+ s.setAttribute('viewBox',full);
+ s.innerHTML='<image href="vucut.jpg" width="1199" height="1312"/>'+['bobrek','ureter','mesane','kanal'].map(k=>`<g class="org" data-o="${k}" tabindex="0" role="button" aria-label="${organs[k].name}" style="pointer-events:all">${organs[k].shape}</g>`).join('')+'<g id="label" class="tag" style="pointer-events:none"></g><circle id="food" r="9" fill="#7ff6ff" stroke="#fff" stroke-width="3" style="display:none"/>';
+ $$('.org').forEach(g=>{g.onclick=()=>zoom(g.dataset.o);g.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();zoom(g.dataset.o)}}});
+}
+function detail(k){
+ const o=organs[k],[W,H]=o.size,f=Math.max(W,H*.75)/24;
+ s.setAttribute('viewBox',`0 0 ${W} ${H}`);
+ s.innerHTML=`<image href="${k}.jpg" width="${W}" height="${H}"/>`+o.tags.map(([t,x,y,px,py])=>{const w=t.length*f*.58/2,cx=Math.min(Math.max(x,w+8),W-w-8);return `<g class="tag"><path d="M${cx} ${y-f/3}L${px} ${py}" stroke="#ffe66d" stroke-width="${f/8}" fill="none"/><circle cx="${px}" cy="${py}" r="${f/5}" fill="#ffe66d"/><text x="${cx}" y="${y}" text-anchor="middle" style="font-size:${f}px;stroke-width:${f/4}px">${t}</text></g>`}).join('');
+}
+let raf,zraf,run=0;
+function stop(){run++;cancelAnimationFrame(raf);cancelAnimationFrame(zraf);$$('#steps button').forEach(b=>b.classList.remove('on'))}
+function show(k){
+ stop();cur=k;
+ $$('#nav [data-v]').forEach(b=>b.classList.toggle('on',b.dataset.v===k));
+ if(k==='vucut'){body();$('#info').innerHTML='<b>Boşaltım sistemi</b><br>Bir organa dokun, yakınlaşsın. "İdrarın yolunu izle" ile takip et. Deri, akciğerler ve kalın bağırsak da boşaltıma yardımcı olur.'}
+ else{detail(k);info(k,organs[k].name)}
+}
+// organa dokununca yumuşakça yaklaş, sonra yakın resmi aç
+function zoom(k){
+ if(cur!=='vucut')return show(k);
+ stop();const me=run,[x,y]=organs[k].at,from=s.getAttribute('viewBox').split(' ').map(Number),to=[x-90,y-110,180,220];let t0;
+ $$('.org').forEach(g=>g.classList.toggle('lit',g.dataset.o===k));info(k,organs[k].name);
+ const f=t=>{if(me!==run)return;t0??=t;const p=Math.min((t-t0)/900,1),e=p*p*(3-2*p);s.setAttribute('viewBox',from.map((v,i)=>v+(to[i]-v)*e).join(' '));
+  if(p<1)zraf=requestAnimationFrame(f);else{show(k);s.animate([{opacity:0,transform:'scale(.7)'},{opacity:1,transform:'none'}],{duration:400,easing:'ease-out'})}};
+ zraf=requestAnimationFrame(f);
+}
+// besinin yolculuğu
+function journey(first,single){
+ show('vucut');const me=run;
+ const NS='http://www.w3.org/2000/svg',food=$('#food');
+ const trails=stages.map(([, ,d])=>{const p=document.createElementNS(NS,'path');p.setAttribute('d',d);p.setAttribute('fill','none');p.setAttribute('stroke','#7ff6ff');p.setAttribute('stroke-width',6);p.setAttribute('stroke-linecap','round');p.style.pointerEvents='none';s.insertBefore(p,$('#label'));const len=p.getTotalLength();p.style.strokeDasharray=len;p.style.strokeDashoffset=len;return[p,len]});
+ trails.slice(0,first).forEach(([p])=>p.style.strokeDashoffset=0);
+ food.style.display='';s.appendChild(food);
+ const go=i=>{
+  const [k,name,,ms]=stages[i],[p,len]=trails[i];
+  $$('.org').forEach(g=>g.classList.toggle('lit',g.dataset.o===(k==='kan'?'bobrek':k)));
+  const m=p.getPointAtLength(len/2),tx=i%2?750:450;
+  $('#label').innerHTML=`<path d="M${tx} ${m.y-25}L${m.x} ${m.y}" stroke="#ffe66d" stroke-width="3"/><text x="${tx}" y="${m.y-30}" text-anchor="middle" style="font-size:26px;stroke-width:7px">${name}</text>`;
+  info(k,`${i+1}. ${name}`);$$('#steps [data-i]').forEach(b=>b.classList.toggle('on',+b.dataset.i===i));
+  let t0;const f=t=>{if(me!==run)return;t0??=t;const q=Math.min((t-t0)/ms,1),pt=p.getPointAtLength(q*len);food.setAttribute('cx',pt.x);food.setAttribute('cy',pt.y);p.style.strokeDashoffset=len*(1-q);
+   if(q<1)raf=requestAnimationFrame(f);else if(!single&&i<stages.length-1)go(i+1)};
+  raf=requestAnimationFrame(f)};
+ go(first);
+}
+$('#steps').innerHTML='<button data-play>▶ İdrarın yolunu izle</button>'+stages.map((x,i)=>`<button data-i="${i}" aria-label="${x[1]}">${i+1}</button>`).join('');
+$$('#steps [data-i]').forEach(b=>b.onclick=()=>journey(+b.dataset.i,true));
+$('#steps [data-play]').onclick=()=>journey(0);
+$$('#nav [data-v]').forEach(b=>b.onclick=()=>b.dataset.v==='vucut'?show('vucut'):zoom(b.dataset.v));
+$('#names').onclick=e=>{e.target.classList.toggle('on');s.classList.toggle('noname')};
+show('vucut');
+</script>
+</body>
+</html>
