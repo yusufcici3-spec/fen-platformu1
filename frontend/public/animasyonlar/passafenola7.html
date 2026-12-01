@@ -113,7 +113,7 @@ html.embedded .review{max-height:340px}
 <div class="app">
   <header>
     <h1>7. Sınıf Fen Bilimleri · Passafenola</h1>
-    <p>Uzay Araştırmaları &nbsp;•&nbsp; Kuvvet, İş ve Enerji</p>
+    <p>7 ÜNİTE · ÜNİTE SEÇEREK OYNA</p>
   </header>
 
   <main class="stage">
@@ -156,7 +156,7 @@ html.embedded .review{max-height:340px}
   <div class="modal">
     <h2>🎯 Passafenola'ya hoş geldin!</h2>
     <p>Her harf için bir soru gelir; cevap o harfle başlar. Doğru bilirsen harf yeşil, yanlışsa kırmızı olur. Pas geçtiğin sorular tur sonunda tekrar sorulur.</p>
-    <p><b>Konular:</b> Uzay Araştırmaları, Kuvvet, İş ve Enerji</p>
+    <p><b>Oynamak istediğin üniteleri seç:</b></p>\n    <div class="opts" id="unitOpts" style="max-width:620px;margin:12px auto"></div>\n    <p style="font-size:.85rem">Birden fazla ünite seçebilir veya tümünü işaretleyebilirsin.</p>
     <p style="margin-top:14px">Süreni seç:</p>
     <div class="opts" id="opts">
       <label><input type="radio" name="t" value="300"><span>5 dk</span></label>
@@ -185,76 +185,75 @@ html.embedded .review{max-height:340px}
 // MEB 7. sınıf Fen Bilimleri kazanımlarına göre:
 // Ünite 1: Uzay Araştırmaları (uzay teknolojileri, gözlem araçları, yıldızların yaşamı; yıldız, takımyıldız, galaksi, evren)
 // Ünite 2: Kuvvet, İş ve Enerji İlişkisi / Enerji Dönüşümleri (iş, kinetik ve potansiyel enerji, joule, ısı)
-const UNITS = { 1: "1. Ünite · Uzay Araştırmaları", 2: "2. Ünite · Kuvvet, İş ve Enerji" };
+const UNITS = {
+  1:"1. Ünite · Güneş Sistemi ve Ötesi",
+  2:"2. Ünite · Hücre ve Bölünmeler",
+  3:"3. Ünite · Kuvvet ve Enerji",
+  4:"4. Ünite · Saf Madde ve Karışımlar",
+  5:"5. Ünite · Işığın Madde ile Etkileşimi",
+  6:"6. Ünite · Canlılarda Üreme, Büyüme ve Gelişme",
+  7:"7. Ünite · Elektrik Devreleri"
+};
+let Q = [
+{l:"A",unit:1,a:"Astronot",alt:[],q:"Uzay araçlarıyla uzaya giden, özel eğitim almış kişiye ne denir?",note:"Astronotlar uzay görevleri için özel eğitim alır."},
+{l:"B",unit:1,a:"Bulutsu",alt:["Nebula"],q:"Yıldızların oluştuğu gaz ve toz bulutlarına ne denir?",note:"Bulutsular yıldız oluşum bölgeleridir."},
+{l:"C",unit:1,a:"Çekim",alt:["Kütle çekimi"],q:"Gezegenleri Güneş çevresinde, uyduları gezegen çevresinde tutan kuvvet nedir?",note:"Kütle çekimi gök cisimlerinin hareketinde etkilidir."},
+{l:"D",unit:1,a:"Dürbün",alt:[],q:"Uzak gök cisimlerini daha yakından gözlemlemek için kullanılan iki mercekli araca ne denir?",note:"Dürbün gözlem araçlarından biridir."},
+{l:"E",unit:1,a:"Evren",alt:[],q:"Galaksileri, yıldızları ve tüm gök cisimlerini kapsayan bütünün adı nedir?",note:"Evren, var olan tüm uzay ve maddeyi kapsar."},
+{l:"F",unit:1,a:"Galaksi",alt:["Gök ada"],q:"Milyarlarca yıldızdan oluşan dev yıldız topluluğuna ne denir? Cevap G harfiyle başlar.",note:"Samanyolu bir galaksidir."},
+{l:"G",unit:1,a:"Gözlemevi",alt:["Rasathane"],q:"Gök cisimlerinin teleskoplarla düzenli olarak incelendiği merkeze ne denir?",note:"Gözlemevleri ışık kirliliğinin az olduğu yerlere kurulur."},
 
-const Q = [
-  { l: "A", unit: 1, a: "Astronot", alt: ["Astronotlar"],
-    q: "Uzay araçlarıyla uzaya giden, özel eğitim almış kişiye ne denir? Alper Gezeravcı, Türkiye'nin ilk ... olarak uzaya gitti.",
-    note: "Alper Gezeravcı 2024'te Uluslararası Uzay İstasyonu'na gitti." },
-  { l: "B", unit: 1, a: "Beyaz cüce", alt: ["Beyaz cüce yıldız"],
-    q: "Güneş gibi orta kütleli yıldızların yaşamlarının sonunda geriye kalan küçük, sıcak ve yoğun çekirdeğe ne denir? (İki kelime)",
-    note: "Güneş de ömrünün sonunda bir beyaz cüceye dönüşecek." },
-  { l: "C", unit: 2, a: "Cisim", alt: ["Cisimler"],
-    q: "Fiziksel anlamda iş yapılırken kuvvetin uygulandığı ve yer değiştiren varlığa ne denir? (Bir kutu, bir top ya da bir araba gibi)",
-    note: "İş yapılabilmesi için cismin kuvvet yönünde yer değiştirmesi gerekir." },
-  { l: "D", unit: 2, a: "Dönüşüm", alt: ["Enerji dönüşümü", "Dönüşüm"],
-    q: "Enerjinin bir türden başka bir türe geçmesine enerji ... denir. Boşluğu doldur.",
-    note: "Enerji yoktan var edilemez, vardan yok edilemez; yalnızca dönüşür." },
-  { l: "E", unit: 1, a: "Evren", alt: [],
-    q: "Tüm galaksileri, yıldızları, gezegenleri, gazı ve tozu kapsayan en büyük yapıya ne denir?",
-    note: "Yıldız → galaksi → evren şeklinde büyür." },
-  { l: "F", unit: 2, a: "Fren", alt: [],
-    q: "Hareket eden bir aracı durdurmak için kullanılan ve hareket enerjisini sürtünmeyle ısıya dönüştüren sistem hangisidir?",
-    note: "Fren yapınca hareket enerjisinin büyük kısmı ısı enerjisine dönüşür." },
-  { l: "G", unit: 1, a: "Galaksi", alt: [],
-    q: "Milyarlarca yıldızın, gazın ve tozun kütle çekimiyle bir arada tutulduğu dev topluluğa ne denir?",
-    note: "Güneş Sistemi, Samanyolu galaksisinin içindedir." },
-  { l: "H", unit: 2, a: "Hız", alt: ["Sürat"],
-    q: "Kinetik enerji, cismin kütlesinin yanı sıra hangi büyüklüğe de bağlıdır? (Birim zamandaki yer değiştirme)",
-    note: "Kütle ve hız arttıkça kinetik enerji artar." },
-  { l: "İ", unit: 2, a: "İş", alt: ["Fiziksel iş"],
-    q: "Bir cisme uygulanan kuvvet ile cismin kuvvet yönündeki yer değiştirmesine bağlı olan, birimi joule olan büyüklüğe ne denir?",
-    note: "İş = kuvvet × yer değiştirme; yer değiştirme yoksa fiziksel iş de yoktur." },
-  { l: "K", unit: 2, a: "Kinetik enerji", alt: ["Kinetik"],
-    q: "Hareket halindeki cisimlerin sahip olduğu enerjiye ne denir? (İki kelime)",
-    note: "Kinetik enerji hareket enerjisidir." },
-  { l: "L", unit: 2, a: "Lastik", alt: ["Lastik bant"],
-    q: "Bir sapanda gerilen ve bırakılınca taşı fırlatan esnek malzemeye ne denir? Gerildiğinde esneklik potansiyel enerjisi depolar.",
-    note: "Gerilmiş lastik esneklik potansiyel enerjisi depolar." },
-  { l: "M", unit: 2, a: "Mekanik enerji", alt: ["Mekanik"],
-    q: "Bir cismin kinetik ve potansiyel enerjilerinin toplamına ne denir? (İki kelime)",
-    note: "Sürtünmesiz ortamda mekanik enerji korunur." },
-  { l: "N", unit: 1, a: "Nebula", alt: ["Bulutsu"],
-    q: "Yıldızların doğduğu, gaz ve tozdan oluşan dev bulutlara ne denir?",
-    note: "Türkçesi \"bulutsu\"dur." },
-  { l: "O", unit: 1, a: "Optik", alt: ["Optik teleskop"],
-    q: "Görünür ışığı toplayarak gök cisimlerini inceleyen teleskop türüne ... teleskop denir. Boşluğu doldur.",
-    note: "Optik teleskoplar ışığı mercek ya da aynayla toplar." },
-  { l: "P", unit: 2, a: "Potansiyel enerji", alt: ["Potansiyel", "Çekim potansiyel enerjisi"],
-    q: "Cismin yerden yüksekliğinden ya da şeklinden dolayı sahip olduğu depolanmış enerjiye ne denir? (İki kelime)",
-    note: "Çekim ve esneklik potansiyel enerjisi olmak üzere iki türü vardır." },
-  { l: "R", unit: 1, a: "Roket", alt: [],
-    q: "Uyduları, uzay araçlarını ve astronotları Dünya'nın dışına taşıyan, yakıtla çalışan araç hangisidir?",
-    note: "Roketler itiş gücüyle uzay araçlarını yörüngeye çıkarır." },
-  { l: "S", unit: 1, a: "Süpernova", alt: [],
-    q: "Kütlesi çok büyük bir yıldızın yaşamının sonunda gerçekleşen dev patlamaya ne denir?",
-    note: "Süpernova sonrası nötron yıldızı ya da kara delik oluşabilir." },
-  { l: "T", unit: 1, a: "Takımyıldız", alt: ["Takım yıldız"],
-    q: "Gökyüzünde birbirine yakın görünen yıldızların hayali çizgilerle birleştirilmesiyle oluşan şekillere ne denir?",
-    note: "Büyükayı ve Orion bilinen takımyıldızlardır." },
-  { l: "U", unit: 1, a: "Uydu", alt: ["Yapay uydu"],
-    q: "Dünya'nın çevresinde dolanarak haberleşme, hava tahmini ve gözlem gibi görevler yapan uzay aracına ne denir?",
-    note: "Türksat 6A, Türkiye'nin yerli haberleşme uydusudur." },
-  { l: "V", unit: 1, a: "Voyager", alt: ["Voyager 1", "Voyager 2"],
-    q: "NASA'nın 1977'de gönderdiği, Güneş Sistemi'nin dışına ulaşan ünlü insansız uzay sondasının adı nedir?",
-    note: "Uzay sondaları başka gök cisimlerine gönderilen insansız araçlardır." },
-  { l: "Z", unit: 2, a: "Zemin", alt: ["Yer"],
-    q: "Çekim potansiyel enerjisi hesaplanırken yüksekliğin ölçülmeye başlandığı düzey (yer) neresidir?",
-    note: "Cisim zeminden ne kadar yüksekteyse çekim potansiyel enerjisi o kadar büyüktür." }
+{l:"A",unit:2,a:"Ana hücre",alt:["Ana hücre"],q:"Mitoz bölünme sonucunda oluşan hücrelerin kaynaklandığı başlangıç hücresine ne denir?",note:"Mitozda ana hücreden iki yeni hücre oluşur."},
+{l:"B",unit:2,a:"Büyüme",alt:[],q:"Canlılarda hücre sayısının ve/veya hücre hacminin artmasına ne denir?",note:"Çok hücreli canlılarda büyümede mitoz etkilidir."},
+{l:"C",unit:2,a:"Çekirdek",alt:[],q:"Hücrenin yönetim merkezi olan ve kalıtsal bilgiyi taşıyan yapı nedir?",note:"Çekirdekte DNA bulunur."},
+{l:"D",unit:2,a:"DNA",alt:["Deoksiribonükleik asit"],q:"Kalıtsal bilgiyi taşıyan molekülün kısa adı nedir?",note:"DNA genleri, genler kalıtsal özellikleri belirler."},
+{l:"E",unit:2,a:"Eşeyli üreme",alt:[],q:"Dişi ve erkek üreme hücrelerinin birleşmesiyle gerçekleşen üreme çeşidi nedir?",note:"Eşeyli üreme kalıtsal çeşitlilik sağlar."},
+{l:"F",unit:2,a:"Farklılaşma",alt:["Hücre farklılaşması"],q:"Hücrelerin belirli görevleri yapmak üzere yapı ve işlev bakımından özelleşmesine ne denir?",note:"Farklılaşma ile doku ve organlar oluşur."},
+{l:"G",unit:2,a:"Gen",alt:["Genler"],q:"DNA üzerinde belirli bir özelliğin kalıtsal bilgisini taşıyan bölüme ne denir?",note:"Genler DNA'nın görev birimleridir."},
+
+{l:"A",unit:3,a:"Ağırlık",alt:[],q:"Bir cisme etki eden yer çekimi kuvvetine ne denir?",note:"Ağırlık dinamometre ile ölçülür."},
+{l:"B",unit:3,a:"Bileşke kuvvet",alt:["Net kuvvet"],q:"Bir cisme etki eden kuvvetlerin yaptığı toplam etkiye ne denir?",note:"Aynı yönlü kuvvetler toplanır, zıt yönlüler çıkarılır."},
+{l:"C",unit:3,a:"Cisim",alt:[],q:"Kuvvetin etkileyebildiği madde parçasına genel olarak ne denir?",note:"Kuvvet cismin hızını, yönünü veya şeklini değiştirebilir."},
+{l:"D",unit:3,a:"Dinamometre",alt:[],q:"Kuvveti ölçmek için kullanılan yaylı ölçüm aracının adı nedir?",note:"Kuvvetin birimi Newton'dur."},
+{l:"E",unit:3,a:"Enerji",alt:[],q:"İş yapabilme yeteneğine ne denir?",note:"Enerji farklı türlerde bulunur ve dönüşebilir."},
+{l:"F",unit:3,a:"Fiziksel iş",alt:["İş"],q:"Kuvvet uygulanan cisim kuvvet doğrultusunda yer değiştirirse fiziksel olarak ne yapılmış olur?",note:"Yer değiştirme yoksa fiziksel anlamda iş yapılmaz."},
+{l:"G",unit:3,a:"Güç",alt:[],q:"Birim zamanda yapılan iş miktarına ne denir?",note:"Gücün SI birimi watt'tır."},
+
+{l:"A",unit:4,a:"Alaşım",alt:[],q:"En az biri metal olan elementlerin karıştırılmasıyla elde edilen homojen karışıma ne denir?",note:"Pirinç ve bronz alaşımlara örnektir."},
+{l:"B",unit:4,a:"Bileşik",alt:[],q:"Farklı element atomlarının belirli oranlarda kimyasal bağla birleşmesiyle oluşan saf madde nedir?",note:"Su ve sofra tuzu bileşiktir."},
+{l:"C",unit:4,a:"Çözelti",alt:[],q:"Çözücü ve çözünen maddeden oluşan homojen karışıma ne denir?",note:"Tuzlu su bir çözeltidir."},
+{l:"D",unit:4,a:"Damıtma",alt:[],q:"Sıvı karışımların kaynama noktası farkından yararlanılarak ayrılmasına ne denir?",note:"Damıtma sıvıların ayrılmasında kullanılır."},
+{l:"E",unit:4,a:"Element",alt:[],q:"Aynı tür atomlardan oluşan saf maddeye ne denir?",note:"Demir, oksijen ve altın elementtir."},
+{l:"F",unit:4,a:"Filtrasyon",alt:["Süzme"],q:"Katı-sıvı heterojen karışımların süzgeç yardımıyla ayrılması işlemine ne denir?",note:"Kumlu su süzme ile ayrılabilir."},
+{l:"G",unit:4,a:"Geri dönüşüm",alt:[],q:"Atıkların işlenerek yeniden ham madde veya ürüne dönüştürülmesine ne denir?",note:"Geri dönüşüm kaynakların korunmasına katkı sağlar."},
+
+{l:"A",unit:5,a:"Ayna",alt:[],q:"Işığı düzgün biçimde yansıtan parlak yüzeye ne denir?",note:"Düz, çukur ve tümsek ayna çeşitleri vardır."},
+{l:"B",unit:5,a:"Beyaz ışık",alt:[],q:"Gökkuşağındaki renklerin tamamını içeren ışığa ne denir?",note:"Beyaz ışık prizmadan geçince renklere ayrılabilir."},
+{l:"C",unit:5,a:"Cisim",alt:[],q:"Işığın üzerine düşerek yansımasına veya soğurulmasına neden olan nesneye ne denir?",note:"Cisimler ışığı farklı oranlarda yansıtır ve soğurur."},
+{l:"D",unit:5,a:"Dağılma",alt:["Işığın dağılması"],q:"Işığın pürüzlü yüzeylerden farklı yönlere yansımasına ne denir?",note:"Pürüzlü yüzeylerde dağınık yansıma gerçekleşir."},
+{l:"E",unit:5,a:"Emilme",alt:["Soğurulma"],q:"Işık enerjisinin madde tarafından tutulmasına ne denir?",note:"Koyu renkli yüzeyler genellikle daha fazla ışık soğurur."},
+{l:"F",unit:5,a:"Frekans",alt:[],q:"Işık dalgalarının bir saniyedeki titreşim sayısına ne denir?",note:"Işığın rengi frekansıyla ilişkilidir."},
+{l:"G",unit:5,a:"Gölge",alt:[],q:"Işığın opak bir cisim tarafından engellenmesiyle oluşan karanlık bölgeye ne denir?",note:"Işık doğrusal yayıldığı için gölge oluşur."},
+
+{l:"A",unit:6,a:"Amip",alt:[],q:"Bölünerek çoğalan tek hücreli canlılardan biri hangisidir?",note:"Amip eşeysiz üreme ile çoğalabilir."},
+{l:"B",unit:6,a:"Başkalaşım",alt:["Metamorfoz"],q:"Bazı canlıların gelişirken larvadan ergine belirgin biçimde değişmesine ne denir?",note:"Kelebek ve kurbağada başkalaşım görülür."},
+{l:"C",unit:6,a:"Çimlenme",alt:[],q:"Uygun koşullarda tohumdan yeni bitkinin gelişmeye başlamasına ne denir?",note:"Çimlenme için su, uygun sıcaklık ve oksijen gerekir."},
+{l:"D",unit:6,a:"Döllenme",alt:[],q:"Dişi ve erkek üreme hücrelerinin birleşmesine ne denir?",note:"Döllenme sonucunda zigot oluşur."},
+{l:"E",unit:6,a:"Embriyo",alt:[],q:"Döllenmeden sonra gelişmeye başlayan canlı taslağına ne denir?",note:"Embriyo gelişerek yeni bireyi oluşturur."},
+{l:"F",unit:6,a:"Fetüs",alt:[],q:"İnsanda embriyonik gelişimin ilerleyen döneminde, organ taslakları belirginleşmiş gelişim evresine ne denir?",note:"Fetüs dönemi doğuma kadar devam eder."},
+{l:"G",unit:6,a:"Gamet",alt:["Üreme hücresi"],q:"Döllenmeye katılan sperm veya yumurta gibi üreme hücrelerine ne denir?",note:"Gametler mayoz bölünme ile oluşur."},
+
+{l:"A",unit:7,a:"Ampermetre",alt:["Amper metre"],q:"Elektrik devresinde akım şiddetini ölçen ölçü aleti nedir?",note:"Ampermetre devreye seri bağlanır."},
+{l:"B",unit:7,a:"Batarya",alt:[],q:"Birden fazla pilin bir araya gelmesiyle oluşan enerji kaynağına ne denir?",note:"Bataryalar elektrik enerjisi sağlar."},
+{l:"C",unit:7,a:"Çalışma",alt:["Elektrik devresi"],q:"Pil, ampul ve bağlantı kabloları gibi elemanlarla kurulan sisteme ne denir? Cevap C harfiyle başlamalı.",note:"Kapalı devrede elektrik akımı oluşabilir."},
+{l:"D",unit:7,a:"Devre",alt:["Elektrik devresi"],q:"Elektrik akımının dolaşabildiği kapalı iletken yolun kısa adı nedir?",note:"Açık devrede akım geçmez."},
+{l:"E",unit:7,a:"Elektrik akımı",alt:["Akım"],q:"Elektrik yüklerinin iletken içindeki düzenli hareketine ne denir?",note:"Akım ampermetre ile ölçülür."},
+{l:"F",unit:7,a:"Filaman",alt:[],q:"Ampulün ışık veren, üzerinden akım geçtiğinde ısınan ince tel kısmına ne denir?",note:"Günümüzde LED ampuller de yaygın olarak kullanılır."},
+{l:"G",unit:7,a:"Gerilim",alt:["Potansiyel fark"],q:"Elektrik yüklerini hareket ettiren enerji farkına ne denir?",note:"Gerilim voltmetre ile ölçülür."}
 ];
 
-const $ = id => document.getElementById(id);
-const N = Q.length;
+const ALL_QUESTIONS = Q;\nconst $ = id => document.getElementById(id);
+let N = Q.length;
 const MAX_HINTS = 3;
 
 // ---------- yardımcılar ----------
@@ -302,7 +301,7 @@ const sfx = {
 
 // ---------- halka ----------
 const ring = $("ring");
-const bubbles = Q.map((it, i) => {
+let bubbles = [];\nfunction buildBubbles() {\n  bubbles.forEach(b => b.remove());\n  bubbles = Q.map((it, i) => {
   const a = (-90 + i * 360 / N) * Math.PI / 180;
   const el = document.createElement("div");
   el.className = "b"; el.textContent = it.l;
@@ -462,7 +461,7 @@ function finish(reason) {
       " — " + esc(it.q) + "</small><small>💡 " + esc(it.note) + "</small></div></div>";
   }).join("");
   try {
-    const key = "passafenola7_best_" + limit, prev = parseInt(localStorage.getItem(key) || "-1", 10);
+    const key = "passafenola7_best_" + limit + "_" + Q.map(x=>x.unit).filter((v,i,a)=>a.indexOf(v)===i).join("-"), prev = parseInt(localStorage.getItem(key) || "-1", 10);
     if (c.ok > prev) localStorage.setItem(key, String(c.ok));
   } catch (e) {}
   sfx.end();
@@ -485,7 +484,7 @@ function confetti() {
 function showBest() {
   try {
     const sel = document.querySelector("input[name=t]:checked").value;
-    const b = localStorage.getItem("passafenola7_best_" + sel);
+    const chosen = [...document.querySelectorAll("#unitOpts input:checked")].map(x=>Number(x.value)).join("-");\n    const b = localStorage.getItem("passafenola7_best_" + sel + "_" + chosen);
     $("best").textContent = b !== null ? "Bu tarayıcıdaki en iyi sonucun: " + b + " / " + N : "";
   } catch (e) { $("best").textContent = ""; }
 }
@@ -513,7 +512,8 @@ $("bRestart").onclick = () => {
 document.querySelectorAll("input[name=t]").forEach(r => r.addEventListener("change", showBest));
 
 // ilk durum
-limit = 480; resetGame(); $("ans").disabled = true; $("panel").classList.add("blur"); showQuestion(); showBest();
+document.getElementById("unitOpts").innerHTML = Object.entries(UNITS).map(([id,name]) => '<label><input type="checkbox" value="'+id+'" checked><span>'+name+'</span></label>').join("");
+limit = 480; resetGame(); buildBubbles(); $("ans").disabled = true; $("panel").classList.add("blur"); showQuestion(); showBest();
 
 // ---------- site içine gömülü kullanım (iframe) ----------
 (function () {
