@@ -5,7 +5,7 @@ import styles from "./page.module.css";
 export const metadata = {
   title: "Passafenola 7 | 7. Sınıf Fen Bilimleri",
   description:
-    "Uzay Araştırmaları ile Kuvvet, İş ve Enerji ünitelerinden 21 harflik passaparola oyunu. Her harf için soruyu oku, cevabı yaz, süre bitmeden harfleri tamamla.",
+    "7. sınıf Fen Bilimleri'nin 7 ünitesinden seçim yaparak oynayabileceğin passaparola oyunu. Her harf için soruyu oku, cevabı yaz, süre bitmeden harfleri tamamla.",
 };
 
 export default function Passafenola7Page() {
@@ -21,10 +21,10 @@ export default function Passafenola7Page() {
         </nav>
 
         <header className={styles.hero}>
-          <span className={styles.eyebrow}>7. SINIF · UZAY ARAŞTIRMALARI · KUVVET, İŞ VE ENERJİ · OYUN</span>
+          <span className={styles.eyebrow}>7. SINIF · 7 ÜNİTE · OYUN</span>
           <h1>Passafenola 7</h1>
           <p>
-            Her harf için bir fen sorusu gelir; cevap o harfle başlar. Doğru bilirsen harf yeşile, yanlışsa
+            Girişte yedi üniteden istediğini veya birden fazlasını seçebilirsin. Seçtiğin ünitelere ait harf soruları gelir. Doğru bilirsen harf yeşile, yanlışsa
             kırmızıya döner. Bilmediğini pas geç, süre bitmeden turu tamamla. Oyun sonunda tüm soruların
             cevaplarını ve kısa bilgi notlarını inceleyebilirsin.
           </p>
