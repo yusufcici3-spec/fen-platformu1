@@ -316,7 +316,8 @@ function buildBubbles() {
   ring.appendChild(el);
   el.addEventListener("animationend", () => el.classList.remove("pop", "shake"));
   return el;
-});
+  });
+}
 
 // ---------- oyun durumu ----------
 let status, cur, elapsed, limit, hints, hintUsed, running, last, timerId, lastTickSec;
@@ -437,6 +438,14 @@ function tick() {
 }
 
 function startGame() {
+  const selectedUnits = [...document.querySelectorAll("#unitOpts input:checked")].map(x => Number(x.value));
+  if (!selectedUnits.length) {
+    $("best").textContent = "Devam etmek için en az bir ünite seçmelisin.";
+    return;
+  }
+  Q = ALL_QUESTIONS.filter(item => selectedUnits.includes(item.unit));
+  N = Q.length;
+  buildBubbles();
   limit = parseInt(document.querySelector("input[name=t]:checked").value, 10);
   resetGame(); running = true; last = performance.now();
   clearInterval(timerId); timerId = setInterval(tick, 200);
