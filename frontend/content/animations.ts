@@ -48,6 +48,7 @@ export const ANIMATIONS_7 = [
   { title: "Dolaşım Sistemi", href: "/animasyonlar/7/dolasim-sistemi", icon: "❤️", category: "VÜCUDUMUZ" },
   { title: "Dolaşım Sistemi Laboratuvarı", href: "/animasyonlar/7/dolasim-sistemi-laboratuvari", icon: "🫀", description: "Kalbin içine yakınlaş, küçük ve büyük kan dolaşımını vücut üzerinde izle.", category: "VÜCUDUMUZ · YENİ LABORATUVAR" },
   { title: "Solunum Sistemi", href: "/animasyonlar/7/solunum-sistemi", icon: "🫁", category: "VÜCUDUMUZ" },
+  { title: "Solunum Sistemi 3D", href: "/animasyonlar/7/solunum-sistemi-3d", icon: "🌬️", description: "Organlara yakınlaş, havanın yolunu izle ve soluk alıp vermeyi gözlemle.", category: "VÜCUDUMUZ" },
   { title: "Boşaltım Sistemi", href: "/animasyonlar/7/bosaltim-sistemi", icon: "🫘", category: "VÜCUDUMUZ" },
   { title: "Elektroskop Laboratuvarı", href: "/animasyonlar/7/elektroskop", icon: "⚡", description: "Yükleri yaklaştır, dokundur ve etki ile elektriklenme basamaklarını uygula.", category: "ELEKTRİKLENME" },
   { title: "Passafenola 7", href: "/animasyonlar/7/passafenola7", icon: "🎯", category: "EĞİTİCİ OYUN" },

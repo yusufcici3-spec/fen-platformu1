@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Solunum Sistemi 3D</title>
+<style>
+*{box-sizing:border-box;margin:0}
+body{background:radial-gradient(circle at 50% 30%,#0b3a7d,#050c2c 75%);color:#eaf6ff;font-family:system-ui,sans-serif;min-height:100vh;display:flex;flex-direction:column;align-items:center;padding:10px;gap:8px}
+.bar{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;max-width:640px}
+h1{font-size:18px}
+button{font:inherit;font-size:14px;font-weight:600;color:#eaf6ff;background:#ffffff18;border:1px solid #7fe3ff66;border-radius:99px;padding:7px 12px;cursor:pointer}
+button.on{background:#4fd8ee;color:#062038}
+svg{width:100%;max-width:640px;height:min(46vh,720px);touch-action:manipulation}
+#info{width:100%;max-width:640px;background:#ffffff14;border:1px solid #7fe3ff44;border-radius:16px;padding:12px;line-height:1.45;min-height:112px;font-size:15px}
+.org{cursor:pointer;outline:none}
+.org .glow{fill:#ffe100;fill-opacity:0;stroke:#ffe100;stroke-width:5;stroke-opacity:0;stroke-linejoin:round;stroke-linecap:round}
+.org.lit .glow{fill-opacity:.4;stroke-opacity:1;animation:g 1.2s ease-in-out infinite}
+.org .line.glow{fill:none;stroke-width:14}
+.org.lit .line.glow{stroke-opacity:.8}
+.org:focus-visible .glow{stroke-opacity:1}
+@keyframes g{50%{opacity:.45}}
+text{fill:#fff;font-weight:700;paint-order:stroke;stroke:#000c;stroke-linejoin:round;pointer-events:none}
+.noname .tag{display:none}
+#info ul{padding-left:18px}#info li{margin-top:3px}
+.pic{transition:transform 3s ease-in-out;transform-box:fill-box;transform-origin:center}.breathing .tag{display:none}[hidden]{display:none}svg{overflow:hidden}
+</style>
+</head>
+<body>
+<h1>Solunum Sistemi 3D</h1>
+<div class="bar" id="nav"></div>
+<svg id="s" role="img" aria-label="Solunum sistemi"></svg>
+<button id="breath" hidden>🫁 Soluk alıp ver</button>
+<div class="bar" id="steps"></div>
+<div id="info" aria-live="polite"></div>
+<script>
+const $=q=>document.querySelector(q),$$=q=>[...document.querySelectorAll(q)];
+// shape koordinatları vucut.jpg pikselleridir; tags: [yazı, yazıX, yazıY, hedefX, hedefY] organ resmi pikselleridir
+const organs={
+burun:{name:'Burun',size:[1536,1024],at:[599,130],shape:'<ellipse class="glow" cx="599" cy="130" rx="46" ry="28"/>',
+ tags:[['Burun deliği',200,780,445,670],['Burun boşluğu',230,300,650,360],['Yutak',1390,640,1175,640],['Gırtlak kapağı',720,950,1055,870]]},
+soluk:{name:'Gırtlak ve soluk borusu',size:[1536,1024],at:[598,265],shape:'<path class="glow line" d="M598 182V335L565 362M598 335L631 362"/>',
+ tags:[['Gırtlak',1150,130,870,130],['Kıkırdak halkalar',330,400,720,400],['Soluk borusu',1190,540,820,540],['Bronş',380,830,640,860]]},
+akciger:{name:'Akciğerler',size:[1536,1024],at:[598,385],shape:'<path class="glow" d="M575 282Q505 300 480 390Q466 480 486 505Q525 462 584 455V330Q592 285 575 282ZM623 282Q693 300 718 390Q732 480 712 505Q673 462 614 455V330Q606 285 623 282Z"/>',
+ tags:[['Soluk borusu',1130,130,790,200],['Bronş',250,300,715,465],['Bronşçuk',230,640,520,615],['Akciğer',1330,860,1100,780]]},
+diyafram:{name:'Diyafram',size:[1536,1024],at:[598,505],shape:'<path class="glow" d="M497 540Q505 468 598 458Q692 468 699 540Q665 492 622 502L599 560L576 502Q532 492 497 540Z"/>',
+ tags:[['Diyafram kası',768,140,768,310]]}
+};
+const full='340 30 520 640';
+const tasks={
+burun:['Havayı süzer: kıllar ve mukus toz ve mikropları tutar.','Havayı ısıtır.','Havayı nemlendirir.'],
+yutak:['Havayı burundan gırtlağa iletir.','Hem sindirim hem solunum yolunda görev yapar.'],
+soluk:['Gırtlakta ses telleri bulunur; sesin oluşmasını sağlar.','Gırtlak kapağı, yutkunurken besinin soluk borusuna kaçmasını önler.','Soluk borusu havayı bronşlara iletir; kıkırdak halkalar borunun açık kalmasını sağlar.','Mukus ve titrek tüyler yabancı maddeleri dışarı iter.'],
+bronslar:['Soluk borusu iki bronşa ayrılır.','Bronşlar havayı akciğerlere taşır ve bronşçuk denilen ince dallara ayrılır.'],
+akciger:['Bronşçukların ucunda alveoller (hava kesecikleri) bulunur.','Alveoller ile kılcal damarlar arasında gaz alışverişi olur.','Oksijen kana geçer, karbondioksit alveole geçer.'],
+diyafram:['Soluk alırken kasılır, düzleşip aşağı iner; göğüs boşluğu genişler.','Soluk verirken gevşer, kubbeleşip yukarı çıkar; göğüs boşluğu daralır.'],
+verme:['Karbondioksitçe zengin hava akciğerlerden çıkar.','Bronşlar, soluk borusu, gırtlak, yutak ve burun yoluyla dışarı atılır.']};
+const info=(k,title)=>$('#info').innerHTML=`<b>${title}</b><br><i>Görevleri:</i><ul>${tasks[k].map(t=>`<li>${t}</li>`).join('')}</ul>`;
+// besinin yolu: her bölüm vucut.jpg üzerinde bir çizgidir
+const stages=[
+['burun','Burun','M599 112Q578 130 599 150',3500],
+['yutak','Yutak','M599 150V182',2500],
+['soluk','Soluk borusu','M599 182V335',4500],
+['bronslar','Bronşlar','M599 335L560 366L535 388',3500],
+['akciger','Akciğerler','M535 388Q505 405 512 430Q525 445 550 420',4500],
+['verme','Soluk verme','M550 420L535 388L560 366L599 335V150Q578 130 599 112',6000]];
+let cur='vucut',timer;
+const s=$('#s');
+const navItems=[['vucut','Vücut'],...Object.entries(organs).map(([k,o])=>[k,o.name])];
+$('#nav').innerHTML=navItems.map(([k,n])=>`<button data-v="${k}">${n}</button>`).join('')+'<button id="names" class="on">Adlar</button>';
+function body(){
+ s.setAttribute('viewBox',full);
+ s.innerHTML='<image href="vucut.jpg" width="1199" height="1312"/>'+['burun','soluk','akciger','diyafram'].map(k=>`<g class="org" data-o="${k}" tabindex="0" role="button" aria-label="${organs[k].name}" style="pointer-events:all">${organs[k].shape}</g>`).join('')+'<g id="label" class="tag" style="pointer-events:none"></g><circle id="food" r="8" fill="#7ff6ff" stroke="#fff" stroke-width="3" style="display:none"/>';
+ $$('.org').forEach(g=>{g.onclick=()=>zoom(g.dataset.o);g.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();zoom(g.dataset.o)}}});
+}
+function detail(k){
+ const o=organs[k],[W,H]=o.size,f=Math.max(W,H*.75)/24;
+ s.setAttribute('viewBox',`0 0 ${W} ${H}`);
+ s.innerHTML=`<image class="pic" href="${k}.jpg" width="${W}" height="${H}"/>`+o.tags.map(([t,x,y,px,py])=>{const w=t.length*f*.58/2,cx=Math.min(Math.max(x,w+8),W-w-8);return `<g class="tag"><path d="M${cx} ${y-f/3}L${px} ${py}" stroke="#ffe66d" stroke-width="${f/8}" fill="none"/><circle cx="${px}" cy="${py}" r="${f/5}" fill="#ffe66d"/><text x="${cx}" y="${y}" text-anchor="middle" style="font-size:${f}px;stroke-width:${f/4}px">${t}</text></g>`}).join('');
+}
+let raf,zraf,run=0;
+let breath;
+function stop(){run++;clearInterval(breath);s.classList.remove('breathing');cancelAnimationFrame(raf);cancelAnimationFrame(zraf);$$('#steps button').forEach(b=>b.classList.remove('on'))}
+function show(k){
+ stop();cur=k;
+ $$('#nav [data-v]').forEach(b=>b.classList.toggle('on',b.dataset.v===k));
+ if(k==='vucut'){body();$('#info').innerHTML='<b>Solunum sistemi</b><br>Bir organa dokun, yakınlaşsın. "Havanın yolunu izle" ile burundan akciğerlere kadar takip et.'}
+ else{detail(k);info(k,organs[k].name)}
+ $('#breath').hidden=!(k==='akciger'||k==='diyafram');
+}
+// organa dokununca yumuşakça yaklaş, sonra yakın resmi aç
+function zoom(k){
+ if(cur!=='vucut')return show(k);
+ stop();const me=run,[x,y]=organs[k].at,from=s.getAttribute('viewBox').split(' ').map(Number),to=[x-90,y-110,180,220];let t0;
+ $$('.org').forEach(g=>g.classList.toggle('lit',g.dataset.o===k));info(k,organs[k].name);
+ const f=t=>{if(me!==run)return;t0??=t;const p=Math.min((t-t0)/900,1),e=p*p*(3-2*p);s.setAttribute('viewBox',from.map((v,i)=>v+(to[i]-v)*e).join(' '));
+  if(p<1)zraf=requestAnimationFrame(f);else{show(k);s.animate([{opacity:0,transform:'scale(.7)'},{opacity:1,transform:'none'}],{duration:400,easing:'ease-out'})}};
+ zraf=requestAnimationFrame(f);
+}
+// besinin yolculuğu
+function journey(first,single){
+ show('vucut');const me=run;
+ const NS='http://www.w3.org/2000/svg',food=$('#food');
+ const trails=stages.map(([, ,d])=>{const p=document.createElementNS(NS,'path');p.setAttribute('d',d);p.setAttribute('fill','none');p.setAttribute('stroke','#7ff6ff');p.setAttribute('stroke-width',6);p.setAttribute('stroke-linecap','round');p.style.pointerEvents='none';s.insertBefore(p,$('#label'));const len=p.getTotalLength();p.style.strokeDasharray=len;p.style.strokeDashoffset=len;return[p,len]});
+ trails.slice(0,first).forEach(([p])=>p.style.strokeDashoffset=0);
+ food.style.display='';s.appendChild(food);
+ const go=i=>{
+  const [k,name,,ms]=stages[i],[p,len]=trails[i];
+  const lit={yutak:'soluk',bronslar:'soluk',verme:'akciger'}[k]||k;$$('.org').forEach(g=>g.classList.toggle('lit',g.dataset.o===lit));
+  const m=p.getPointAtLength(len/2),tx=i%2?770:430;
+  $('#label').innerHTML=`<path d="M${tx} ${m.y-25}L${m.x} ${m.y}" stroke="#ffe66d" stroke-width="3"/><text x="${tx}" y="${m.y-30}" text-anchor="middle" style="font-size:26px;stroke-width:7px">${name}</text>`;
+  info(k,`${i+1}. ${name}`);$$('#steps [data-i]').forEach(b=>b.classList.toggle('on',+b.dataset.i===i));
+  let t0;const f=t=>{if(me!==run)return;t0??=t;const q=Math.min((t-t0)/ms,1),pt=p.getPointAtLength(q*len);food.setAttribute('cx',pt.x);food.setAttribute('cy',pt.y);p.style.strokeDashoffset=len*(1-q);
+   if(q<1)raf=requestAnimationFrame(f);else if(!single&&i<stages.length-1)go(i+1)};
+  raf=requestAnimationFrame(f)};
+ go(first);
+}
+$('#steps').innerHTML='<button data-play>▶ Havanın yolunu izle</button>'+stages.map((x,i)=>`<button data-i="${i}" aria-label="${x[1]}">${i+1}</button>`).join('');
+$$('#steps [data-i]').forEach(b=>b.onclick=()=>journey(+b.dataset.i,true));
+$('#steps [data-play]').onclick=()=>journey(0);
+$('#breath').onclick=()=>{
+ clearInterval(breath);s.classList.add('breathing');let inhale=false;
+ const tick=()=>{inhale=!inhale;const pic=s.querySelector('.pic');pic.style.transform=!inhale?'none':cur==='akciger'?'scale(1.1)':'translateY(7%) scaleY(.82)';
+  $('#info').innerHTML=inhale?'<b>Soluk alma</b><ul><li>Diyafram kasılır, düzleşip aşağı iner.</li><li>Göğüs boşluğu genişler, akciğerlerin hacmi artar.</li><li>Hava akciğerlere dolar.</li></ul>':'<b>Soluk verme</b><ul><li>Diyafram gevşer, kubbeleşip yukarı çıkar.</li><li>Göğüs boşluğu daralır, akciğerlerin hacmi azalır.</li><li>Hava dışarı çıkar.</li></ul>'};
+ tick();breath=setInterval(tick,3500)};
+$$('#nav [data-v]').forEach(b=>b.onclick=()=>b.dataset.v==='vucut'?show('vucut'):zoom(b.dataset.v));
+$('#names').onclick=e=>{e.target.classList.toggle('on');s.classList.toggle('noname')};
+show('vucut');
+</script>
+</body>
+</html>
