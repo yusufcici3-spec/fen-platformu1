@@ -30,6 +30,8 @@ import unit92 from "@/content/maarif/9-fizik-unite-2.json";
 import unit93 from "@/content/maarif/9-fizik-unite-3.json";
 // 9. sinif Fizik 4. unite
 import unit94 from "@/content/maarif/9-fizik-unite-4.json";
+// 9. sinif Kimya 1. unite
+import kimya91 from "@/content/maarif/9-kimya-unite-1.json";
 
 export type StaticSection = {
   type: "EXPLANATION" | "IMPORTANT_INFO" | "DAILY_LIFE";
@@ -60,6 +62,8 @@ export type StaticTopic = {
 
 export type StaticUnit = {
   classLevel: number;
+  /** Yalnız 9. sınıfta: belirtilmezse Fizik. */
+  subject?: string;
   code: string;
   hours?: number;
   title: string;
@@ -70,7 +74,7 @@ export type StaticUnit = {
 };
 
 /** Türkiye Yüzyılı Maarif Modeli'ne göre hazırlanmış, kodla yönetilen üniteler. */
-export const STATIC_UNITS: StaticUnit[] = [unit51 as StaticUnit, unit52 as unknown as StaticUnit, unit53 as StaticUnit, unit54 as StaticUnit, unit55 as StaticUnit, unit56 as StaticUnit, unit57 as StaticUnit, unit61 as StaticUnit, unit62 as StaticUnit, unit63 as StaticUnit, unit64 as StaticUnit, unit65 as StaticUnit, unit66 as StaticUnit, unit67 as StaticUnit, unit71 as StaticUnit, unit72 as StaticUnit, unit73 as StaticUnit, unit74 as StaticUnit, unit75 as StaticUnit, unit76 as StaticUnit, unit77 as StaticUnit, unit87 as StaticUnit, unit91 as StaticUnit, unit92 as StaticUnit, unit93 as StaticUnit, unit94 as StaticUnit];
+export const STATIC_UNITS: StaticUnit[] = [unit51 as StaticUnit, unit52 as unknown as StaticUnit, unit53 as StaticUnit, unit54 as StaticUnit, unit55 as StaticUnit, unit56 as StaticUnit, unit57 as StaticUnit, unit61 as StaticUnit, unit62 as StaticUnit, unit63 as StaticUnit, unit64 as StaticUnit, unit65 as StaticUnit, unit66 as StaticUnit, unit67 as StaticUnit, unit71 as StaticUnit, unit72 as StaticUnit, unit73 as StaticUnit, unit74 as StaticUnit, unit75 as StaticUnit, unit76 as StaticUnit, unit77 as StaticUnit, unit87 as StaticUnit, unit91 as StaticUnit, unit92 as StaticUnit, unit93 as StaticUnit, unit94 as StaticUnit, kimya91 as StaticUnit];
 
 export function getStaticUnit(level: number, unitSlug: string): StaticUnit | undefined {
   let slug = unitSlug;

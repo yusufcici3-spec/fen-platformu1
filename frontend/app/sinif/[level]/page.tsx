@@ -15,11 +15,13 @@ interface ClassDetail {
   units: (UnitSummary & { topics: TopicSummary[] })[];
 }
 
-export async function generateMetadata({ params }: { params: { level: string } }) {
-  return { title: params.level === "9" ? "9. Sınıf Fizik Üniteleri" : `${params.level}. Sınıf Üniteleri` };
+const dersAdi = (ders?: string) => (ders === "kimya" ? "Kimya" : "Fizik");
+
+export async function generateMetadata({ params, searchParams }: { params: { level: string }; searchParams: { ders?: string } }) {
+  return { title: params.level === "9" ? `9. Sınıf ${dersAdi(searchParams.ders)} Üniteleri` : `${params.level}. Sınıf Üniteleri` };
 }
 
-export default async function ClassLevelPage({ params }: { params: { level: string } }) {
+export default async function ClassLevelPage({ params, searchParams }: { params: { level: string }; searchParams: { ders?: string } }) {
   const level = Number(params.level);
   if (!VALID_LEVELS.includes(level)) notFound();
 
@@ -31,9 +33,12 @@ export default async function ClassLevelPage({ params }: { params: { level: stri
     classData = null;
   }
 
-  const staticUnits = getStaticUnitsForLevel(level);
-  const dbUnits = (classData?.units ?? []).filter((u) => {
-    const isStaticDuplicate = staticUnits.some((s) => s.slug === u.slug);
+  const ders = dersAdi(searchParams.ders);
+  const allStaticUnits = getStaticUnitsForLevel(level);
+  const staticUnits = level === 9 ? allStaticUnits.filter((u) => (u.subject ?? "Fizik") === ders) : allStaticUnits;
+  // Yönetim panelinden eklenen 9. sınıf üniteleri Fizik sekmesinde kalır.
+  const dbUnits = (level === 9 && ders !== "Fizik" ? [] : classData?.units ?? []).filter((u) => {
+    const isStaticDuplicate = allStaticUnits.some((s) => s.slug === u.slug);
     const isLegacyPhysicalEventsUnit = level === 8 && (
       u.code?.trim().toLowerCase() === "f.8.7" ||
       u.title.toLocaleLowerCase("tr-TR").includes("fiziksel olaylar")
@@ -45,10 +50,24 @@ export default async function ClassLevelPage({ params }: { params: { level: stri
     <>
       <PageHeader
         eyebrow={`${level}. Sınıf`}
-        title={`${level}. Sınıf ${level === 9 ? "Fizik" : "Fen Bilimleri"} Üniteleri`}
+        title={`${level}. Sınıf ${level === 9 ? ders : "Fen Bilimleri"} Üniteleri`}
         description="Bir üniteye tıklayarak o ünitedeki konuları görüntüleyebilirsin."
       />
       <section className="mx-auto max-w-6xl px-4 py-14 sm:px-6 lg:px-8">
+        {level === 9 && (
+          <nav aria-label="Ders seçimi" className="mb-8 grid grid-cols-2 gap-3 sm:max-w-md">
+            {[{ ad: "Fizik", ikon: "⚛️", href: "/sinif/9" }, { ad: "Kimya", ikon: "🧪", href: "/sinif/9?ders=kimya" }].map((d) => (
+              <Link
+                key={d.ad}
+                href={d.href}
+                aria-current={ders === d.ad ? "page" : undefined}
+                className={`rounded-2xl border-2 px-4 py-4 text-center text-lg font-extrabold transition ${ders === d.ad ? "border-beaker bg-beaker text-white shadow-lg" : "border-beaker/30 bg-white text-beaker hover:border-beaker dark:bg-lab-inkSoft"}`}
+              >
+                <span aria-hidden="true">{d.ikon}</span> {d.ad}
+              </Link>
+            ))}
+          </nav>
+        )}
         {level === 6 && (
           <Link
             href="/laboratuvar/tutulmalar"
@@ -94,7 +113,7 @@ export default async function ClassLevelPage({ params }: { params: { level: stri
             ))}
           </div>
         )}
-        {staticUnits.length === 0 && (!classData || classData.units.length === 0) ? (
+        {staticUnits.length === 0 && dbUnits.length === 0 ? (
           <EmptyPanelState
             title="Bu sınıf için henüz ünite eklenmedi"
             description="Üniteler yönetim panelinden eklendikçe burada listelenecek."

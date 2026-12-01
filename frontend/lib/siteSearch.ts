@@ -26,7 +26,7 @@ function buildIndex(): Entry[] {
 
   for (const u of STATIC_UNITS) {
     const unitHref = `/sinif/${u.classLevel}/${u.slug}`;
-    list.push(entry({ kind: "Ünite", title: u.title, label: `${u.classLevel}. Sınıf`, href: unitHref }, u.classLevel, [u.description]));
+    list.push(entry({ kind: "Ünite", title: u.title, label: `${u.classLevel}. Sınıf${u.subject ? ` ${u.subject}` : ""}`, href: unitHref }, u.classLevel, [u.description]));
     for (const t of u.topics) {
       list.push(
         entry({ kind: "Konu", title: t.title, label: `${u.classLevel}. Sınıf · ${u.title}`, href: `${unitHref}/${t.slug}` }, u.classLevel, [

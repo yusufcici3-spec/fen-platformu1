@@ -34,7 +34,7 @@ export default async function KonularPage() {
     <>
       <PageHeader
         eyebrow="5 · 6 · 7 · 8 · 9. Sınıflar"
-        title="Tüm Fen Bilimleri ve Fizik Konuları"
+        title="Tüm Fen Bilimleri, Fizik ve Kimya Konuları"
         description="Sınıfını seç, ünitelere ve konulara ulaş."
       />
       <section className="mx-auto max-w-6xl px-4 py-14 sm:px-6 lg:px-8">
@@ -69,7 +69,7 @@ export default async function KonularPage() {
                       className="group rounded-card border border-beaker/30 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-lg dark:bg-lab-inkSoft"
                     >
                       <div className="flex items-center justify-between">
-                        <span className="font-mono text-xs font-semibold text-beaker-dark dark:text-beaker-light">Ünite {unit.code}</span>
+                        <span className="font-mono text-xs font-semibold text-beaker-dark dark:text-beaker-light">{unit.subject ? `${unit.subject} · ` : level === 9 ? "Fizik · " : ""}Ünite {unit.code}</span>
                         <span className="rounded-full bg-lab-paperLine/60 px-2.5 py-1 text-xs font-medium text-lab-inkMuted dark:bg-white/10 dark:text-lab-paper/60">
                           {unit.topics.length} konu
                         </span>
