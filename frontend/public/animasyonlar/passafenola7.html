@@ -156,7 +156,9 @@ html.embedded .review{max-height:340px}
   <div class="modal">
     <h2>🎯 Passafenola'ya hoş geldin!</h2>
     <p>Her harf için bir soru gelir; cevap o harfle başlar. Doğru bilirsen harf yeşil, yanlışsa kırmızı olur. Pas geçtiğin sorular tur sonunda tekrar sorulur.</p>
-    <p><b>Oynamak istediğin üniteleri seç:</b></p>\n    <div class="opts" id="unitOpts" style="max-width:620px;margin:12px auto"></div>\n    <p style="font-size:.85rem">Birden fazla ünite seçebilir veya tümünü işaretleyebilirsin.</p>
+    <p><b>Oynamak istediğin üniteleri seç:</b></p>
+    <div class="opts" id="unitOpts" style="max-width:620px;margin:12px auto"></div>
+    <p style="font-size:.85rem">Birden fazla ünite seçebilir veya tümünü işaretleyebilirsin.</p>
     <p style="margin-top:14px">Süreni seç:</p>
     <div class="opts" id="opts">
       <label><input type="radio" name="t" value="300"><span>5 dk</span></label>
@@ -252,7 +254,8 @@ let Q = [
 {l:"G",unit:7,a:"Gerilim",alt:["Potansiyel fark"],q:"Elektrik yüklerini hareket ettiren enerji farkına ne denir?",note:"Gerilim voltmetre ile ölçülür."}
 ];
 
-const ALL_QUESTIONS = Q;\nconst $ = id => document.getElementById(id);
+const ALL_QUESTIONS = Q;
+const $ = id => document.getElementById(id);
 let N = Q.length;
 const MAX_HINTS = 3;
 
@@ -301,7 +304,10 @@ const sfx = {
 
 // ---------- halka ----------
 const ring = $("ring");
-let bubbles = [];\nfunction buildBubbles() {\n  bubbles.forEach(b => b.remove());\n  bubbles = Q.map((it, i) => {
+let bubbles = [];
+function buildBubbles() {
+  bubbles.forEach(b => b.remove());
+  bubbles = Q.map((it, i) => {
   const a = (-90 + i * 360 / N) * Math.PI / 180;
   const el = document.createElement("div");
   el.className = "b"; el.textContent = it.l;
@@ -484,7 +490,8 @@ function confetti() {
 function showBest() {
   try {
     const sel = document.querySelector("input[name=t]:checked").value;
-    const chosen = [...document.querySelectorAll("#unitOpts input:checked")].map(x=>Number(x.value)).join("-");\n    const b = localStorage.getItem("passafenola7_best_" + sel + "_" + chosen);
+    const chosen = [...document.querySelectorAll("#unitOpts input:checked")].map(x=>Number(x.value)).join("-");
+    const b = localStorage.getItem("passafenola7_best_" + sel + "_" + chosen);
     $("best").textContent = b !== null ? "Bu tarayıcıdaki en iyi sonucun: " + b + " / " + N : "";
   } catch (e) { $("best").textContent = ""; }
 }
