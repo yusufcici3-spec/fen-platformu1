@@ -1,0 +1,160 @@
+{
+  "id": "konu-tarama-sivi-basinci-1",
+  "slug": "konu-tarama-sivi-basinci-1",
+  "title": "Sıvı Basıncı Konu Tarama Testi 1",
+  "category": "konu-tarama",
+  "topic": "Sıvı Basıncı",
+  "description": "8. sınıf Basınç ünitesi, sıvı basıncı konusundan 8 görselli ve yorum gerektiren yeni nesil soru.",
+  "classLevel": 8,
+  "durationMin": 12,
+  "units": [
+    "Sıvı Basıncı"
+  ],
+  "source": "Kullanıcı tarafından hazırlanan sıvı basıncı soruları.",
+  "questions": [
+    {
+      "no": 1,
+      "unit": "Sıvı Basıncı",
+      "outcome": "Sıvı basıncının bağlı olduğu değişkenler",
+      "skill": "Veri yorumlama",
+      "scenario": "",
+      "image": "/denemeler/konu-tarama-sivi-basinci/q01.jpg",
+      "imageAlt": "1, 2, 3 ve 4 numaralı kaplar",
+      "stem": "Yukarıda verilen 1, 2, 3 ve 4 numaralı kaplara her seferinde bir önceki kapta bulunan su miktarının 2 katı su eklenmektedir.\nBuna göre aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "3. kapta sıvının kap tabanına uyguladığı basınç 2. kaptan fazladır.",
+        "2. kapta sıvının kap tabanına uyguladığı basınç 3. kaptan fazladır.",
+        "2. ve 3. kapta tabandaki sıvı basıncı eşittir.",
+        "3. kapta tabanda oluşan sıvı basıncı 4. kaptan azdır."
+      ],
+      "answer": 3,
+      "explanation": "Aynı sıvıda taban basıncı yalnızca sıvı yüksekliğine bağlıdır; kabın şekline ve tabandaki alana bağlı değildir. Kaplara her seferinde su eklendikçe sıvı yüksekliği artar, bu nedenle 4. kaptaki sıvı yüksekliği 3. kaptan fazladır ve 3. kaptaki taban basıncı 4. kaptan azdır."
+    },
+    {
+      "no": 2,
+      "unit": "Sıvı Basıncı",
+      "outcome": "Sıvı basıncı",
+      "skill": "Deney yorumlama",
+      "scenario": "Hortum ve balon ile yapılan düzenekte balon suyun içine yerleştirilmiş, hortumun diğer ucundaki sıvı seviyeleri arasındaki fark h ile gösterilmiştir.",
+      "image": "/denemeler/konu-tarama-sivi-basinci/q02.jpg",
+      "imageAlt": "Su dolu kapta balona bağlı U şeklinde hortum ve h seviye farkı",
+      "stem": "Yanda verilen kaptaki h seviyesini artırmak için ne yapılabilir?\n1. Balon kabın dibine doğru hareket etmelidir.\n2. Suya dışarıdan madde atılmalıdır.\n3. Hortum yukarı doğru çekilmelidir.\n4. Kaba tuz eklenebilir.",
+      "options": [
+        "1 ve 3",
+        "Yalnız 2",
+        "2 ve 4",
+        "1, 2 ve 4"
+      ],
+      "answer": 3,
+      "explanation": "h farkı, balonun bulunduğu yerdeki sıvı basıncı arttıkça artar. Basınç derinlikle ve sıvının yoğunluğuyla artar. Balon dibe indirilirse (1) derinlik artar; suya madde atılırsa (2) su seviyesi yükselir, derinlik artar; tuz eklenirse (4) yoğunluk artar. Hortumu yukarı çekmek (3) balonun derinliğini değiştirmez."
+    },
+    {
+      "no": 3,
+      "unit": "Sıvı Basıncı",
+      "outcome": "Sıvı basıncı",
+      "skill": "Günlük hayat",
+      "scenario": "",
+      "image": "/denemeler/konu-tarama-sivi-basinci/q03.jpg",
+      "imageAlt": "Römork çeken traktör",
+      "stem": "Traktörle yük taşıyan İsmail, traktörün çamura batmasını engellemek için ne yapabilir?",
+      "options": [
+        "Römorktaki tekerlek sayısını azaltabilir.",
+        "Tekerleklerin diş (çizgi) sayısını azaltabilir.",
+        "Traktördeki arka tekerleği küçültebilir.",
+        "Tekerleklere zincir takılabilir."
+      ],
+      "answer": 3,
+      "explanation": "Çamura batmamak için zemine uygulanan basıncın azalması, yani temas yüzey alanının artması gerekir. Tekerlek sayısını azaltmak (A) veya tekerleği küçültmek (C) alanı azaltır. Zincir takılması tekerleğin zemine temas eden yüzeyini artırır ve basıncı azaltır."
+    },
+    {
+      "no": 4,
+      "unit": "Sıvı Basıncı",
+      "outcome": "Sıvı basıncı",
+      "skill": "Deney tasarlama",
+      "scenario": "Öğrenci, sıvı basıncını etkileyen özellikleri tespit etmek için 1 numaralı kapta yağ, 2 ve 3 numaralı kaplarda su kullanıyor. 1 ve 2 numaralı kaplarda sıvı seviyeleri aynıdır.",
+      "image": "/denemeler/konu-tarama-sivi-basinci/q04.jpg",
+      "imageAlt": "Yağ dolu bir kap ve iki su dolu kap",
+      "stem": "Öğrenci, sıvı basıncını etkileyen özellikleri tespit etmek için hangi düzenekleri kullanabilir?\nI. Yoğunluğun basınca etkisini incelemek için 2 ve 3 karşılaştırılabilir.\nII. Derinliğin basınca etkisini incelemek için 1 ve 3 karşılaştırılabilir.\nIII. Yoğunluğun basınca etkisini incelemek için 1 ve 2 karşılaştırılabilir.",
+      "options": [
+        "Yalnız 1",
+        "1 ve 2",
+        "2 ve 3",
+        "Yalnız 3"
+      ],
+      "answer": 3,
+      "explanation": "Bir değişkenin etkisini incelemek için yalnızca o değişken farklı, diğerleri sabit olmalıdır. 1 ve 2'de derinlik aynı, sıvı farklıdır; yoğunluğun etkisi incelenir (III doğru). 2 ve 3'te sıvı aynı, derinlik farklıdır; bu derinliğin etkisini gösterir (I yanlış). 1 ve 3'te hem sıvı hem derinlik farklıdır; derinliğin etkisi incelenemez (II yanlış)."
+    },
+    {
+      "no": 5,
+      "unit": "Sıvı Basıncı",
+      "outcome": "Sıvı basıncı",
+      "skill": "Günlük hayat",
+      "scenario": "Yanda bir su deposu ve iki bina verilmiştir. Buna göre aşağıda verilen öncüllerden hangileri doğrudur?",
+      "image": "/denemeler/konu-tarama-sivi-basinci/q05.jpg",
+      "imageAlt": "A apartmanı, su deposu ve B apartmanı",
+      "stem": "I. A apartmanına su deposundan rahatça su aktarılabilir.\nII. B apartmanına su deposundan rahatça su aktarılabilir.\nIII. Sıvının (suyun) yoğunluğu artırılırsa B apartmanına su aktarılabilir.",
+      "options": [
+        "Yalnız 1",
+        "1 ve 2",
+        "2 ve 3",
+        "1, 2 ve 3"
+      ],
+      "answer": 0,
+      "explanation": "Birleşik kap mantığıyla su, deponun su seviyesine kadar yükselebilir. A apartmanı depodan alçak olduğu için su rahatça aktarılır (I doğru). B apartmanı depodan yüksek olduğu için su aktarılamaz (II yanlış). Aynı seviyede kalan sıvının yoğunluğu artsa da ulaşabileceği yükseklik değişmez (III yanlış)."
+    },
+    {
+      "no": 6,
+      "unit": "Sıvı Basıncı",
+      "outcome": "Sıvı basıncı",
+      "skill": "Grafik/şekil yorumlama",
+      "scenario": "",
+      "image": "/denemeler/konu-tarama-sivi-basinci/q06.jpg",
+      "imageAlt": "Giderek genişleyen A, B ve C kapları",
+      "stem": "A kabında bulunan sıvı önce B kabına ardından da C kabına dökülecektir. Aşağıdaki yorumlardan hangisi sıvı basıncı değişimleri için doğrudur?",
+      "options": [
+        "Sıvı yükseklikleri her zaman aynıdır. Bu yüzden basınç aynı olur.",
+        "Sıvılar kaplara döküldükçe basınç sürekli artar.",
+        "Sıvılar kaplara döküldükçe basınç azalır.",
+        "Sıvılar kaplara döküldükçe basınç önce artar sonra azalır."
+      ],
+      "answer": 2,
+      "explanation": "Sıvı basıncı yalnızca sıvının yüksekliğine bağlıdır. Sıvının miktarı aynıdır, ancak kaplar A'dan C'ye doğru genişledikçe sıvı yüksekliği azalır. Sıvı yüksekliği azaldığı için taban basıncı da azalır."
+    },
+    {
+      "no": 7,
+      "unit": "Sıvı Basıncı",
+      "outcome": "Pascal prensibi",
+      "skill": "Veri yorumlama",
+      "scenario": "",
+      "image": "/denemeler/konu-tarama-sivi-basinci/q07.jpg",
+      "imageAlt": "5 kg'lık televizyon ve 1000 kg'lık araba bulunan hidrolik sistem",
+      "stem": "Yanda verilen sistemde bir televizyonla bir araba kaldırılabilir. Buna göre aşağıdaki ifadelerden hangileri doğrudur?\nI. TV'nin bulunduğu yerin yüzey alanı, arabanın yüzey alanından 100 kat daha azdır.\nII. Bu sistem sıvıların üzerine uygulanan basıncın her yere eşit iletildiğini gösterir.\nIII. Sisteme özdeş bir araba daha eklendiğinde TV'nin bulunduğu yerin yüzey alanı ilk duruma göre 2 katına çıkar.",
+      "options": [
+        "Yalnız 2",
+        "1 ve 2",
+        "1 ve 3",
+        "2 ve 3"
+      ],
+      "answer": 0,
+      "explanation": "Sistem Pascal prensibine göre çalışır; sıvıya uygulanan basınç her yöne eşit iletilir (II doğru). Dengede F1/A1 = F2/A2 olduğundan alanlar kütlelerle orantılıdır: 1000/5 = 200 olduğundan TV'nin alanı arabanınkinden 200 kat azdır (I yanlış). Araba sayısı 2 katına çıkarsa, dengeyi korumak için TV'nin alanı yarıya iner; 2 katına çıkmaz (III yanlış)."
+    },
+    {
+      "no": 8,
+      "unit": "Sıvı Basıncı",
+      "outcome": "Sıvı basıncı",
+      "skill": "Veri yorumlama",
+      "scenario": "Yanda verilen su şişesi 3 yerinden delinmiştir.",
+      "image": "/denemeler/konu-tarama-sivi-basinci/q08.jpg",
+      "imageAlt": "Üç deliği olan su dolu şişe",
+      "stem": "Fışkıran su seviyeleri için hangileri doğrudur?\n1. Derinlik arttıkça su basıncı artar.\n2. Fışkıran suların aldığı yol en fazla C'dedir.\n3. En önce A deliğindeki su akışı kesilir.",
+      "options": [
+        "Yalnız 2",
+        "1 ve 2",
+        "1 ve 3",
+        "2 ve 3"
+      ],
+      "answer": 2,
+      "explanation": "Sıvı basıncı derinlikle artar (1 doğru). Fışkıran suyun aldığı yol yalnızca derinliğe değil, deliğin yerden yüksekliğine de bağlıdır; B deliği hem yeterince derin hem de yerden yeterince yüksek olduğu için en uzağa gider, C değil (2 yanlış). Su seviyesi düştükçe en üstteki A deliğinin üzerindeki su ilk biter ve akış ilk orada kesilir (3 doğru)."
+    }
+  ]
+}
