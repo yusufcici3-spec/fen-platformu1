@@ -7,7 +7,7 @@ import { env } from "../config/env";
 const accessCookieOptions = {
   httpOnly: true,
   secure: env.isProd,
-  sameSite: "lax" as const,
+  sameSite: env.isProd ? ("none" as const) : ("lax" as const),
   maxAge: 60 * 60 * 1000,
   path: "/",
 };
@@ -15,7 +15,7 @@ const accessCookieOptions = {
 const refreshCookieOptions = {
   httpOnly: true,
   secure: env.isProd,
-  sameSite: "lax" as const,
+  sameSite: env.isProd ? ("none" as const) : ("lax" as const),
   maxAge: 30 * 24 * 60 * 60 * 1000,
   path: "/api/auth",
 };
@@ -28,14 +28,14 @@ function setSessionCookies(res: Response, accessToken: string, refreshToken: str
 export const register = catchAsync(async (req: Request, res: Response) => {
   const result = await authService.registerUser(req.body);
   setSessionCookies(res, result.accessToken, result.refreshToken);
-  return sendSuccess(res, { accessToken: result.accessToken, user: result.user }, "Kayıt başarılı. Hoş geldiniz!", 201);
+  return sendSuccess(res, { user: result.user }, "Kayıt başarılı. Hoş geldiniz!", 201);
 });
 
 export const login = catchAsync(async (req: Request, res: Response) => {
   const { email, password } = req.body;
   const result = await authService.loginUser(email, password);
   setSessionCookies(res, result.accessToken, result.refreshToken);
-  return sendSuccess(res, { accessToken: result.accessToken, user: result.user }, "Giriş başarılı.");
+  return sendSuccess(res, { user: result.user }, "Giriş başarılı.");
 });
 
 export const refresh = catchAsync(async (req: Request, res: Response) => {
@@ -44,7 +44,7 @@ export const refresh = catchAsync(async (req: Request, res: Response) => {
 
   const result = await authService.refreshUserSession(token);
   setSessionCookies(res, result.accessToken, result.refreshToken);
-  return sendSuccess(res, { accessToken: result.accessToken, user: result.user }, "Oturum yenilendi.");
+  return sendSuccess(res, { user: result.user }, "Oturum yenilendi.");
 });
 
 export const logout = catchAsync(async (_req: Request, res: Response) => {

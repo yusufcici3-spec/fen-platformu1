@@ -20,13 +20,13 @@ export function LoginForm() {
     setIsSubmitting(true);
 
     try {
-      const res = await apiFetch<{ accessToken: string; user: AuthUser }>("/auth/giris", {
+      const res = await apiFetch<{ user: AuthUser }>("/auth/giris", {
         method: "POST",
         body: JSON.stringify({ email, password }),
       });
 
       if (res.data) {
-        login(res.data.user, res.data.accessToken);
+        login(res.data.user);
         const target =
           res.data.user.role === "ADMIN"
             ? "/yonetici"

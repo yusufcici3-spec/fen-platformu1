@@ -3,6 +3,7 @@ import { prisma } from "../config/db";
 import { catchAsync } from "../utils/catchAsync";
 import { sendSuccess, ApiError } from "../utils/apiResponse";
 import { notifyClassLevel } from "../utils/notification";
+import { sanitizeRichText } from "../utils/sanitizeRichText";
 
 /** Yayınlanmış konuları listeler (opsiyonel sınıf/ünite filtresi ile). */
 export const listTopics = catchAsync(async (req: Request, res: Response) => {
@@ -65,7 +66,7 @@ export const getTopicBySlug = catchAsync(async (req: Request, res: Response) => 
   const previousTopic = currentIndex > 0 ? siblings[currentIndex - 1] : null;
   const nextTopic = currentIndex >= 0 && currentIndex < siblings.length - 1 ? siblings[currentIndex + 1] : null;
 
-  return sendSuccess(res, { ...topic, previousTopic, nextTopic }, "Konu detayı.");
+  return sendSuccess(res, { ...topic, content: topic.content ? sanitizeRichText(topic.content) : null, contents: topic.contents.map((item) => ({ ...item, bodyHtml: sanitizeRichText(item.bodyHtml) })), previousTopic, nextTopic }, "Konu detayı.");
 });
 
 /** [Yönetici/Öğretmen] Yönetim paneli için bir konuyu ID ile (yayın durumu fark etmeksizin) getirir. */
@@ -84,7 +85,7 @@ export const getTopicById = catchAsync(async (req: Request, res: Response) => {
     },
   });
   if (!topic) return sendSuccess(res, null, "Konu bulunamadı.", 404);
-  return sendSuccess(res, topic, "Konu detayı.");
+  return sendSuccess(res, { ...topic, content: topic.content ? sanitizeRichText(topic.content) : null, contents: topic.contents.map((item) => ({ ...item, bodyHtml: sanitizeRichText(item.bodyHtml) })) }, "Konu detayı.");
 });
 
 /** [Yönetici/Öğretmen] Yeni konu oluşturur. */
@@ -102,7 +103,7 @@ export const createTopic = catchAsync(async (req: Request, res: Response) => {
   }
 
   const topic = await prisma.topic.create({
-    data: { ...req.body, order, authorId: req.user!.id },
+    data: { ...req.body, ...(req.body.content !== undefined ? { content: sanitizeRichText(req.body.content) } : {}), order, authorId: req.user!.id },
   });
   return sendSuccess(res, topic, "Konu oluşturuldu.", 201);
 });
@@ -113,7 +114,7 @@ export const updateTopic = catchAsync(async (req: Request, res: Response) => {
 
   const topic = await prisma.topic.update({
     where: { id: req.params.id },
-    data: req.body,
+    data: { ...req.body, ...(req.body.content !== undefined ? { content: sanitizeRichText(req.body.content) } : {}) },
     include: { unit: { include: { class: true } } },
   });
 

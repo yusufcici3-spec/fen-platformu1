@@ -20,47 +20,30 @@ interface AuthContextValue {
   user: AuthUser | null;
   accessToken: string | null;
   isLoading: boolean;
-  login: (user: AuthUser, accessToken: string) => void;
+  login: (user: AuthUser, legacyToken?: string) => void;
   logout: () => void;
 }
 
 const AuthContext = createContext<AuthContextValue | undefined>(undefined);
-const STORAGE_KEY = "fen-platformu-oturum";
 
 export function AuthProvider({ children }: { children: ReactNode }) {
   const [user, setUser] = useState<AuthUser | null>(null);
-  const [accessToken, setAccessToken] = useState<string | null>(null);
+  const [hasSession, setHasSession] = useState(false);
+  // Compatibility marker only; never contains or transmits a bearer token.
+  const accessToken: string | null = hasSession ? "cookie-session" : null;
   const [isLoading, setIsLoading] = useState(true);
 
   useEffect(() => {
     let active = true;
-    const raw = window.localStorage.getItem(STORAGE_KEY);
-    if (raw) {
-      try {
-        const parsed = JSON.parse(raw);
-        setUser(parsed.user ?? null);
-        setAccessToken(parsed.accessToken ?? null);
-      } catch {
-        window.localStorage.removeItem(STORAGE_KEY);
-      }
-    }
-
-    const handleTokenRefresh = (event: Event) => {
-      const nextToken = (event as CustomEvent<{ accessToken: string }>).detail?.accessToken;
-      if (nextToken) setAccessToken(nextToken);
-    };
-    window.addEventListener("fen-auth-token-refreshed", handleTokenRefresh);
-
-    // Sayfa yeniden açıldığında oturum çerezinden yeni access token al.
-    apiFetch<{ accessToken: string; user: AuthUser }>("/auth/yenile", { method: "POST" })
+    // Oturum yalnızca HttpOnly çerezlerden yeniden kurulur; token JavaScript'e açılmaz.
+    apiFetch<{ user: AuthUser }>("/auth/yenile", { method: "POST" })
       .then((response) => {
         if (!active || !response.data) return;
         setUser(response.data.user);
-        setAccessToken(response.data.accessToken);
-        window.localStorage.setItem(STORAGE_KEY, JSON.stringify(response.data));
+        setHasSession(true);
       })
       .catch(() => {
-        // Refresh cookie yoksa mevcut access token süresi dolana kadar kullanılabilir.
+        // Refresh cookie yoksa kullanıcı oturumu açılmamış kabul edilir.
       })
       .finally(() => {
         if (active) setIsLoading(false);
@@ -68,22 +51,19 @@ export function AuthProvider({ children }: { children: ReactNode }) {
 
     return () => {
       active = false;
-      window.removeEventListener("fen-auth-token-refreshed", handleTokenRefresh);
     };
   }, []);
 
-  function login(nextUser: AuthUser, nextToken: string) {
+  function login(nextUser: AuthUser, _legacyToken?: string) {
     setUser(nextUser);
-    setAccessToken(nextToken);
-    window.localStorage.setItem(STORAGE_KEY, JSON.stringify({ user: nextUser, accessToken: nextToken }));
+    setHasSession(true);
   }
 
   function logout() {
     // Sunucudaki HttpOnly oturum çerezlerini de temizle.
     void apiFetch("/auth/cikis", { method: "POST" }).catch(() => undefined);
     setUser(null);
-    setAccessToken(null);
-    window.localStorage.removeItem(STORAGE_KEY);
+    setHasSession(false);
   }
 
   return (

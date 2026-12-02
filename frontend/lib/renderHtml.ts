@@ -1,13 +1,6 @@
-// Style reminder: içerik alanları okunaklı, sade ve güvenli biçimde render edilir.
-// Bu yardımcı, eski kayıtlarda xss-clean tarafından kaçışlanmış HTML'yi geriye çevirir.
-
+/** API tarafından allowlist ile temizlenmiş HTML güvenli biçimde render edilir.
+ * Entity decode yapılmaz: &lt;script&gt; gibi saklanmış metinler aktif HTML'e çevrilmemelidir.
+ */
 export function decodeStoredHtml(value: string): string {
-  if (!value.includes("&lt;") && !value.includes("&gt;")) return value;
-
-  return value
-    .replace(/&lt;/g, "<")
-    .replace(/&gt;/g, ">")
-    .replace(/&quot;/g, '"')
-    .replace(/&#39;/g, "'")
-    .replace(/&amp;/g, "&");
+  return value;
 }

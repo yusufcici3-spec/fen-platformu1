@@ -39,7 +39,7 @@ export async function notifyClassLevel(classLevel: number, data: Omit<CreateNoti
 
 /** Bir öğrencinin velilerine bildirim gönderir (ör. rozet kazanma, öğretmen notu). */
 export async function notifyParentsOfStudent(studentId: string, data: Omit<CreateNotificationInput, "userId">) {
-  const links = await prisma.parentChild.findMany({ where: { childId: studentId }, select: { parentId: true } });
+  const links = await prisma.parentChild.findMany({ where: { childId: studentId, isVerified: true }, select: { parentId: true } });
   await createNotificationForUsers(
     links.map((l) => l.parentId),
     data

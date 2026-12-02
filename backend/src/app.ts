@@ -29,6 +29,9 @@ export function createApp(): Application {
     "https://fenvebilimkulubu.com",
     "https://www.fenvebilimkulubu.com",
     "https://fen-platformu1-lrho.vercel.app",
+    "https://fen-platformu1-green.vercel.app",
+    "https://fen-platformu1-yusuftekinson.vercel.app",
+    "https://fen-platformu1-git-master-yusuftekinson.vercel.app",
   ].filter((origin): origin is string => Boolean(origin));
 
   const clientUrl = env.isProd ? allowedOrigins : env.clientUrl;
@@ -46,6 +49,24 @@ export function createApp(): Application {
   app.use(express.json({ limit: "1mb" }));
   app.use(express.urlencoded({ extended: true, limit: "1mb" }));
   app.use(cookieParser());
+
+  // Cookie-authenticated mutations must originate from a trusted frontend.
+  // CORS is not itself a CSRF defense.
+  const trustedOrigins = new Set(
+    (env.isProd ? allowedOrigins : [env.clientUrl, ...allowedOrigins].flat())
+      .filter((origin): origin is string => typeof origin === "string" && origin.length > 0),
+  );
+  app.use((req, res, next) => {
+    const isMutation = !["GET", "HEAD", "OPTIONS"].includes(req.method);
+    const hasSessionCookie = Boolean(req.cookies?.accessToken || req.cookies?.refreshToken);
+    if (isMutation) {
+      const origin = req.get("origin");
+      if ((origin && !trustedOrigins.has(origin)) || (hasSessionCookie && !origin)) {
+        return res.status(403).json({ success: false, message: "İstek kaynağı doğrulanamadı." });
+      }
+    }
+    next();
+  });
 
   // ---- XSS ve HTTP Parameter Pollution koruması ----
   // Rich-text alanları (bodyHtml/content) bilinçli olarak HTML içerir.

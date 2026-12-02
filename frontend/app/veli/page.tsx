@@ -21,6 +21,7 @@ function ParentPanelContent() {
   const [children, setChildren] = useState<ChildSummary[]>([]);
   const [email, setEmail] = useState("");
   const [error, setError] = useState<string | null>(null);
+  const [notice, setNotice] = useState<string | null>(null);
   const [isLinking, setIsLinking] = useState(false);
   const [isLoading, setIsLoading] = useState(true);
 
@@ -40,11 +41,13 @@ function ParentPanelContent() {
     e.preventDefault();
     if (!accessToken) return;
     setError(null);
+    setNotice(null);
     setIsLinking(true);
     try {
       await apiFetch("/veli/cocuk-bagla", { method: "POST", token: accessToken, body: JSON.stringify({ childEmail: email }) });
       setEmail("");
-      load();
+      setNotice("Bağlantı isteği öğrenciye gönderildi. Öğrenci panelinden onay verildiğinde hesabı burada görünecek.");
+      await load();
     } catch (err) {
       setError(err instanceof Error ? err.message : "Öğrenci bağlanamadı.");
     } finally {
@@ -82,6 +85,7 @@ function ParentPanelContent() {
           </button>
         </form>
         {error && <p className="mt-2 text-sm text-reaction-dark">{error}</p>}
+        {notice && <p role="status" className="mt-2 text-sm text-beaker-dark">{notice}</p>}
       </Card>
 
       <div className="mt-8">
@@ -90,7 +94,7 @@ function ParentPanelContent() {
           <p className="mt-3 text-sm text-lab-inkMuted">Yükleniyor...</p>
         ) : children.length === 0 ? (
           <p className="mt-3 text-sm text-lab-inkMuted dark:text-lab-paper/60">
-            Henüz bağlı bir öğrenci hesabı yok. Yukarıdaki formu kullanarak bağlayabilirsiniz.
+            Henüz onaylanmış bir öğrenci hesabı yok. Yukarıdaki formdan istek gönderebilirsiniz; öğrencinin onayı gerekir.
           </p>
         ) : (
           <div className="mt-3 grid gap-4 sm:grid-cols-2">
