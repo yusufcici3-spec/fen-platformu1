@@ -26,7 +26,7 @@ export default function PdfStudyViewer({ url, title }: { url: string; title: str
   const hostRef = useRef<HTMLDivElement>(null);
   const layersRef = useRef<PageLayer[]>([]);
   const historyRef = useRef<Map<number, ImageData[]>>(new Map());
-  const activeRef = useRef<{ page: number; x: number; y: number } | null>(null);
+  const activeRef = useRef<{ page: number; x: number; y: number } | null>(null);\n  const lastPageRef = useRef<number | null>(null);\n  const toolRef = useRef<"pen" | "eraser">(tool);\n  const colorRef = useRef(color);\n  const widthRef = useRef(lineWidth);\n  toolRef.current = tool;\n  colorRef.current = color;\n  widthRef.current = lineWidth;
   const [color, setColor] = useState("#2563eb");
   const [tool, setTool] = useState<"pen" | "eraser">("pen");
   const [lineWidth, setLineWidth] = useState(3);
@@ -88,6 +88,41 @@ export default function PdfStudyViewer({ url, title }: { url: string; title: str
           await page.render({ canvasContext: pdfCanvas.getContext("2d"), viewport }).promise;
           layersRef.current.push({ page: pageNumber, canvas: overlay });
           historyRef.current.set(pageNumber, []);
+
+          overlay.addEventListener("pointerdown", (event) => {
+            const context = overlay.getContext("2d");
+            if (!context) return;
+            const rect = overlay.getBoundingClientRect();
+            const point = { x: (event.clientX - rect.left) * (overlay.width / rect.width), y: (event.clientY - rect.top) * (overlay.height / rect.height) };
+            const history = historyRef.current.get(pageNumber) ?? [];
+            history.push(context.getImageData(0, 0, overlay.width, overlay.height));
+            if (history.length > 30) history.shift();
+            historyRef.current.set(pageNumber, history);
+            activeRef.current = { page: pageNumber, ...point };
+            lastPageRef.current = pageNumber;
+            overlay.setPointerCapture(event.pointerId);
+            context.beginPath();
+            context.moveTo(point.x, point.y);
+            context.lineCap = "round";
+            context.lineJoin = "round";
+            context.lineWidth = toolRef.current === "eraser" ? 22 : widthRef.current;
+            context.globalCompositeOperation = toolRef.current === "eraser" ? "destination-out" : "source-over";
+            context.strokeStyle = colorRef.current;
+            context.lineTo(point.x + 0.1, point.y + 0.1);
+            context.stroke();
+          });
+          overlay.addEventListener("pointermove", (event) => {
+            if (!activeRef.current || activeRef.current.page !== pageNumber) return;
+            const context = overlay.getContext("2d");
+            if (!context) return;
+            const rect = overlay.getBoundingClientRect();
+            context.lineTo((event.clientX - rect.left) * (overlay.width / rect.width), (event.clientY - rect.top) * (overlay.height / rect.height));
+            context.stroke();
+          });
+          const stop = () => { activeRef.current = null; };
+          overlay.addEventListener("pointerup", stop);
+          overlay.addEventListener("pointercancel", stop);
+          overlay.addEventListener("lostpointercapture", stop);
         }
         if (!cancelled) {
           setReady(true);
