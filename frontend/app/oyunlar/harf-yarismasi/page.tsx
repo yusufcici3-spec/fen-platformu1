@@ -93,7 +93,7 @@ export default function HarflerleFenYarismasi() {
   }, [started, finished]);
 
   const question = questions[index];
-  const points = question.answer.length * 100;
+  const points = question ? normalize(question.answer).length * 100 : 0;
   const currentPrize = Math.max(0, points - revealed.length * 100);
   const displayBoard = useMemo(() => [...board].sort((a, b) => b.score - a.score).slice(0, 10), [board]);
   const clock = `${Math.floor(timeLeft / 60).toString().padStart(2, "0")}:${(timeLeft % 60).toString().padStart(2, "0")}`;
