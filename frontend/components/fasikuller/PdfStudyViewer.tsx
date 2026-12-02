@@ -30,6 +30,13 @@ export default function PdfStudyViewer({ url, title }: { url: string; title: str
   const [color, setColor] = useState("#2563eb");
   const [tool, setTool] = useState<"pen" | "eraser">("pen");
   const [lineWidth, setLineWidth] = useState(3);
+  const lastPageRef = useRef<number | null>(null);
+  const toolRef = useRef<"pen" | "eraser">(tool);
+  const colorRef = useRef(color);
+  const widthRef = useRef(lineWidth);
+  toolRef.current = tool;
+  colorRef.current = color;
+  widthRef.current = lineWidth;
   const [status, setStatus] = useState("PDF hazırlanıyor…");
   const [ready, setReady] = useState(false);
 
