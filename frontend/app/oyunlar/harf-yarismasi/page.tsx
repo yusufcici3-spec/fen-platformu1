@@ -51,6 +51,7 @@ export default function HarflerleFenYarismasi() {
         if (current <= 1) {
           window.clearInterval(timer);
           setFinished(true);
+          setStarted(false);
           return 0;
         }
         return current - 1;
@@ -189,7 +190,7 @@ export default function HarflerleFenYarismasi() {
               <input value={answer} onChange={(e) => setAnswer(e.target.value)} disabled={!!feedback} autoComplete="off" placeholder="Cevabını buraya yaz..." className="min-w-0 flex-1 rounded-xl border border-slate-200 px-4 py-3 text-base font-semibold uppercase outline-none focus:border-teal-500 focus:ring-4 focus:ring-teal-100 disabled:bg-slate-100" />
               <button type="submit" disabled={!answer.trim() || !!feedback} className="rounded-xl bg-teal-700 px-6 py-3 font-bold text-white hover:bg-teal-800 disabled:opacity-40">Cevapla</button>
             </form>
-            {feedback && <div className={`mt-4 rounded-xl p-3 text-sm font-bold ${feedback.startsWith("Doğru") ? "bg-emerald-50 text-emerald-700" : "bg-amber-50 text-amber-800"}`}>{feedback}</div>}
+            {feedback && <div className={`mt-4 rounded-xl p-3 text-sm font-bold ${feedback.startsWith("Doğru") ? "bg-emerald-50 text-emerald-700" : "bg-amber-50 text-amber-800"}`}>{feedback}{!feedback.startsWith("Doğru") && <button onClick={() => setFeedback("")} className="ml-3 underline">Tekrar dene</button>}</div>}
             <div className="mt-4 flex flex-wrap gap-2">
               <button onClick={revealLetter} disabled={revealed.length >= question.answer.length || !!feedback} className="flex-1 rounded-xl border border-indigo-200 bg-indigo-50 px-4 py-3 text-sm font-bold text-indigo-800 hover:bg-indigo-100 disabled:opacity-40">🔎 Bir harf aç (−100)</button>
               <button onClick={giveUp} disabled={!!feedback} className="rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 text-sm font-bold text-rose-700 hover:bg-rose-100 disabled:opacity-40">Bilemedim (−{points})</button>
