@@ -77,7 +77,7 @@ function ImageManager({
 
       const uploadRes = await fetch(`${API_URL}/medya/gorseller/dosya-yukle`, {
         method: "POST",
-        headers: { Authorization: `Bearer ${accessToken}` },
+        credentials: "include",
         body: formData,
       });
 
@@ -259,7 +259,7 @@ function VideoManager({
 
       const uploadRes = await fetch(`${API_URL}/medya/videolar/dosya-yukle`, {
         method: "POST",
-        headers: { Authorization: `Bearer ${accessToken}` },
+        credentials: "include",
         body: formData,
       });
 
@@ -438,7 +438,7 @@ function PdfManager({
 
       const uploadRes = await fetch(`${API_URL}/medya/pdfler/dosya-yukle`, {
         method: "POST",
-        headers: { Authorization: `Bearer ${accessToken}` },
+        credentials: "include",
         body: formData,
       });
 

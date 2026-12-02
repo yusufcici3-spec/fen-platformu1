@@ -3,6 +3,7 @@ import { prisma } from "../config/db";
 import { catchAsync } from "../utils/catchAsync";
 import { sendSuccess, ApiError } from "../utils/apiResponse";
 import { touchUserStreak, incrementDailyChallenge, checkAndAwardMilestoneBadges, logStudyTime } from "../utils/gamification";
+import { ensureTeacherCanAccessStudent } from "../utils/teacherAuthorization";
 
 /**
  * Öğrenci bir denemeyi başlatır. Aynı deneme için bitirilmemiş bir oturum
@@ -158,6 +159,7 @@ export const getExamResult = catchAsync(async (req: Request, res: Response) => {
   });
 
   if (!result) return sendSuccess(res, null, "Sonuç bulunamadı.", 404);
+  if (req.user!.role === "TEACHER") await ensureTeacherCanAccessStudent(req.user!.id, result.userId);
   if (result.userId !== req.user!.id && req.user!.role === "STUDENT") {
     throw new ApiError(403, "Bu sonucu görüntüleme yetkiniz yok.");
   }

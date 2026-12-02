@@ -1,7 +1,8 @@
 import { Request, Response } from "express";
 import { prisma } from "../config/db";
 import { catchAsync } from "../utils/catchAsync";
-import { sendSuccess } from "../utils/apiResponse";
+import { sendSuccess, ApiError } from "../utils/apiResponse";
+import { getTeacherAssignedStudentIds } from "../utils/teacherAuthorization";
 
 /** [Yönetici] Tüm kullanıcıları listeler (sayfalanmış, şifre hariç). */
 export const listUsers = catchAsync(async (req: Request, res: Response) => {
@@ -42,17 +43,48 @@ export const toggleUserActive = catchAsync(async (req: Request, res: Response) =
   return sendSuccess(res, { id: updated.id, isActive: updated.isActive }, "Kullanıcı durumu güncellendi.");
 });
 
-/**
- * [Yönetici/Öğretmen] Aşama 5: Bir sınıf seviyesindeki öğrencileri, temel
- * oyunlaştırma bilgileriyle (puan/seri) birlikte listeler — öğretmenin
- * "Öğrenci Gelişim Raporları" ekranı için kullanılır.
- */
+/** [Yönetici/Öğretmen] Öğrenci listesi; öğretmenler yalnızca açıkça atanmış öğrencileri görür. */
 export const listStudentsByClass = catchAsync(async (req: Request, res: Response) => {
   const classLevel = Number(req.query.classLevel);
+  if (!Number.isInteger(classLevel) || classLevel < 5 || classLevel > 12) {
+    throw new ApiError(400, "Geçerli bir sınıf seviyesi girin.");
+  }
+
+  const where = req.user!.role === "ADMIN"
+    ? { classLevel, role: { name: "STUDENT" as const } }
+    : { id: { in: await getTeacherAssignedStudentIds(req.user!.id, classLevel) }, role: { name: "STUDENT" as const } };
+
   const students = await prisma.user.findMany({
-    where: { classLevel, role: { name: "STUDENT" } },
+    where,
     select: { id: true, firstName: true, lastName: true, email: true, points: true, currentStreak: true },
     orderBy: { firstName: "asc" },
   });
-  return sendSuccess(res, students, "Öğrenciler listelendi.");
+  return sendSuccess(res, students, "Yetkili olunan öğrenciler listelendi.");
+});
+
+/** [Yönetici] Öğretmene belirli bir öğrenci için erişim yetkisi verir. */
+export const assignStudentToTeacher = catchAsync(async (req: Request, res: Response) => {
+  const { teacherId, studentId } = req.body as { teacherId?: string; studentId?: string };
+  if (!teacherId || !studentId) throw new ApiError(400, "Öğretmen ve öğrenci bilgisi gereklidir.");
+
+  const [teacher, student] = await Promise.all([
+    prisma.user.findFirst({ where: { id: teacherId, role: { name: "TEACHER" }, isActive: true }, select: { id: true } }),
+    prisma.user.findFirst({ where: { id: studentId, role: { name: "STUDENT" }, isActive: true }, select: { id: true } }),
+  ]);
+  if (!teacher || !student) throw new ApiError(404, "Aktif öğretmen veya öğrenci bulunamadı.");
+
+  const assignment = await prisma.teacherStudent.upsert({
+    where: { teacherId_studentId: { teacherId, studentId } },
+    update: {},
+    create: { teacherId, studentId },
+  });
+  return sendSuccess(res, assignment, "Öğrenci öğretmene yetkilendirildi.", 201);
+});
+
+/** [Yönetici] Öğretmenin öğrenci erişim yetkisini kaldırır. */
+export const revokeStudentFromTeacher = catchAsync(async (req: Request, res: Response) => {
+  await prisma.teacherStudent.deleteMany({
+    where: { teacherId: req.params.teacherId, studentId: req.params.studentId },
+  });
+  return sendSuccess(res, null, "Öğrenci erişim yetkisi kaldırıldı.");
 });

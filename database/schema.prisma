@@ -88,6 +88,8 @@ model User {
   teacherNotesWritten TeacherNote[]          @relation("TeacherNoteAuthor")
   childLinks         ParentChild[]           @relation("ParentLinks")
   parentLinks        ParentChild[]           @relation("ChildLinks")
+  teacherAssignments TeacherStudent[]        @relation("TeacherAssignments")
+  studentAssignments TeacherStudent[]        @relation("StudentAssignments")
   assistantMessages  AssistantMessage[]
   staticAttempts     StaticAttempt[]
 
@@ -919,10 +921,26 @@ model ParentChild {
   childId String @map("child_id")
   child   User   @relation("ChildLinks", fields: [childId], references: [id], onDelete: Cascade)
 
-  createdAt DateTime @default(now()) @map("created_at")
+  isVerified Boolean   @default(false) @map("is_verified")
+  verifiedAt DateTime? @map("verified_at")
+  createdAt  DateTime  @default(now()) @map("created_at")
 
   @@unique([parentId, childId])
   @@map("parent_child_links")
+}
+
+/// Yönetici tarafından öğretmen ile öğrenci arasında tanımlanan açık erişim yetkisi.
+model TeacherStudent {
+  id        String   @id @default(uuid())
+  teacherId String   @map("teacher_id")
+  teacher   User     @relation("TeacherAssignments", fields: [teacherId], references: [id], onDelete: Cascade)
+  studentId String   @map("student_id")
+  student   User     @relation("StudentAssignments", fields: [studentId], references: [id], onDelete: Cascade)
+  createdAt DateTime @default(now()) @map("created_at")
+
+  @@unique([teacherId, studentId])
+  @@index([studentId])
+  @@map("teacher_student_links")
 }
 
 enum StudyPlanItemType {

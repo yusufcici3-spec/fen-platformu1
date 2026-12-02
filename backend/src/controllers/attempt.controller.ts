@@ -3,6 +3,7 @@ import { Request, Response } from "express";
 import { prisma } from "../config/db";
 import { catchAsync } from "../utils/catchAsync";
 import { sendSuccess } from "../utils/apiResponse";
+import { ensureTeacherCanAccessStudent } from "../utils/teacherAuthorization";
 
 /**
  * Kodla yönetilen (veritabanında soru kaydı olmayan) testlerin cevapları.
@@ -64,6 +65,7 @@ export const saveStaticAttempts = catchAsync(async (req: Request, res: Response)
 /** [Öğretmen/Yönetici] Öğrencinin hazır test özeti ve yanlış yaptığı tüm sorular. */
 export const getStudentQuestionDetail = catchAsync(async (req: Request, res: Response) => {
   const userId = req.params.studentId;
+  if (req.user!.role === "TEACHER") await ensureTeacherCanAccessStudent(req.user!.id, userId);
   await ensureTable();
 
   const [attempts, bankWrongs] = await Promise.all([

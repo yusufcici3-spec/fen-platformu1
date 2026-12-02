@@ -31,7 +31,7 @@ export function BulkImportPanel({ onImported }: { onImported: () => void }) {
 
       const res = await fetch(`${API_URL}/sorular/toplu-yukle`, {
         method: "POST",
-        headers: { Authorization: `Bearer ${accessToken}` },
+        credentials: "include",
         body: formData,
       });
       const json = await res.json();

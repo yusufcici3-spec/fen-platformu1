@@ -24,7 +24,7 @@ export function RegisterForm() {
     setIsSubmitting(true);
 
     try {
-      const res = await apiFetch<{ accessToken: string; user: AuthUser }>(
+      const res = await apiFetch<{ user: AuthUser }>(
         "/auth/kayit",
         {
           method: "POST",
@@ -40,7 +40,7 @@ export function RegisterForm() {
       );
 
       if (res.data) {
-        login(res.data.user, res.data.accessToken);
+        login(res.data.user);
         router.push(role === "STUDENT" ? "/ogrenci" : "/veli");
       }
     } catch (err) {

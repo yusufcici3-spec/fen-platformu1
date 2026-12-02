@@ -4,6 +4,7 @@ import { catchAsync } from "../utils/catchAsync";
 import { sendSuccess, ApiError } from "../utils/apiResponse";
 import { cacheOrCompute } from "../utils/cache";
 import { buildAnalysisReport } from "../services/analysis.service";
+import { getTeacherAssignedStudentIds, ensureTeacherCanAccessStudent } from "../utils/teacherAuthorization";
 
 /** Giriş yapmış kullanıcının kendi ayrıntılı analiz raporu. */
 export const getMyAnalysisReport = catchAsync(async (req: Request, res: Response) => {
@@ -16,7 +17,8 @@ export const getMyAnalysisReport = catchAsync(async (req: Request, res: Response
  * Öğretmen, kendi sınıfındaki (aynı classLevel) öğrencileri görebilir; ADMIN sınırsız.
  */
 export const getStudentAnalysisReport = catchAsync(async (req: Request, res: Response) => {
-  const student = await prisma.user.findUnique({ where: { id: req.params.studentId } });
+  if (req.user!.role === "TEACHER") await ensureTeacherCanAccessStudent(req.user!.id, req.params.studentId);
+  const student = await prisma.user.findUnique({ where: { id: req.params.studentId, role: { name: "STUDENT" } } });
   if (!student) throw new ApiError(404, "Öğrenci bulunamadı.");
 
   const report = await buildAnalysisReport(student.id);
@@ -29,15 +31,26 @@ export const getStudentAnalysisReport = catchAsync(async (req: Request, res: Res
  */
 export const getClassAnalysisReport = catchAsync(async (req: Request, res: Response) => {
   const classLevel = Number(req.params.classLevel);
+  if (!Number.isInteger(classLevel) || classLevel < 5 || classLevel > 12) {
+    throw new ApiError(400, "Geçerli bir sınıf seviyesi girin.");
+  }
+  const assignedIds = req.user!.role === "ADMIN"
+    ? null
+    : await getTeacherAssignedStudentIds(req.user!.id, classLevel);
+  const studentFilter = {
+    classLevel,
+    role: { name: "STUDENT" as const },
+    ...(assignedIds ? { id: { in: assignedIds } } : {}),
+  };
 
-  const report = await cacheOrCompute(`sinif-analiz:${classLevel}`, 120, async () => {
+  const report = await cacheOrCompute(`sinif-analiz:${classLevel}:${req.user!.role === "ADMIN" ? "admin" : req.user!.id}`, 120, async () => {
     const students = await prisma.user.findMany({
-      where: { classLevel, role: { name: "STUDENT" } },
+      where: studentFilter,
       select: { id: true, firstName: true, lastName: true },
     });
 
     const answers = await prisma.studentAnswer.findMany({
-      where: { result: { user: { classLevel, role: { name: "STUDENT" } } } },
+      where: { result: { user: studentFilter } },
       include: {
         question: { include: { learningOutcome: true, topic: true } },
         result: { select: { userId: true } },

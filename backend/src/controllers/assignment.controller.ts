@@ -2,20 +2,33 @@ import { Request, Response } from "express";
 import { prisma } from "../config/db";
 import { catchAsync } from "../utils/catchAsync";
 import { sendSuccess, ApiError } from "../utils/apiResponse";
-import { notifyClassLevel, createNotification } from "../utils/notification";
+import { notifyClassLevel, createNotification, createNotificationForUsers } from "../utils/notification";
+import { getTeacherAssignedStudentIds } from "../utils/teacherAuthorization";
 
 /** [Öğretmen/Yönetici] Yeni ödev oluşturur ve o sınıftaki tüm öğrencilere bildirim gönderir. */
 export const createAssignment = catchAsync(async (req: Request, res: Response) => {
+  const assignedIds = req.user!.role === "ADMIN"
+    ? null
+    : await getTeacherAssignedStudentIds(req.user!.id, Number(req.body.classLevel));
+  if (assignedIds && assignedIds.length === 0) {
+    throw new ApiError(403, "Bu sınıf seviyesinde yetkilendirilmiş öğrenciniz bulunmuyor.");
+  }
+
   const assignment = await prisma.assignment.create({
     data: { ...req.body, dueDate: new Date(req.body.dueDate), teacherId: req.user!.id },
   });
 
-  await notifyClassLevel(assignment.classLevel, {
-    type: "ASSIGNMENT",
+  const notification = {
+    type: "ASSIGNMENT" as const,
     title: `📚 Yeni Ödev: ${assignment.title}`,
     message: `Son teslim tarihi: ${new Date(assignment.dueDate).toLocaleDateString("tr-TR")}`,
     relatedUrl: "/ogrenci/odevlerim",
-  });
+  };
+  if (req.user!.role === "ADMIN") {
+    await notifyClassLevel(assignment.classLevel, notification);
+  } else {
+    await createNotificationForUsers(assignedIds ?? [], notification);
+  }
 
   return sendSuccess(res, assignment, "Ödev oluşturuldu.", 201);
 });
@@ -25,7 +38,18 @@ export const listMyAssignments = catchAsync(async (req: Request, res: Response) 
   const assignments = await prisma.assignment.findMany({
     where: { teacherId: req.user!.id },
     orderBy: { createdAt: "desc" },
-    include: { _count: { select: { submissions: true } }, topic: { select: { title: true } } },
+    include: {
+      _count: {
+        select: {
+          submissions: {
+            where: req.user!.role === "ADMIN"
+              ? {}
+              : { student: { studentAssignments: { some: { teacherId: req.user!.id } } } },
+          },
+        },
+      },
+      topic: { select: { title: true } },
+    },
   });
   return sendSuccess(res, assignments, "Ödevler listelendi.");
 });
@@ -78,9 +102,15 @@ export const completeAssignment = catchAsync(async (req: Request, res: Response)
 export const getAssignmentSubmissions = catchAsync(async (req: Request, res: Response) => {
   const assignment = await prisma.assignment.findUnique({ where: { id: req.params.id } });
   if (!assignment) throw new ApiError(404, "Ödev bulunamadı.");
+  if (req.user!.role === "TEACHER" && assignment.teacherId !== req.user!.id) {
+    throw new ApiError(403, "Bu ödevin teslim bilgilerine erişim yetkiniz yok.");
+  }
 
+  const assignedIds = req.user!.role === "ADMIN"
+    ? undefined
+    : await getTeacherAssignedStudentIds(req.user!.id, assignment.classLevel);
   const students = await prisma.user.findMany({
-    where: { classLevel: assignment.classLevel, role: { name: "STUDENT" } },
+    where: { classLevel: assignment.classLevel, role: { name: "STUDENT" }, ...(assignedIds ? { id: { in: assignedIds } } : {}) },
     select: { id: true, firstName: true, lastName: true },
   });
   const submissions = await prisma.assignmentSubmission.findMany({ where: { assignmentId: assignment.id } });

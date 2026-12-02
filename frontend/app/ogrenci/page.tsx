@@ -7,6 +7,7 @@ import { DashboardShell } from "@/components/layout/DashboardShell";
 import { Card } from "@/components/ui/Card";
 import { DailyChallengesWidget } from "@/components/student/DailyChallengesWidget";
 import { PendingAssignments } from "@/components/student/PendingAssignments";
+import { PendingParentLinks } from "@/components/student/PendingParentLinks";
 import { BadgesWidget } from "@/components/student/BadgesWidget";
 import { useAuth } from "@/context/AuthContext";
 import { apiFetch } from "@/lib/api";
@@ -51,6 +52,7 @@ function StudentPanelContent() {
       </p>
 
       <PendingAssignments />
+      <PendingParentLinks />
 
       <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
         <Card>
