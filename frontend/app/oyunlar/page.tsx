@@ -74,6 +74,13 @@ const STATIC_GAMES = [
       "Uzay Araştırmaları ile Kuvvet, İş ve Enerji ünitelerinden 21 harflik passaparola. Soruyu oku, cevabı yaz, süre bitmeden harfleri tamamla.",
   },
   {
+    href: "/oyunlar/harf-yarismasi",
+    icon: "🔤",
+    label: "8. Sınıf · 6 Dakika",
+    title: "Harfini Aç, Fen’i Bil!",
+    description: "8. sınıf fen bilimleri kazanımlarından 10 soruluk harf açma yarışması. Harf almadan bilirsen daha çok puan kazan; en yüksek puana ulaş!",
+  },
+  {
     href: "/animasyonlar/8/passafenola",
     icon: "🎯",
     label: "8. Sınıf · Passaparola",
