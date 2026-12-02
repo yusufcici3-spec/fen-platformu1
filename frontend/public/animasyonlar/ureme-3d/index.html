@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>İnsanlarda Üreme Organları 3D</title>
+<style>
+*{box-sizing:border-box;margin:0}
+body{background:radial-gradient(circle at 50% 30%,#0b3a7d,#050c2c 75%);color:#eaf6ff;font-family:system-ui,sans-serif;min-height:100vh;display:flex;flex-direction:column;align-items:center;padding:10px;gap:8px}
+.bar{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;max-width:640px}
+h1{font-size:18px}
+button{font:inherit;font-size:14px;font-weight:600;color:#eaf6ff;background:#ffffff18;border:1px solid #7fe3ff66;border-radius:99px;padding:7px 12px;cursor:pointer}
+button.on{background:#4fd8ee;color:#062038}
+#sex button{font-size:16px;padding:8px 22px}
+svg{width:100%;max-width:640px;height:min(46vh,720px);touch-action:manipulation;overflow:hidden;border-radius:14px}
+#info{width:100%;max-width:640px;background:#ffffff14;border:1px solid #7fe3ff44;border-radius:16px;padding:12px;line-height:1.45;min-height:112px;font-size:15px}
+#info ul{padding-left:18px}#info li{margin-top:3px}
+.org{cursor:pointer;outline:none;pointer-events:all}
+.org .glow{fill:#ffe100;fill-opacity:0;stroke:#ffe100;stroke-width:5;stroke-opacity:0;stroke-linejoin:round;stroke-linecap:round;pointer-events:all}
+.org .glow.line{fill:none;pointer-events:stroke}
+.org.lit .glow{fill-opacity:.38;stroke-opacity:1;animation:g 1.2s ease-in-out infinite}
+.org.lit .glow.line{fill-opacity:0;stroke-opacity:.75}
+@keyframes g{50%{opacity:.5}}
+text{fill:#fff;font-weight:700;paint-order:stroke;stroke:#000c;stroke-linejoin:round;pointer-events:none}
+.tag{transition:opacity .3s}
+.noname .tag,.zoomed .tag{opacity:0}
+.dot{transform-box:fill-box;transform-origin:center}
+</style>
+</head>
+<body>
+<h1>İnsanlarda Üreme Organları 3D</h1>
+<div class="bar" id="sex"><button data-sex="k" class="on">Kadın</button><button data-sex="e">Erkek</button></div>
+<div class="bar" id="nav"></div>
+<svg id="s" role="img" aria-label="Üreme sistemi"></svg>
+<div class="bar" id="steps"></div>
+<div id="info" aria-live="polite"></div>
+<script>
+const $=q=>document.querySelector(q),$$=q=>[...document.querySelectorAll(q)];
+const NS='http://www.w3.org/2000/svg';
+const L=(d,w)=>`<path class="glow line" style="stroke-width:${w}px" d="${d}"/>`;
+const data={
+k:{vb:[0,0,1536,1024],fs:38,
+ bg:'<image href="kadin.jpg" width="1536" height="1024"/>',
+ order:['yumurtalik','yumurtakanali','rahim','vajina'],
+ overview:'<b>Kadın üreme sistemi</b><br>Yumurtalık, yumurta kanalı, rahim ve vajinadan oluşur. Bir organa dokun ya da "Döllenme ve gelişim"i izle.',
+ organs:{
+  rahim:{name:'Rahim',tasks:['Döllenmiş yumurta (embriyo) rahim duvarına yerleşir.','Bebek doğuma kadar burada gelişir (yaklaşık 9 ay).','Kaslı bir organdır; doğumda kasılarak bebeği dışarı iter.'],
+   parts:[['<path class="glow" d="M560 200Q770 105 980 200Q905 420 835 600L705 600Q635 420 560 200Z"/>',[430,50,680,600]]]},
+  vajina:{name:'Vajina',tasks:['Doğum sırasında bebeğin dışarı çıktığı kanaldır (doğum yolu).','Rahmi vücut dışına bağlar.'],
+   parts:[['<path class="glow" d="M690 600L850 600L838 975L702 975Z"/>',[430,520,680,500]]]},
+  yumurtakanali:{name:'Yumurta kanalı',tasks:['Olgunlaşan yumurta hücresini rahme taşır.','Döllenme genellikle yumurta kanalında gerçekleşir.','Ucundaki saçaklı yapılar yumurta hücresini yakalar.'],
+   parts:[[L('M540 205Q420 190 330 140Q150 60 108 215Q105 330 165 425',34),[40,30,560,460]],[L('M996 205Q1116 190 1206 140Q1386 60 1428 215Q1431 330 1371 425',34),[936,30,560,460]]]},
+  yumurtalik:{name:'Yumurtalık',tasks:['Yumurta hücrelerini üretir; ergenlikle birlikte genellikle ayda bir yumurta hücresi olgunlaşır.','Östrojen ve progesteron hormonlarını salgılar.','İki tanedir; yumurta kanallarının uçlarında bulunur.'],
+   parts:[['<ellipse class="glow" cx="340" cy="372" rx="118" ry="88"/>',[100,200,480,330]],['<ellipse class="glow" cx="1200" cy="372" rx="118" ry="88"/>',[956,200,480,330]]]}},
+ tags:[['Yumurtalık',340,495],['Yumurtalık',1200,495],['Yumurta kanalı',250,75],['Yumurta kanalı',1286,75],['Rahim',770,330],['Vajina',770,820]],
+ stagesName:'Döllenme ve gelişim',
+ stages:[
+  {t:'Yumurta hücresi olgunlaşır',org:'yumurtalik',pts:[[1200,372]],ms:3500,z:[900,180,600,420],tasks:['Yumurtalıkta bir yumurta hücresi olgunlaşır.','Olgun yumurta hücresi yumurtalıktan ayrılır.']},
+  {t:'Yumurta kanalına girer',org:'yumurtakanali',pts:[[1200,372],[1270,352],[1335,325]],ms:3000,z:[900,180,600,420],tasks:['Yumurta hücresi yumurta kanalına girer.','Kanaldaki hareketle rahme doğru ilerler.']},
+  {t:'Döllenme',org:'yumurtakanali',pts:[[1335,325]],ms:4000,z:[900,180,600,420],big:1.8,tasks:['Sperm hücresi yumurta hücresiyle birleşir.','Oluşan tek hücreye zigot denir.','Zigot, yeni bireyin ilk hücresidir.']},
+  {t:'Zigot rahme iner',org:'yumurtakanali',pts:[[1335,325],[1400,290],[1440,225],[1410,150],[1320,108],[1200,128],[1080,170],[1000,205],[900,232],[810,285]],ms:7000,z:[0,0,1536,1024],big:1.8,tasks:['Zigot bölünerek çoğalır.','Yumurta kanalından rahme doğru ilerler.']},
+  {t:'Rahime yerleşir',org:'rahim',pts:[[810,285]],ms:5000,z:[430,50,680,600],big:2.6,tasks:['Embriyo rahim duvarına yerleşir.','Embriyo gelişerek fetüs olur; bebek yaklaşık 9 ay rahimde gelişir.']}]},
+e:{vb:[0,0,560,560],fs:17,
+ bg:`<defs><radialGradient id="tg" cx=".4" cy=".35"><stop offset="0" stop-color="#ffd27a"/><stop offset="1" stop-color="#e0902a"/></radialGradient>
+ <linearGradient id="pg" x1="0" x2="1"><stop offset="0" stop-color="#e58a6c"/><stop offset=".5" stop-color="#f6b09a"/><stop offset="1" stop-color="#e58a6c"/></linearGradient></defs>
+ <rect width="560" height="560" fill="#021e5a"/>
+ <ellipse cx="280" cy="105" rx="95" ry="62" fill="#7d4a5c" opacity=".6"/><ellipse cx="280" cy="118" rx="70" ry="38" fill="#a0667a" opacity=".5"/>
+ <g fill="none" stroke-linecap="round"><path d="M170 330C110 260 115 150 190 150C230 150 250 200 262 222" stroke="#ff7a8a" stroke-width="12"/><path d="M390 330C450 260 445 150 370 150C330 150 310 200 298 222" stroke="#ff7a8a" stroke-width="12"/></g>
+ <ellipse cx="222" cy="178" rx="15" ry="34" transform="rotate(25 222 178)" fill="#d98a6a"/><ellipse cx="338" cy="178" rx="15" ry="34" transform="rotate(-25 338 178)" fill="#d98a6a"/>
+ <ellipse cx="280" cy="222" rx="48" ry="34" fill="#e0875f"/>
+ <rect x="258" y="240" width="44" height="258" rx="20" fill="url(#pg)"/><path d="M280 250V485" stroke="#c46a5a" stroke-width="5" stroke-linecap="round"/>
+ <g fill="none" stroke-linecap="round" stroke="#d96b86" stroke-width="16"><path d="M150 330Q110 385 135 445"/><path d="M410 330Q450 385 425 445"/></g>
+ <ellipse cx="168" cy="385" rx="52" ry="68" fill="url(#tg)" stroke="#fff3" stroke-width="2"/><ellipse cx="392" cy="385" rx="52" ry="68" fill="url(#tg)" stroke="#fff3" stroke-width="2"/>`,
+ order:['testis','spermkanali','bezler','uretra'],
+ overview:'<b>Erkek üreme sistemi</b><br>Testis, sperm kanalı, prostat ve sperm kesesi ile idrar-üreme kanalından oluşur. Bir organa dokun ya da "Spermin yolu"nu izle.',
+ organs:{
+  spermkanali:{name:'Sperm kanalı',tasks:['Sperm hücrelerini testisten idrar-üreme kanalına taşır.','İki tanedir; her testisten bir sperm kanalı çıkar.'],
+   parts:[[L('M170 330C110 260 115 150 190 150C230 150 250 200 262 222',16),[60,100,440,260]],[L('M390 330C450 260 445 150 370 150C330 150 310 200 298 222',16),[60,100,440,260]]]},
+  bezler:{name:'Prostat ve sperm kesesi',tasks:['Spermlerin yüzmesini ve beslenmesini sağlayan sıvıyı salgılar.','Sperm hücreleri ve bu sıvı birlikte meniyi oluşturur.'],
+   parts:[['<ellipse class="glow" cx="280" cy="222" rx="50" ry="36"/>',[170,120,220,200]],['<ellipse class="glow" cx="222" cy="178" rx="17" ry="36" transform="rotate(25 222 178)"/>',[170,120,220,200]],['<ellipse class="glow" cx="338" cy="178" rx="17" ry="36" transform="rotate(-25 338 178)"/>',[170,120,220,200]]]},
+  uretra:{name:'İdrar-üreme kanalı',tasks:['Sperm hücrelerini vücut dışına taşır.','İdrar da aynı kanaldan atılır, ama aynı anda değil.'],
+   parts:[['<rect class="glow" x="256" y="240" width="48" height="260" rx="20"/>',[190,200,180,330]]]},
+  testis:{name:'Testis',tasks:['Sperm hücrelerini üretir.','Testosteron hormonunu salgılar.','Vücut dışındaki torbada (skrotum) bulunur; sperm üretimi için vücuttan biraz daha düşük sıcaklık uygundur.','Üzerindeki kıvrımlı yapı epididimdir; sperm hücreleri burada olgunlaşıp depolanır.'],
+   parts:[['<ellipse class="glow" cx="168" cy="385" rx="54" ry="70"/>',[30,270,500,270]],['<ellipse class="glow" cx="392" cy="385" rx="54" ry="70"/>',[30,270,500,270]]]}},
+ tags:[['Testis',168,470],['Testis',392,470],['Sperm kanalı',105,130],['Prostat',280,226],['İdrar-üreme kanalı',280,528],['İdrar kesesi',280,100]],
+ stagesName:'Spermin yolu',
+ stages:[
+  {t:'Sperm üretilir',org:'testis',pts:[[392,385]],ms:3500,tasks:['Sperm hücreleri testiste üretilir.','Üretilen spermler epididimde olgunlaşır.']},
+  {t:'Sperm kanalı',org:'spermkanali',pts:[[392,385],[425,340],[440,285],[436,215],[420,170],[370,152],[330,162],[305,200],[285,222]],ms:5500,tasks:['Spermler sperm kanalıyla yukarı doğru taşınır.']},
+  {t:'Prostat ve sperm kesesi',org:'bezler',pts:[[285,222]],ms:3500,big:1.4,tasks:['Spermlere yüzmelerini ve beslenmelerini sağlayan sıvı karışır.','Sperm ve sıvı birlikte meniyi oluşturur.']},
+  {t:'İdrar-üreme kanalı',org:'uretra',pts:[[280,222],[280,260],[280,360],[280,492]],ms:4000,tasks:['Meni, idrar-üreme kanalıyla vücut dışına taşınır.']}]}
+};
+let sex='k',run=0,raf,vbRun=0,cur='all';
+const S=$('#s'),D=()=>data[sex];
+const setVB=v=>S.setAttribute('viewBox',v.join(' '));
+function zoomTo(to,ms=900){
+ const from=S.getAttribute('viewBox').split(' ').map(Number),t0=performance.now(),me=++vbRun;
+ const f=t=>{if(me!==vbRun)return;const p=Math.min((t-t0)/ms,1),e=p*p*(3-2*p);setVB(from.map((v,i)=>v+(to[i]-v)*e));if(p<1)requestAnimationFrame(f)};
+ requestAnimationFrame(f)}
+const info=(title,tasks,label)=>$('#info').innerHTML=`<b>${title}</b>`+(tasks?`<br><i>${label||'Görevleri'}:</i><ul>${tasks.map(t=>`<li>${t}</li>`).join('')}</ul>`:'');
+function stop(){run++;cancelAnimationFrame(raf);const j=$('#jl');if(j)j.innerHTML='';$$('#steps [data-i]').forEach(b=>b.classList.remove('on'))}
+function lit(id){$$('.org').forEach(g=>g.classList.toggle('lit',g.dataset.o===id))}
+function select(id,z){
+ stop();cur=id;const o=D().organs[id];lit(id);info(o.name,o.tasks);
+ S.classList.add('zoomed');zoomTo(z||o.parts[0][1]);
+ $$('#nav [data-v]').forEach(b=>b.classList.toggle('on',b.dataset.v===id))}
+function all(){
+ stop();cur='all';lit(null);S.classList.remove('zoomed');zoomTo(D().vb);info('',null);$('#info').innerHTML=D().overview;
+ $$('#nav [data-v]').forEach(b=>b.classList.toggle('on',b.dataset.v==='all'))}
+function build(){
+ const d=D();
+ S.innerHTML=d.bg+Object.entries(d.organs).map(([id,o])=>o.parts.map(([sh,z])=>`<g class="org" data-o="${id}" data-z="${z}" tabindex="0" role="button" aria-label="${o.name}">${sh}</g>`).join('')).join('')
+  +`<g class="tag">${d.tags.map(([t,x,y])=>`<text x="${x}" y="${y}" text-anchor="middle" style="font-size:${d.fs}px;stroke-width:${d.fs/4}px">${t}</text>`).join('')}</g><g id="jl" style="pointer-events:none"></g>`;
+ $$('.org').forEach(g=>{const go=()=>select(g.dataset.o,g.dataset.z.split(',').map(Number));g.onclick=go;g.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}}});
+ $('#nav').innerHTML='<button data-v="all">Tümü</button>'+d.order.map(k=>`<button data-v="${k}">${d.organs[k].name}</button>`).join('')+'<button id="names" class="on">Adlar</button>';
+ $$('#nav [data-v]').forEach(b=>b.onclick=()=>b.dataset.v==='all'?all():select(b.dataset.v));
+ $('#names').onclick=e=>{e.target.classList.toggle('on');S.classList.toggle('noname')};
+ $('#steps').innerHTML=`<button data-play>▶ ${d.stagesName}</button>`+d.stages.map((s,i)=>`<button data-i="${i}" aria-label="${s.t}">${i+1}</button>`).join('');
+ $('#steps [data-play]').onclick=()=>journey(0);
+ $$('#steps [data-i]').forEach(b=>b.onclick=()=>journey(+b.dataset.i,true));
+ setVB(d.vb);all()}
+function journey(first,single){
+ const d=D();stop();const me=run;lit(null);S.classList.remove('zoomed');$$('#nav [data-v]').forEach(b=>b.classList.remove('on'));
+ const jl=$('#jl'),fs=d.fs,mk=(n,a)=>{const e=document.createElementNS(NS,n);for(const k in a)e.setAttribute(k,a[k]);return e};
+ const food=mk('circle',{r:fs*.22,fill:'#7ff6ff',stroke:'#fff','stroke-width':fs*.07,class:'dot'});
+ const go=i=>{
+  const s=d.stages[i];lit(s.org);info(`${i+1}. ${s.t}`,s.tasks);
+  $$('#steps [data-i]').forEach(b=>b.classList.toggle('on',+b.dataset.i===i));
+  S.classList.toggle('zoomed',!!s.z&&s.z[2]<d.vb[2]);zoomTo(s.z||d.vb,900);
+  food.setAttribute('r',fs*.22*(s.big||1));
+  let p=null,len=0;
+  if(s.pts.length>1){p=mk('path',{d:'M'+s.pts.map(q=>q.join(' ')).join('L'),fill:'none',stroke:'#7ff6ff','stroke-width':fs*.16,'stroke-linecap':'round','stroke-linejoin':'round',opacity:.85});jl.insertBefore(p,food.parentNode?food:null);len=p.getTotalLength();p.style.strokeDasharray=len;p.style.strokeDashoffset=len}
+  jl.appendChild(food);const st=s.pts[0];food.setAttribute('cx',st[0]);food.setAttribute('cy',st[1]);
+  if(!p)food.animate([{transform:'scale(1)'},{transform:'scale(1.35)'}],{duration:650,iterations:Infinity,direction:'alternate'});
+  let t0;const f=t=>{if(me!==run)return;t0??=t;const q=Math.min((t-t0)/s.ms,1);
+   if(p){const pt=p.getPointAtLength(q*len);food.setAttribute('cx',pt.x);food.setAttribute('cy',pt.y);p.style.strokeDashoffset=len*(1-q)}
+   if(q<1)raf=requestAnimationFrame(f);else if(!single&&i<d.stages.length-1)go(i+1)};
+  raf=requestAnimationFrame(f)};
+ go(first)}
+$$('#sex [data-sex]').forEach(b=>b.onclick=()=>{sex=b.dataset.sex;$$('#sex [data-sex]').forEach(x=>x.classList.toggle('on',x===b));build()});
+build();
+</script>
+</body>
+</html>

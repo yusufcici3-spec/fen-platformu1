@@ -31,6 +31,7 @@ export const ANIMATIONS_6 = [
   { title: "Eşeysiz Üreme Çeşitleri", href: "/animasyonlar/6/esesiz-ureme", icon: "🧫", category: "ÜREME" },
   { title: "Zigottan Bebeğe Gelişim", href: "/animasyonlar/6/zigottan-bebege", icon: "👶", description: "Döllenmeden doğuma kadar gelişim basamaklarını sırayla keşfet.", category: "ÜREME VE GELİŞME" },
   { title: "İnsanlarda Üreme Organları", href: "/animasyonlar/6/insanlarda-ureme", icon: "🧬", description: "Erkek ve dişi üreme sistemlerini etkileşimli şemalarla incele.", category: "ÜREME VE GELİŞME" },
+  { title: "İnsanlarda Üreme Organları 3D", href: "/animasyonlar/6/insanlarda-ureme-3d", icon: "🧬", description: "Organlara yakınlaş, döllenmeyi ve spermin yolunu izle, görevleri öğren.", category: "ÜREME VE GELİŞME" },
   { title: "MilyonerFen 6", href: "/animasyonlar/6/milyoner", icon: "🏆", category: "EĞİTİCİ OYUN" },
   { title: "Fen Futbolu 6", href: "/animasyonlar/6/fen-futbolu6", icon: "⚽", category: "EĞİTİCİ OYUN" },
 ];
