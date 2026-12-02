@@ -1,0 +1,224 @@
+"use client";
+
+import { useEffect, useMemo, useState } from "react";
+
+type Question = { answer: string; clue: string; unit: string };
+
+const QUESTIONS: Question[] = [
+  { answer: "İYON", unit: "Elektrik Yükleri ve Elektrik Enerjisi", clue: "Elektron alıp vererek elektrik yükü kazanmış atom veya atom grubuna ne ad verilir?" },
+  { answer: "AKIM", unit: "Elektrik Yükleri ve Elektrik Enerjisi", clue: "Elektrik yüklerinin iletken içindeki düzenli hareketine ne denir?" },
+  { answer: "İKLİM", unit: "Mevsimler ve İklim", clue: "Bir bölgede uzun yıllar boyunca gözlenen ortalama hava koşullarına ne ad verilir?" },
+  { answer: "GENOM", unit: "DNA ve Genetik Kod", clue: "Bir canlının sahip olduğu genetik materyalin tamamına ne denir?" },
+  { answer: "BASINÇ", unit: "Basınç", clue: "Birim yüzeye dik olarak etki eden kuvvetin büyüklüğüne ne denir?" },
+  { answer: "ENERJİ", unit: "Besin Zinciri ve Enerji Akışı", clue: "Bir cismin iş yapabilme yeteneğine ne ad verilir?" },
+  { answer: "KALITIM", unit: "DNA ve Genetik Kod", clue: "Canlıların sahip olduğu özelliklerin nesilden nesile aktarılmasına ne denir?" },
+  { answer: "MUTASYON", unit: "DNA ve Genetik Kod", clue: "DNA'nın nükleotid diziliminde meydana gelen kalıcı değişime ne ad verilir?" },
+  { answer: "BİYOKÜTLE", unit: "Besin Zinciri ve Enerji Akışı", clue: "Bir ekosistemde belirli bir alandaki canlıların toplam organik madde miktarına ne denir?" },
+  { answer: "FOTOSENTEZ", unit: "Besin Zinciri ve Enerji Akışı", clue: "Üretici canlıların ışık enerjisini kullanarak besin üretmesi olayına ne ad verilir?" },
+];
+
+const normalize = (value: string) =>
+  value.trim().toLocaleUpperCase("tr-TR").replace(/İ/g, "İ").replace(/İ/g, "İ").replace(/ı/g, "I").replace(/\s+/g, "");
+
+type ScoreEntry = { name: string; score: number; date: string };
+
+export default function HarflerleFenYarismasi() {
+  const [name, setName] = useState("");
+  const [started, setStarted] = useState(false);
+  const [index, setIndex] = useState(0);
+  const [revealed, setRevealed] = useState<number[]>([]);
+  const [answer, setAnswer] = useState("");
+  const [score, setScore] = useState(0);
+  const [timeLeft, setTimeLeft] = useState(360);
+  const [finished, setFinished] = useState(false);
+  const [feedback, setFeedback] = useState("");
+  const [board, setBoard] = useState<ScoreEntry[]>([]);
+  const [saved, setSaved] = useState(false);
+
+  useEffect(() => {
+    try {
+      const raw = localStorage.getItem("fen-harf-yarismasi-skorlar");
+      if (raw) setBoard(JSON.parse(raw));
+    } catch {
+      setBoard([]);
+    }
+  }, []);
+
+  useEffect(() => {
+    if (!started || finished) return;
+    const timer = window.setInterval(() => {
+      setTimeLeft((current) => {
+        if (current <= 1) {
+          window.clearInterval(timer);
+          setFinished(true);
+          return 0;
+        }
+        return current - 1;
+      });
+    }, 1000);
+    return () => window.clearInterval(timer);
+  }, [started, finished]);
+
+  const question = QUESTIONS[index];
+  const points = question.answer.length * 100;
+  const currentPrize = Math.max(0, points - revealed.length * 100);
+  const displayBoard = useMemo(() => [...board].sort((a, b) => b.score - a.score).slice(0, 10), [board]);
+  const clock = `${Math.floor(timeLeft / 60).toString().padStart(2, "0")}:${(timeLeft % 60).toString().padStart(2, "0")}`;
+
+  const saveResult = () => {
+    if (saved || !name.trim()) return;
+    const next = [...board, { name: name.trim().slice(0, 24), score, date: new Date().toLocaleDateString("tr-TR") }]
+      .sort((a, b) => b.score - a.score)
+      .slice(0, 30);
+    setBoard(next);
+    try { localStorage.setItem("fen-harf-yarismasi-skorlar", JSON.stringify(next)); } catch {}
+    setSaved(true);
+  };
+
+  const finishGame = () => {
+    setFinished(true);
+    setStarted(false);
+  };
+
+  useEffect(() => {
+    if (finished && !saved && name.trim()) saveResult();
+    // saveResult is intentionally triggered once when the game ends.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [finished, saved]);
+
+  const nextQuestion = (earned: number, message: string) => {
+    setScore((value) => value + earned);
+    setFeedback(message);
+    setAnswer("");
+    setRevealed([]);
+    if (index === QUESTIONS.length - 1) {
+      setTimeout(() => finishGame(), 650);
+    } else {
+      setTimeout(() => {
+        setIndex((value) => value + 1);
+        setFeedback("");
+      }, 650);
+    }
+  };
+
+  const submitAnswer = () => {
+    if (!answer.trim() || feedback) return;
+    if (normalize(answer) === normalize(question.answer)) {
+      nextQuestion(currentPrize, `Doğru! +${currentPrize} puan`);
+    } else {
+      setFeedback("Bu cevap doğru değil. Yeniden deneyebilir veya harf alabilirsin.");
+    }
+  };
+
+  const revealLetter = () => {
+    if (feedback || revealed.length >= question.answer.length) return;
+    const hidden = question.answer.split("").map((_, i) => i).filter((i) => !revealed.includes(i));
+    const chosen = hidden[Math.floor(Math.random() * hidden.length)];
+    setRevealed((old) => [...old, chosen]);
+  };
+
+  const giveUp = () => {
+    if (feedback) return;
+    nextQuestion(-points, `Cevap: ${question.answer} · ${points} puan`);
+  };
+
+  const startGame = () => {
+    if (!name.trim()) return;
+    setScore(0);
+    setIndex(0);
+    setRevealed([]);
+    setAnswer("");
+    setTimeLeft(360);
+    setFinished(false);
+    setFeedback("");
+    setSaved(false);
+    setStarted(true);
+  };
+
+  return (
+    <main className="mx-auto min-h-screen max-w-5xl px-4 py-8 sm:px-6">
+      <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <p className="text-xs font-bold uppercase tracking-[.25em] text-teal-700">8. Sınıf · Fen Bilimleri</p>
+          <h1 className="mt-1 text-3xl font-black tracking-tight text-slate-900 sm:text-4xl">Harfini Aç, Fen’i Bil!</h1>
+          <p className="mt-2 max-w-2xl text-sm text-slate-600">10 soruyu 6 dakikada tamamla, harfleri açmadan bilerek daha yüksek puan kazan.</p>
+        </div>
+        <a href="/oyunlar" className="rounded-full border border-slate-200 bg-white px-4 py-2 text-sm font-semibold text-slate-700 shadow-sm">← Oyunlara dön</a>
+      </div>
+
+      {!started && !finished && (
+        <section className="rounded-3xl border border-white bg-white/90 p-6 shadow-xl shadow-sky-100 sm:p-9">
+          <div className="mb-5 grid gap-3 sm:grid-cols-3">
+            <div className="rounded-2xl bg-sky-50 p-4"><div className="text-2xl">⏱️</div><b className="mt-2 block text-slate-900">6 dakika</b><span className="text-xs text-slate-500">Toplam yarışma süresi</span></div>
+            <div className="rounded-2xl bg-emerald-50 p-4"><div className="text-2xl">🔟</div><b className="mt-2 block text-slate-900">10 soru</b><span className="text-xs text-slate-500">4–10 harfli cevaplar</span></div>
+            <div className="rounded-2xl bg-amber-50 p-4"><div className="text-2xl">🏆</div><b className="mt-2 block text-slate-900">En yüksek puan</b><span className="text-xs text-slate-500">Yarışmanın kazananı</span></div>
+          </div>
+          <h2 className="text-xl font-extrabold text-slate-900">Yarışmacı bilgisi</h2>
+          <label className="mt-4 block text-sm font-semibold text-slate-700" htmlFor="player-name">Adın</label>
+          <input id="player-name" value={name} onChange={(e) => setName(e.target.value)} maxLength={24} placeholder="Adını yaz..." className="mt-2 w-full rounded-xl border border-slate-200 bg-white px-4 py-3 text-base outline-none transition focus:border-teal-500 focus:ring-4 focus:ring-teal-100" />
+          <div className="mt-5 rounded-2xl bg-slate-50 p-4 text-sm leading-6 text-slate-600">
+            <b className="text-slate-800">Puanlama:</b> Her sorunun başlangıç puanı cevap harfi sayısı × 100’dür. Her açılan harf 100 puan düşürür. Yanlış cevapta puan gitmez; soruyu pas geçersen o sorunun tam puanı eksi yazılır.
+          </div>
+          <button onClick={startGame} disabled={!name.trim()} className="mt-6 w-full rounded-xl bg-teal-700 px-5 py-4 font-bold text-white shadow-lg shadow-teal-200 transition hover:bg-teal-800 disabled:cursor-not-allowed disabled:opacity-40">Yarışmayı Başlat 🚀</button>
+        </section>
+      )}
+
+      {started && question && (
+        <section className="space-y-4">
+          <div className="grid grid-cols-3 gap-3">
+            <div className="rounded-2xl bg-white p-3 text-center shadow-sm"><span className="block text-xs font-semibold text-slate-500">SÜRE</span><strong className={`mt-1 block text-2xl font-black tabular-nums ${timeLeft <= 60 ? "text-red-600" : "text-slate-900"}`}>{clock}</strong></div>
+            <div className="rounded-2xl bg-white p-3 text-center shadow-sm"><span className="block text-xs font-semibold text-slate-500">TOPLAM PUAN</span><strong className="mt-1 block text-2xl font-black tabular-nums text-teal-700">{score}</strong></div>
+            <div className="rounded-2xl bg-white p-3 text-center shadow-sm"><span className="block text-xs font-semibold text-slate-500">SORU</span><strong className="mt-1 block text-2xl font-black text-slate-900">{index + 1}<span className="text-base text-slate-400">/10</span></strong></div>
+          </div>
+          <div className="h-2 overflow-hidden rounded-full bg-slate-200"><div className="h-full rounded-full bg-teal-600 transition-all" style={{ width: `${((index + 1) / 10) * 100}%` }} /></div>
+          <div className="rounded-3xl border border-white bg-gradient-to-br from-indigo-950 via-slate-900 to-slate-800 p-5 text-white shadow-xl sm:p-8">
+            <div className="flex items-center justify-between gap-3"><span className="rounded-full bg-white/10 px-3 py-1 text-xs font-bold tracking-wide text-teal-200">{question.unit}</span><span className="text-sm font-semibold text-amber-300">Soru değeri: {points} puan</span></div>
+            <div className="my-8 flex flex-wrap justify-center gap-1.5 sm:gap-2" aria-label="Cevap harf kutuları">
+              {question.answer.split("").map((letter, i) => (
+                <div key={i} className="flex h-11 w-9 items-center justify-center rounded-lg border-b-4 border-amber-400 bg-white text-xl font-black text-slate-900 shadow-md sm:h-14 sm:w-12 sm:text-2xl">
+                  {revealed.includes(i) ? letter : ""}
+                </div>
+              ))}
+            </div>
+            <div className="flex flex-wrap items-center justify-center gap-2 text-xs text-slate-300"><span>{question.answer.length} harf</span><span>•</span><span>Her açılan harf −100 puan</span><span>•</span><span className="font-bold text-amber-300">Şu an: {currentPrize} puan</span></div>
+          </div>
+          <div className="rounded-3xl border border-white bg-white p-5 shadow-lg sm:p-7">
+            <p className="text-xs font-bold uppercase tracking-[.2em] text-teal-700">SORU {index + 1}</p>
+            <h2 className="mt-3 text-xl font-bold leading-relaxed text-slate-900 sm:text-2xl">{question.clue}</h2>
+            <form onSubmit={(e) => { e.preventDefault(); submitAnswer(); }} className="mt-5 flex flex-col gap-3 sm:flex-row">
+              <input value={answer} onChange={(e) => setAnswer(e.target.value)} disabled={!!feedback} autoComplete="off" placeholder="Cevabını buraya yaz..." className="min-w-0 flex-1 rounded-xl border border-slate-200 px-4 py-3 text-base font-semibold uppercase outline-none focus:border-teal-500 focus:ring-4 focus:ring-teal-100 disabled:bg-slate-100" />
+              <button type="submit" disabled={!answer.trim() || !!feedback} className="rounded-xl bg-teal-700 px-6 py-3 font-bold text-white hover:bg-teal-800 disabled:opacity-40">Cevapla</button>
+            </form>
+            {feedback && <div className={`mt-4 rounded-xl p-3 text-sm font-bold ${feedback.startsWith("Doğru") ? "bg-emerald-50 text-emerald-700" : "bg-amber-50 text-amber-800"}`}>{feedback}</div>}
+            <div className="mt-4 flex flex-wrap gap-2">
+              <button onClick={revealLetter} disabled={revealed.length >= question.answer.length || !!feedback} className="flex-1 rounded-xl border border-indigo-200 bg-indigo-50 px-4 py-3 text-sm font-bold text-indigo-800 hover:bg-indigo-100 disabled:opacity-40">🔎 Bir harf aç (−100)</button>
+              <button onClick={giveUp} disabled={!!feedback} className="rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 text-sm font-bold text-rose-700 hover:bg-rose-100 disabled:opacity-40">Bilemedim (−{points})</button>
+            </div>
+          </div>
+          <p className="text-center text-xs text-slate-500">Yarışmacı: <b>{name}</b> · Puanlar 10 sorunun sonunda toplanır.</p>
+        </section>
+      )}
+
+      {finished && (
+        <section className="rounded-3xl border border-white bg-white p-6 text-center shadow-xl sm:p-10">
+          <div className="text-5xl">🏆</div>
+          <p className="mt-3 text-xs font-bold uppercase tracking-[.25em] text-teal-700">Yarışma tamamlandı</p>
+          <h2 className="mt-2 text-3xl font-black text-slate-900">{name}</h2>
+          <p className="mt-2 text-slate-600">Toplam puanın</p>
+          <p className="my-3 text-6xl font-black tabular-nums text-teal-700">{score}</p>
+          <p className="text-sm text-slate-500">{timeLeft === 0 ? "Süre doldu." : "10 soruluk tur sona erdi."} Skor bu cihazdaki yarışma tablosuna kaydedildi.</p>
+          <div className="mt-6 flex flex-col justify-center gap-3 sm:flex-row">
+            <button onClick={() => { setStarted(false); setFinished(false); setName(""); setScore(0); setIndex(0); setTimeLeft(360); setFeedback(""); }} className="rounded-xl bg-teal-700 px-5 py-3 font-bold text-white hover:bg-teal-800">Yeni yarışmacı</button>
+            <button onClick={startGame} className="rounded-xl border border-slate-200 px-5 py-3 font-bold text-slate-700 hover:bg-slate-50">Aynı isimle tekrar oyna</button>
+          </div>
+        </section>
+      )}
+
+      <section className="mt-8 rounded-3xl border border-white bg-white/85 p-5 shadow-sm sm:p-6">
+        <div className="flex items-center justify-between gap-3"><h2 className="text-lg font-extrabold text-slate-900">🏅 Yarışma sıralaması</h2><span className="text-xs text-slate-500">Bu cihazda kayıtlı</span></div>
+        {displayBoard.length ? <ol className="mt-4 space-y-2">{displayBoard.map((entry, i) => <li key={`${entry.name}-${entry.date}-${i}`} className="flex items-center justify-between rounded-xl bg-slate-50 px-4 py-3"><span className="font-semibold text-slate-700">{i + 1}. {entry.name}</span><span className="font-black tabular-nums text-teal-700">{entry.score} puan</span></li>)}</ol> : <p className="mt-3 text-sm text-slate-500">Henüz tamamlanan yarışma yok. İlk sıraya adını yazdır!</p>}
+      </section>
+      <p className="mt-6 text-center text-xs text-slate-400">Fen ve Bilim Kulübü · 8. Sınıf Fen Bilimleri</p>
+    </main>
+  );
+}
