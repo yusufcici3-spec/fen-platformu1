@@ -4,18 +4,48 @@ import { useEffect, useMemo, useState } from "react";
 
 type Question = { answer: string; clue: string; unit: string };
 
-const QUESTIONS: Question[] = [
-  { answer: "İYON", unit: "Elektrik Yükleri ve Elektrik Enerjisi", clue: "Elektron alıp vererek elektrik yükü kazanmış atom veya atom grubuna ne ad verilir?" },
-  { answer: "AKIM", unit: "Elektrik Yükleri ve Elektrik Enerjisi", clue: "Elektrik yüklerinin iletken içindeki düzenli hareketine ne denir?" },
+const UNITS = [
+  "Mevsimler ve İklim",
+  "DNA ve Genetik Kod",
+  "Basınç",
+  "Madde ve Endüstri",
+  "Basit Makineler",
+  "Besin Zinciri ve Enerji Akışı",
+  "Elektrik Yükleri ve Elektrik Enerjisi",
+];
+
+const QUESTION_BANK: Question[] = [
   { answer: "İKLİM", unit: "Mevsimler ve İklim", clue: "Bir bölgede uzun yıllar boyunca gözlenen ortalama hava koşullarına ne ad verilir?" },
+  { answer: "EKSEN", unit: "Mevsimler ve İklim", clue: "Dünya'nın kendi çevresinde döndüğü varsayılan hayalî çizgiye ne denir?" },
+  { answer: "EĞİKLİK", unit: "Mevsimler ve İklim", clue: "Dünya'nın dönme ekseninin yörünge düzlemine göre sahip olduğu durum nedir?" },
+  { answer: "YÖRÜNGE", unit: "Mevsimler ve İklim", clue: "Dünya'nın Güneş çevresinde dolanırken izlediği yola ne ad verilir?" },
   { answer: "GENOM", unit: "DNA ve Genetik Kod", clue: "Bir canlının sahip olduğu genetik materyalin tamamına ne denir?" },
-  { answer: "BASINÇ", unit: "Basınç", clue: "Birim yüzeye dik olarak etki eden kuvvetin büyüklüğüne ne denir?" },
-  { answer: "ENERJİ", unit: "Besin Zinciri ve Enerji Akışı", clue: "Bir cismin iş yapabilme yeteneğine ne ad verilir?" },
-  { answer: "KALITIM", unit: "DNA ve Genetik Kod", clue: "Canlıların sahip olduğu özelliklerin nesilden nesile aktarılmasına ne denir?" },
+  { answer: "GEN", unit: "DNA ve Genetik Kod", clue: "DNA üzerinde belirli bir özelliğin oluşumundan sorumlu görev birimi nedir?" },
+  { answer: "KALITIM", unit: "DNA ve Genetik Kod", clue: "Canlıların özelliklerinin nesilden nesile aktarılmasına ne denir?" },
   { answer: "MUTASYON", unit: "DNA ve Genetik Kod", clue: "DNA'nın nükleotid diziliminde meydana gelen kalıcı değişime ne ad verilir?" },
-  { answer: "BİYOKÜTLE", unit: "Besin Zinciri ve Enerji Akışı", clue: "Bir ekosistemde belirli bir alandaki canlıların toplam organik madde miktarına ne denir?" },
+  { answer: "İYON", unit: "Elektrik Yükleri ve Elektrik Enerjisi", clue: "Elektron alıp vererek elektrik yükü kazanmış atom veya atom grubuna ne denir?" },
+  { answer: "AKIM", unit: "Elektrik Yükleri ve Elektrik Enerjisi", clue: "Elektrik yüklerinin iletken içindeki düzenli hareketine ne denir?" },
+  { answer: "DEVRE", unit: "Elektrik Yükleri ve Elektrik Enerjisi", clue: "Elektrik akımının dolaşabildiği kapalı iletken yolun adı nedir?" },
+  { answer: "AMPERMETRE", unit: "Elektrik Yükleri ve Elektrik Enerjisi", clue: "Elektrik devresinden geçen akım şiddetini ölçen araç nedir?" },
+  { answer: "KALDIRAÇ", unit: "Basit Makineler", clue: "Destek noktası çevresinde dönebilen, kuvvetten veya yoldan kazanç sağlayabilen basit makine nedir?" },
+  { answer: "MAKARA", unit: "Basit Makineler", clue: "Yükleri daha kolay kaldırmak için kullanılan, çevresinden ip geçirilen basit makine nedir?" },
+  { answer: "EĞİK DÜZLEM", unit: "Basit Makineler", clue: "Yükleri daha az kuvvet uygulayarak yüksekliğe çıkarmayı sağlayan rampa biçimindeki basit makine nedir?" },
+  { answer: "DİŞLİ ÇARK", unit: "Basit Makineler", clue: "Hareketi ve kuvveti dişleri aracılığıyla birbirine aktaran basit makine elemanı nedir?" },
+  { answer: "BASINÇ", unit: "Basınç", clue: "Birim yüzeye dik olarak etki eden kuvvetin büyüklüğüne ne denir?" },
+  { answer: "KUVVET", unit: "Basınç", clue: "Katı basıncını etkileyen, cismin yüzeye dik uyguladığı etki nedir?" },
+  { answer: "YOĞUNLUK", unit: "Basınç", clue: "Sıvı basıncının bağlı olduğu, birim hacimdeki madde miktarını ifade eden özellik nedir?" },
+  { answer: "AÇIK HAVA BASINCI", unit: "Basınç", clue: "Atmosferdeki gazların ağırlığı nedeniyle yeryüzüne uyguladığı basınç nedir?" },
+  { answer: "ATOM", unit: "Madde ve Endüstri", clue: "Elementlerin kimyasal özelliklerini taşıyan en küçük yapı birimi nedir?" },
+  { answer: "ELEMENT", unit: "Madde ve Endüstri", clue: "Aynı tür atomlardan oluşan saf maddelere ne ad verilir?" },
+  { answer: "BİLEŞİK", unit: "Madde ve Endüstri", clue: "Farklı tür atomların belirli oranlarda kimyasal bağlarla birleşmesiyle oluşan saf madde nedir?" },
+  { answer: "KİMYASAL", unit: "Madde ve Endüstri", clue: "Maddenin iç yapısının değiştiği tepkime türünü tanımlayan sözcük nedir?" },
+  { answer: "ENERJİ", unit: "Besin Zinciri ve Enerji Akışı", clue: "Bir cismin iş yapabilme yeteneğine ne ad verilir?" },
+  { answer: "ÜRETİCİ", unit: "Besin Zinciri ve Enerji Akışı", clue: "Kendi besinini üretebilen canlıların besin zincirindeki adı nedir?" },
+  { answer: "BİYOKÜTLE", unit: "Besin Zinciri ve Enerji Akışı", clue: "Bir ekosistemdeki canlıların toplam organik madde miktarına ne denir?" },
   { answer: "FOTOSENTEZ", unit: "Besin Zinciri ve Enerji Akışı", clue: "Üretici canlıların ışık enerjisini kullanarak besin üretmesi olayına ne ad verilir?" },
 ];
+
+const TARGET_LENGTHS = [4, 4, 5, 5, 6, 6, 7, 8, 9, 10];
 
 const normalize = (value: string) =>
   value.trim().toLocaleUpperCase("tr-TR").replace(/İ/g, "İ").replace(/İ/g, "İ").replace(/ı/g, "I").replace(/\s+/g, "");
@@ -24,6 +54,8 @@ type ScoreEntry = { name: string; score: number; date: string };
 
 export default function HarflerleFenYarismasi() {
   const [name, setName] = useState("");
+  const [selectedUnits, setSelectedUnits] = useState<string[]>(UNITS.slice(0, 3));
+  const [questions, setQuestions] = useState<Question[]>([]);
   const [started, setStarted] = useState(false);
   const [index, setIndex] = useState(0);
   const [revealed, setRevealed] = useState<number[]>([]);
@@ -60,7 +92,7 @@ export default function HarflerleFenYarismasi() {
     return () => window.clearInterval(timer);
   }, [started, finished]);
 
-  const question = QUESTIONS[index];
+  const question = questions[index];
   const points = question.answer.length * 100;
   const currentPrize = Math.max(0, points - revealed.length * 100);
   const displayBoard = useMemo(() => [...board].sort((a, b) => b.score - a.score).slice(0, 10), [board]);
@@ -92,7 +124,7 @@ export default function HarflerleFenYarismasi() {
     setFeedback(message);
     setAnswer("");
     setRevealed([]);
-    if (index === QUESTIONS.length - 1) {
+    if (index === questions.length - 1) {
       setTimeout(() => finishGame(), 650);
     } else {
       setTimeout(() => {
@@ -125,6 +157,20 @@ export default function HarflerleFenYarismasi() {
 
   const startGame = () => {
     if (!name.trim()) return;
+    if (selectedUnits.length < 3) return;
+    const available = QUESTION_BANK.filter((item) => selectedUnits.includes(item.unit));
+    const chosen: Question[] = [];
+    for (const length of [...new Set(TARGET_LENGTHS)]) {
+      const needed = TARGET_LENGTHS.filter((value) => value === length).length;
+      const candidates = available.filter((item) => normalize(item.answer).length === length && !chosen.includes(item));
+      for (const item of candidates.sort(() => Math.random() - 0.5).slice(0, needed)) chosen.push(item);
+    }
+    if (chosen.length !== 10) {
+      const fallback = available.filter((item) => !chosen.includes(item)).sort(() => Math.random() - 0.5);
+      chosen.push(...fallback.slice(0, 10 - chosen.length));
+    }
+    if (chosen.length < 10) return;
+    setQuestions(chosen.sort(() => Math.random() - 0.5));
     setScore(0);
     setIndex(0);
     setRevealed([]);
@@ -154,13 +200,25 @@ export default function HarflerleFenYarismasi() {
             <div className="rounded-2xl bg-emerald-50 p-4"><div className="text-2xl">🔟</div><b className="mt-2 block text-slate-900">10 soru</b><span className="text-xs text-slate-500">4–10 harfli cevaplar</span></div>
             <div className="rounded-2xl bg-amber-50 p-4"><div className="text-2xl">🏆</div><b className="mt-2 block text-slate-900">En yüksek puan</b><span className="text-xs text-slate-500">Yarışmanın kazananı</span></div>
           </div>
-          <h2 className="text-xl font-extrabold text-slate-900">Yarışmacı bilgisi</h2>
+          <h2 className="text-xl font-extrabold text-slate-900">Önce ünitelerini seç</h2>
+          <p className="mt-1 text-sm text-slate-500">Yarışmada soru gelmesini istediğin en az 3 üniteyi işaretle.</p>
+          <div className="mt-4 grid gap-2 sm:grid-cols-2">
+            {UNITS.map((unit) => {
+              const checked = selectedUnits.includes(unit);
+              return <label key={unit} className={`flex cursor-pointer items-center gap-3 rounded-xl border p-3 text-sm font-semibold transition ${checked ? "border-teal-500 bg-teal-50 text-teal-900" : "border-slate-200 bg-white text-slate-700 hover:border-teal-300"}`}>
+                <input type="checkbox" checked={checked} onChange={() => setSelectedUnits((current) => checked ? current.filter((item) => item !== unit) : [...current, unit])} className="h-4 w-4 accent-teal-700" />
+                {unit}
+              </label>;
+            })}
+          </div>
+          <p className="mt-2 text-xs font-semibold text-slate-500">{selectedUnits.length} ünite seçildi {selectedUnits.length < 3 && "· En az 3 ünite seçmelisin."}</p>
+          <h2 className="mt-6 text-xl font-extrabold text-slate-900">Yarışmacı bilgisi</h2>
           <label className="mt-4 block text-sm font-semibold text-slate-700" htmlFor="player-name">Adın</label>
           <input id="player-name" value={name} onChange={(e) => setName(e.target.value)} maxLength={24} placeholder="Adını yaz..." className="mt-2 w-full rounded-xl border border-slate-200 bg-white px-4 py-3 text-base outline-none transition focus:border-teal-500 focus:ring-4 focus:ring-teal-100" />
           <div className="mt-5 rounded-2xl bg-slate-50 p-4 text-sm leading-6 text-slate-600">
             <b className="text-slate-800">Puanlama:</b> Her sorunun başlangıç puanı cevap harfi sayısı × 100’dür. Her açılan harf 100 puan düşürür. Yanlış cevapta puan gitmez; soruyu pas geçersen o sorunun tam puanı eksi yazılır.
           </div>
-          <button onClick={startGame} disabled={!name.trim()} className="mt-6 w-full rounded-xl bg-teal-700 px-5 py-4 font-bold text-white shadow-lg shadow-teal-200 transition hover:bg-teal-800 disabled:cursor-not-allowed disabled:opacity-40">Yarışmayı Başlat 🚀</button>
+          <button onClick={startGame} disabled={!name.trim() || selectedUnits.length < 3} className="mt-6 w-full rounded-xl bg-teal-700 px-5 py-4 font-bold text-white shadow-lg shadow-teal-200 transition hover:bg-teal-800 disabled:cursor-not-allowed disabled:opacity-40">Yarışmayı Başlat 🚀</button>
         </section>
       )}
 
