@@ -12,7 +12,6 @@ declare global {
 }
 
 type PageLayer = { page: number; canvas: HTMLCanvasElement };
-
 const COLORS = [
   { label: "Siyah", value: "#172033" },
   { label: "Kırmızı", value: "#e53935" },
@@ -26,12 +25,12 @@ export default function PdfStudyViewer({ url, title }: { url: string; title: str
   const hostRef = useRef<HTMLDivElement>(null);
   const layersRef = useRef<PageLayer[]>([]);
   const historyRef = useRef<Map<number, ImageData[]>>(new Map());
-  const activeRef = useRef<{ page: number; x: number; y: number } | null>(null);\n  const lastPageRef = useRef<number | null>(null);\n  const toolRef = useRef<"pen" | "eraser">(tool);\n  const colorRef = useRef(color);\n  const widthRef = useRef(lineWidth);\n  toolRef.current = tool;\n  colorRef.current = color;\n  widthRef.current = lineWidth;
+  const activePageRef = useRef<number | null>(null);
+  const lastPageRef = useRef<number | null>(null);
   const [color, setColor] = useState("#2563eb");
   const [tool, setTool] = useState<"pen" | "eraser">("pen");
   const [lineWidth, setLineWidth] = useState(3);
-  const lastPageRef = useRef<number | null>(null);
-  const toolRef = useRef<"pen" | "eraser">(tool);
+  const toolRef = useRef(tool);
   const colorRef = useRef(color);
   const widthRef = useRef(lineWidth);
   toolRef.current = tool;
@@ -100,33 +99,34 @@ export default function PdfStudyViewer({ url, title }: { url: string; title: str
             const context = overlay.getContext("2d");
             if (!context) return;
             const rect = overlay.getBoundingClientRect();
-            const point = { x: (event.clientX - rect.left) * (overlay.width / rect.width), y: (event.clientY - rect.top) * (overlay.height / rect.height) };
+            const x = (event.clientX - rect.left) * (overlay.width / rect.width);
+            const y = (event.clientY - rect.top) * (overlay.height / rect.height);
             const history = historyRef.current.get(pageNumber) ?? [];
             history.push(context.getImageData(0, 0, overlay.width, overlay.height));
             if (history.length > 30) history.shift();
             historyRef.current.set(pageNumber, history);
-            activeRef.current = { page: pageNumber, ...point };
+            activePageRef.current = pageNumber;
             lastPageRef.current = pageNumber;
             overlay.setPointerCapture(event.pointerId);
             context.beginPath();
-            context.moveTo(point.x, point.y);
+            context.moveTo(x, y);
             context.lineCap = "round";
             context.lineJoin = "round";
             context.lineWidth = toolRef.current === "eraser" ? 22 : widthRef.current;
             context.globalCompositeOperation = toolRef.current === "eraser" ? "destination-out" : "source-over";
             context.strokeStyle = colorRef.current;
-            context.lineTo(point.x + 0.1, point.y + 0.1);
+            context.lineTo(x + 0.1, y + 0.1);
             context.stroke();
           });
           overlay.addEventListener("pointermove", (event) => {
-            if (!activeRef.current || activeRef.current.page !== pageNumber) return;
+            if (activePageRef.current !== pageNumber) return;
             const context = overlay.getContext("2d");
             if (!context) return;
             const rect = overlay.getBoundingClientRect();
             context.lineTo((event.clientX - rect.left) * (overlay.width / rect.width), (event.clientY - rect.top) * (overlay.height / rect.height));
             context.stroke();
           });
-          const stop = () => { activeRef.current = null; };
+          const stop = () => { activePageRef.current = null; };
           overlay.addEventListener("pointerup", stop);
           overlay.addEventListener("pointercancel", stop);
           overlay.addEventListener("lostpointercapture", stop);
@@ -146,57 +146,13 @@ export default function PdfStudyViewer({ url, title }: { url: string; title: str
     return () => { cancelled = true; };
   }, [url]);
 
-  const getPosition = (event: React.PointerEvent<HTMLCanvasElement>) => {
-    const rect = event.currentTarget.getBoundingClientRect();
-    return {
-      x: (event.clientX - rect.left) * (event.currentTarget.width / rect.width),
-      y: (event.clientY - rect.top) * (event.currentTarget.height / rect.height),
-    };
-  };
-
-  const startDrawing = (event: React.PointerEvent<HTMLCanvasElement>, page: number) => {
-    if (!ready) return;
-    const canvas = event.currentTarget;
-    const context = canvas.getContext("2d");
-    if (!context) return;
-    const point = getPosition(event);
-    const history = historyRef.current.get(page) ?? [];
-    history.push(context.getImageData(0, 0, canvas.width, canvas.height));
-    if (history.length > 30) history.shift();
-    historyRef.current.set(page, history);
-    activeRef.current = { page, ...point };
-    canvas.setPointerCapture(event.pointerId);
-    context.beginPath();
-    context.moveTo(point.x, point.y);
-    context.lineCap = "round";
-    context.lineJoin = "round";
-    context.lineWidth = tool === "eraser" ? 22 : lineWidth;
-    context.globalCompositeOperation = tool === "eraser" ? "destination-out" : "source-over";
-    context.strokeStyle = color;
-    context.lineTo(point.x + 0.1, point.y + 0.1);
-    context.stroke();
-  };
-
-  const draw = (event: React.PointerEvent<HTMLCanvasElement>, page: number) => {
-    if (!activeRef.current || activeRef.current.page !== page) return;
-    const context = event.currentTarget.getContext("2d");
-    if (!context) return;
-    const point = getPosition(event);
-    context.lineTo(point.x, point.y);
-    context.stroke();
-  };
-
-  const stopDrawing = () => {
-    activeRef.current = null;
-  };
-
   const undo = () => {
-    const layer = layersRef.current[layersRef.current.length - 1];
+    const page = lastPageRef.current;
+    const layer = layersRef.current.find((item) => item.page === page);
     if (!layer) return;
     const history = historyRef.current.get(layer.page) ?? [];
     const previous = history.pop();
-    if (!previous) return;
-    layer.canvas.getContext("2d")?.putImageData(previous, 0, 0);
+    if (previous) layer.canvas.getContext("2d")?.putImageData(previous, 0, 0);
   };
 
   const clearAll = () => {
