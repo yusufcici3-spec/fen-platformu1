@@ -20,7 +20,7 @@ const QUESTION_BANK: Question[] = [
   { answer: "EĞİKLİK", unit: "Mevsimler ve İklim", clue: "Dünya'nın dönme ekseninin yörünge düzlemine göre sahip olduğu durum nedir?" },
   { answer: "YÖRÜNGE", unit: "Mevsimler ve İklim", clue: "Dünya'nın Güneş çevresinde dolanırken izlediği yola ne ad verilir?" },
   { answer: "GENOM", unit: "DNA ve Genetik Kod", clue: "Bir canlının sahip olduğu genetik materyalin tamamına ne denir?" },
-  { answer: "GEN", unit: "DNA ve Genetik Kod", clue: "DNA üzerinde belirli bir özelliğin oluşumundan sorumlu görev birimi nedir?" },
+  { answer: "GENLER", unit: "DNA ve Genetik Kod", clue: "DNA üzerinde kalıtsal özellikleri belirleyen görev birimlerine ne ad verilir?" },
   { answer: "KALITIM", unit: "DNA ve Genetik Kod", clue: "Canlıların özelliklerinin nesilden nesile aktarılmasına ne denir?" },
   { answer: "MUTASYON", unit: "DNA ve Genetik Kod", clue: "DNA'nın nükleotid diziliminde meydana gelen kalıcı değişime ne ad verilir?" },
   { answer: "İYON", unit: "Elektrik Yükleri ve Elektrik Enerjisi", clue: "Elektron alıp vererek elektrik yükü kazanmış atom veya atom grubuna ne denir?" },
