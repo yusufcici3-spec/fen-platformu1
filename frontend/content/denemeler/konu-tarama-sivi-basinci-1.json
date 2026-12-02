@@ -153,8 +153,8 @@
         "1 ve 3",
         "2 ve 3"
       ],
-      "answer": 2,
-      "explanation": "Sıvı basıncı derinlikle artar (1 doğru). Fışkıran suyun aldığı yol yalnızca derinliğe değil, deliğin yerden yüksekliğine de bağlıdır; B deliği hem yeterince derin hem de yerden yeterince yüksek olduğu için en uzağa gider, C değil (2 yanlış). Su seviyesi düştükçe en üstteki A deliğinin üzerindeki su ilk biter ve akış ilk orada kesilir (3 doğru)."
+      "answer": 1,
+      "explanation": "Sıvı basıncı derinlikle artar (1 doğru). C deliği en derinde olduğundan buradaki basınç en büyüktür ve su en uzağa fışkırır (2 doğru). 3. ifade yanlıştır."
     }
   ]
 }
