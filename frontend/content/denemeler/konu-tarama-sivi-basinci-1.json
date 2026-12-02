@@ -22,13 +22,13 @@
       "imageAlt": "1, 2, 3 ve 4 numaralı kaplar",
       "stem": "Yukarıda verilen 1, 2, 3 ve 4 numaralı kaplara her seferinde bir önceki kapta bulunan su miktarının 2 katı su eklenmektedir.\nBuna göre aşağıdakilerden hangisi doğrudur?",
       "options": [
-        "3. kapta sıvının kap tabanına uyguladığı basınç 2. kaptan fazladır.",
+        "3. kapta tabanda oluşan sıvı basıncı 1. kaptan azdır.",
         "2. kapta sıvının kap tabanına uyguladığı basınç 3. kaptan fazladır.",
         "2. ve 3. kapta tabandaki sıvı basıncı eşittir.",
-        "3. kapta tabanda oluşan sıvı basıncı 4. kaptan azdır."
+        "3. kapta tabanda oluşan sıvı basıncı 4. kaptan fazladır."
       ],
-      "answer": 3,
-      "explanation": "Aynı sıvıda taban basıncı yalnızca sıvı yüksekliğine bağlıdır; kabın şekline ve tabandaki alana bağlı değildir. Kaplara her seferinde su eklendikçe sıvı yüksekliği artar, bu nedenle 4. kaptaki sıvı yüksekliği 3. kaptan fazladır ve 3. kaptaki taban basıncı 4. kaptan azdır."
+      "answer": 1,
+      "explanation": "Aynı sıvıda taban basıncı yalnızca sıvı yüksekliğine bağlıdır; kabın şekli ve sıvı miktarı tek başına belirleyici değildir. 2. kaptaki sıvı yüksekliği 3. kaptan fazla olduğundan, 2. kaptaki taban basıncı 3. kaptakinden fazladır (B doğru)."
     },
     {
       "no": 2,
@@ -45,8 +45,8 @@
         "2 ve 4",
         "1, 2 ve 4"
       ],
-      "answer": 3,
-      "explanation": "h farkı, balonun bulunduğu yerdeki sıvı basıncı arttıkça artar. Basınç derinlikle ve sıvının yoğunluğuyla artar. Balon dibe indirilirse (1) derinlik artar; suya madde atılırsa (2) su seviyesi yükselir, derinlik artar; tuz eklenirse (4) yoğunluk artar. Hortumu yukarı çekmek (3) balonun derinliğini değiştirmez."
+      "answer": 2,
+      "explanation": "h farkı, balonun bulunduğu yerdeki sıvı basıncı arttıkça artar. Suya madde atılırsa su seviyesi yükselir ve balonun derinliği artar (2); kaba tuz eklenirse sıvının yoğunluğu artar (4). Balon sabit bir çubuğa bağlı olduğundan balonu hareket ettirmek (1) veya hortumu yukarı çekmek (3) balonun derinliğini değiştirmez."
     },
     {
       "no": 3,
@@ -150,11 +150,11 @@
       "options": [
         "Yalnız 2",
         "1 ve 2",
-        "1 ve 3",
+        "1, 2 ve 3",
         "2 ve 3"
       ],
-      "answer": 1,
-      "explanation": "Sıvı basıncı derinlikle artar (1 doğru). C deliği en derinde olduğundan buradaki basınç en büyüktür ve su en uzağa fışkırır (2 doğru). 3. ifade yanlıştır."
+      "answer": 2,
+      "explanation": "Sıvı basıncı derinlikle artar (1 doğru). C deliği en derinde olduğundan buradaki basınç en büyüktür ve su en uzağa fışkırır (2 doğru). Su seviyesi düştükçe en üstteki A deliğinin üzerindeki su ilk biter ve akış ilk orada kesilir (3 doğru)."
     }
   ]
 }
