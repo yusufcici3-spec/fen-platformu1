@@ -96,7 +96,7 @@ const QUESTION_BANK: Question[] = [
   { answer: "BESİNZİNCİRİ", unit: "Besin Zinciri ve Enerji Akışı", clue: "Canlılar arasındaki beslenme ilişkisini ve enerji aktarım sırasını gösteren yapı nedir?" },
   { answer: "OTÇUL", unit: "Besin Zinciri ve Enerji Akışı", clue: "Besin olarak bitkileri tüketen canlılara ne ad verilir?" },
   { answer: "ETÇİL", unit: "Besin Zinciri ve Enerji Akışı", clue: "Besin olarak diğer hayvanları tüketen canlılara ne ad verilir?" },
-  { answer: "HEMOTÇUL", unit: "Besin Zinciri ve Enerji Akışı", clue: "Hem bitkisel hem hayvansal besinlerle beslenen canlıların beslenme biçimi nedir?" },
+  { answer: "HEPÇİL", unit: "Besin Zinciri ve Enerji Akışı", clue: "Hem bitkisel hem hayvansal besinlerle beslenen canlıların beslenme biçimi nedir?" },
   { answer: "KARBONDİOKSİT", unit: "Besin Zinciri ve Enerji Akışı", clue: "Fotosentez sırasında bitkilerin havadan aldığı gazın adı nedir?" },
 
   // Elektrik Yükleri ve Elektrik Enerjisi
@@ -227,7 +227,7 @@ export default function HarflerleFenYarismasi() {
   const startGame = () => {
     if (!name.trim()) return;
     if (selectedUnits.length < 3) return;
-    const available = QUESTION_BANK.filter((item) => selectedUnits.includes(item.unit));
+    const available = QUESTION_BANK.filter((item) => selectedUnits.includes(item.unit) && normalize(item.answer).length >= 4 && normalize(item.answer).length <= 10);
     const chosen: Question[] = [];
     for (const length of [...new Set(TARGET_LENGTHS)]) {
       const needed = TARGET_LENGTHS.filter((value) => value === length).length;
@@ -257,7 +257,7 @@ export default function HarflerleFenYarismasi() {
         <div>
           <p className="text-xs font-bold uppercase tracking-[.25em] text-teal-700">8. Sınıf · Fen Bilimleri</p>
           <h1 className="mt-1 text-3xl font-black tracking-tight text-slate-900 sm:text-4xl">Harfini Aç, Fen’i Bil!</h1>
-          <p className="mt-2 max-w-2xl text-sm text-slate-600">Geniş soru havuzundan seçilen 10 soruyu 6 dakikada tamamla; her oyunda farklı sorularla karşılaş.</p>
+          <p className="mt-2 max-w-2xl text-sm text-slate-600">84 soruluk geniş havuzdan seçilen 10 soruyu 6 dakikada tamamla; her oyunda farklı sorularla karşılaş.</p>
         </div>
         <a href="/oyunlar" className="rounded-full border border-slate-200 bg-white px-4 py-2 text-sm font-semibold text-slate-700 shadow-sm">← Oyunlara dön</a>
       </div>
