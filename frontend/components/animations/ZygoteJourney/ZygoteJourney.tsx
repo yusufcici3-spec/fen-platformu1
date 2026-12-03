@@ -5,7 +5,7 @@ import styles from "./ZygoteJourney.module.css";
 
 const stages = [
   { title: "Döllenme", time: "Başlangıç", detail: "Sperm ve yumurta hücresinin birleşerek yeni bir hücre oluşturmasıdır.", kind: "fertilization", image: "dollenme", fact: "Döllenme, sperm ve yumurta hücrelerinin birleşmesidir." },
-  { title: "Zigot", time: "İlk hücre", detail: "Döllenme sonucu oluşan ilk hücredir.", kind: "single", image: "zigot", fact: "Zigot, yeni canlının ilk hücresidir." },
+  { title: "Zigot", time: "İlk hücre", detail: "Döllenme sonucu oluşan ilk hücredir.", kind: "single", image: "zigot-tek-hucre", fact: "Zigot, yeni canlının ilk hücresidir." },
   { title: "Embriyo", time: "İlk 8 hafta", detail: "Zigotun çok sayıda bölünme geçirerek gelişmesiyle oluşur. (İlk 8 hafta)", kind: "embryo", image: "embriyo", fact: "Embriyo, büyüme ve gelişme sürecinin bir aşamasıdır." },
   { title: "Fetüs", time: "9. hafta–doğum", detail: "Embriyonun gelişimini tamamlayarak organlarının belirginleştiği evredir. (9. hafta–doğum)", kind: "fetus", image: "fetus", fact: "Fetüs dönemi doğuma kadar devam eder." },
   { title: "Bebek", time: "Doğum", detail: "Gelişimini tamamlayarak doğumla dünyaya gelen bireydir.", kind: "baby", image: "bebek", fact: "Büyüme ve gelişme doğumdan sonra da sürer." },
