@@ -15,34 +15,103 @@ const UNITS = [
 ];
 
 const QUESTION_BANK: Question[] = [
+  // Mevsimler ve İklim
   { answer: "İKLİM", unit: "Mevsimler ve İklim", clue: "Bir bölgede uzun yıllar boyunca gözlenen ortalama hava koşullarına ne ad verilir?" },
   { answer: "EKSEN", unit: "Mevsimler ve İklim", clue: "Dünya'nın kendi çevresinde döndüğü varsayılan hayalî çizgiye ne denir?" },
-  { answer: "EĞİKLİK", unit: "Mevsimler ve İklim", clue: "Dünya'nın dönme ekseninin yörünge düzlemine göre sahip olduğu durum nedir?" },
   { answer: "YÖRÜNGE", unit: "Mevsimler ve İklim", clue: "Dünya'nın Güneş çevresinde dolanırken izlediği yola ne ad verilir?" },
+  { answer: "EĞİKLİK", unit: "Mevsimler ve İklim", clue: "Dünya'nın dönme ekseninin yörünge düzlemine göre sahip olduğu özellik nedir?" },
+  { answer: "HAVA", unit: "Mevsimler ve İklim", clue: "Bir yerde kısa süre içinde etkili olan atmosfer olaylarının genel adı nedir?" },
+  { answer: "SICAKLIK", unit: "Mevsimler ve İklim", clue: "Havanın ne kadar sıcak veya soğuk olduğunu belirten ölçülebilir özellik nedir?" },
+  { answer: "YAĞIŞ", unit: "Mevsimler ve İklim", clue: "Atmosferdeki su buharının yağmur, kar veya dolu olarak yeryüzüne düşmesine ne denir?" },
+  { answer: "RÜZGAR", unit: "Mevsimler ve İklim", clue: "Havanın yüksek basınç alanından alçak basınç alanına doğru yatay hareketine ne denir?" },
+  { answer: "METEOROLOJİ", unit: "Mevsimler ve İklim", clue: "Atmosferde gerçekleşen hava olaylarını inceleyen bilim dalı nedir?" },
+  { answer: "KLİMATOLOJİ", unit: "Mevsimler ve İklim", clue: "İklimi ve iklim çeşitlerini inceleyen bilim dalı nedir?" },
+  { answer: "MEVSİM", unit: "Mevsimler ve İklim", clue: "Dünya'nın eksen eğikliği ve Güneş çevresindeki dolanması sonucunda oluşan dönemlerden her biri nedir?" },
+  { answer: "DOLANMA", unit: "Mevsimler ve İklim", clue: "Dünya'nın Güneş çevresinde yaptığı harekete ne ad verilir?" },
+
+  // DNA ve Genetik Kod
   { answer: "GENOM", unit: "DNA ve Genetik Kod", clue: "Bir canlının sahip olduğu genetik materyalin tamamına ne denir?" },
   { answer: "GENLER", unit: "DNA ve Genetik Kod", clue: "DNA üzerinde kalıtsal özellikleri belirleyen görev birimlerine ne ad verilir?" },
   { answer: "KALITIM", unit: "DNA ve Genetik Kod", clue: "Canlıların özelliklerinin nesilden nesile aktarılmasına ne denir?" },
   { answer: "MUTASYON", unit: "DNA ve Genetik Kod", clue: "DNA'nın nükleotid diziliminde meydana gelen kalıcı değişime ne ad verilir?" },
-  { answer: "İYON", unit: "Elektrik Yükleri ve Elektrik Enerjisi", clue: "Elektron alıp vererek elektrik yükü kazanmış atom veya atom grubuna ne denir?" },
-  { answer: "AKIM", unit: "Elektrik Yükleri ve Elektrik Enerjisi", clue: "Elektrik yüklerinin iletken içindeki düzenli hareketine ne denir?" },
-  { answer: "DEVRE", unit: "Elektrik Yükleri ve Elektrik Enerjisi", clue: "Elektrik akımının dolaşabildiği kapalı iletken yolun adı nedir?" },
-  { answer: "AMPERMETRE", unit: "Elektrik Yükleri ve Elektrik Enerjisi", clue: "Elektrik devresinden geçen akım şiddetini ölçen araç nedir?" },
-  { answer: "KALDIRAÇ", unit: "Basit Makineler", clue: "Destek noktası çevresinde dönebilen, kuvvetten veya yoldan kazanç sağlayabilen basit makine nedir?" },
-  { answer: "MAKARA", unit: "Basit Makineler", clue: "Yükleri daha kolay kaldırmak için kullanılan, çevresinden ip geçirilen basit makine nedir?" },
-  { answer: "RAMPALAR", unit: "Basit Makineler", clue: "Yükleri daha az kuvvet uygulayarak yüksekliğe çıkarmayı sağlayan eğik düzlem örnekleri nelerdir?" },
-  { answer: "DİŞLİ ÇARK", unit: "Basit Makineler", clue: "Hareketi ve kuvveti dişleri aracılığıyla birbirine aktaran basit makine elemanı nedir?" },
+  { answer: "ÇEKİRDEK", unit: "DNA ve Genetik Kod", clue: "Ökaryot hücrelerde DNA'nın büyük bölümünün bulunduğu yönetim merkezi nedir?" },
+  { answer: "NÜKLEOTİT", unit: "DNA ve Genetik Kod", clue: "DNA'nın yapı birimine ne ad verilir?" },
+  { answer: "ADENİN", unit: "DNA ve Genetik Kod", clue: "DNA'da timin ile eşleşen organik baz hangisidir?" },
+  { answer: "GUANİN", unit: "DNA ve Genetik Kod", clue: "DNA'da sitozin ile eşleşen organik baz hangisidir?" },
+  { answer: "KROMOZOM", unit: "DNA ve Genetik Kod", clue: "DNA'nın proteinlerle birlikte paketlenmiş hâline ne ad verilir?" },
+  { answer: "MODİFİKASYON", unit: "DNA ve Genetik Kod", clue: "Çevre etkisiyle oluşan ve kalıtsal olmayan özellik değişimine ne denir?" },
+  { answer: "MELEZLEME", unit: "DNA ve Genetik Kod", clue: "Farklı özellikteki canlıların istenen özellikleri bir araya getirmek amacıyla çaprazlanmasına ne denir?" },
+  { answer: "BİYOTEKNOLOJİ", unit: "DNA ve Genetik Kod", clue: "Canlılardan veya biyolojik süreçlerden yararlanarak ürün ve yöntem geliştiren uygulama alanı nedir?" },
+
+  // Basınç
   { answer: "BASINÇ", unit: "Basınç", clue: "Birim yüzeye dik olarak etki eden kuvvetin büyüklüğüne ne denir?" },
   { answer: "KUVVET", unit: "Basınç", clue: "Katı basıncını etkileyen, cismin yüzeye dik uyguladığı etki nedir?" },
   { answer: "YOĞUNLUK", unit: "Basınç", clue: "Sıvı basıncının bağlı olduğu, birim hacimdeki madde miktarını ifade eden özellik nedir?" },
-  { answer: "ATMOSFER", unit: "Basınç", clue: "Dünya’yı çevreleyen gaz tabakasına ne ad verilir?" },
+  { answer: "ATMOSFER", unit: "Basınç", clue: "Dünya'yı çevreleyen gaz tabakasına ne ad verilir?" },
+  { answer: "BAROMETRE", unit: "Basınç", clue: "Açık hava basıncını ölçmek için kullanılan aracın adı nedir?" },
+  { answer: "PASCAL", unit: "Basınç", clue: "Basınç birimi olarak kullanılan ve Pa ile gösterilen birim hangi bilim insanının soyadını taşır?" },
+  { answer: "SIVI", unit: "Basınç", clue: "Derinlik arttıkça basıncı artan akışkan madde hâli hangisidir?" },
+  { answer: "GAZ", unit: "Basınç", clue: "Bulunduğu kabın her tarafına basınç uygulayan akışkan madde hâli hangisidir?" },
+  { answer: "DERİNLİK", unit: "Basınç", clue: "Sıvı basıncını artıran, sıvı yüzeyinden aşağı doğru olan uzaklık nedir?" },
+  { answer: "YÜZEY", unit: "Basınç", clue: "Katı basıncının hesaplanmasında kuvvetin etki ettiği alanın adı nedir?" },
+  { answer: "TORRİCELLİ", unit: "Basınç", clue: "Açık hava basıncını cıvalı düzenekle açıklayan bilim insanının soyadı nedir?" },
+  { answer: "BAROMETRE", unit: "Basınç", clue: "Hava basıncındaki değişimleri ölçen ölçüm aracına ne denir?" },
+
+  // Madde ve Endüstri
   { answer: "ATOM", unit: "Madde ve Endüstri", clue: "Elementlerin kimyasal özelliklerini taşıyan en küçük yapı birimi nedir?" },
   { answer: "ELEMENT", unit: "Madde ve Endüstri", clue: "Aynı tür atomlardan oluşan saf maddelere ne ad verilir?" },
   { answer: "BİLEŞİK", unit: "Madde ve Endüstri", clue: "Farklı tür atomların belirli oranlarda kimyasal bağlarla birleşmesiyle oluşan saf madde nedir?" },
   { answer: "KİMYASAL", unit: "Madde ve Endüstri", clue: "Maddenin iç yapısının değiştiği tepkime türünü tanımlayan sözcük nedir?" },
+  { answer: "MOLEKÜL", unit: "Madde ve Endüstri", clue: "İki veya daha fazla atomun kimyasal bağlarla bir araya gelmesiyle oluşan tanecik nedir?" },
+  { answer: "ASİT", unit: "Madde ve Endüstri", clue: "Mavi turnusol kâğıdını kırmızıya dönüştüren madde türü nedir?" },
+  { answer: "BAZ", unit: "Madde ve Endüstri", clue: "Kırmızı turnusol kâğıdını maviye dönüştüren madde türü nedir?" },
+  { answer: "PHMETRE", unit: "Madde ve Endüstri", clue: "Bir çözeltinin pH değerini ölçen cihazın adı nedir?" },
+  { answer: "NÖTRALLEŞME", unit: "Madde ve Endüstri", clue: "Asit ve bazın tepkimeye girerek tuz ve su oluşturduğu tepkimeye ne denir?" },
+  { answer: "KARBON", unit: "Madde ve Endüstri", clue: "Canlıların yapısında bulunan ve organik bileşiklerin temel elementlerinden biri olan element nedir?" },
+  { answer: "GERİDÖNÜŞÜM", unit: "Madde ve Endüstri", clue: "Atıkların yeniden ham madde veya ürün olarak değerlendirilmesi işlemine ne denir?" },
+  { answer: "ALÜMİNYUM", unit: "Madde ve Endüstri", clue: "İçecek kutularının üretiminde sıkça kullanılan hafif metal hangisidir?" },
+
+  // Basit Makineler
+  { answer: "KALDIRAÇ", unit: "Basit Makineler", clue: "Destek noktası çevresinde dönebilen basit makine nedir?" },
+  { answer: "MAKARA", unit: "Basit Makineler", clue: "Yükleri daha kolay kaldırmak için çevresinden ip geçirilen basit makine nedir?" },
+  { answer: "RAMPALAR", unit: "Basit Makineler", clue: "Yükleri daha az kuvvetle yüksekliğe çıkarmayı sağlayan eğik düzlem örnekleri nelerdir?" },
+  { answer: "DİŞLİÇARK", unit: "Basit Makineler", clue: "Hareketi ve kuvveti dişleri aracılığıyla aktaran basit makine elemanı nedir?" },
+  { answer: "ÇIKRIK", unit: "Basit Makineler", clue: "Aynı eksen etrafında dönen silindir ve koldan oluşan basit makine nedir?" },
+  { answer: "KASNAK", unit: "Basit Makineler", clue: "Kayış yardımıyla dönme hareketini aktaran tekerlek biçimli düzenek elemanı nedir?" },
+  { answer: "VİDA", unit: "Basit Makineler", clue: "Silindirik bir çubuk üzerine sarılmış eğik düzlemden oluşan basit makine nedir?" },
+  { answer: "KAMA", unit: "Basit Makineler", clue: "Kesme veya parçalama işlerinde kullanılan, iki eğik düzlemden oluşan basit makine nedir?" },
+  { answer: "MAKAS", unit: "Basit Makineler", clue: "Kaldıraç prensibiyle çalışan ve kesme işinde kullanılan araç nedir?" },
+  { answer: "CIMBIZ", unit: "Basit Makineler", clue: "Birinci tür kaldıraç gibi çalışan, küçük cisimleri tutmaya yarayan araç nedir?" },
+  { answer: "PENSE", unit: "Basit Makineler", clue: "Kaldıraç prensibiyle çalışan, sıkma ve tutma amacıyla kullanılan el aleti nedir?" },
+  { answer: "PALET", unit: "Basit Makineler", clue: "Ağır yüklerin taşınmasında kullanılan ve tekerlekli sistemlerle hareket ettirilebilen platform nedir?" },
+
+  // Besin Zinciri ve Enerji Akışı
   { answer: "ENERJİ", unit: "Besin Zinciri ve Enerji Akışı", clue: "Bir cismin iş yapabilme yeteneğine ne ad verilir?" },
   { answer: "ÜRETİCİ", unit: "Besin Zinciri ve Enerji Akışı", clue: "Kendi besinini üretebilen canlıların besin zincirindeki adı nedir?" },
   { answer: "BİYOKÜTLE", unit: "Besin Zinciri ve Enerji Akışı", clue: "Bir ekosistemdeki canlıların toplam organik madde miktarına ne denir?" },
   { answer: "FOTOSENTEZ", unit: "Besin Zinciri ve Enerji Akışı", clue: "Üretici canlıların ışık enerjisini kullanarak besin üretmesi olayına ne ad verilir?" },
+  { answer: "TÜKETİCİ", unit: "Besin Zinciri ve Enerji Akışı", clue: "Besinini başka canlıları yiyerek elde eden canlıların genel adı nedir?" },
+  { answer: "AYRIŞTIRICI", unit: "Besin Zinciri ve Enerji Akışı", clue: "Ölü canlı kalıntılarını ve atıkları parçalayarak madde döngüsüne katılmasını sağlayan canlı nedir?" },
+  { answer: "EKOSİSTEM", unit: "Besin Zinciri ve Enerji Akışı", clue: "Canlılar ile cansız çevrelerinin karşılıklı etkileşim oluşturduğu sistem nedir?" },
+  { answer: "BESİNZİNCİRİ", unit: "Besin Zinciri ve Enerji Akışı", clue: "Canlılar arasındaki beslenme ilişkisini ve enerji aktarım sırasını gösteren yapı nedir?" },
+  { answer: "OTÇUL", unit: "Besin Zinciri ve Enerji Akışı", clue: "Besin olarak bitkileri tüketen canlılara ne ad verilir?" },
+  { answer: "ETÇİL", unit: "Besin Zinciri ve Enerji Akışı", clue: "Besin olarak diğer hayvanları tüketen canlılara ne ad verilir?" },
+  { answer: "HEMOTÇUL", unit: "Besin Zinciri ve Enerji Akışı", clue: "Hem bitkisel hem hayvansal besinlerle beslenen canlıların beslenme biçimi nedir?" },
+  { answer: "KARBONDİOKSİT", unit: "Besin Zinciri ve Enerji Akışı", clue: "Fotosentez sırasında bitkilerin havadan aldığı gazın adı nedir?" },
+
+  // Elektrik Yükleri ve Elektrik Enerjisi
+  { answer: "İYON", unit: "Elektrik Yükleri ve Elektrik Enerjisi", clue: "Elektron alıp vererek elektrik yükü kazanmış atom veya atom grubuna ne denir?" },
+  { answer: "AKIM", unit: "Elektrik Yükleri ve Elektrik Enerjisi", clue: "Elektrik yüklerinin iletken içindeki düzenli hareketine ne denir?" },
+  { answer: "DEVRE", unit: "Elektrik Yükleri ve Elektrik Enerjisi", clue: "Elektrik akımının dolaşabildiği kapalı iletken yolun adı nedir?" },
+  { answer: "AMPERMETRE", unit: "Elektrik Yükleri ve Elektrik Enerjisi", clue: "Elektrik devresinden geçen akım şiddetini ölçen araç nedir?" },
+  { answer: "VOLT", unit: "Elektrik Yükleri ve Elektrik Enerjisi", clue: "Elektriksel gerilimin birimi nedir?" },
+  { answer: "DİRENÇ", unit: "Elektrik Yükleri ve Elektrik Enerjisi", clue: "Elektrik akımına karşı gösterilen zorluğa ne ad verilir?" },
+  { answer: "İLETKEN", unit: "Elektrik Yükleri ve Elektrik Enerjisi", clue: "Elektrik akımını kolayca ileten maddelerin genel adı nedir?" },
+  { answer: "YALITKAN", unit: "Elektrik Yükleri ve Elektrik Enerjisi", clue: "Elektrik akımını kolay iletmeyen maddelerin genel adı nedir?" },
+  { answer: "JENERATÖR", unit: "Elektrik Yükleri ve Elektrik Enerjisi", clue: "Hareket enerjisini elektrik enerjisine dönüştüren araç nedir?" },
+  { answer: "SANTRAL", unit: "Elektrik Yükleri ve Elektrik Enerjisi", clue: "Elektrik enerjisinin üretildiği tesislere genel olarak ne ad verilir?" },
+  { answer: "AMPER", unit: "Elektrik Yükleri ve Elektrik Enerjisi", clue: "Elektrik akım şiddetinin SI birimi nedir?" },
+  { answer: "ELEKTRİKLENME", unit: "Elektrik Yükleri ve Elektrik Enerjisi", clue: "Cisimlerin elektron alıp vermesi veya yüklerin ayrılması sonucunda yük kazanmasına ne denir?" },
 ];
 
 const TARGET_LENGTHS = [4, 4, 5, 5, 6, 6, 7, 8, 9, 10];
@@ -188,7 +257,7 @@ export default function HarflerleFenYarismasi() {
         <div>
           <p className="text-xs font-bold uppercase tracking-[.25em] text-teal-700">8. Sınıf · Fen Bilimleri</p>
           <h1 className="mt-1 text-3xl font-black tracking-tight text-slate-900 sm:text-4xl">Harfini Aç, Fen’i Bil!</h1>
-          <p className="mt-2 max-w-2xl text-sm text-slate-600">10 soruyu 6 dakikada tamamla, harfleri açmadan bilerek daha yüksek puan kazan.</p>
+          <p className="mt-2 max-w-2xl text-sm text-slate-600">Geniş soru havuzundan seçilen 10 soruyu 6 dakikada tamamla; her oyunda farklı sorularla karşılaş.</p>
         </div>
         <a href="/oyunlar" className="rounded-full border border-slate-200 bg-white px-4 py-2 text-sm font-semibold text-slate-700 shadow-sm">← Oyunlara dön</a>
       </div>
