@@ -78,9 +78,9 @@ canvas{display:block;width:100%;height:auto;touch-action:pan-y}
 "use strict";
 var $=function(id){return document.getElementById(id)};
 var cv=$("cv"),ctx=cv.getContext("2d");
-var W=720,H=560,SURF=400,DX=330,DW=290,DBOT=478,BX=410,BY=450,LPX=340,IMM=BY-SURF;
+var W=720,H=560,SURF=400,DX=330,DW=290,DBOT=478,BX=410,BY=450,LPX=520,IMM=BY-SURF;
 var G=9.80665;
-var LIQ={hg:{name:"Cıva",rho:13595,tubeCm:100,unit:"cm",tick:10,mx:"cm"},su:{name:"Su",rho:1000,tubeCm:1200,unit:"m",tick:100,mx:"m"}};
+var LIQ={hg:{name:"Cıva",rho:13595,tubeCm:180,unit:"cm",tick:10,mx:"cm"},su:{name:"Su",rho:1000,tubeCm:2400,unit:"m",tick:100,mx:"m"}};
 var S={liq:"hg",auto:false,dir:1,last:"alt"};
 var dpr=Math.min(window.devicePixelRatio||1,2);
 cv.width=W*dpr;cv.height=H*dpr;
@@ -203,8 +203,8 @@ function draw(){
  pill(hlx,hly-22,hwid,30,p.pill);txt(hl,hlx+8,hly,19,"#ea580c","left","800");
  // ruler
  pill(250,48,52,SURF-48+12,p.pill);
- ctx.strokeStyle=p.text;ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(296,SURF);ctx.lineTo(296,SURF-LPX);ctx.stroke();
- var nt=liq.tubeCm/liq.tick;
+ var rulerMax=liq.unit==="m"?1200:100;ctx.strokeStyle=p.text;ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(296,SURF);ctx.lineTo(296,SURF-rulerMax*M.pxcm);ctx.stroke();
+ var nt=rulerMax/liq.tick;
  for(var t=0;t<=nt;t++){var yy=SURF-t*liq.tick*M.pxcm;ctx.beginPath();ctx.moveTo(296,yy);ctx.lineTo(288,yy);ctx.stroke();if(nt<=10||t%2===0)txt(String(t*(liq.unit==="m"?1:liq.tick)),284,yy+5,14,p.text,"right","600")}
  txt(liq.unit,276,64,16,p.text,"center","800");
  // vacuum label
