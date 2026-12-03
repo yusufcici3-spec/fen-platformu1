@@ -4,11 +4,11 @@ import { useState } from "react";
 import styles from "./ZygoteJourney.module.css";
 
 const stages = [
-  { title: "Döllenme", time: "Başlangıç", detail: "Sperm hücresi ile yumurta hücresi birleşir. Bu olaya döllenme denir ve sonucunda zigot oluşur.", kind: "fertilization", fact: "Döllenme, sperm ve yumurta hücrelerinin birleşmesidir." },
-  { title: "Zigot", time: "İlk hücre", detail: "Döllenme sonucunda oluşan ilk hücreye zigot denir. Zigot, büyüme ve gelişme sürecinin başlangıcıdır.", kind: "single", fact: "Zigot, yeni canlının ilk hücresidir." },
-  { title: "Embriyo", time: "Gelişimin ilk dönemi", detail: "Zigotun geçirdiği hücre bölünmeleri ve gelişim sonucunda embriyo oluşur. Embriyo büyüyüp gelişmeye devam eder.", kind: "embryo", fact: "Embriyo, büyüme ve gelişme sürecinin bir aşamasıdır." },
-  { title: "Fetüs", time: "Doğuma kadar", detail: "Embriyo gelişimini sürdürerek fetüs hâline gelir. Fetüs büyür ve doğuma hazırlanır.", kind: "fetus", fact: "Fetüs dönemi doğuma kadar devam eder." },
-  { title: "Bebek ve doğum", time: "Doğum", detail: "Büyüme ve gelişme sonucunda bebek dünyaya gelir. Büyüme ve gelişme doğumdan sonra da devam eder.", kind: "baby", fact: "Büyüme ve gelişme doğumdan sonra da sürer." },
+  { title: "Döllenme", time: "Başlangıç", detail: "Sperm ve yumurta hücresinin birleşerek yeni bir hücre oluşturmasıdır.", kind: "fertilization", image: "dollenme", fact: "Döllenme, sperm ve yumurta hücrelerinin birleşmesidir." },
+  { title: "Zigot", time: "İlk hücre", detail: "Döllenme sonucu oluşan ilk hücredir.", kind: "single", image: "zigot", fact: "Zigot, yeni canlının ilk hücresidir." },
+  { title: "Embriyo", time: "İlk 8 hafta", detail: "Zigotun çok sayıda bölünme geçirerek gelişmesiyle oluşur. (İlk 8 hafta)", kind: "embryo", image: "embriyo", fact: "Embriyo, büyüme ve gelişme sürecinin bir aşamasıdır." },
+  { title: "Fetüs", time: "9. hafta–doğum", detail: "Embriyonun gelişimini tamamlayarak organlarının belirginleştiği evredir. (9. hafta–doğum)", kind: "fetus", image: "fetus", fact: "Fetüs dönemi doğuma kadar devam eder." },
+  { title: "Bebek", time: "Doğum", detail: "Gelişimini tamamlayarak doğumla dünyaya gelen bireydir.", kind: "baby", image: "bebek", fact: "Büyüme ve gelişme doğumdan sonra da sürer." },
 ];
 
 export default function ZygoteJourney() {
@@ -36,18 +36,12 @@ export default function ZygoteJourney() {
         <div className={styles.visualPanel}>
           <div className={styles.visualTop}><span>GELİŞİM MODELİ</span><strong>{stage.time}</strong></div>
           <div className={styles.visual} key={stage.kind + active}>
-            {stage.kind === "fertilization" && (
-              <div className={styles.fertilization}>
-                <div className={styles.gamete}><span className={styles.sperm}><i /></span><b>Sperm</b></div>
-                <div className={styles.fertilizationArrow}>↓</div>
-                <div className={styles.gamete}><span className={styles.egg}><i /></span><b>Yumurta</b></div>
-                <strong className={styles.fertilizationLabel}>Döllenme</strong>
-              </div>
-            )}
-            {stage.kind === "single" && <div className={styles.singleCell}><span /></div>}
-            {stage.kind === "embryo" && <div className={styles.embryo}><span /></div>}
-            {stage.kind === "fetus" && <div className={styles.fetus}><span /></div>}
-            {stage.kind === "baby" && <div className={styles.baby}><span>👶</span><b>Doğum</b></div>}
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src={`/animasyonlar/zigottan-bebege/${stage.image}.jpg`}
+              alt={`${stage.title} aşaması`}
+              style={{ maxWidth: "100%", maxHeight: 215, width: "auto", height: "auto", borderRadius: 20, background: "#fff" }}
+            />
           </div>
           <p className={styles.visualCaption}>Şematik gösterimdir; gerçek boyut ve şekilleri temsil etmez.</p>
         </div>
