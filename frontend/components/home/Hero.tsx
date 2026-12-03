@@ -22,6 +22,9 @@ export function Hero() {
             <Link href="/fasikuller" className="rounded-full bg-blue-600 px-6 py-3 text-sm font-extrabold text-white shadow-lg shadow-blue-600/30 transition hover:-translate-y-0.5">
               📚 Fasiküllere Git
             </Link>
+            <Link href="/konu-tarama" className="rounded-full bg-emerald-600 px-6 py-3 text-sm font-extrabold text-white shadow-lg shadow-emerald-600/30 transition hover:-translate-y-0.5">
+              📝 Konu Tarama Testine Git
+            </Link>
           </div>
         </div>
         <img src="/tasarim/hero.jpg" alt="Mikroskop, DNA, atom, deney tüpleri, Dünya ve astronot" width={1148} height={732} className="order-1 w-full [mask-composite:intersect] [mask-image:linear-gradient(to_right,transparent,black_12%,black_88%,transparent),linear-gradient(to_bottom,transparent,black_10%,black_88%,transparent)] lg:order-2" />
