@@ -305,7 +305,7 @@ const ROSTER = [
   { name: "OSİMHEN", num: 9, kit: "#d71920", stripe: "#ffc400", shorts: "#b3141a", socks: "#ffc400", hair: "#1c120c", text: "#fff", cls: "w2" },
   { name: "TROSSARD", num: 17, kit: "#111111", stripe: "#ffffff", shorts: "#111111", socks: "#ffffff", hair: "#3a2a1c", text: "#fff", cls: "w3" },
   { name: "GREENWOOD", num: 10, kit: "#f7d117", stripe: "#0b1f5c", shorts: "#0b1f5c", socks: "#f7d117", hair: "#1c120c", text: "#fff", cls: "w4" },
-  { name: "IHEANACHO", num: 16, kit: "#168a45", stripe: "#ffffff", shorts: "#168a45", socks: "#ffffff", hair: "#1c120c", text: "#ffffff", cls: "w5" }
+  { name: "IHEANACHO", num: 16, kit: "#168a45", stripe: "#ffffff", shorts: "#168a45", socks: "#ffffff", hair: "#1c120c", skin: "#70452f", text: "#ffffff", cls: "w5" }
 ];
 const PLAYERS = [ROSTER[0], ROSTER[1]];
 const kitBg = p => "repeating-linear-gradient(90deg," + p.kit + " 0 8px," + p.stripe + " 8px 16px)";
@@ -616,12 +616,13 @@ function drawKeeper(t, dive, dir, frozen) {
 function drawShooter(P, kick, celebrate) {
   const x = 410, y = 535, s = 1.25;
   ctx.save(); ctx.translate(x, y); ctx.scale(s, s); ctx.lineCap = "round";
+  const skin = P.skin || "#e0ac84";
   // gölge
   ctx.fillStyle = "#0005"; ctx.beginPath(); ctx.ellipse(0, 2, 34, 8, 0, 0, 7); ctx.fill();
   // bacaklar (arkadan görünüm)
   const kl = 1 - 0.55 * kick;
   ctx.lineWidth = 13;
-  ctx.strokeStyle = "#e0ac84"; ctx.beginPath(); ctx.moveTo(-12, -58); ctx.lineTo(-13, -22); ctx.moveTo(12, -58); ctx.lineTo(12 + 12 * kick, -58 + 36 * kl); ctx.stroke();
+  ctx.strokeStyle = skin; ctx.beginPath(); ctx.moveTo(-12, -58); ctx.lineTo(-13, -22); ctx.moveTo(12, -58); ctx.lineTo(12 + 12 * kick, -58 + 36 * kl); ctx.stroke();
   ctx.strokeStyle = P.socks; ctx.lineWidth = 12;
   ctx.beginPath(); ctx.moveTo(-13, -26); ctx.lineTo(-13, -2); ctx.moveTo(12 + 12 * kick, -58 + 36 * kl - 6); ctx.lineTo(12 + 16 * kick, -58 + 46 * kl); ctx.stroke();
   ctx.strokeStyle = "#111"; ctx.lineWidth = 10; ctx.beginPath(); ctx.moveTo(-14, -2); ctx.lineTo(-18, 0); ctx.moveTo(12 + 16 * kick, -58 + 46 * kl); ctx.lineTo(10 + 16 * kick, -58 + 48 * kl); ctx.stroke();
@@ -631,13 +632,13 @@ function drawShooter(P, kick, celebrate) {
   ctx.fillStyle = P.kit; roundRect(-24, -136, 48, 64, 12); ctx.fill();
   if (P.stripe) { ctx.save(); roundRect(-24, -136, 48, 64, 12); ctx.clip(); ctx.fillStyle = P.stripe; for (let i = -24; i < 24; i += 16) ctx.fillRect(i + 8, -136, 8, 64); ctx.restore(); }
   // Kollar: gol sonrası iki kol havaya kalkar
-  ctx.strokeStyle = "#e0ac84"; ctx.lineWidth = 9;
+  ctx.strokeStyle = skin; ctx.lineWidth = 9;
   ctx.beginPath();
   if (celebrate) { ctx.moveTo(-24, -126); ctx.lineTo(-43, -174); ctx.moveTo(24, -126); ctx.lineTo(43, -174); }
   else { ctx.moveTo(-24, -126); ctx.lineTo(-34, -86 + kick * 6); ctx.moveTo(24, -126); ctx.lineTo(34, -86 - kick * 10); }
   ctx.stroke();
   // kafa (arkadan: saç)
-  ctx.fillStyle = "#e0ac84"; ctx.beginPath(); ctx.arc(0, -150, 15, 0, 7); ctx.fill();
+  ctx.fillStyle = skin; ctx.beginPath(); ctx.arc(0, -150, 15, 0, 7); ctx.fill();
   ctx.fillStyle = P.hair; ctx.beginPath(); ctx.arc(0, -152, 15.5, 0, 7); ctx.fill();
   // sırt: isim ve numara
   ctx.textAlign = "center"; ctx.lineJoin = "round"; ctx.strokeStyle = "#000c"; ctx.fillStyle = P.text || "#fff";
