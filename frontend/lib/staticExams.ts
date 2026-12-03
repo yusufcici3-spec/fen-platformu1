@@ -3,6 +3,7 @@ import examLgs2 from "@/content/denemeler/8-sinif-lgs-denemesi-2.json";
 import examIlkUcUnite from "@/content/denemeler/8-sinif-ilk-3-unite-genel-deneme.json";
 import examKatiBasinci1 from "@/content/denemeler/konu-tarama-kati-basinci-1.json";
 import examSiviBasinci1 from "@/content/denemeler/konu-tarama-sivi-basinci-1.json";
+import examAcikHava1 from "@/content/denemeler/konu-tarama-acik-hava-basinci-1.json";
 import examFenBilimKulubu3 from "@/content/denemeler/8-sinif-fenvebilimkulubu-1-2-unite-deneme-3.json";
 import examLgs1 from "@/content/denemeler/8-sinif-lgs-denemesi-1.json";
 
@@ -42,6 +43,7 @@ const ACTIVE_EXAMS: StaticExam[] = [
   examFenBilimKulubu3 as unknown as StaticExam,
   examKatiBasinci1 as unknown as StaticExam,
   examSiviBasinci1 as unknown as StaticExam,
+  examAcikHava1 as unknown as StaticExam,
   examMevsimDna as unknown as StaticExam,
   examIlkUcUnite as unknown as StaticExam,
   examLgs2 as unknown as StaticExam,

@@ -1,0 +1,160 @@
+{
+  "id": "konu-tarama-acik-hava-basinci-1",
+  "slug": "konu-tarama-acik-hava-basinci-1",
+  "title": "Açık Hava Basıncı Konu Tarama Testi 1",
+  "category": "konu-tarama",
+  "topic": "Açık Hava Basıncı",
+  "description": "8. sınıf Basınç ünitesi, açık hava basıncı konusundan 8 görselli ve yorum gerektiren yeni nesil soru.",
+  "classLevel": 8,
+  "durationMin": 12,
+  "units": [
+    "Açık Hava Basıncı"
+  ],
+  "source": "Kullanıcı tarafından hazırlanan açık hava basıncı soruları.",
+  "questions": [
+    {
+      "no": 1,
+      "unit": "Açık Hava Basıncı",
+      "outcome": "Açık hava basıncı",
+      "skill": "Değişkenleri belirleme",
+      "scenario": "",
+      "image": "/denemeler/konu-tarama-acik-hava-basinci/q01.jpg",
+      "imageAlt": "Açık hava basıncı 1. soru görseli",
+      "stem": "Sıvının daha fazla yükselmesini isteyen bir öğrenci ne yapmalıdır?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "II ve III"
+      ],
+      "answer": 3,
+      "explanation": "Borudaki sıvı yüksekliği açık hava basıncına ve sıvının yoğunluğuna bağlıdır. Yoğunluk azalırsa (II) ve deniz seviyesine yaklaşılıp açık hava basıncı artarsa (III) sıvı daha fazla yükselir. Borunun uzunluğu yüksekliği değiştirmez."
+    },
+    {
+      "no": 2,
+      "unit": "Açık Hava Basıncı",
+      "outcome": "Açık hava basıncı",
+      "skill": "Şekil yorumlama",
+      "scenario": "",
+      "image": "/denemeler/konu-tarama-acik-hava-basinci/q02.jpg",
+      "imageAlt": "Açık hava basıncı 2. soru görseli",
+      "stem": "Buna göre Mustafa'nın kulağında hangi durum gerçekleşmiştir?",
+      "options": [
+        "Dış basınç fazla, orta kulak basıncı az",
+        "Dış basınç fazla, orta kulak basıncı fazla",
+        "Dış basınç az, orta kulak basıncı fazla",
+        "Dış basınç az, orta kulak basıncı az"
+      ],
+      "answer": 2,
+      "explanation": "Yükseldikçe dış basınç azalır. Orta kulaktaki basınç hemen dengelenemediği için dış basınca göre fazla kalır."
+    },
+    {
+      "no": 3,
+      "unit": "Açık Hava Basıncı",
+      "outcome": "Açık hava basıncı",
+      "skill": "Günlük hayat",
+      "scenario": "",
+      "image": "/denemeler/konu-tarama-acik-hava-basinci/q03.jpg",
+      "imageAlt": "Açık hava basıncı 3. soru görseli",
+      "stem": "Buna göre ifadelerden hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "I ve II",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "answer": 3,
+      "explanation": "Yükseklik arttıkça açık hava basıncı azalır; paket bu yüzden şişer. Kulaktaki basınç hissi de açık hava basıncının varlığını gösterir."
+    },
+    {
+      "no": 4,
+      "unit": "Açık Hava Basıncı",
+      "outcome": "Açık hava basıncı",
+      "skill": "Deney yorumlama",
+      "scenario": "",
+      "image": "/denemeler/konu-tarama-acik-hava-basinci/q04.jpg",
+      "imageAlt": "Açık hava basıncı 4. soru görseli",
+      "stem": "Buna göre ifadelerden hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "I ve II",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "answer": 3,
+      "explanation": "Fanustaki hava azaldıkça balonlara dışarıdan etki eden basınç azalır ve balonlar genişler. B düzeneğindeki 20 mL'lik şırıngada diğerlerinden fazla hava vardır."
+    },
+    {
+      "no": 5,
+      "unit": "Açık Hava Basıncı",
+      "outcome": "Açık hava basıncı",
+      "skill": "Deney yorumlama",
+      "scenario": "",
+      "image": "/denemeler/konu-tarama-acik-hava-basinci/q05.jpg",
+      "imageAlt": "Açık hava basıncı 5. soru görseli",
+      "stem": "Buna göre ifadelerden hangileri söylenemez?",
+      "options": [
+        "Yalnız II",
+        "Yalnız III",
+        "I ve II",
+        "II ve III"
+      ],
+      "answer": 1,
+      "explanation": "Soğuma sırasında kavanozun içindeki basınç artmaz, azalır. Bu yüzden III söylenemez."
+    },
+    {
+      "no": 6,
+      "unit": "Açık Hava Basıncı",
+      "outcome": "Açık hava basıncı",
+      "skill": "Veri yorumlama",
+      "scenario": "",
+      "image": "/denemeler/konu-tarama-acik-hava-basinci/q06.jpg",
+      "imageAlt": "Açık hava basıncı 6. soru görseli",
+      "stem": "Buna göre ifadelerden hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "I ve II",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "answer": 1,
+      "explanation": "Yükseklik arttıkça açık hava basıncı azalır. Pipetle içerken ağız içindeki basınç azaltılır; açık hava basıncından büyük olmaz (III yanlış)."
+    },
+    {
+      "no": 7,
+      "unit": "Açık Hava Basıncı",
+      "outcome": "Açık hava basıncı",
+      "skill": "Şekil yorumlama",
+      "scenario": "",
+      "image": "/denemeler/konu-tarama-acik-hava-basinci/q07.jpg",
+      "imageAlt": "Açık hava basıncı 7. soru görseli",
+      "stem": "Buna göre ifadelerden hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "I ve II",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "answer": 1,
+      "explanation": "Sıvının yükselme yüksekliği borunun şekline ve kalınlığına bağlı değildir; yükselme açık hava basıncı sayesinde olur."
+    },
+    {
+      "no": 8,
+      "unit": "Açık Hava Basıncı",
+      "outcome": "Açık hava basıncı",
+      "skill": "Tablo yorumlama",
+      "scenario": "",
+      "image": "/denemeler/konu-tarama-acik-hava-basinci/q08.jpg",
+      "imageAlt": "Açık hava basıncı 8. soru görseli",
+      "stem": "Buna göre ifadelerden hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "I ve II",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "answer": 1,
+      "explanation": "Yükseklik arttıkça dış basınç azalır ve balonun hacmi artar. Balonun içindeki helyum miktarı değişmez."
+    }
+  ]
+}
