@@ -40,7 +40,7 @@ export default function ZygoteJourney() {
             <img
               src={`/animasyonlar/zigottan-bebege/${stage.image}.jpg`}
               alt={`${stage.title} aşaması`}
-              style={{ maxWidth: "100%", maxHeight: 215, width: "auto", height: "auto", borderRadius: 20, background: "#fff" }}
+              style={{ maxWidth: "100%", maxHeight: 215, width: "auto", height: "auto", borderRadius: 20, background: stage.image === "zigot-tek" ? "#02235e" : "#fff" }}
             />
           </div>
           <p className={styles.visualCaption}>Şematik gösterimdir; gerçek boyut ve şekilleri temsil etmez.</p>
