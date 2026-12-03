@@ -38,7 +38,7 @@ canvas{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:20px
 .panel{background:#081434d9;border:1px solid #5a96ff59;border-radius:20px;padding:16px 18px;box-shadow:0 10px 40px #0008}
 .qhead{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:8px}
 .who{font-weight:800;padding:.3em .9em;border-radius:99px;font-size:.9rem;color:#fff}
-.who.w1{background:linear-gradient(90deg,#7a1f3d,#2a6fd0)}.who.w2{background:linear-gradient(90deg,#d71920,#e0a800)}.who.w3{background:linear-gradient(90deg,#111,#777)}.who.w4{background:linear-gradient(90deg,#f7d117,#0b1f5c)}
+.who.w1{background:linear-gradient(90deg,#7a1f3d,#2a6fd0)}.who.w2{background:linear-gradient(90deg,#d71920,#e0a800)}.who.w3{background:linear-gradient(90deg,#111,#777)}.who.w4{background:linear-gradient(90deg,#f7d117,#0b1f5c)}.who.w5{background:linear-gradient(90deg,#168a45,#ffffff);color:#062b16;text-shadow:0 1px 0 #ffffff88}
 .pickrow{margin:12px 0;text-align:left}.pickrow>b{display:block;margin-bottom:6px;color:#ffd23f}
 .pickbtns{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
 .pk{display:flex;flex-direction:column;align-items:center;gap:5px;padding:8px 4px;border-radius:14px;border:2px solid #2a4570;background:#0a1a33cc;color:#fff;font:800 .78rem system-ui,sans-serif;letter-spacing:.03em;cursor:pointer}
@@ -304,7 +304,8 @@ const ROSTER = [
   { name: "SALAH", num: 11, kit: "#7a1f3d", stripe: "#2a8cff", shorts: "#5a1230", socks: "#2a8cff", hair: "#1c120c", text: "#fff", cls: "w1" },
   { name: "OSİMHEN", num: 9, kit: "#d71920", stripe: "#ffc400", shorts: "#b3141a", socks: "#ffc400", hair: "#1c120c", text: "#fff", cls: "w2" },
   { name: "TROSSARD", num: 17, kit: "#111111", stripe: "#ffffff", shorts: "#111111", socks: "#ffffff", hair: "#3a2a1c", text: "#fff", cls: "w3" },
-  { name: "GREENWOOD", num: 10, kit: "#f7d117", stripe: "#0b1f5c", shorts: "#0b1f5c", socks: "#f7d117", hair: "#1c120c", text: "#fff", cls: "w4" }
+  { name: "GREENWOOD", num: 10, kit: "#f7d117", stripe: "#0b1f5c", shorts: "#0b1f5c", socks: "#f7d117", hair: "#1c120c", text: "#fff", cls: "w4" },
+  { name: "IHEANACHO", num: 16, kit: "#168a45", stripe: "#ffffff", shorts: "#168a45", socks: "#ffffff", hair: "#1c120c", text: "#ffffff", cls: "w5" }
 ];
 const PLAYERS = [ROSTER[0], ROSTER[1]];
 const kitBg = p => "repeating-linear-gradient(90deg," + p.kit + " 0 8px," + p.stripe + " 8px 16px)";
