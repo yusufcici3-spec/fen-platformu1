@@ -8,6 +8,7 @@ body{background:#000250;color:#fff;font-family:system-ui,sans-serif;padding:10px
 .bar{flex:1;height:10px;border-radius:9px;background:#ffffff22;overflow:hidden}
 .bar i{display:block;height:100%;width:0;background:#3ee08f;transition:width .4s}
 #view{display:block;width:100%;max-width:620px;height:44vh;min-height:230px;margin:0 auto}
+#pic{display:block;width:100%;max-width:620px;height:44vh;min-height:230px;object-fit:contain;margin:0 auto}
 #glow{mix-blend-mode:multiply;fill:#ff1f2d;animation:p 1.2s ease-in-out infinite}
 @keyframes p{50%{opacity:.6}}
 .card{max-width:620px;margin:8px auto 0;background:#0b1478;border:2px solid #3b4fd0;border-radius:18px;padding:12px}
@@ -27,12 +28,14 @@ button.alt{background:transparent;color:#fff;border:2px solid #7fe3ff;padding:6p
 </style></head><body>
 <div class="top"><div class="bar"><i id="fill"></i></div><span id="score">⭐ 0</span></div>
 <svg id="view" viewBox="0 0 1024 1536" preserveAspectRatio="xMidYMid meet" role="img" aria-label="İskelet; sorulan kemik kırmızı">
-<image href="iskelet.jpg" width="1024" height="1536"/><g id="glow"></g></svg>
+<image id="base" href="iskelet.jpg" width="1024" height="1536"/><g id="glow"></g></svg>
+<img id="pic" alt="" hidden>
 <div class="card" id="card">
  <small id="stageText"></small>
  <div id="mask" aria-live="polite"></div>
  <form id="form" autocomplete="off"><input id="in" aria-label="Kemiğin adını yaz" placeholder="Kemiğin adını yaz" autocapitalize="characters" autocorrect="off" spellcheck="false"><button>Kontrol</button></form>
  <button class="alt" id="show" type="button">👁 Göster</button>
+ <button id="go" type="button" hidden>Devam ➜</button>
  <button id="again" type="button" hidden>🔁 Tekrar oyna</button>
  <div id="msg" role="status"></div>
 </div>
@@ -51,7 +54,11 @@ const B=[
 ["EL","kemikleri",poly("135,775 175,725 212,700 245,712 240,770 222,870 150,860 170,790")+poly("883,775 843,725 806,700 773,712 778,770 796,870 868,860 848,790"),[100,660,820,240]],
 ["UYLUK","kemiği",poly("360,715 390,695 425,720 440,755 430,800 450,940 468,975 465,1010 400,1012 397,975 408,940 385,780 362,750")+poly("658,715 628,695 593,720 578,755 588,800 568,940 550,975 553,1010 618,1012 621,975 610,940 633,780 656,750"),[260,680,500,350]],
 ["KAVAL","kemiği",poly("405,1022 466,1022 450,1065 436,1200 436,1300 455,1348 410,1352 416,1300 418,1100")+poly("613,1022 552,1022 568,1065 582,1200 582,1300 563,1348 608,1352 602,1300 600,1100"),[270,990,480,390]],
-["AYAK","kemikleri",poly("405,1355 448,1355 452,1400 440,1440 428,1515 348,1500 355,1450 385,1400")+poly("613,1355 570,1355 566,1400 578,1440 590,1515 670,1500 663,1450 633,1400"),[290,1300,440,236]]];
+["AYAK","kemikleri",poly("405,1355 448,1355 452,1400 440,1440 428,1515 348,1500 355,1450 385,1400")+poly("613,1355 570,1355 566,1400 578,1440 590,1515 670,1500 663,1450 633,1400"),[290,1300,440,236]],
+["BİLEK","kemikleri",el(226,722,30,22,20)+el(793,722,30,22,-20),[110,630,800,220]],
+["KÜREK","kemiği","",[0,0,1200,800]]];
+// Doğru cevaptan sonra gösterilen ayrıntılı resimler
+const PIC={"KAFATASI":"kafatasi","PAZU":"dirsek","ÖN KOL":"dirsek","EL":"el","UYLUK":"uyluk","KAVAL":"kaval","AYAK":"ayak","KALÇA":"kalca","BİLEK":"bilek","KÜREK":"kurek"};
 const STAGES=["Harf ipuçlu","Yalnızca ilk harf","İpucu yok"],SIZE=4;
 const $=id=>document.getElementById(id);
 const norm=s=>s.toLocaleUpperCase("tr").replace(/KEMİ[ĞG]?[İI]?(LER[İI])?|KEMIK(LERI)?/g,"").replace(/[ÇĞİÖŞÜ]/g,c=>({Ç:"C",Ğ:"G",İ:"I",Ö:"O",Ş:"S",Ü:"U"}[c])).replace(/[^A-Z]/g,"");
@@ -72,7 +79,10 @@ function mask(name,s){return[...name].map((c,i)=>c===" "?"  ":(s===0&&(i%2===0))
 function next(){
  if(!queue.length){if(++si>=sets.length)return finish();fillSet()}
  cur=queue.shift();locked=false;missed=false;const[name,suffix,shape,view]=cur.b;
- $("glow").innerHTML=shape;zoom(view);
+ $("pic").hidden=$("go").hidden=true;$("view").style.display="";$("form").hidden=$("show").hidden=false;
+ const alone=!shape,b=$("base");b.setAttribute("href",alone?"kurek.jpg":"iskelet.jpg");b.setAttribute("width",alone?1200:1024);b.setAttribute("height",alone?800:1536);
+ $("glow").innerHTML=shape;
+ if(alone){cancelAnimationFrame(raf);box=view.slice();$("view").setAttribute("viewBox",box.join(" "))}else{if(box[2]===1200)box=[0,0,1024,1536];zoom(view)}
  $("stageText").textContent=`Set ${si+1} / ${sets.length} • ${STAGES[cur.s]}`;
  $("mask").textContent=mask(name,cur.s)+(suffix?"\n":"");
  if(suffix){const s=document.createElement("small");s.textContent=suffix;$("mask").appendChild(s)}
@@ -86,14 +96,18 @@ $("form").onsubmit=e=>{
  if(norm($("in").value)===norm(cur.b[0])){
   locked=true;if(!missed){done++;score+=10*(cur.s+1)}
   $("card").className="card ok";reveal();$("msg").textContent="✅ Doğru!";$("score").textContent="⭐ "+score;$("fill").style.width=100*done/total+"%";
-  setTimeout(next,1100);
+  const pic=cur.s===0&&PIC[cur.b[0]];
+  if(pic){$("pic").src=pic+".jpg";$("pic").alt=cur.b[0];$("pic").hidden=false;$("view").style.display="none";$("form").hidden=$("show").hidden=true;$("go").hidden=false;$("go").focus()}
+  else setTimeout(next,1100);
  }else{$("card").className="card no";$("msg").textContent="❌ Tekrar dene";retry()}
 };
 $("show").onclick=()=>{if(locked)return;retry();reveal();$("msg").textContent="Cevabı yazıp Kontrol'e bas.";$("in").focus()};
 function finish(){
+ $("pic").hidden=$("go").hidden=true;$("view").style.display="";$("base").setAttribute("href","iskelet.jpg");$("base").setAttribute("width",1024);$("base").setAttribute("height",1536);
  $("glow").innerHTML="";zoom([0,0,1024,1536]);$("form").hidden=$("show").hidden=true;$("again").hidden=false;
  $("card").className="card ok";$("stageText").textContent="Oyun bitti";$("mask").textContent="🏆 "+score;$("msg").textContent="Tebrikler, bütün kemikleri tamamladın!";
 }
+$("go").onclick=next;
 $("again").onclick=()=>{$("score").textContent="⭐ 0";$("fill").style.width=0;start()};
 start();
 </script></body></html>
