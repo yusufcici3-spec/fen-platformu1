@@ -1,6 +1,6 @@
 "use client";
 import Link from "next/link";
-import {useState} from "react";
+import {useEffect,useRef,useState,type CSSProperties} from "react";
 type Item={id:string;name:string;desc:string;hormone?:string};
 const nerves:Item[]=[
 {id:"beyin",name:"Beyin",desc:"Duyu organlarından gelen bilgileri değerlendirir; düşünme, öğrenme, hafıza ve istemli hareketleri yönetir."},
@@ -28,27 +28,35 @@ const quiz=[
 {q:"Büyüme hormonu hangi bezden salgılanır?",a:"Hipofiz bezi",o:["Pankreas","Hipofiz bezi","Tiroit"]},
 {q:"Adrenalin hangi bezden salgılanır?",a:"Böbrek üstü bezleri",o:["Böbrek üstü bezleri","Pankreas","Eşey bezleri"]}
 ];
+// [x%, y%] tam beyin resmindeki yerleri
+const SPOTS:Record<string,[number,number]>={beyin:[45,30],beyincik:[67.5,75],"omurilik-sogani":[50.5,76],omurilik:[55,94]};
+const DETAIL:Record<string,string>={beyin:"beyin-tam",beyincik:"beyincik","omurilik-sogani":"sogan",omurilik:"omurilik",sinirler:"omurilik"};
 function NervousDiagram({active,onPick}:{active:string;onPick:(s:string)=>void}){
-const dot=(id:string,x:number,y:number)=><g key={id} onClick={()=>onPick(id)} onKeyDown={e=>{if(e.key==="Enter"||e.key===" ")onPick(id)}} role="button" tabIndex={0} style={{cursor:"pointer"}}><circle cx={x} cy={y} r={active===id?15:10} fill={active===id?"#fbbf24":"#2696d2"} stroke="white" strokeWidth="4"/></g>;
-return <svg viewBox="0 0 420 520" className="diagram" role="img" aria-label="İnsan silüeti üzerinde anatomik sinir sistemi şeması">
-<defs><linearGradient id="skin" x2="0" y2="1"><stop stopColor="#f5d9c5"/><stop offset="1" stopColor="#d9aa8e"/></linearGradient><linearGradient id="brain" x2="1" y2="1"><stop stopColor="#ffb5aa"/><stop offset="1" stopColor="#d56b83"/></linearGradient></defs>
-<path d="M210 85 Q150 85 125 130 L98 225 L126 265 L155 215 L160 345 L140 485 L190 485 L210 340 L230 485 L280 485 L260 345 L265 215 L294 265 L322 225 L295 130 Q270 85 210 85Z" fill="url(#skin)" stroke="#bd927a" strokeWidth="3"/>
-<circle cx="210" cy="55" r="37" fill="url(#skin)" stroke="#bd927a" strokeWidth="3"/>
-<path d="M195 89 L195 103 M225 89 L225 103" stroke="#bd927a" strokeWidth="3"/>
-<g transform="translate(117.6 -12.2) scale(.42)">
-<path d="M210 100 C176 95 155 123 160 151 C145 176 167 199 188 198 Q207 218 224 198 Q252 211 268 186 Q285 160 260 139 Q259 108 231 110 Q219 97 210 100Z" fill="url(#brain)" stroke="#9f425b" strokeWidth="5"/>
-<path d="M210 105 Q198 132 211 151 Q195 171 211 195 M175 119 Q194 137 181 154 M245 118 Q228 139 248 157 M162 158 Q184 170 178 188" fill="none" stroke="#a94460" strokeWidth="6" strokeLinecap="round"/>
-<path d="M252 173 Q284 168 286 194 Q284 220 260 220 Q242 209 242 193Z" fill="#a76ac2" stroke="#69438e" strokeWidth="6"/>
-</g>
-<path d="M210 88 L210 145 L210 425" fill="none" stroke="#e6a63f" strokeWidth="11" strokeLinecap="round"/>
-<path d="M210 165 Q177 185 151 235 M210 190 Q254 210 286 250 M210 245 Q177 270 151 330 M210 275 Q250 300 285 350 M210 345 Q180 380 172 450 M210 370 Q245 405 270 460" fill="none" stroke="#e6a63f" strokeWidth="6" strokeLinecap="round"/>
-{dot("beyin",199,54)}{dot("beyincik",226,68)}{dot("omurilik-sogani",210,91)}{dot("omurilik",210,285)}{dot("sinirler",285,350)}
-<g fontSize="12" fontWeight="700" fill="#49647d"><text x="14" y="54">Beyin</text><path d="M55 57 L176 57" stroke="#49647d"/><text x="285" y="78">Beyincik</text><path d="M280 81 L241 72" stroke="#49647d"/><text x="8" y="120">Omurilik</text><text x="8" y="135">soğanı</text><path d="M95 123 L199 93" stroke="#49647d"/><text x="300" y="286">Omurilik</text><path d="M297 289 L224 289" stroke="#49647d"/><text x="300" y="360">Çevresel</text><text x="300" y="375">sinirler</text></g>
-<text x="210" y="512" textAnchor="middle" fontSize="11" fill="#64748b">Noktaları seçerek yapıları keşfet</text></svg>
+const [view,setView]=useState<"all"|"zoom"|"detail"|"labels">("all"),first=useRef(active);
+useEffect(()=>{if(first.current===active)return;first.current="";setView(v=>v==="detail"?"detail":"zoom")},[active]);
+useEffect(()=>{if(view!=="zoom")return;const t=setTimeout(()=>setView("detail"),550);return()=>clearTimeout(t)},[view,active]);
+const pick=(id:string)=>{first.current="";onPick(id);setView("zoom")};
+const spot=SPOTS[active]||SPOTS.omurilik,name=nerves.find(x=>x.id===active)?.name;
+const stage:CSSProperties={position:"relative",overflow:"hidden",borderRadius:14,background:"#02154a",margin:"10px 0"};
+const btn:CSSProperties={border:0,borderRadius:99,padding:"9px 15px",fontWeight:800,background:"#1f5e9c",color:"white",cursor:"pointer",margin:"0 4px"};
+const full:CSSProperties={display:"block",width:"100%"};
+return <div style={{textAlign:"center"}}>
+<style>{"@keyframes sinirBuyu{from{transform:scale(.3);opacity:0}}@keyframes sinirNabiz{50%{box-shadow:0 0 0 10px #fbbf2433}}"}</style>
+<div style={stage}>
+{view==="detail"?(active==="sinirler"?<div style={{aspectRatio:"1/1",overflow:"hidden"}}><img key={active} src="/animasyonlar/sinir-3d/omurilik.jpg" alt="Omurilikten çıkan çevresel sinirler" style={{...full,transform:"scale(1.9)",transformOrigin:"50% 45%"}}/></div>:<img key={active} src={`/animasyonlar/sinir-3d/${DETAIL[active]}.jpg`} alt={name} style={{...full,maxHeight:560,objectFit:"contain",animation:"sinirBuyu .5s ease"}}/>)
+:view==="labels"?<img src="/animasyonlar/sinir-3d/etiketli.jpg" alt="Beyin, beyincik, omurilik soğanı ve omurilik etiketli şema" style={full}/>
+:<div style={{position:"relative",transition:"transform .5s ease",transformOrigin:`${spot[0]}% ${spot[1]}%`,transform:view==="zoom"?"scale(2.6)":"none"}}><img src="/animasyonlar/sinir-3d/beyin-tam.jpg" alt="Beyin, beyincik, omurilik soğanı ve omurilik" style={full}/>
+{Object.entries(SPOTS).map(([id,[x,y]])=><button key={id} onClick={()=>pick(id)} aria-label={nerves.find(n=>n.id===id)?.name} style={{position:"absolute",left:x+"%",top:y+"%",transform:"translate(-50%,-50%)",width:28,height:28,borderRadius:"50%",border:"4px solid white",background:active===id?"#fbbf24":"#2696d2",animation:"sinirNabiz 1.6s infinite",cursor:"pointer",padding:0}}/>)}</div>}
+</div>
+{view==="detail"&&<p style={{fontWeight:900,color:"#194d7b",margin:"6px 0"}}>{name}</p>}
+{view!=="all"&&<button style={btn} onClick={()=>setView("all")}>← Tüm görünüm</button>}
+{view!=="labels"&&<button style={btn} onClick={()=>setView("labels")}>🏷️ Etiketli şema</button>}
+<p style={{fontSize:12,color:"#64748b",marginTop:8}}>Noktalara ya da yapı adlarına dokun, büyüsün!</p>
+</div>
 }
 function GlandDiagram({active,onPick}:{active:string;onPick:(s:string)=>void}){
 const spots=[["hipofiz",210,135],["tiroit",210,210],["bobrek-ustu",260,305],["pankreas",210,365],["esey-bezleri",210,445]] as const;
-return <svg viewBox="0 0 420 520" className="diagram" role="img" aria-label="İç salgı bezleri şeması"><path d="M210 85 Q150 85 125 130 L98 225 L126 265 L155 215 L160 345 L140 485 L190 485 L210 340 L230 485 L280 485 L260 345 L265 215 L294 265 L322 225 L295 130 Q270 85 210 85Z" fill="url(#skin)" stroke="#bd927a" strokeWidth="3"/><circle cx="210" cy="55" r="37" fill="#f0cdb6" stroke="#bd927a" strokeWidth="3"/><path d="M210 122 L210 165" stroke="#d66da2" strokeWidth="8"/><path d="M190 195 Q210 183 230 195 L230 222 Q210 235 190 222Z" fill="#d66da2"/><path d="M175 290 Q155 276 148 303 Q160 325 181 316 M239 290 Q260 276 272 303 Q260 325 238 316" fill="#d66da2"/><path d="M178 350 Q210 333 242 350 Q235 380 210 384 Q185 380 178 350Z" fill="#e6a15c"/><ellipse cx="210" cy="445" rx="27" ry="12" fill="#d66da2"/>{spots.map(([id,x,y])=><g key={id} onClick={()=>onPick(id)} onKeyDown={e=>{if(e.key==="Enter"||e.key===" ")onPick(id)}} role="button" tabIndex={0} style={{cursor:"pointer"}}><circle cx={x} cy={y} r={active===id?15:10} fill={active===id?"#fbbf24":"#d66da2"} stroke="white" strokeWidth="4"/></g>)}<g fill="#49647d" fontSize="12" fontWeight="700"><text x="20" y="138">Hipofiz</text><text x="300" y="213">Tiroit</text><text x="12" y="309">Böbrek üstü</text><text x="300" y="367">Pankreas</text><text x="295" y="450">Eşey bezleri</text></g></svg>
+return <svg viewBox="0 0 420 520" className="diagram" role="img" aria-label="İç salgı bezleri şeması"><defs><linearGradient id="skin" x2="0" y2="1"><stop stopColor="#f5d9c5"/><stop offset="1" stopColor="#d9aa8e"/></linearGradient></defs><path d="M210 85 Q150 85 125 130 L98 225 L126 265 L155 215 L160 345 L140 485 L190 485 L210 340 L230 485 L280 485 L260 345 L265 215 L294 265 L322 225 L295 130 Q270 85 210 85Z" fill="url(#skin)" stroke="#bd927a" strokeWidth="3"/><circle cx="210" cy="55" r="37" fill="#f0cdb6" stroke="#bd927a" strokeWidth="3"/><path d="M210 122 L210 165" stroke="#d66da2" strokeWidth="8"/><path d="M190 195 Q210 183 230 195 L230 222 Q210 235 190 222Z" fill="#d66da2"/><path d="M175 290 Q155 276 148 303 Q160 325 181 316 M239 290 Q260 276 272 303 Q260 325 238 316" fill="#d66da2"/><path d="M178 350 Q210 333 242 350 Q235 380 210 384 Q185 380 178 350Z" fill="#e6a15c"/><ellipse cx="210" cy="445" rx="27" ry="12" fill="#d66da2"/>{spots.map(([id,x,y])=><g key={id} onClick={()=>onPick(id)} onKeyDown={e=>{if(e.key==="Enter"||e.key===" ")onPick(id)}} role="button" tabIndex={0} style={{cursor:"pointer"}}><circle cx={x} cy={y} r={active===id?15:10} fill={active===id?"#fbbf24":"#d66da2"} stroke="white" strokeWidth="4"/></g>)}<g fill="#49647d" fontSize="12" fontWeight="700"><text x="20" y="138">Hipofiz</text><text x="300" y="213">Tiroit</text><text x="12" y="309">Böbrek üstü</text><text x="300" y="367">Pankreas</text><text x="295" y="450">Eşey bezleri</text></g></svg>
 }
 export default function SinirVeHormonPage(){
 const [tab,setTab]=useState<"nervous"|"gland">("nervous"),[active,setActive]=useState("beyin"),[mode,setMode]=useState<"explore"|"experiment"|"quiz">("explore"),[exp,setExp]=useState(0),[step,setStep]=useState(0),[answers,setAnswers]=useState<Record<number,string>>({}),[checked,setChecked]=useState(false);
