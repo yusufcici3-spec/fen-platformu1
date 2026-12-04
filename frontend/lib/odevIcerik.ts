@@ -36,7 +36,7 @@ export const ODEV_ICERIKLERI: OdevIcerik[] = [
   }),
   ...STATIC_UNITS.filter((u) => u.classLevel === 5).map((u) => ({ href: `/sinif/5/${u.slug}/soru-coz`, title: `${u.title} – Soru Çöz`, group: "Ünite Soruları", classLevel: 5 })),
   ...BANKS.map(([level, href, title]) => ({ href, title: `${title ?? unitTitle(level, href.split("/")[3])} – Soru Çöz`, group: "Ünite Soruları", classLevel: level })),
-  ...STATIC_UNITS.filter((u) => u.classLevel <= 8).map((u) => ({ href: `/sinif/${u.classLevel}/${u.slug}`, title: u.title, group: "Konu Anlatımı", classLevel: u.classLevel })),
+  ...STATIC_UNITS.map((u) => ({ href: `/sinif/${u.classLevel}/${u.slug}`, title: u.title, group: "Konu Anlatımı", classLevel: u.classLevel })),
 ];
 
 /** Yapıştırılan adresi site içi yola çevirir; site dışı adresleri reddeder. */

@@ -35,8 +35,8 @@ export default function TeacherStudentsPage() {
 
   return (
     <CurriculumShell title="Öğrenci Gelişim Raporları">
-      <div className="flex gap-2">
-        {[5, 6, 7, 8, 9].map((lvl) => (
+      <div className="flex flex-wrap gap-2">
+        {[5, 6, 7, 8, 9, 10, 11, 12].map((lvl) => (
           <button
             key={lvl}
             onClick={() => setClassLevel(lvl)}
