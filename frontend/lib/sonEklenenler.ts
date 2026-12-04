@@ -11,7 +11,7 @@ export type SonEklenen = {
 };
 
 export const SON_EKLENENLER: SonEklenen[] = [
-  { id: "fas-7-sindirim-dolasim", title: "Sindirim ve Dolaşım Sistemi Fasikülü", type: "PDF", label: "Fasikül", createdAt: "2026-12-04", href: "/fasikuller?sinif=7", classLevel: 7 },
+  { id: "fas-7-vucut-sistemleri", title: "Vücut Sistemleri Fasikülü", type: "PDF", label: "Fasikül", createdAt: "2026-12-04", href: "/fasikuller?sinif=7", classLevel: 7 },
   { id: "konu-9-kimya-2", title: "9. Sınıf Kimya 2. Ünite: Etkileşimler", type: "Konu", label: "Konu Anlatımı", createdAt: "2026-12-02", href: "/sinif/9/etkilesimler", classLevel: 9 },
   { id: "soru-9-kimya-1", title: "9. Sınıf Kimya 1. Ünite: 50 Görselli Yeni Nesil Soru", type: "Soru", label: "Soru Çöz", createdAt: "2026-12-01", href: "/sinif/9/etkilesim/soru-coz", classLevel: 9 },
   { id: "konu-9-kimya-1", title: "9. Sınıf Kimya 1. Ünite: Etkileşim", type: "Konu", label: "Konu Anlatımı", createdAt: "2026-12-01", href: "/sinif/9/etkilesim", classLevel: 9 },
