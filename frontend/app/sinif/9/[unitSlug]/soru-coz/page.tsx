@@ -7,8 +7,9 @@ import bank2 from "@/content/konu-sorulari/9-sinif-fizik-2-unite.json";
 import bank3 from "@/content/konu-sorulari/9-sinif-fizik-3-unite.json";
 import bank4 from "@/content/konu-sorulari/9-sinif-fizik-4-unite.json";
 import kimya1 from "@/content/konu-sorulari/9-sinif-kimya-1-unite.json";
+import kimya2 from "@/content/konu-sorulari/9-sinif-kimya-2-unite.json";
 
-const BANKS = [bank1, bank2, bank3, bank4, kimya1];
+const BANKS = [bank1, bank2, bank3, bank4, kimya1, kimya2];
 
 export default function Grade9QuizPage({ params }: { params: { unitSlug: string } }) {
   const found = BANKS.find((b) => b.slug === params.unitSlug);

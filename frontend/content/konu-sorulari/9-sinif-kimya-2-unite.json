@@ -1,0 +1,859 @@
+{
+ "grade": 9,
+ "subject": "Kimya",
+ "unit": 2,
+ "title": "Etkileşimler",
+ "slug": "etkilesimler",
+ "questions": [
+  {
+   "id": 1,
+   "code": "KİM.9.2.1",
+   "topic": "Metalik Bağ",
+   "image": "/sorular/9-kimya-2/q01.svg",
+   "alt": "+ + + + + + + + + + + + + + + + : katyon     • : serbest elektron",
+   "scenario": "Bir bakır telin yapısı şekilde şematik olarak gösterilmiştir.",
+   "question": "Katyonlarla serbest elektronlar arasındaki çekim kuvveti hangi bağı oluşturur?",
+   "options": [
+    "İyonik bağ",
+    "Metalik bağ",
+    "Apolar kovalent bağ",
+    "Hidrojen bağı"
+   ],
+   "answer": 1,
+   "explanation": "Katyonlarla elektron denizi arasındaki çekim metalik bağdır."
+  },
+  {
+   "id": 2,
+   "code": "KİM.9.2.1",
+   "topic": "Metalik Bağ",
+   "image": "/sorular/9-kimya-2/q02.svg",
+   "alt": "Özellik X Y Katı iletkenliği İletir İletmez Dövülebilirlik Dövülebilir Kırılgan Sulu çözelti Çözünmez İletir",
+   "scenario": "Laboratuvarda iki katı maddenin özellikleri incelenmiştir.",
+   "question": "X ve Y maddelerindeki baskın bağ türleri sırasıyla hangisidir?",
+   "options": [
+    "Metalik – iyonik",
+    "İyonik – metalik",
+    "Metalik – metalik",
+    "Kovalent – metalik"
+   ],
+   "answer": 0,
+   "explanation": "Dövülebilir ve iletken katı metalik, kırılgan ve çözeltisi iletken katı iyoniktir."
+  },
+  {
+   "id": 3,
+   "code": "KİM.9.2.1",
+   "topic": "Metalik Bağ",
+   "image": "/sorular/9-kimya-2/q03.svg",
+   "alt": "Levhaya kuvvet uygulanır Katyon tabakaları birbiri üzerinde kayar Elektron denizi katyonları sarmaya devam eder",
+   "scenario": "Bir metal levha çekiçle dövülürken kırılmadan şekil değiştirmektedir.",
+   "question": "Bu davranışın nedeni nedir?",
+   "options": [
+    "Elektron denizi sayesinde bağ kayma sırasında da sürer.",
+    "Katyonlar kayınca birbirini iter ve ayrılır.",
+    "Elektronlar tek bir atoma bağlı kalır.",
+    "Atomlar arasında ortak elektron çifti kopar."
+   ],
+   "answer": 0,
+   "explanation": "Metalik bağ yönlü değildir; tabakalar kayarken bağ korunur."
+  },
+  {
+   "id": 4,
+   "code": "KİM.9.2.1",
+   "topic": "Metalik Bağ",
+   "image": "/sorular/9-kimya-2/q04.svg",
+   "alt": "Erime noktası K 63 °C Na 98 °C Mg 650 °C",
+   "scenario": "Üç metalin erime noktaları çubuk grafikle verilmiştir.",
+   "question": "Mg'nin erime noktasının Na ve K'den çok yüksek olması nasıl açıklanır?",
+   "options": [
+    "Mg daha fazla değerlik elektronu verir; katyon yükü ve elektron denizi yoğunluğu artar, bağ güçlenir.",
+    "Mg'de metalik bağ yoktur, yalnız London kuvveti vardır.",
+    "Na ve K'de elektron denizi bulunmaz.",
+    "Mg iyonik bağlı bir bileşiktir."
+   ],
+   "answer": 0,
+   "explanation": "Yük ve elektron sayısı arttıkça metalik bağ güçlenir."
+  },
+  {
+   "id": 5,
+   "code": "KİM.9.2.2",
+   "topic": "İyonik Bağ",
+   "image": "/sorular/9-kimya-2/q05.svg",
+   "alt": "🧲 Mg 2 elektron verir → Mg²⁺ 🧪 Cl 1 elektron alır → Cl⁻",
+   "scenario": "Mg ve Cl atomlarının elektron alışverişi şekilde özetlenmiştir.",
+   "question": "Oluşan bileşiğin formülü hangisidir?",
+   "options": [
+    "MgCl₂",
+    "MgCl",
+    "Mg₂Cl",
+    "Mg₂Cl₂"
+   ],
+   "answer": 0,
+   "explanation": "Toplam yük sıfır olmalıdır: Mg²⁺ + 2 Cl⁻."
+  },
+  {
+   "id": 6,
+   "code": "KİM.9.2.2",
+   "topic": "İyonik Bağ",
+   "image": "/sorular/9-kimya-2/q06.svg",
+   "alt": "Element Elektron dizilimi X 2, 8, 1 Y 2, 8, 7",
+   "scenario": "X ve Y elementlerinin elektron dizilimleri tabloda verilmiştir.",
+   "question": "X ile Y arasında hangi bağ ve hangi formüllü bileşik oluşur?",
+   "options": [
+    "Metalik bağ; XY",
+    "İyonik bağ; X₂Y",
+    "İyonik bağ; XY",
+    "Apolar kovalent bağ; XY"
+   ],
+   "answer": 2,
+   "explanation": "X bir elektron verir, Y bir elektron alır: X⁺ ve Y⁻ → XY."
+  },
+  {
+   "id": 7,
+   "code": "KİM.9.2.2",
+   "topic": "İyonik Bağ",
+   "image": "/sorular/9-kimya-2/q07.svg",
+   "alt": "+ − + − + − + − + − + − + − + Katyon (+) ve anyon (−) düzenli sıralanmıştır",
+   "scenario": "Bir iyonik kristal çekiçle vurulduğunda parçalanır; kristalin iyon dizilişi şekilde verilmiştir.",
+   "question": "Parçalanmanın nedeni nedir?",
+   "options": [
+    "Katyonlar elektron denizine geçer.",
+    "Ortak elektron çiftleri bozulur.",
+    "London kuvvetleri zayıflar.",
+    "Tabakalar kayınca aynı yüklü iyonlar karşı karşıya gelip birbirini iter."
+   ],
+   "answer": 3,
+   "explanation": "İyonik kristal kırılgandır; kayma itme oluşturur."
+  },
+  {
+   "id": 8,
+   "code": "KİM.9.2.2",
+   "topic": "İyonik Bağ",
+   "image": "/sorular/9-kimya-2/q08.svg",
+   "alt": "Madde Katı iletkenlik Sulu çözelti Erime noktası K İletmez İletir 801 °C L İletir Çözünmez 1085 °C M İletmez İletmez 80 °C",
+   "scenario": "Üç katının özellikleri tabloda verilmiştir.",
+   "question": "Hangileri iyonik yapılıdır?",
+   "options": [
+    "Yalnız L",
+    "K ve M",
+    "L ve M",
+    "Yalnız K"
+   ],
+   "answer": 3,
+   "explanation": "Katıda iletmeyip çözeltide ileten, erime noktası yüksek madde iyoniktir."
+  },
+  {
+   "id": 9,
+   "code": "KİM.9.2.3",
+   "topic": "Kovalent Bağ",
+   "image": "/sorular/9-kimya-2/q09.svg",
+   "alt": "Enerji Atomlar arası uzaklık X",
+   "scenario": "İki hidrojen atomunun birbirine yaklaşırken potansiyel enerjisi grafikte gösterilmiştir.",
+   "question": "X noktasında atomlar arası uzaklık neyi ifade eder?",
+   "options": [
+    "Bağ enerjisini",
+    "Bağ uzunluğunu",
+    "İyonlaşma enerjisini",
+    "Elektron ilgisini"
+   ],
+   "answer": 1,
+   "explanation": "Enerjinin en düşük olduğu uzaklık bağ uzunluğudur."
+  },
+  {
+   "id": 10,
+   "code": "KİM.9.2.3",
+   "topic": "Kovalent Bağ",
+   "image": "/sorular/9-kimya-2/q10.svg",
+   "alt": "Bağ Bağ sayısı Uzunluk Enerji H–H 1 74 pm 436 kJ/mol O=O 2 121 pm 498 kJ/mol N≡N 3 110 pm 945 kJ/mol",
+   "scenario": "Üç farklı bağın uzunluk ve enerji değerleri tabloda verilmiştir.",
+   "question": "Bağ sayısı arttıkça bu değerler nasıl değişir?",
+   "options": [
+    "Bağ uzunluğu artar, bağ enerjisi artar.",
+    "Bağ uzunluğu kısalır, bağ enerjisi azalır.",
+    "İkisi de değişmez.",
+    "Bağ uzunluğu kısalır, bağ enerjisi artar."
+   ],
+   "answer": 3,
+   "explanation": "Çoklu bağ daha kısa ve daha güçlüdür; tabloda aynı atom çiftleri karşılaştırılırsa bu görülür."
+  },
+  {
+   "id": 11,
+   "code": "KİM.9.2.3",
+   "topic": "Kovalent Bağ",
+   "image": "/sorular/9-kimya-2/q11.svg",
+   "alt": "Cl Cl ortak çift",
+   "scenario": "Cl₂ molekülünün Lewis yapısı şekilde verilmiştir.",
+   "question": "Bu molekülde toplam kaç ortaklanmamış elektron çifti vardır?",
+   "options": [
+    "2",
+    "4",
+    "8",
+    "6"
+   ],
+   "answer": 3,
+   "explanation": "Her Cl atomunda 3 ortaklanmamış çift vardır: 3 + 3 = 6."
+  },
+  {
+   "id": 12,
+   "code": "KİM.9.2.3",
+   "topic": "Kovalent Bağ",
+   "image": "/sorular/9-kimya-2/q12.svg",
+   "alt": "Element Grup Sınıf X 16 Ametal Y 1 Metal Z 17 Ametal",
+   "scenario": "Üç elementin periyodik tablodaki grupları tabloda verilmiştir.",
+   "question": "Hangi ikili arasında kovalent bağlı bileşik oluşur?",
+   "options": [
+    "X ve Z",
+    "Y ve Z",
+    "X ve Y",
+    "Y ve Y"
+   ],
+   "answer": 0,
+   "explanation": "Ametal–ametal arasında elektron ortaklaşması olur."
+  },
+  {
+   "id": 13,
+   "code": "KİM.9.2.4",
+   "topic": "Lewis Nokta Yapısı",
+   "image": "/sorular/9-kimya-2/q13.svg",
+   "alt": "X Y Z T",
+   "scenario": "Dört atomun Lewis nokta yapıları verilmiştir (semboller gizlenmiştir).",
+   "question": "Hangi atom periyodik tablonun 15. grubundadır?",
+   "options": [
+    "X",
+    "Z",
+    "Y",
+    "T"
+   ],
+   "answer": 2,
+   "explanation": "Dış katmanında 5 elektron bulunan atom 15. gruptadır."
+  },
+  {
+   "id": 14,
+   "code": "KİM.9.2.4",
+   "topic": "Lewis Nokta Yapısı",
+   "image": "/sorular/9-kimya-2/q14.svg",
+   "alt": "O H H Su molekülü",
+   "scenario": "Su molekülünün Lewis yapısı şekilde gösterilmiştir.",
+   "question": "Bu yapıda kaç bağ çifti ve kaç ortaklanmamış elektron çifti bulunur?",
+   "options": [
+    "1 bağ çifti, 3 ortaklanmamış çift",
+    "4 bağ çifti, 0 ortaklanmamış çift",
+    "2 bağ çifti, 4 ortaklanmamış çift",
+    "2 bağ çifti, 2 ortaklanmamış çift"
+   ],
+   "answer": 3,
+   "explanation": "O'nun iki bağı ve iki ortaklanmamış çifti vardır."
+  },
+  {
+   "id": 15,
+   "code": "KİM.9.2.4",
+   "topic": "Lewis Nokta Yapısı",
+   "image": "/sorular/9-kimya-2/q15.svg",
+   "alt": "Atom Sayı Değerlik e⁻ (her biri) C 1 4 O 2 6",
+   "scenario": "CO₂ molekülünün Lewis yapısını çizmek için atomların değerlik elektron sayıları verilmiştir.",
+   "question": "Toplam değerlik elektron sayısı kaçtır?",
+   "options": [
+    "16",
+    "10",
+    "12",
+    "22"
+   ],
+   "answer": 0,
+   "explanation": "4 + 2 × 6 = 16."
+  },
+  {
+   "id": 16,
+   "code": "KİM.9.2.4",
+   "topic": "Lewis Nokta Yapısı",
+   "image": "/sorular/9-kimya-2/q16.svg",
+   "alt": "N N üçlü bağ",
+   "scenario": "N₂ molekülünün Lewis yapısı şekilde verilmiştir.",
+   "question": "Molekülde toplam kaç ortaklanmamış elektron çifti vardır?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "6"
+   ],
+   "answer": 1,
+   "explanation": "Her N atomunda bir ortaklanmamış çift vardır."
+  },
+  {
+   "id": 17,
+   "code": "KİM.9.2.5",
+   "topic": "Polar ve Apolar Moleküller",
+   "image": "/sorular/9-kimya-2/q17.svg",
+   "alt": "Bağ ΔEN C–H 0,4 H–Cl 0,9 O–H 1,4 H–F 1,9",
+   "scenario": "Dört bağın elektronegatiflik farkları tabloda verilmiştir.",
+   "question": "Hangi bağ en polardır?",
+   "options": [
+    "C–H",
+    "H–Cl",
+    "O–H",
+    "H–F"
+   ],
+   "answer": 3,
+   "explanation": "Elektronegatiflik farkı en büyük olan bağ en polardır."
+  },
+  {
+   "id": 18,
+   "code": "KİM.9.2.5",
+   "topic": "Polar ve Apolar Moleküller",
+   "image": "/sorular/9-kimya-2/q18.svg",
+   "alt": "CO₂ O C O H₂O O H H bileşke = 0 bileşke ≠ 0",
+   "scenario": "CO₂ ve H₂O moleküllerindeki bağ dipolleri oklarla gösterilmiştir.",
+   "question": "Her iki molekülde de polar bağ bulunduğu hâlde CO₂ apolar, H₂O polardır. Nedeni nedir?",
+   "options": [
+    "CO₂'deki bağlar apolardır.",
+    "CO₂ doğrusaldır, dipoller birbirini yok eder; H₂O açısaldır, yok etmez.",
+    "H₂O'daki bağlar apolardır.",
+    "CO₂ iyonik bağlıdır."
+   ],
+   "answer": 1,
+   "explanation": "Molekül geometrisi dipollerin bileşkesini belirler."
+  },
+  {
+   "id": 19,
+   "code": "KİM.9.2.5",
+   "topic": "Polar ve Apolar Moleküller",
+   "image": "/sorular/9-kimya-2/q19.svg",
+   "alt": "Molekül Şekil Bağ dipol bileşkesi CH₄ Dört yüzlü Sıfır NH₃ Üçgen piramit Sıfır değil CO₂ Doğrusal Sıfır",
+   "scenario": "Üç molekülün bağ dipollerinin bileşkesi tabloda verilmiştir.",
+   "question": "Hangileri apolar moleküldür?",
+   "options": [
+    "NH₃ ve CO₂",
+    "CH₄ ve NH₃",
+    "Yalnız NH₃",
+    "CH₄ ve CO₂"
+   ],
+   "answer": 3,
+   "explanation": "Bileşkesi sıfır olan moleküller apolardır."
+  },
+  {
+   "id": 20,
+   "code": "KİM.9.2.5",
+   "topic": "Polar ve Apolar Moleküller",
+   "image": "/sorular/9-kimya-2/q20.svg",
+   "alt": "💧 Su polar 🛢️ Yağ apolar ⛽ Benzin apolar",
+   "scenario": "Su, yağ ve benzin maddelerinin polarlığı kartlarda verilmiştir.",
+   "question": "Hangi ikili birbiri içinde iyi çözünür?",
+   "options": [
+    "Su ve yağ",
+    "Yağ ve benzin",
+    "Su ve benzin",
+    "Su, yağ ve benzin"
+   ],
+   "answer": 1,
+   "explanation": "Benzer benzeri çözer: apolar–apolar."
+  },
+  {
+   "id": 21,
+   "code": "KİM.9.2.6",
+   "topic": "Bileşik Adlandırma",
+   "image": "/sorular/9-kimya-2/q21.svg",
+   "alt": "Satır Formül Ad I NaCl Sodyum klorür II CaO Kalsiyum oksit III SO₃ Kükürt trioksit IV N₂O₅ Azot oksit",
+   "scenario": "Bir öğrenci bileşik adlarını tabloya yazmıştır.",
+   "question": "Hangi satırdaki adlandırma yanlıştır?",
+   "options": [
+    "I",
+    "IV",
+    "II",
+    "III"
+   ],
+   "answer": 1,
+   "explanation": "N₂O₅ diazot pentaoksit olarak adlandırılır."
+  },
+  {
+   "id": 22,
+   "code": "KİM.9.2.6",
+   "topic": "Bileşik Adlandırma",
+   "image": "/sorular/9-kimya-2/q22.svg",
+   "alt": "➕ Al³⁺ 3 pozitif yük ➖ O²⁻ 2 negatif yük",
+   "scenario": "Al³⁺ ve O²⁻ iyonları birleşerek bileşik oluşturuyor.",
+   "question": "Bileşiğin formülü ve adı hangisidir?",
+   "options": [
+    "Al₂O₃ – alüminyum oksit",
+    "AlO – alüminyum oksit",
+    "Al₃O₂ – alüminyum oksit",
+    "Al₂O₃ – dialüminyum trioksit"
+   ],
+   "answer": 0,
+   "explanation": "Yükler çapraz yazılır; metal–ametal bileşiğinde sayı öneki kullanılmaz."
+  },
+  {
+   "id": 23,
+   "code": "KİM.9.2.6",
+   "topic": "Bileşik Adlandırma",
+   "image": "/sorular/9-kimya-2/q23.svg",
+   "alt": "Sayı 1 2 3 4 5 Önek mono di tri tetra penta",
+   "scenario": "Ametal–ametal bileşiklerinde atom sayıları Yunanca önekle belirtilir.",
+   "question": "PCl₃ bileşiğinin adı hangisidir?",
+   "options": [
+    "Fosfor triklorür",
+    "Fosfor klorür",
+    "Trifosfor klorür",
+    "Fosfor tetraklorür"
+   ],
+   "answer": 0,
+   "explanation": "Üç klor atomu için tri öneki kullanılır."
+  },
+  {
+   "id": 24,
+   "code": "KİM.9.2.6",
+   "topic": "Bileşik Adlandırma",
+   "image": "/sorular/9-kimya-2/q24.svg",
+   "alt": "➕ K⁺ metal katyonu ➖ S²⁻ sülfür anyonu",
+   "scenario": "K⁺ ve S²⁻ iyonlarından oluşan bileşik için yük bilgileri kartlarda verilmiştir.",
+   "question": "Bileşiğin adı hangisidir?",
+   "options": [
+    "Potasyum sülfür",
+    "Potasyum sülfat",
+    "Dipotasyum sülfür",
+    "Potasyum sülfit"
+   ],
+   "answer": 0,
+   "explanation": "K₂S bileşiği potasyum sülfür adını alır."
+  },
+  {
+   "id": 25,
+   "code": "KİM.9.2.7",
+   "topic": "Moleküller Arası Etkileşimler",
+   "image": "/sorular/9-kimya-2/q25.svg",
+   "alt": "Satır Etkileşen türler I Ar – Ar II CH₄ – CH₄ III NH₃ – NH₃ IV Na⁺ – H₂O",
+   "scenario": "Dört etkileşen tür çifti tabloda verilmiştir.",
+   "question": "Hangisinde hidrojen bağı oluşur?",
+   "options": [
+    "I",
+    "III",
+    "II",
+    "IV"
+   ],
+   "answer": 1,
+   "explanation": "N'ye bağlı H ve N'deki ortaklanmamış çift hidrojen bağı oluşturur."
+  },
+  {
+   "id": 26,
+   "code": "KİM.9.2.7",
+   "topic": "Moleküller Arası Etkileşimler",
+   "image": "/sorular/9-kimya-2/q26.svg",
+   "alt": "Madde H₂O H₂S H₂Se H₂Te Kaynama (°C) 100 −60 −41 −2",
+   "scenario": "16. grup hidrürlerinin kaynama noktaları tabloda verilmiştir.",
+   "question": "H₂O'nun kaynama noktasının diğerlerinden çok yüksek olmasının nedeni nedir?",
+   "options": [
+    "H₂O'nun apolar olması",
+    "H₂O moleküllerinin arasında hidrojen bağı bulunması",
+    "H₂O'da London kuvvetinin bulunmaması",
+    "H₂O'nun mol kütlesinin en büyük olması"
+   ],
+   "answer": 1,
+   "explanation": "Hidrojen bağı London ve dipol–dipol etkileşimlerinden çok daha güçlüdür."
+  },
+  {
+   "id": 27,
+   "code": "KİM.9.2.7",
+   "topic": "Moleküller Arası Etkileşimler",
+   "image": "/sorular/9-kimya-2/q27.svg",
+   "alt": "Na⁺ O O O O Suyun O ucu katyona bakar",
+   "scenario": "NaCl suda çözünürken Na⁺ iyonunun çevresi şekildeki gibi olur.",
+   "question": "Na⁺ ile su molekülleri arasındaki etkileşim hangisidir?",
+   "options": [
+    "İyon–dipol",
+    "Dipol–dipol",
+    "London",
+    "Hidrojen bağı"
+   ],
+   "answer": 0,
+   "explanation": "İyon ile polar molekül arasında iyon–dipol etkileşimi oluşur."
+  },
+  {
+   "id": 28,
+   "code": "KİM.9.2.7",
+   "topic": "Moleküller Arası Etkileşimler",
+   "image": "/sorular/9-kimya-2/q28.svg",
+   "alt": "Etkileşim Türler X HCl – HCl Y CH₄ – CH₄ Z HCl – CH₄",
+   "scenario": "X, Y ve Z etkileşimleri hakkında bilgi tabloda verilmiştir.",
+   "question": "X, Y ve Z etkileşimleri sırasıyla hangisidir?",
+   "options": [
+    "London, dipol–dipol, dipol–indüklenmiş dipol",
+    "Dipol–dipol, dipol–dipol, London",
+    "Hidrojen bağı, London, dipol–dipol",
+    "Dipol–dipol, London, dipol–indüklenmiş dipol"
+   ],
+   "answer": 3,
+   "explanation": "Polar–polar dipol–dipol, apolar–apolar London, polar–apolar dipol–indüklenmiş dipoldür."
+  },
+  {
+   "id": 29,
+   "code": "KİM.9.2.7",
+   "topic": "Moleküller Arası Etkileşimler",
+   "image": "/sorular/9-kimya-2/q29.svg",
+   "alt": "Simetrik yük Simetrik yük δ+ ⟷ δ− Simetrik yük δ+ ⟷ δ− δ− ⟷ δ+ çekim",
+   "scenario": "İki apolar atomun komşu olduğu üç aşamalı bir model şekilde verilmiştir.",
+   "question": "Apolar atomlar arasında London kuvveti nasıl oluşur?",
+   "options": [
+    "Atomlar arasında ortak elektron çifti oluşur.",
+    "Elektronlar bir atomdan diğerine tamamen geçer.",
+    "Anlık dipol komşuda zıt yönlü dipol indükler ve bunlar birbirini çeker.",
+    "Atomlar arasında hidrojen bağı kurulur."
+   ],
+   "answer": 2,
+   "explanation": "Anlık ve indüklenmiş dipoller London kuvvetini oluşturur."
+  },
+  {
+   "id": 30,
+   "code": "KİM.9.2.8",
+   "topic": "Katıların Özellikleri",
+   "image": "/sorular/9-kimya-2/q30.svg",
+   "alt": "Erime noktası K 80 °C L 801 °C M 1085 °C N 1710 °C",
+   "scenario": "Dört katının erime noktaları çubuk grafikle verilmiştir.",
+   "question": "Erime noktası en düşük olan K katısı hangi tür katıdır?",
+   "options": [
+    "İyonik katı",
+    "Metalik katı",
+    "Moleküler katı",
+    "Kovalent ağ katısı"
+   ],
+   "answer": 2,
+   "explanation": "Düşük erime noktası zayıf moleküller arası etkileşimi gösterir."
+  },
+  {
+   "id": 31,
+   "code": "KİM.9.2.8",
+   "topic": "Katıların Özellikleri",
+   "image": "/sorular/9-kimya-2/q31.svg",
+   "alt": "Grafit: tabakalı yapı",
+   "scenario": "Grafitin tabakalı yapısı şekilde gösterilmiştir.",
+   "question": "Grafitin elektriği iletmesinin nedeni nedir?",
+   "options": [
+    "Tabakalarda serbest hareket edebilen elektronlar bulunur.",
+    "Tabakalar arasında serbest iyonlar bulunur.",
+    "Karbon atomları arasında hidrojen bağı vardır.",
+    "Tabakalar arasında iyonik bağ vardır."
+   ],
+   "answer": 0,
+   "explanation": "Her karbonun bir elektronu serbesttir ve tabaka boyunca hareket eder."
+  },
+  {
+   "id": 32,
+   "code": "KİM.9.2.8",
+   "topic": "Katıların Özellikleri",
+   "image": "/sorular/9-kimya-2/q32.svg",
+   "alt": "Madde Sertlik Erime noktası İletkenlik X Çok sert 1710 °C İletmez Y Yumuşak 80 °C İletmez Z Dövülebilir 1085 °C İletir",
+   "scenario": "Üç katının özellikleri tabloda verilmiştir.",
+   "question": "X katısı hangi tür katıdır?",
+   "options": [
+    "Moleküler katı",
+    "Kovalent ağ katısı",
+    "Metalik katı",
+    "İyonik katı"
+   ],
+   "answer": 1,
+   "explanation": "Çok sert ve yüksek erime noktalı, iletmeyen katı kovalent ağ katısıdır."
+  },
+  {
+   "id": 33,
+   "code": "KİM.9.2.8",
+   "topic": "Katıların Özellikleri",
+   "image": "/sorular/9-kimya-2/q33.svg",
+   "alt": "Erime noktası NaCl 801 °C MgO 2852 °C",
+   "scenario": "NaCl ve MgO'nun erime noktaları şekilde verilmiştir.",
+   "question": "MgO'nun erime noktasının NaCl'den yüksek olmasının nedeni nedir?",
+   "options": [
+    "MgO moleküler bir katıdır.",
+    "NaCl'de iyonlar yüksüzdür.",
+    "Mg²⁺ ve O²⁻ iyonlarının yükleri büyük olduğundan iyonik bağ daha güçlüdür.",
+    "MgO'da hidrojen bağı vardır."
+   ],
+   "answer": 2,
+   "explanation": "İyon yükü arttıkça çekim ve erime noktası artar."
+  },
+  {
+   "id": 34,
+   "code": "KİM.9.2.9",
+   "topic": "Buhar Basıncı",
+   "image": "/sorular/9-kimya-2/q34.svg",
+   "alt": "Buhar basıncı (kPa) Sıcaklık (°C) 0 20 40 60 X Y Z",
+   "scenario": "Üç sıvının buhar basıncı–sıcaklık grafiği verilmiştir.",
+   "question": "Moleküller arası etkileşimi en zayıf olan sıvı hangisidir?",
+   "options": [
+    "Y",
+    "X",
+    "Z",
+    "Üçünün etkileşimi eşittir"
+   ],
+   "answer": 1,
+   "explanation": "Aynı sıcaklıkta buhar basıncı en büyük olan sıvının etkileşimi en zayıftır."
+  },
+  {
+   "id": 35,
+   "code": "KİM.9.2.9",
+   "topic": "Buhar Basıncı",
+   "image": "/sorular/9-kimya-2/q35.svg",
+   "alt": "buharlaşma yoğuşma Kapalı kap, sabit sıcaklık",
+   "scenario": "Kapalı bir kapta sıvı ile buharı sabit sıcaklıkta uzun süre bekletilmiştir.",
+   "question": "Denge kurulduğunda hangisi doğrudur?",
+   "options": [
+    "Buharlaşma tamamen durmuştur.",
+    "Yoğuşma tamamen durmuştur.",
+    "Sıvı miktarı sürekli azalır.",
+    "Buharlaşma ve yoğuşma hızları eşittir."
+   ],
+   "answer": 3,
+   "explanation": "Dinamik dengede iki olay da sürer ve hızları eşittir."
+  },
+  {
+   "id": 36,
+   "code": "KİM.9.2.9",
+   "topic": "Buhar Basıncı",
+   "image": "/sorular/9-kimya-2/q36.svg",
+   "alt": "Sıcaklık (°C) 20 40 60 80 Buhar basıncı (kPa) 2,3 7,4 19,9 47,4",
+   "scenario": "Suyun farklı sıcaklıklardaki buhar basıncı tabloda verilmiştir.",
+   "question": "Tabloya göre hangi sonuca ulaşılır?",
+   "options": [
+    "Buhar basıncı sıcaklıktan bağımsızdır.",
+    "Sıcaklık arttıkça buhar basıncı azalır.",
+    "Sıcaklık arttıkça buhar basıncı artar.",
+    "Buhar basıncı önce artar sonra azalır."
+   ],
+   "answer": 2,
+   "explanation": "Değerler sıcaklıkla artmaktadır."
+  },
+  {
+   "id": 37,
+   "code": "KİM.9.2.10",
+   "topic": "Kaynama Noktası",
+   "image": "/sorular/9-kimya-2/q37.svg",
+   "alt": "🏔️ Everest kaynama ≈ 71 °C 🏘️ Deniz seviyesi kaynama = 100 °C 🍲 Düdüklü tencere kaynama ≈ 120 °C",
+   "scenario": "Aynı su farklı koşullarda ısıtılıyor.",
+   "question": "Düdüklü tencerede yemeğin daha çabuk pişmesinin nedeni nedir?",
+   "options": [
+    "Su daha düşük sıcaklıkta kaynar.",
+    "Su molekülleri parçalanır.",
+    "İç basınç yüksek olduğundan su daha yüksek sıcaklıkta kaynar.",
+    "Tencerede buhar basıncı sıfırdır."
+   ],
+   "answer": 2,
+   "explanation": "Dış basınç artınca kaynama noktası yükselir."
+  },
+  {
+   "id": 38,
+   "code": "KİM.9.2.10",
+   "topic": "Kaynama Noktası",
+   "image": "/sorular/9-kimya-2/q38.svg",
+   "alt": "Kaynama noktası Dietil eter 35 °C Etanol 78 °C Su 100 °C",
+   "scenario": "Üç sıvının açık havada kaynama noktaları çubuk grafikle verilmiştir.",
+   "question": "25 °C'de buhar basıncı en büyük olan sıvı hangisidir?",
+   "options": [
+    "Dietil eter",
+    "Etanol",
+    "Su",
+    "Üçünün buhar basıncı eşittir"
+   ],
+   "answer": 0,
+   "explanation": "Kaynama noktası düşük olan sıvı daha uçucudur."
+  },
+  {
+   "id": 39,
+   "code": "KİM.9.2.10",
+   "topic": "Kaynama Noktası",
+   "image": "/sorular/9-kimya-2/q39.svg",
+   "alt": "Sıvı ısıtılır Buhar basıncı artar Buhar basıncı dış basınca ulaşır Kaynama başlar",
+   "scenario": "Bir sıvının ısıtılması sırasındaki olaylar akış şemasında verilmiştir.",
+   "question": "Kaynama başladığında hangisi doğrudur?",
+   "options": [
+    "Buhar basıncı sıfırdır.",
+    "Buhar basıncı dış basıncın yarısıdır.",
+    "Buhar basıncı dış basınca eşittir.",
+    "Sıvının sıcaklığı yükselmeye sonsuza dek devam eder."
+   ],
+   "answer": 2,
+   "explanation": "Kaynama, buhar basıncının dış basınca eşitlendiği andır."
+  },
+  {
+   "id": 40,
+   "code": "KİM.9.2.11",
+   "topic": "Viskozite",
+   "image": "/sorular/9-kimya-2/q40.svg",
+   "alt": "K L M Bilye ne kadar yukarıdaysa sıvı o kadar akışkandır.",
+   "scenario": "Aynı bilye üç sıvıya bırakılmış ve eşit süre sonra konumları gösterilmiştir.",
+   "question": "Hangi sıvının viskozitesi en büyüktür?",
+   "options": [
+    "K",
+    "L",
+    "M",
+    "Hepsinin viskozitesi eşittir"
+   ],
+   "answer": 2,
+   "explanation": "Bilye en az M'de inmiştir; M'nin viskozitesi en büyüktür."
+  },
+  {
+   "id": 41,
+   "code": "KİM.9.2.11",
+   "topic": "Viskozite",
+   "image": "/sorular/9-kimya-2/q41.svg",
+   "alt": "Sıvı Viskozite (mPa·s) Su 1 Zeytinyağı 80 Gliserin 1400",
+   "scenario": "Dört sıvının 20 °C'de yaklaşık viskoziteleri tabloda verilmiştir.",
+   "question": "Gliserinin viskozitesinin yüksek olmasının temel nedeni nedir?",
+   "options": [
+    "Apolar olması",
+    "Çok sayıda hidrojen bağı yapabilmesi",
+    "Moleküllerinin çok küçük olması",
+    "Yalnız London kuvveti içermesi"
+   ],
+   "answer": 1,
+   "explanation": "Güçlü moleküller arası etkileşim viskoziteyi artırır."
+  },
+  {
+   "id": 42,
+   "code": "KİM.9.2.11",
+   "topic": "Viskozite",
+   "image": "/sorular/9-kimya-2/q42.svg",
+   "alt": "Viskozite (göreli) Sıcaklık (°C) 10 20 30 40 Bal",
+   "scenario": "Bir balın akışkanlığı farklı sıcaklıklarda ölçülmüş, viskozitesi grafiğe geçirilmiştir.",
+   "question": "Sıcaklık arttıkça viskozite nasıl değişir?",
+   "options": [
+    "Artar.",
+    "Değişmez.",
+    "Azalır; moleküller daha kolay kayar.",
+    "Önce azalır sonra artar."
+   ],
+   "answer": 2,
+   "explanation": "Isınan sıvıda etkileşimler zayıflar ve akış kolaylaşır."
+  },
+  {
+   "id": 43,
+   "code": "KİM.9.2.11",
+   "topic": "Viskozite",
+   "image": "/sorular/9-kimya-2/q43.svg",
+   "alt": "1️⃣ Etanol 1 tane OH 2️⃣ Etilen glikol 2 tane OH 3️⃣ Gliserin 3 tane OH",
+   "scenario": "Üç alkolün yapıları OH grubu sayısıyla kartlarda verilmiştir.",
+   "question": "OH sayısı arttıkça viskozite de artar. Bunun nedeni nedir?",
+   "options": [
+    "Hidrojen bağı sayısı ve moleküller arası çekim artar.",
+    "London kuvveti ortadan kalkar.",
+    "Moleküllerin polarlığı azalır.",
+    "Kaynama noktası düşer."
+   ],
+   "answer": 0,
+   "explanation": "Daha çok hidrojen bağı, moleküllerin birbirinden kaymasını zorlaştırır."
+  },
+  {
+   "id": 44,
+   "code": "KİM.9.2.12",
+   "topic": "Adezyon ve Kohezyon",
+   "image": "/sorular/9-kimya-2/q44.svg",
+   "alt": "Su Cıva",
+   "scenario": "Su ve cıva cam tüplerde farklı yüzey şekilleri oluşturmuştur.",
+   "question": "Cıva yüzeyinin tümsek olmasının nedeni nedir?",
+   "options": [
+    "Adezyon kohezyondan büyüktür.",
+    "Kohezyon adezyondan büyüktür.",
+    "Cıvada hiç etkileşim yoktur.",
+    "Cıva polar bir moleküldür."
+   ],
+   "answer": 1,
+   "explanation": "Cıva atomları birbirini cam yüzeyden daha güçlü çeker."
+  },
+  {
+   "id": 45,
+   "code": "KİM.9.2.12",
+   "topic": "Adezyon ve Kohezyon",
+   "image": "/sorular/9-kimya-2/q45.svg",
+   "alt": "K L M Tüp daraldıkça yükselme artar.",
+   "scenario": "Su üç farklı çaplı cam tüpe daldırılmıştır.",
+   "question": "Su seviyesinin dar tüpte daha yüksek olmasının nedeni nedir?",
+   "options": [
+    "Tüp daraldıkça kohezyon ortadan kalkar.",
+    "Dar tüpte hava basıncı daha büyüktür.",
+    "Su apolar bir sıvıdır.",
+    "Adezyon ve kohezyon birlikte etkilidir; tüp daraldıkça yükselme artar."
+   ],
+   "answer": 3,
+   "explanation": "Dar tüpte cam–su teması, kaldırılacak su kütlesine göre fazladır."
+  },
+  {
+   "id": 46,
+   "code": "KİM.9.2.12",
+   "topic": "Adezyon ve Kohezyon",
+   "image": "/sorular/9-kimya-2/q46.svg",
+   "alt": "Cam üzerinde Mumlu yaprak üzerinde",
+   "scenario": "Aynı su damlası cam yüzeyde yayılırken mumlu yaprak üzerinde küre biçimini alıyor.",
+   "question": "Bu fark nasıl açıklanır?",
+   "options": [
+    "Camda kohezyon, yaprakta adezyon baskındır.",
+    "İki yüzeyde de kuvvetler yoktur.",
+    "Yaprak su molekülünü iter, cam çekmez.",
+    "Camda adezyon, yaprakta kohezyon baskındır."
+   ],
+   "answer": 3,
+   "explanation": "Adezyon yayılmayı, kohezyon damla oluşumunu sağlar."
+  },
+  {
+   "id": 47,
+   "code": "KİM.9.2.12",
+   "topic": "Adezyon ve Kohezyon",
+   "image": "/sorular/9-kimya-2/q47.svg",
+   "alt": "🤝 Kohezyon aynı tür moleküller arası çekim 🧱 Adezyon farklı tür moleküller arası çekim",
+   "scenario": "Kohezyon ve adezyon kavramları kartlarda özetlenmiştir.",
+   "question": "Hangisi adezyona örnektir?",
+   "options": [
+    "Su damlasının küre biçimini alması",
+    "Suyun cam duvara yapışması",
+    "Su moleküllerinin birbirini çekmesi",
+    "Cıvanın damla oluşturması"
+   ],
+   "answer": 1,
+   "explanation": "Su–cam gibi farklı maddeler arasındaki çekim adezyondur."
+  },
+  {
+   "id": 48,
+   "code": "KİM.9.2.13",
+   "topic": "Yüzey Gerilimi",
+   "image": "/sorular/9-kimya-2/q48.svg",
+   "alt": "İçeride Yüzeyde net kuvvet",
+   "scenario": "Sıvı içindeki ve yüzeydeki iki molekülün çekim kuvvetleri okla gösterilmiştir.",
+   "question": "Yüzeydeki molekül için hangisi söylenebilir?",
+   "options": [
+    "Net kuvvet sıfırdır.",
+    "Net kuvvet dışa doğrudur.",
+    "İçe doğru net kuvvet etkir; yüzey gergin zar gibi davranır.",
+    "Komşu sayısı içerideki molekülle aynıdır."
+   ],
+   "answer": 2,
+   "explanation": "Üstte komşu olmadığından bileşke içe doğrudur."
+  },
+  {
+   "id": 49,
+   "code": "KİM.9.2.13",
+   "topic": "Yüzey Gerilimi",
+   "image": "/sorular/9-kimya-2/q49.svg",
+   "alt": "Yüzey gerilimi (mN/m) Aseton 24 Etanol 22 Su 73 Cıva 486",
+   "scenario": "Dört sıvının 20 °C'deki yüzey gerilimi çubuk grafikle verilmiştir.",
+   "question": "Cıvanın yüzey geriliminin çok yüksek olmasının nedeni nedir?",
+   "options": [
+    "Cıva atomları arasında çekim yoktur.",
+    "Cıva yalnız zayıf London kuvveti içerir.",
+    "Cıvada adezyon kohezyondan büyüktür.",
+    "Cıva atomları arasındaki çekim çok güçlüdür."
+   ],
+   "answer": 3,
+   "explanation": "Güçlü kohezyon yüzey gerilimini artırır."
+  },
+  {
+   "id": 50,
+   "code": "KİM.9.2.13",
+   "topic": "Yüzey Gerilimi",
+   "image": "/sorular/9-kimya-2/q50.svg",
+   "alt": "Saf su Sabunlu su batar yüzer",
+   "scenario": "Saf suya ve sabunlu suya aynı iğne bırakılmıştır.",
+   "question": "İğnenin sabunlu suda batmasının nedeni nedir?",
+   "options": [
+    "Sabun yüzey gerilimini artırır.",
+    "Sabun suyun yoğunluğunu çok artırır.",
+    "Sabun yüzey gerilimini azaltır.",
+    "Sabunlu suda sıvı basıncı sıfırdır."
+   ],
+   "answer": 2,
+   "explanation": "Yüzey gerilimi azalınca iğneyi taşıyamaz."
+  }
+ ]
+}
