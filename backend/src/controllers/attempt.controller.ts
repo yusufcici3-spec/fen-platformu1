@@ -3,6 +3,7 @@ import { Request, Response } from "express";
 import { prisma } from "../config/db";
 import { catchAsync } from "../utils/catchAsync";
 import { sendSuccess } from "../utils/apiResponse";
+import { addUserPoints, touchUserStreak } from "../utils/gamification";
 
 /**
  * Kodla yönetilen (veritabanında soru kaydı olmayan) testlerin cevapları.
@@ -43,9 +44,18 @@ export const saveStaticAttempts = catchAsync(async (req: Request, res: Response)
   };
   await ensureTable();
 
+  // Puan yalnızca ilk kez doğru yapılan sorulara verilir (testi tekrar çözerek puan biriktirilemez).
+  const alreadyCorrect = await prisma.$queryRaw<{ question_key: string }[]>`
+    SELECT "question_key" FROM "static_attempts" WHERE "user_id" = ${req.user!.id} AND "is_correct" = true`;
+  const rewarded = new Set(alreadyCorrect.map((r) => r.question_key));
+  const keyOf = (question: string) => createHash("sha1").update(`${quizTitle}\n${question}`).digest("hex");
+  const newCorrect = new Set(
+    answers.filter((a) => a.isCorrect).map((a) => keyOf(a.question)).filter((k) => !rewarded.has(k))
+  ).size;
+
   await prisma.$transaction(
     answers.map((a) => {
-      const key = createHash("sha1").update(`${quizTitle}\n${a.question}`).digest("hex");
+      const key = keyOf(a.question);
       return prisma.$executeRaw`
         INSERT INTO "static_attempts"
           ("id", "user_id", "quiz_title", "question_key", "question_text", "selected_text", "correct_text", "is_correct")
@@ -57,6 +67,9 @@ export const saveStaticAttempts = catchAsync(async (req: Request, res: Response)
           "answered_at" = CURRENT_TIMESTAMP`;
     })
   );
+
+  await touchUserStreak(req.user!.id);
+  await addUserPoints(req.user!.id, newCorrect * 2);
 
   return sendSuccess(res, { saved: answers.length }, "Cevaplar kaydedildi.");
 });

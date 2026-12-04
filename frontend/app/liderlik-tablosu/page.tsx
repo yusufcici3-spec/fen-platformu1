@@ -51,7 +51,7 @@ export default function LeaderboardPage() {
             className="rounded-full border border-lab-paperLine bg-transparent px-4 py-2 text-sm outline-none focus:border-beaker dark:border-white/10"
           >
             <option value="">Tüm Sınıflar</option>
-            {[5, 6, 7, 8].map((lvl) => (
+            {[5, 6, 7, 8, 9].map((lvl) => (
               <option key={lvl} value={lvl}>
                 {lvl}. Sınıf
               </option>
