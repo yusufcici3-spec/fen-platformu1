@@ -4,6 +4,7 @@ import { Suspense } from "react";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import PdfStudyViewer from "@/components/fasikuller/PdfStudyViewer";
+import { FASIKUL_KELIMELERI } from "@/lib/fasikulKelimeler";
 import { FASIKUL_GRADES } from "@/lib/fasikuller";
 
 function FasikulCozContent() {
@@ -28,7 +29,7 @@ function FasikulCozContent() {
   return (
     <main className="mx-auto max-w-5xl px-3 py-6 sm:px-6">
       <Link href={`/fasikuller?sinif=${grade}`} className="mb-4 inline-flex text-sm font-semibold text-beaker-dark hover:underline dark:text-beaker-light">← Fasiküllere dön</Link>
-      <PdfStudyViewer url={url} title={title} />
+      <PdfStudyViewer url={url} title={title} wordGroups={FASIKUL_KELIMELERI[file]} />
     </main>
   );
 }

@@ -1,6 +1,7 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, type PointerEvent as ReactPointerEvent } from "react";
+import type { KelimeGrubu } from "@/lib/fasikulKelimeler";
 
 declare global {
   interface Window {
@@ -21,8 +22,11 @@ const COLORS = [
   { label: "Turuncu", value: "#ea580c" },
 ];
 
-export default function PdfStudyViewer({ url, title }: { url: string; title: string }) {
+export default function PdfStudyViewer({ url, title, wordGroups = [] }: { url: string; title: string; wordGroups?: KelimeGrubu[] }) {
+  const [groupIndex, setGroupIndex] = useState(0);
+  const group = wordGroups[groupIndex] ?? wordGroups[0];
   const hostRef = useRef<HTMLDivElement>(null);
+  const bankRef = useRef<HTMLDivElement>(null);
   const layersRef = useRef<PageLayer[]>([]);
   const historyRef = useRef<Map<number, ImageData[]>>(new Map());
   const activePageRef = useRef<number | null>(null);
@@ -78,6 +82,9 @@ export default function PdfStudyViewer({ url, title }: { url: string; title: str
           wrapper.className = "relative mx-auto mb-5 w-full overflow-hidden rounded-lg bg-white shadow-md";
           wrapper.style.maxWidth = `${viewport.width}px`;
           wrapper.style.aspectRatio = `${viewport.width} / ${viewport.height}`;
+          wrapper.style.containerType = "inline-size";
+          wrapper.dataset.page = String(pageNumber);
+          wrapper.style.scrollMarginTop = "80px";
 
           const pdfCanvas = document.createElement("canvas");
           pdfCanvas.className = "block h-full w-full";
@@ -155,8 +162,78 @@ export default function PdfStudyViewer({ url, title }: { url: string; title: str
     if (previous) layer.canvas.getContext("2d")?.putImageData(previous, 0, 0);
   };
 
+  // Kelimeyi (yeni ya da sayfaya bırakılmış) parmakla/fareyle sürükler.
+  const startDrag = (word: string, event: PointerEvent, existing?: HTMLElement) => {
+    event.preventDefault();
+    const ghost = document.createElement("div");
+    ghost.textContent = word;
+    ghost.className = "pointer-events-none fixed z-50 -translate-x-1/2 -translate-y-full whitespace-nowrap rounded-lg bg-beaker px-3 py-1.5 text-sm font-bold text-white shadow-lg";
+    document.body.appendChild(ghost);
+    if (existing) existing.style.opacity = "0.3";
+    let x = event.clientX;
+    let y = event.clientY;
+    let frame = 0;
+    const place = () => { ghost.style.left = `${x}px`; ghost.style.top = `${y - 12}px`; };
+    // Ekranın alt/üst kenarına yaklaşınca sayfa kendiliğinden kayar.
+    const scroll = () => {
+      const bottom = bankRef.current?.getBoundingClientRect().top ?? window.innerHeight;
+      if (y < bottom) leftBank = true;
+      if (leftBank && y > bottom - 50 && y < bottom) window.scrollBy({ top: 9, behavior: "instant" as ScrollBehavior });
+      else if (leftBank && y < 90) window.scrollBy({ top: -9, behavior: "instant" as ScrollBehavior });
+      frame = requestAnimationFrame(scroll);
+    };
+    let moved = false;
+    let leftBank = false;
+    const move = (e: PointerEvent) => {
+      if (e.pointerId !== event.pointerId) return;
+      x = e.clientX;
+      y = e.clientY;
+      if (!moved && Math.hypot(x - event.clientX, y - event.clientY) > 8) { moved = true; frame = requestAnimationFrame(scroll); }
+      place();
+    };
+    const end = (e: PointerEvent) => {
+      if (e.pointerId !== event.pointerId) return;
+      cancelAnimationFrame(frame);
+      window.removeEventListener("pointermove", move);
+      window.removeEventListener("pointerup", end);
+      window.removeEventListener("pointercancel", end);
+      ghost.remove();
+      if (existing) existing.style.opacity = "1";
+      if (e.type === "pointercancel" || !moved) return;
+      // Kelime, parmağın hemen üstünde görünen etiketin olduğu yere bırakılır.
+      const dropY = e.clientY - 24;
+      const target = document.elementFromPoint(e.clientX, dropY)?.closest<HTMLElement>("[data-page]");
+      if (!target || !hostRef.current?.contains(target)) { existing?.remove(); return; }
+      const rect = target.getBoundingClientRect();
+      const label = existing ?? createLabel(word);
+      label.style.left = `${((e.clientX - rect.left) / rect.width) * 100}%`;
+      label.style.top = `${((dropY - rect.top) / rect.height) * 100}%`;
+      target.appendChild(label);
+    };
+    place();
+    window.addEventListener("pointermove", move);
+    window.addEventListener("pointerup", end);
+    window.addEventListener("pointercancel", end);
+  };
+
+  const createLabel = (word: string) => {
+    const label = document.createElement("div");
+    label.textContent = word;
+    label.dataset.word = "true";
+    label.className = "absolute z-10 -translate-x-1/2 -translate-y-1/2 cursor-grab touch-none select-none whitespace-nowrap rounded bg-yellow-100/90 px-1 font-bold leading-tight text-blue-700 ring-1 ring-blue-300";
+    label.style.fontSize = "2.2cqw";
+    label.addEventListener("pointerdown", (e) => startDrag(word, e, label));
+    return label;
+  };
+
+  const goToPage = (index: number) => {
+    setGroupIndex(index);
+    hostRef.current?.querySelector(`[data-page="${wordGroups[index].sayfa}"]`)?.scrollIntoView({ behavior: "smooth" });
+  };
+
   const clearAll = () => {
-    if (!window.confirm("Bu PDF üzerindeki bütün çizimleri silmek istiyor musun?")) return;
+    if (!window.confirm("Bu PDF üzerindeki bütün çizimleri ve kelimeleri silmek istiyor musun?")) return;
+    hostRef.current?.querySelectorAll("[data-word]").forEach((el) => el.remove());
     layersRef.current.forEach(({ page, canvas }) => {
       canvas.getContext("2d")?.clearRect(0, 0, canvas.width, canvas.height);
       historyRef.current.set(page, []);
@@ -164,7 +241,7 @@ export default function PdfStudyViewer({ url, title }: { url: string; title: str
   };
 
   return (
-    <section className="rounded-2xl border border-lab-paperLine bg-white p-3 shadow-sm dark:border-white/10 dark:bg-lab-inkSoft sm:p-5">
+    <section className={`${group ? "mb-44 " : ""}rounded-2xl border border-lab-paperLine bg-white p-3 shadow-sm dark:border-white/10 dark:bg-lab-inkSoft sm:p-5`}>
       <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
         <div>
           <h2 className="font-display text-lg font-bold">{title}</h2>
@@ -173,7 +250,7 @@ export default function PdfStudyViewer({ url, title }: { url: string; title: str
         <a href={url} download className="rounded-full border border-beaker px-3 py-2 text-sm font-semibold text-beaker-dark dark:text-beaker-light">PDF indir</a>
       </div>
 
-      <div className="sticky top-2 z-20 mb-4 rounded-xl border border-lab-paperLine bg-white/95 p-3 shadow-md backdrop-blur dark:border-white/10 dark:bg-lab-inkSoft/95">
+      <div className={`${group ? "" : "sticky top-2 "}z-20 mb-4 rounded-xl border border-lab-paperLine bg-white/95 p-3 shadow-md backdrop-blur dark:border-white/10 dark:bg-lab-inkSoft/95`}>
         <div className="flex flex-wrap items-center gap-2">
           <button type="button" onClick={() => setTool("pen")} aria-pressed={tool === "pen"} className={`rounded-lg px-3 py-2 text-sm font-semibold ${tool === "pen" ? "bg-beaker text-white" : "border border-lab-paperLine dark:border-white/15"}`}>✏️ Kalem</button>
           <button type="button" onClick={() => setTool("eraser")} aria-pressed={tool === "eraser"} className={`rounded-lg px-3 py-2 text-sm font-semibold ${tool === "eraser" ? "bg-beaker text-white" : "border border-lab-paperLine dark:border-white/15"}`}>🧽 Silgi</button>
@@ -195,6 +272,23 @@ export default function PdfStudyViewer({ url, title }: { url: string; title: str
       <p role="status" className="mb-3 text-sm text-lab-inkMuted dark:text-lab-paper/60">{status}</p>
       <div ref={hostRef} className="space-y-4" />
       <p className="mt-3 text-xs text-lab-inkMuted dark:text-lab-paper/60">Not: Çizimler bu oturumdaki çalışma alanında tutulur. Sayfayı yenilersen çizimler silinir; önemli çalışmalarını PDF olarak indirip saklayabilirsin.</p>
+        {group && (
+          <div ref={bankRef} className="fixed inset-x-0 bottom-0 z-40 border-t border-lab-paperLine bg-white/95 p-2 shadow-[0_-4px_16px_rgba(0,0,0,0.12)] backdrop-blur dark:border-white/10 dark:bg-lab-inkSoft/95">
+          <div className="mx-auto max-w-5xl">
+            <div className="flex gap-1.5 overflow-x-auto">
+              {wordGroups.map((g, i) => (
+                <button key={g.baslik} type="button" disabled={!ready} onClick={() => goToPage(i)} aria-pressed={g === group} className={`rounded-full px-3 py-1 text-xs font-semibold disabled:opacity-40 ${g === group ? "bg-beaker text-white" : "border border-lab-paperLine dark:border-white/15"}`}>{g.baslik}</button>
+              ))}
+            </div>
+            <div className="mt-2 flex flex-wrap gap-1.5">
+              {group.kelimeler.map((word) => (
+                <button key={word} type="button" disabled={!ready} onPointerDown={(e: ReactPointerEvent) => startDrag(word, e.nativeEvent)} className="cursor-grab touch-none select-none rounded-lg border border-blue-300 bg-yellow-100 px-2 py-1 text-xs sm:text-sm font-bold text-blue-700 disabled:opacity-40">{word}</button>
+              ))}
+            </div>
+            <p className="mt-1 text-[11px] text-lab-inkMuted dark:text-lab-paper/60">Kelimeyi boşluğa sürükle. Silmek için buraya geri bırak.</p>
+          </div>
+          </div>
+        )}
     </section>
   );
 }
