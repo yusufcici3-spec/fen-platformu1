@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kemiği Bil</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#000250;color:#fff;font-family:system-ui,sans-serif;padding:10px;text-align:center}
+.top{display:flex;gap:10px;align-items:center;max-width:620px;margin:0 auto 8px;font-weight:800;font-size:14px}
+.bar{flex:1;height:10px;border-radius:9px;background:#ffffff22;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:#3ee08f;transition:width .4s}
+#view{display:block;width:100%;max-width:620px;height:44vh;min-height:230px;margin:0 auto}
+#glow{mix-blend-mode:multiply;fill:#ff1f2d;animation:p 1.2s ease-in-out infinite}
+@keyframes p{50%{opacity:.6}}
+.card{max-width:620px;margin:8px auto 0;background:#0b1478;border:2px solid #3b4fd0;border-radius:18px;padding:12px}
+.card.ok{border-color:#3ee08f;background:#075c45}
+.card.no{border-color:#ff5a67;animation:s .35s}
+@keyframes s{25%{transform:translateX(-8px)}75%{transform:translateX(8px)}}
+small{color:#b9d6ff;font-weight:700}
+#mask{font-size:clamp(22px,7vw,34px);font-weight:900;letter-spacing:4px;margin:6px 0;white-space:pre-wrap}
+#mask b{color:#ffd60a}
+form{display:flex;gap:8px;margin:6px 0}
+input{flex:1;min-width:0;font:700 18px system-ui;text-align:center;border-radius:12px;border:2px solid #7fe3ff;background:#fff;color:#06104f;padding:10px}
+button{font:700 15px system-ui;cursor:pointer;color:#06104f;background:#ffd60a;border:0;border-radius:12px;padding:10px 14px}
+button.alt{background:transparent;color:#fff;border:2px solid #7fe3ff;padding:6px 14px}
+#msg{min-height:22px;font-weight:700;margin-top:6px}
+[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+<div class="top"><div class="bar"><i id="fill"></i></div><span id="score">⭐ 0</span></div>
+<svg id="view" viewBox="0 0 1024 1536" preserveAspectRatio="xMidYMid meet" role="img" aria-label="İskelet; sorulan kemik kırmızı">
+<image href="iskelet.jpg" width="1024" height="1536"/><g id="glow"></g></svg>
+<div class="card" id="card">
+ <small id="stageText"></small>
+ <div id="mask" aria-live="polite"></div>
+ <form id="form" autocomplete="off"><input id="in" aria-label="Kemiğin adını yaz" placeholder="Kemiğin adını yaz" autocapitalize="characters" autocorrect="off" spellcheck="false"><button>Kontrol</button></form>
+ <button class="alt" id="show" type="button">👁 Göster</button>
+ <button id="again" type="button" hidden>🔁 Tekrar oyna</button>
+ <div id="msg" role="status"></div>
+</div>
+<script>
+const el=(cx,cy,rx,ry,r=0)=>`<ellipse cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}" transform="rotate(${r} ${cx} ${cy})"/>`;
+const poly=p=>`<polygon points="${p}"/>`;
+// ad, sonek, kırmızı bölge, yakınlaştırma [x,y,genişlik,yükseklik]
+const B=[
+["KAFATASI","",poly("436,70 450,30 485,8 535,8 566,35 580,75 572,135 545,185 515,200 490,195 460,170 440,125"),[300,0,420,300]],
+["OMURGA","",poly("480,195 535,195 530,265 488,265")+poly("486,425 534,425 548,622 476,622")+poly("462,622 556,622 520,712 498,712"),[290,170,440,570]],
+["KABURGA","",poly("490,238 440,245 405,290 385,350 395,430 408,528 432,520 448,470 488,420 488,270")+poly("528,238 578,245 613,290 635,350 625,430 610,528 586,520 570,470 530,420 530,270"),[300,200,420,360]],
+["GÖĞÜS","kemiği",poly("484,268 534,268 526,300 524,392 516,424 502,424 494,392 494,300"),[330,220,360,260]],
+["KALÇA","kemiği",poly("380,590 415,568 465,575 482,622 462,622 470,660 505,708 513,708 548,660 556,622 536,622 553,575 603,568 636,590 632,640 605,690 590,682 560,715 578,730 568,768 530,765 509,735 488,765 450,768 440,730 458,715 428,682 413,690 386,640"),[330,530,360,270]],
+["PAZU","kemiği",el(325,408,24,132,19)+el(693,408,24,132,-19),[200,250,620,320]],
+["ÖN KOL","kemikleri",el(254,621,29,100,20)+el(764,621,29,100,-20),[150,490,720,260]],
+["EL","kemikleri",poly("135,775 175,725 212,700 245,712 240,770 222,870 150,860 170,790")+poly("883,775 843,725 806,700 773,712 778,770 796,870 868,860 848,790"),[100,660,820,240]],
+["UYLUK","kemiği",poly("360,715 390,695 425,720 440,755 430,800 450,940 468,975 465,1010 400,1012 397,975 408,940 385,780 362,750")+poly("658,715 628,695 593,720 578,755 588,800 568,940 550,975 553,1010 618,1012 621,975 610,940 633,780 656,750"),[260,680,500,350]],
+["KAVAL","kemiği",poly("405,1022 466,1022 450,1065 436,1200 436,1300 455,1348 410,1352 416,1300 418,1100")+poly("613,1022 552,1022 568,1065 582,1200 582,1300 563,1348 608,1352 602,1300 600,1100"),[270,990,480,390]],
+["AYAK","kemikleri",poly("405,1355 448,1355 452,1400 440,1440 428,1515 348,1500 355,1450 385,1400")+poly("613,1355 570,1355 566,1400 578,1440 590,1515 670,1500 663,1450 633,1400"),[290,1300,440,236]]];
+const STAGES=["Harf ipuçlu","Yalnızca ilk harf","İpucu yok"],SIZE=4;
+const $=id=>document.getElementById(id);
+const norm=s=>s.toLocaleUpperCase("tr").replace(/KEMİ[ĞG]?[İI]?(LER[İI])?|KEMIK(LERI)?/g,"").replace(/[ÇĞİÖŞÜ]/g,c=>({Ç:"C",Ğ:"G",İ:"I",Ö:"O",Ş:"S",Ü:"U"}[c])).replace(/[^A-Z]/g,"");
+const mix=a=>a.map(v=>[Math.random(),v]).sort((x,y)=>x[0]-y[0]).map(v=>v[1]);
+let sets,si,queue,done,score,total,cur,locked,missed,box=[0,0,1024,1536],raf;
+function zoom(to){
+ cancelAnimationFrame(raf);const from=box.slice(),t0=performance.now();
+ const step=t=>{const k=Math.min(1,(t-t0)/700),e=1-Math.pow(1-k,3);box=from.map((v,i)=>v+(to[i]-v)*e);$("view").setAttribute("viewBox",box.join(" "));if(k<1)raf=requestAnimationFrame(step)};
+ raf=requestAnimationFrame(step);
+}
+function start(){
+ const all=mix(B);sets=[];for(let i=0;i<all.length;i+=SIZE)sets.push(all.slice(i,i+SIZE));
+ if(sets.at(-1).length<2)sets.at(-2).push(...sets.pop());
+ si=0;done=0;score=0;total=B.length*3;$("form").hidden=$("show").hidden=false;$("again").hidden=true;fillSet();next();
+}
+function fillSet(){queue=[];for(let s=0;s<3;s++)mix(sets[si]).forEach(b=>queue.push({b,s}))}
+function mask(name,s){return[...name].map((c,i)=>c===" "?"  ":(s===0&&(i%2===0))||(s===1&&i===0)?c:"•").join("")}
+function next(){
+ if(!queue.length){if(++si>=sets.length)return finish();fillSet()}
+ cur=queue.shift();locked=false;missed=false;const[name,suffix,shape,view]=cur.b;
+ $("glow").innerHTML=shape;zoom(view);
+ $("stageText").textContent=`Set ${si+1} / ${sets.length} • ${STAGES[cur.s]}`;
+ $("mask").textContent=mask(name,cur.s)+(suffix?"\n":"");
+ if(suffix){const s=document.createElement("small");s.textContent=suffix;$("mask").appendChild(s)}
+ $("in").value="";$("msg").textContent="";$("card").className="card";
+}
+function reveal(){const[name,suffix]=cur.b;$("mask").innerHTML="<b>"+name+"</b>"+(suffix?"\n<small>"+suffix+"</small>":"")}
+function retry(){if(!missed){missed=true;queue.splice(Math.min(2,queue.length),0,{b:cur.b,s:cur.s})}}
+$("form").onsubmit=e=>{
+ e.preventDefault();$("in").focus();if(locked||!$("in").value.trim())return;
+ $("card").className="card";void $("card").offsetWidth;
+ if(norm($("in").value)===norm(cur.b[0])){
+  locked=true;if(!missed){done++;score+=10*(cur.s+1)}
+  $("card").className="card ok";reveal();$("msg").textContent="✅ Doğru!";$("score").textContent="⭐ "+score;$("fill").style.width=100*done/total+"%";
+  setTimeout(next,1100);
+ }else{$("card").className="card no";$("msg").textContent="❌ Tekrar dene";retry()}
+};
+$("show").onclick=()=>{if(locked)return;retry();reveal();$("msg").textContent="Cevabı yazıp Kontrol'e bas.";$("in").focus()};
+function finish(){
+ $("glow").innerHTML="";zoom([0,0,1024,1536]);$("form").hidden=$("show").hidden=true;$("again").hidden=false;
+ $("card").className="card ok";$("stageText").textContent="Oyun bitti";$("mask").textContent="🏆 "+score;$("msg").textContent="Tebrikler, bütün kemikleri tamamladın!";
+}
+$("again").onclick=()=>{$("score").textContent="⭐ 0";$("fill").style.width=0;start()};
+start();
+</script></body></html>
