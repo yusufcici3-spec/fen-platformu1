@@ -316,9 +316,9 @@ const WIN_GOALS = 3, Q_TIME = 20000, STEAL_TIME = 15000;
 const ROSTER = [
   { name: "RONALDO", num: 7, kit: "#d71920", stripe: null, shorts: "#0b6b3a", socks: "#d71920", hair: "#2b1a10" },
   { name: "MESSİ", num: 10, kit: "#74c0fc", stripe: "#ffffff", shorts: "#111c33", socks: "#ffffff", hair: "#4a2f1b" },
-  { name: "NEYMAR", num: 10, kit: "#f7d117", stripe: "#168447", shorts: "#17643b", socks: "#f7d117", hair: "#17120e", flag: "br" },
-  { name: "KENAN YILDIZ", num: 9, kit: "#e30a17", stripe: "#ffffff", shorts: "#e30a17", socks: "#ffffff", hair: "#21170f", flag: "tr" },
-  { name: "ARDA GÜLER", num: 8, kit: "#e30a17", stripe: "#ffffff", shorts: "#e30a17", socks: "#ffffff", hair: "#21170f", flag: "tr" }
+  { name: "NEYMAR", num: 10, kit: "#f7d117", stripe: null, trim: "#168447", shorts: "#1746a2", socks: "#f7d117", hair: "#17120e", flag: "br" },
+  { name: "KENAN YILDIZ", num: 9, kit: "#e30a17", stripe: null, shorts: "#e30a17", socks: "#e30a17", hair: "#21170f", flag: "tr" },
+  { name: "ARDA GÜLER", num: 8, kit: "#e30a17", stripe: null, shorts: "#e30a17", socks: "#e30a17", hair: "#21170f", flag: "tr", leftFoot: true }
 ];
 let PLAYERS = [ROSTER[0], ROSTER[1]];
 const SPOT = { x: 480, y: 452 };       // penaltı noktası (top)
@@ -618,15 +618,27 @@ function drawShooter(P, kick) {
   ctx.fillStyle = "#0005"; ctx.beginPath(); ctx.ellipse(0, 2, 34, 8, 0, 0, 7); ctx.fill();
   // bacaklar (arkadan görünüm)
   const kl = 1 - 0.55 * kick;
+  const side = P.leftFoot ? -1 : 1; // Arda sol ayağıyla, diğer oyuncular sağ ayağıyla vurur
+  const supportX = -12 * side, kickX = 12 * side;
   ctx.lineWidth = 13;
-  ctx.strokeStyle = "#e0ac84"; ctx.beginPath(); ctx.moveTo(-12, -58); ctx.lineTo(-13, -22); ctx.moveTo(12, -58); ctx.lineTo(12 + 12 * kick, -58 + 36 * kl); ctx.stroke();
+  ctx.strokeStyle = "#e0ac84"; ctx.beginPath();
+  ctx.moveTo(supportX, -58); ctx.lineTo(supportX - 1, -22);
+  ctx.moveTo(kickX, -58); ctx.lineTo(kickX + side * 12 * kick, -58 + 36 * kl); ctx.stroke();
   ctx.strokeStyle = P.socks; ctx.lineWidth = 12;
-  ctx.beginPath(); ctx.moveTo(-13, -26); ctx.lineTo(-13, -2); ctx.moveTo(12 + 12 * kick, -58 + 36 * kl - 6); ctx.lineTo(12 + 16 * kick, -58 + 46 * kl); ctx.stroke();
-  ctx.strokeStyle = "#111"; ctx.lineWidth = 10; ctx.beginPath(); ctx.moveTo(-14, -2); ctx.lineTo(-18, 0); ctx.moveTo(12 + 16 * kick, -58 + 46 * kl); ctx.lineTo(10 + 16 * kick, -58 + 48 * kl); ctx.stroke();
+  ctx.beginPath(); ctx.moveTo(supportX - 1, -26); ctx.lineTo(supportX - 1, -2);
+  ctx.moveTo(kickX + side * 12 * kick, -58 + 36 * kl - 6); ctx.lineTo(kickX + side * 16 * kick, -58 + 46 * kl); ctx.stroke();
+  ctx.strokeStyle = "#111"; ctx.lineWidth = 10; ctx.beginPath();
+  ctx.moveTo(supportX - 2, -2); ctx.lineTo(supportX - 6, 0);
+  ctx.moveTo(kickX + side * 16 * kick, -58 + 46 * kl); ctx.lineTo(kickX + side * 14 * kick, -58 + 48 * kl); ctx.stroke();
   // şort
   ctx.fillStyle = P.shorts; roundRect(-22, -76, 44, 24, 6); ctx.fill();
   // forma
   ctx.fillStyle = P.kit; roundRect(-24, -136, 48, 64, 12); ctx.fill();
+  if (P.trim) {
+    ctx.strokeStyle = P.trim; ctx.lineWidth = 4; ctx.lineCap = "round";
+    ctx.beginPath(); ctx.moveTo(-10, -133); ctx.quadraticCurveTo(0, -124, 10, -133); ctx.stroke();
+    ctx.beginPath(); ctx.moveTo(-23, -111); ctx.lineTo(-17, -108); ctx.moveTo(23, -111); ctx.lineTo(17, -108); ctx.stroke();
+  }
   if (P.stripe) { ctx.save(); roundRect(-24, -136, 48, 64, 12); ctx.clip(); ctx.fillStyle = P.stripe; for (let i = -24; i < 24; i += 16) ctx.fillRect(i + 8, -136, 8, 64); ctx.restore(); }
   // kollar
   ctx.strokeStyle = "#e0ac84"; ctx.lineWidth = 9;
