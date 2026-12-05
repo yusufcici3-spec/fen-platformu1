@@ -1,7 +1,8 @@
 export type Fasikul = { title: string; file: string };
 export const FASIKUL_GRADES = [5, 6, 7, 8, 9] as const;
 const data: Record<number, Fasikul[]> = {
-  5: [{ title: "Güneş ve Ay Çalışma Kâğıdı", file: "Güneş ve Ay Çalışma Kâğıdı.pdf" }],
+  5: [{ title: "Güneş ve Ay Çalışma Kâğıdı", file: "Güneş ve Ay Çalışma Kâğıdı.pdf" },
+    { title: "2. Ünite: Kütle ve Ağırlık Fasikülü", file: "Kütle ve Ağırlık Fasikülü.pdf" }],
   6: [{ title: "Güneş Sistemi Çalışma Kâğıdı", file: "Güneş Sistemi Çalışma Kâğıdı.pdf" }],
   7: [{ title: "Uzay Araştırmaları ve Teknolojiler Çalışma Kâğıdı", file: "Uzay Araştırmaları ve Teknolojiler Çalışma Kâğıdı.pdf" },
     { title: "Vücut Sistemleri Fasikülü", file: "Vücut Sistemleri Fasikülü.pdf" }],

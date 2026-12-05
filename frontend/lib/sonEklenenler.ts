@@ -11,6 +11,7 @@ export type SonEklenen = {
 };
 
 export const SON_EKLENENLER: SonEklenen[] = [
+  { id: "fas-5-kutle-agirlik", title: "5. Sınıf 2. Ünite: Kütle ve Ağırlık Fasikülü", type: "PDF", label: "Fasikül", createdAt: "2026-12-05", href: "/fasikuller?sinif=5", classLevel: 5 },
   { id: "oyun-5-kemik", title: "Kemiği Bil Oyunu", type: "Oyun", label: "Oyun", createdAt: "2026-12-04", href: "/animasyonlar/5/iskelet-oyunu", classLevel: 5 },
   { id: "fas-7-vucut-sistemleri", title: "Vücut Sistemleri Fasikülü", type: "PDF", label: "Fasikül", createdAt: "2026-12-04", href: "/fasikuller?sinif=7", classLevel: 7 },
   { id: "soru-9-kimya-2", title: "9. Sınıf Kimya 2. Ünite: 50 Görselli Yeni Nesil Soru", type: "Soru", label: "Soru Çöz", createdAt: "2026-12-05", href: "/sinif/9/etkilesimler/soru-coz", classLevel: 9 },

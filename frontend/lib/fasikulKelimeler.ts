@@ -2,6 +2,10 @@
 export type KelimeGrubu = { baslik: string; sayfa: number; kelimeler: string[] };
 
 export const FASIKUL_KELIMELERI: Record<string, KelimeGrubu[]> = {
+  "Kütle ve Ağırlık Fasikülü.pdf": [
+    { baslik: "Kütle", sayfa: 1, kelimeler: ["kütle", "m", "kilogram", "değişmez", "eşit kollu", "elektronik"] },
+    { baslik: "Ağırlık", sayfa: 2, kelimeler: ["kütle çekim", "newton", "dinamometre", "değişir", "yer çekimi"] },
+  ],
   "Vücut Sistemleri Fasikülü.pdf": [
     { baslik: "Sindirim", sayfa: 2, kelimeler: ["enzim", "fiziksel", "kimyasal", "safra", "ince bağırsak", "mide", "tükürük", "pankreas"] },
     { baslik: "Dolaşım", sayfa: 4, kelimeler: ["kalp", "akciğer", "alyuvar", "akyuvar", "kan pulcukları", "küçük", "büyük", "plazma"] },
