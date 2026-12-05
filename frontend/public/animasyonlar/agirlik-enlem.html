@@ -35,7 +35,7 @@ main{max-width:980px;margin:auto;display:grid;gap:16px}.intro,.card{background:v
 <circle cx="170" cy="96" r="76" fill="#65a9d7"/><path d="M112 42 Q145 20 173 34 Q205 28 225 58 L212 84 228 105 202 137 169 164 139 143 111 112 96 77Z" fill="#77ae83"/>
 <ellipse cx="170" cy="96" rx="76" ry="25" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="5 4"/>
 <path d="M170 20V172" stroke="#fff" stroke-width="2" stroke-dasharray="4 4"/>
-<circle cx="170" cy="96" r="5" fill="#f5a23d"/><circle cx="170" cy="22" r="6" fill="#d85a4a"/><path d="M179 90 Q207 65 173 30" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+<circle cx="170" cy="96" r="5" fill="#f5a23d"/><circle cx="170" cy="22" r="6" fill="#d85a4a"/><path id="travelPath" d="M170 96 Q215 62 173 30" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-dasharray="5 4"/><g id="traveler" transform="translate(170 96)"><circle r="13" fill="#fff" stroke="#174b79" stroke-width="2.5"/><text y="5" text-anchor="middle" font-size="16">🚶</text></g><text x="170" y="184" text-anchor="middle" fill="#123" font-size="10" font-weight="700">Kaydırıcıyı hareket ettir: kişi ekvatordan kutba ilerler</text>
 <text x="181" y="101" fill="#123" font-size="11" font-weight="700">Ekvator</text><text x="181" y="24" fill="#123" font-size="11" font-weight="700">Kutup</text>
 </svg></div>
 <div class="control"><label for="latitude">Konum <output id="latText">Ekvator · 0°</output></label><input id="latitude" type="range" min="0" max="90" value="0" step="1"><div class="pills"><button type="button" data-lat="0" aria-pressed="true">Ekvator</button><button type="button" data-lat="45" aria-pressed="false">Orta enlem</button><button type="button" data-lat="90" aria-pressed="false">Kutup</button></div></div>
@@ -55,11 +55,11 @@ main{max-width:980px;margin:auto;display:grid;gap:16px}.intro,.card{background:v
 </main>
 <script>
 (()=>{const mass=70,R=6371000,fmt=(n,d=2)=>new Intl.NumberFormat('tr-TR',{minimumFractionDigits:d,maximumFractionDigits:d}).format(n);
-const lat=document.getElementById('latitude'),height=document.getElementById('height');
+const lat=document.getElementById('latitude'),height=document.getElementById('height');const travelPath=document.getElementById('travelPath'),traveler=document.getElementById('traveler');
 const gAt=(deg,h)=>{const s=Math.sin(deg*Math.PI/180),g0=9.780327*(1+0.0053024*s*s-0.0000058*Math.sin(2*deg*Math.PI/180)**2);return g0*(R/(R+h))**2};
 let latValue=0,hValue=0;
 function render(){const g=gAt(latValue,hValue),w=mass*g,gl=gAt(latValue,0),wl=mass*gl,gh=gAt(0,hValue),wh=mass*gh;
-document.getElementById('latText').textContent=latValue===0?'Ekvator · 0°':latValue===90?'Kutup · 90°':'Enlem · '+latValue+'°';
+document.getElementById('latText').textContent=latValue===0?'Ekvator · 0°':latValue===90?'Kutup · 90°':'Enlem · '+latValue+'°';const point=travelPath.getPointAtLength(travelPath.getTotalLength()*(latValue/90));traveler.setAttribute('transform','translate('+point.x+' '+point.y+')');
 document.getElementById('latWeight').textContent=fmt(wl);document.getElementById('latG').textContent=fmt(gl,3);
 document.getElementById('latExplain').textContent=latValue===0?'Ekvator’da ağırlık daha azdır.':latValue===90?'Kutuplarda ağırlık daha fazladır.':'Ekvator’dan kutuplara ilerledikçe ağırlık artar.';
 document.getElementById('heightText').textContent=hValue.toLocaleString('tr-TR')+' m';document.getElementById('heightTag').textContent=hValue.toLocaleString('tr-TR')+' m';
