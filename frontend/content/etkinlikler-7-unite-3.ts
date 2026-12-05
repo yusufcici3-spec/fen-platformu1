@@ -68,4 +68,70 @@ export const ETKINLIKLER: Record<string, Etkinlik> = {
       { soru: "Tavuk eti ile nohuttan hangisinin sindirimi daha kolaydır? İçerik ve organlar açısından açıklayınız.", ornek: "Genellikle tavuk eti daha kolay sindirilir: ağırlıklı olarak proteindir, kimyasal sindirimi midede başlar. Nohut protein yanında karbonhidrat (sindirimi ağızda başlar) ve bol lif içerir; lif sindirilmez." },
     ],
   },
+  "bosaltim-sistemi": {
+    bosluk: {
+      kelimeler: ["üretra", "üre", "boşaltım", "mineral tuzları", "böbrek", "üreter"],
+      cumleler: [
+        { once: "Vücudumuzda oluşan atık maddelerin vücuttan uzaklaştırılmasına", sonra: "denir.", cevap: "boşaltım", ipucu: "Sistemin adını düşün." },
+        { once: "Boşaltım sisteminin temel organı", sonra: "olarak bilinir.", cevap: "böbrek", ipucu: "Kanı süzen fasulye biçimli organ." },
+        { once: "Böbreklerde oluşan idrar", sonra: "ile mesaneye taşınır.", cevap: "üreter", ipucu: "Böbrek ile mesane arasındaki kanal." },
+        { once: "İdrarın vücut dışına atılmasını sağlayan yapı", sonra: "olarak adlandırılır.", cevap: "üretra", ipucu: "Mesaneden dışarı açılan yol." },
+        { once: "Sağlıklı bir insanın idrarında sudan başka, azotlu bir atık olan", sonra: "bulunur.", cevap: "üre", ipucu: "Kandan süzülen azotlu atık." },
+        { once: "İdrarda su ve üre dışında sodyum, klor gibi", sonra: "da bulunur.", cevap: "mineral tuzları", ipucu: "Na⁺ ve Cl⁻ bu gruptandır." },
+      ],
+    },
+    dogruYanlis: [
+      { ifade: "Böbrekler, kandaki atık maddeleri süzerek idrarı oluşturur.", dogru: true, aciklama: "Süzülme nefronlarda gerçekleşir." },
+      { ifade: "İdrar, böbrekten mesaneye üreterlerle taşınır.", dogru: true, aciklama: "Her böbrekten bir üreter çıkar." },
+      { ifade: "İdrar vücutta geçici olarak üreterlerde depolanır.", dogru: false, aciklama: "İdrar mesanede (idrar kesesi) depolanır." },
+      { ifade: "Vücutta su dengesinin sağlanmasında boşaltım sistemi görev alır.", dogru: true, aciklama: "Böbrekler atılacak su miktarını ayarlar." },
+      { ifade: "Sağlıklı bir insanın idrarında normalde şeker ve protein bulunmaz.", dogru: true, aciklama: "Glikoz geri emilir; büyük proteinler süzülmez." },
+    ],
+    eslestirme: [
+      { sol: "Böbrek", sag: "Kanı süzerek atık maddeleri uzaklaştırır." },
+      { sol: "Üreter", sag: "İdrarı böbrekten mesaneye taşır." },
+      { sol: "Mesane", sag: "İdrarı geçici olarak depolar." },
+      { sol: "Üretra", sag: "İdrarın vücut dışına atılmasını sağlar." },
+    ],
+    acikUclu: [
+      { soru: "A kişisi günde 2,5 L su içip 6–8 kez, B kişisi 0,5 L su içip 2–3 kez idrara çıkıyor. Hangisinin boşaltım sistemi için daha sağlıklı koşullar var? Neden?", ornek: "A kişisi. Yeterli su, atıkların idrarla uzaklaştırılmasını kolaylaştırır. B kişisi az su içtiği için idrarı az ve yoğundur. Yalnız bu bilgilerle hastalık tanısı konamaz." },
+      { soru: "Uzun süre tuzlu beslenen bir kişide böbreklerin daha fazla çalışması neden beklenir?", ornek: "Kandaki fazla tuzun böbreklerle uzaklaştırılması gerekir; bu da böbreklerin yükünü artırır." },
+      { soru: "İdrarda şeker veya protein bulunması hangi durumların belirtisi olabilir? Ne yapılmalıdır?", ornek: "Şeker, şeker hastalığının; protein, böbreklerin süzme yapısındaki bir sorunun belirtisi olabilir. Doktora başvurulmalıdır." },
+    ],
+  },
+  "solunum-sistemi": {
+    bosluk: {
+      kelimeler: ["bronşçuk", "daralır", "oksijen", "alveoller", "diyafram", "soluk borusu", "gevşer", "karbondioksit", "genişler"],
+      cumleler: [
+        { once: "Solunumla vücuda alınan gaz", sonra: "olarak bilinir.", cevap: "oksijen", ipucu: "Hücrelerin enerji için kullandığı gaz." },
+        { once: "Vücuttan dışarı verilen atık gaz", sonra: "olarak bilinir.", cevap: "karbondioksit", ipucu: "Hücrelerde oluşan atık gaz." },
+        { once: "Havanın yolu: burun → yutak → gırtlak →", sonra: "→ bronş.", cevap: "soluk borusu", ipucu: "Kıkırdak halkalı boru." },
+        { once: "Havanın yolu: bronş →", sonra: "→ alveol.", cevap: "bronşçuk", ipucu: "Bronşların ince dalları." },
+        { once: "Akciğerlerde gaz alışverişinin gerçekleştiği yapılar", sonra: "olarak adlandırılır.", cevap: "alveoller", ipucu: "Küçük hava kesecikleri." },
+        { once: "Soluk alma sırasında", sonra: "kası kasılır.", cevap: "diyafram", ipucu: "Göğüs ile karın boşluğu arasındaki kas." },
+        { once: "Soluk alırken göğüs kafesi", sonra: ".", cevap: "genişler", ipucu: "İçeri hava girmesi için hacim artmalı." },
+        { once: "Soluk verme sırasında diyafram kası", sonra: ".", cevap: "gevşer", ipucu: "Kasılmanın tersi." },
+        { once: "Soluk verirken göğüs kafesi", sonra: ".", cevap: "daralır", ipucu: "Hacim azalır." },
+      ],
+    },
+    dogruYanlis: [
+      { ifade: "Gaz alışverişi alveollerde gerçekleşir.", dogru: true, aciklama: "Alveoller kılcal damarlarla çevrilidir." },
+      { ifade: "Solunum sadece akciğerlerde gerçekleşir.", dogru: false, aciklama: "Hücresel solunum hücrelerde gerçekleşir." },
+      { ifade: "Diyafram kası soluk almada kasılır, soluk vermede gevşer.", dogru: true, aciklama: "Kasılınca aşağı iner, gevşeyince yukarı çıkar." },
+      { ifade: "Havanın vücuda ilk girdiği organ yutaktır.", dogru: false, aciklama: "Hava önce burundan girer." },
+      { ifade: "Sigara ve zararlı gazlar akciğer sağlığını olumsuz etkiler.", dogru: true, aciklama: "Dumandan uzak durmak gerekir." },
+    ],
+    eslestirme: [
+      { sol: "Burun", sag: "Havayı süzer, ısıtır ve nemlendirir." },
+      { sol: "Gırtlak", sag: "Sesin oluşmasını sağlar." },
+      { sol: "Soluk borusu", sag: "Havayı akciğerlere doğru iletir." },
+      { sol: "Akciğer", sag: "Bronşçukları ve alveolleri içinde bulunduran organdır." },
+      { sol: "Alveol", sag: "Kan ile hava arasındaki gaz değişimini sağlar." },
+    ],
+    acikUclu: [
+      { soru: "Bir kişi dinlenirken dakikada 12, koşarken 28 kez soluk alıp veriyor. a) Sayı neden artar? b) Solunum sistemi vücudumuz için neden önemlidir?", ornek: "a) Koşarken kasların enerji ihtiyacı artar; daha çok oksijen alınmalı ve daha çok karbondioksit atılmalıdır. b) Hücrelere gereken oksijeni sağlar, karbondioksiti uzaklaştırır." },
+      { soru: "Yüksek bir dağdaki kişi neden daha hızlı soluk alıp verir?", ornek: "Yükseklerde hava basıncı düşüktür ve her solukta daha az oksijen alınır. Vücut bunu daha hızlı soluyarak karşılamaya çalışır." },
+      { soru: "Balonlu akciğer modelinde I. durumda lastik zar serbest, II. durumda aşağı çekilmiştir. a) Durumları açıklayınız. b) Balonlar neyi modeller? c) Lastik zar hangi yapının görevini yapar?", ornek: "a) I: Balonlar daha az şişkindir. II: Zar aşağı çekilince hacim artar, iç basınç azalır, hava girer ve balonlar şişer. b) Akciğerleri. c) Diyaframı." },
+    ],
+  },
 };
