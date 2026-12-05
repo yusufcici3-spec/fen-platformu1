@@ -74,8 +74,10 @@ canvas{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:20px
 @keyframes rise{from{opacity:0;transform:translateY(24px) scale(.97)}}
 .modal h2{margin:0 0 8px;font-size:1.7rem}
 .modal p{color:#bcd0f2;line-height:1.55;margin:.4em 0}
-.vs{display:flex;justify-content:center;align-items:center;gap:16px;margin:14px 0;font-weight:800}
-.vs .pl{border-color:#2a4570;padding:8px 14px}
+.player-picks{display:flex;justify-content:center;align-items:end;gap:12px;flex-wrap:wrap;margin:14px 0}
+.player-picks label{display:grid;gap:6px;text-align:left;color:#c8d9f5;font-size:.85rem;font-weight:800}
+.player-picks select{min-width:145px;font:inherit;font-weight:750;color:#fff;background:#071a45;border:2px solid #4f86e6;border-radius:12px;padding:.65em .8em}
+.player-picks strong{padding:0 4px 12px;color:#ffd23f;font-size:1.1rem}
 .rules{text-align:left;display:inline-block;color:#c8d9f5;font-size:.92rem;line-height:1.7;margin:4px 0 0}
 .opts2{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:14px 0}
 .opts2 label{cursor:pointer}
@@ -104,9 +106,9 @@ html.embedded .modal{max-height:none}
   <p class="sub">7 Ünite · Türkiye Yüzyılı Maarif Modeli</p></div>
 
   <div class="board">
-    <div class="pl" id="pl0"><div class="kit k1">7</div><div><div class="nm">RONALDO</div><div class="balls" id="balls0"><i>⚽</i><i>⚽</i><i>⚽</i></div></div></div>
+    <div class="pl" id="pl0"><div class="kit k1" id="kit0">7</div><div><div class="nm" id="name0">RONALDO</div><div class="balls" id="balls0"><i>⚽</i><i>⚽</i><i>⚽</i></div></div></div>
     <div class="mid"><div class="score" id="score">0<small>-</small>0</div><span>3 golü atan kazanır</span></div>
-    <div class="pl r" id="pl1"><div class="kit k2">10</div><div><div class="nm">MESSİ</div><div class="balls" id="balls1"><i>⚽</i><i>⚽</i><i>⚽</i></div></div></div>
+    <div class="pl r" id="pl1"><div class="kit k2" id="kit1">10</div><div><div class="nm" id="name1">MESSİ</div><div class="balls" id="balls1"><i>⚽</i><i>⚽</i><i>⚽</i></div></div></div>
   </div>
 
   <canvas id="cv" width="960" height="540" aria-label="Penaltı sahası animasyonu"></canvas>
@@ -128,10 +130,14 @@ html.embedded .modal{max-height:none}
 <div class="overlay show" id="ovStart">
   <div class="modal">
     <h2>⚽ Fen Futbolu'na hoş geldiniz!</h2>
-    <div class="vs">
-      <div class="pl"><div class="kit k1">7</div><div class="nm">RONALDO</div></div>
-      <span>VS</span>
-      <div class="pl"><div class="kit k2">10</div><div class="nm">MESSİ</div></div>
+    <div class="player-picks">
+      <label>1. Oyuncu
+        <select id="player0"><option value="0">Ronaldo</option><option value="1">Messi</option><option value="2">Neymar 🇧🇷</option><option value="3">Kenan Yıldız 🇹🇷</option><option value="4">Arda Güler 🇹🇷</option></select>
+      </label>
+      <strong>VS</strong>
+      <label>2. Oyuncu
+        <select id="player1"><option value="0">Ronaldo</option><option value="1" selected>Messi</option><option value="2">Neymar 🇧🇷</option><option value="3">Kenan Yıldız 🇹🇷</option><option value="4">Arda Güler 🇹🇷</option></select>
+      </label>
     </div>
     <div class="rules">
       <b>Nasıl oynanır?</b><br>
@@ -307,10 +313,14 @@ const TOUCH = window.matchMedia && matchMedia("(pointer: coarse)").matches;
 const cv = $("cv"), ctx = cv.getContext("2d");
 const CW = 960, CH = 540;
 const WIN_GOALS = 3, Q_TIME = 20000, STEAL_TIME = 15000;
-const PLAYERS = [
-  { name: "RONALDO", num: 7, kit: "#d71920", stripe: null, shorts: "#0b6b3a", socks: "#d71920", hair: "#2b1a10", cls: "w1" },
-  { name: "MESSİ", num: 10, kit: "#74c0fc", stripe: "#ffffff", shorts: "#111c33", socks: "#ffffff", hair: "#4a2f1b", cls: "w2" }
+const ROSTER = [
+  { name: "RONALDO", num: 7, kit: "#d71920", stripe: null, shorts: "#0b6b3a", socks: "#d71920", hair: "#2b1a10" },
+  { name: "MESSİ", num: 10, kit: "#74c0fc", stripe: "#ffffff", shorts: "#111c33", socks: "#ffffff", hair: "#4a2f1b" },
+  { name: "NEYMAR", num: 10, kit: "#f7d117", stripe: "#168447", shorts: "#17643b", socks: "#f7d117", hair: "#17120e", flag: "br" },
+  { name: "KENAN YILDIZ", num: 9, kit: "#e30a17", stripe: "#ffffff", shorts: "#e30a17", socks: "#ffffff", hair: "#21170f", flag: "tr" },
+  { name: "ARDA GÜLER", num: 8, kit: "#e30a17", stripe: "#ffffff", shorts: "#e30a17", socks: "#ffffff", hair: "#21170f", flag: "tr" }
 ];
+let PLAYERS = [ROSTER[0], ROSTER[1]];
 const SPOT = { x: 480, y: 452 };       // penaltı noktası (top)
 const GOAL = { l: 300, r: 660, top: 165, line: 305 };
 const gx = x => 480 + 180 * x;         // -1..1 → kale genişliği
@@ -390,6 +400,11 @@ function pickQ() {
 function renderBoard() {
   $("score").innerHTML = G.goals[0] + "<small>-</small>" + G.goals[1];
   [0, 1].forEach(p => {
+    const player = PLAYERS[p];
+    $("name" + p).textContent = player.name;
+    $("kit" + p).textContent = player.num;
+    $("kit" + p).style.background = player.kit;
+    $("kit" + p).style.color = player.kit === "#f7d117" ? "#17452d" : "#fff";
     [...$("balls" + p).children].forEach((el, i) => el.classList.toggle("on", i < G.goals[p]));
     $("pl" + p).classList.toggle("act", (G.phase === "question" || G.phase === "aim") && G.answerer === p && G.phase !== "intro");
   });
@@ -731,6 +746,9 @@ function begin() {
   try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();if(ac.state==="suspended")ac.resume();}catch(e){}
   selectedUnits = [...document.querySelectorAll('input[name="u"]:checked')].map(box => Number(box.value));
   if (!selectedUnits.length) { alert("Maça başlamak için en az bir ünite seçmelisin."); return; }
+  const p0 = Number($("player0").value), p1 = Number($("player1").value);
+  if (p0 === p1) { alert("İki oyuncu için farklı futbolcular seçmelisin."); return; }
+  PLAYERS = [ROSTER[p0], ROSTER[p1]].map((p, i) => ({ ...p, cls: i === 0 ? "w1" : "w2" }));
   resetMatch();
   $("ovStart").classList.remove("show");
   $("ovEnd").classList.remove("show");
