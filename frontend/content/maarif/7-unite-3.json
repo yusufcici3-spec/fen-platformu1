@@ -54,18 +54,18 @@
         },
         {
           "type": "EXPLANATION",
-          "title": "💧 Kalın bağırsak ve yardımcı organlar",
-          "bodyHtml": "<p><strong>Kalın bağırsak</strong>, sindirilemeyen artıkların içindeki su ve bazı minerallerin emilmesinde görevlidir. Atıklar dışkı hâline getirilir ve anüsten vücuttan uzaklaştırılır.</p><ul><li><strong>Karaciğer:</strong> Safra üretir.</li><li><strong>Safra kesesi:</strong> Safrayı depolar ve ince bağırsağa gönderir.</li><li><strong>Pankreas:</strong> Sindirim enzimleri içeren salgısını ince bağırsağa verir.</li></ul><p>Karaciğer, safra kesesi ve pankreas besinlerin geçtiği sindirim kanalı üzerinde değildir; sindirime yardımcı organlardır.</p><figure style='margin:14px auto;max-width:460px'><img src='/animasyonlar/sindirim-3d/kalin.jpg' alt='Kalın bağırsak' loading='lazy' style='width:100%;height:auto;border-radius:16px;margin:0'/><figcaption style='text-align:center'>Kalın bağırsak</figcaption></figure>"
+          "title": "💧 Kalın bağırsak",
+          "bodyHtml": "<p><strong>Kalın bağırsak</strong>, sindirilemeyen artıkların içindeki su ve bazı minerallerin emilmesinde görevlidir. Atıklar dışkı hâline getirilir ve anüsten vücuttan uzaklaştırılır.</p><figure style='margin:14px auto;max-width:460px'><img src='/animasyonlar/sindirim-3d/kalin.jpg' alt='Kalın bağırsak' loading='lazy' style='width:100%;height:auto;border-radius:16px;margin:0'/><figcaption style='text-align:center'>Kalın bağırsak</figcaption></figure>"
+        },
+        {
+          "type": "EXPLANATION",
+          "title": "🫀 Yardımcı organlar",
+          "bodyHtml": "<ul><li><strong>Karaciğer:</strong> Safra üretir.</li><li><strong>Safra kesesi:</strong> Safrayı depolar ve ince bağırsağa gönderir.</li><li><strong>Pankreas:</strong> Sindirim enzimleri içeren salgısını ince bağırsağa verir.</li></ul><p>Karaciğer, safra kesesi ve pankreas besinlerin geçtiği sindirim kanalı üzerinde değildir; sindirime yardımcı organlardır.</p><figure style='margin:14px auto;max-width:460px'><img src='/animasyonlar/sindirim-3d/karaciger.jpg' alt='Karaciğer ve altındaki safra kesesi' loading='lazy' style='width:100%;height:auto;border-radius:16px;margin:0'/><figcaption style='text-align:center'>Karaciğer ve altındaki safra kesesi</figcaption></figure><p>Karaciğerin ürettiği safra, safra kesesinde depolanır ve ince bağırsağa dökülür. Büyük yağ damlalarını küçük damlacıklara ayırır.</p><figure style='margin:14px auto;max-width:460px'><img src='/animasyonlar/sindirim-3d/pankreas.jpg' alt='Pankreas ve onikiparmak bağırsağı' loading='lazy' style='width:100%;height:auto;border-radius:16px;margin:0'/><figcaption style='text-align:center'>Pankreas ve onikiparmak bağırsağı</figcaption></figure><p>Pankreas öz suyu ince bağırsağa dökülür; karbonhidrat, protein ve yağların sindiriminde görevli enzimler içerir.</p>"
         },
         {
           "type": "EXPLANATION",
           "title": "🥤 Yemek borusu: Besinin taşınma yolu",
           "bodyHtml": "<p>Yemek borusu yutağı mideye bağlar. Burada kimyasal sindirimi sağlayan bir salgı üretilmez; kasların sırayla kasılıp gevşemesi besini mideye iter. Bu yüzden yatarken bile lokma mideye ilerleyebilir.</p><figure style='margin:14px auto;max-width:460px'><img src='/animasyonlar/sindirim-3d/yemekborusu.jpg' alt='Yemek borusu ve midenin girişi' loading='lazy' style='width:100%;height:auto;border-radius:16px;margin:0'/><figcaption style='text-align:center'>Yemek borusu ve midenin girişi</figcaption></figure>"
-        },
-        {
-          "type": "EXPLANATION",
-          "title": "🫀 Yardımcı organlar yakından",
-          "bodyHtml": "<figure style='margin:14px auto;max-width:460px'><img src='/animasyonlar/sindirim-3d/karaciger.jpg' alt='Karaciğer ve altındaki safra kesesi' loading='lazy' style='width:100%;height:auto;border-radius:16px;margin:0'/><figcaption style='text-align:center'>Karaciğer ve altındaki safra kesesi</figcaption></figure><p>Karaciğerin ürettiği safra, safra kesesinde depolanır ve ince bağırsağa dökülür. Büyük yağ damlalarını küçük damlacıklara ayırır.</p><figure style='margin:14px auto;max-width:460px'><img src='/animasyonlar/sindirim-3d/pankreas.jpg' alt='Pankreas ve onikiparmak bağırsağı' loading='lazy' style='width:100%;height:auto;border-radius:16px;margin:0'/><figcaption style='text-align:center'>Pankreas ve onikiparmak bağırsağı</figcaption></figure><p>Pankreas öz suyu ince bağırsağa dökülür; karbonhidrat, protein ve yağların sindiriminde görevli enzimler içerir.</p>"
         },
         {
           "type": "EXPLANATION",
