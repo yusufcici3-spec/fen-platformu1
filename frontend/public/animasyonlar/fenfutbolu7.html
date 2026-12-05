@@ -584,31 +584,97 @@ function drawPosts() {
 }
 
 function drawKeeper(t, dive, dir) {
-  // dive 0..1; dir -1/0/1
-  const idle = Math.sin(t * 3) * 0.12;
-  const cx = lerp(480, 480 + dir * 135, ease(dive)), cy = GOAL.line - 6 - (dir === 0 ? ease(dive) * 24 : ease(dive) * 14);
-  ctx.save(); ctx.translate(cx, cy); ctx.rotate(dir * 1.15 * ease(dive));
-  const arm = dive > 0 ? 1 : 0.55 + idle;
-  // bacaklar
-  ctx.strokeStyle = "#111"; ctx.lineWidth = 12; ctx.lineCap = "round";
-  ctx.beginPath(); ctx.moveTo(-10, -42); ctx.lineTo(-16 - dive * 8, 0); ctx.moveTo(10, -42); ctx.lineTo(16 + dive * 8, 0); ctx.stroke();
-  ctx.strokeStyle = "#2ecf62"; ctx.lineWidth = 9;
-  ctx.beginPath(); ctx.moveTo(-16 - dive * 8, -8); ctx.lineTo(-16 - dive * 8, 0); ctx.moveTo(16 + dive * 8, -8); ctx.lineTo(16 + dive * 8, 0); ctx.stroke();
-  // gövde
-  ctx.fillStyle = "#ffd23f"; roundRect(-22, -104, 44, 66, 10); ctx.fill();
-  ctx.fillStyle = "#111"; roundRect(-22, -48, 44, 14, 4); ctx.fill();
-  // kollar (yukarı açık)
-  ctx.strokeStyle = "#ffd23f"; ctx.lineWidth = 9;
-  const ay = -96 - arm * 28, ax = 36 + arm * 22;
-  ctx.beginPath(); ctx.moveTo(-20, -96); ctx.lineTo(-ax, ay); ctx.moveTo(20, -96); ctx.lineTo(ax, ay); ctx.stroke();
-  ctx.fillStyle = "#2ecf62"; ctx.beginPath(); ctx.arc(-ax, ay, 9, 0, 7); ctx.arc(ax, ay, 9, 0, 7); ctx.fill();
-  // kafa
-  ctx.fillStyle = "#e0ac84"; ctx.beginPath(); ctx.arc(0, -118, 15, 0, 7); ctx.fill();
-  ctx.fillStyle = "#22160c"; ctx.beginPath(); ctx.arc(0, -123, 15, Math.PI, 0); ctx.fill();
-  ctx.fillStyle = "#222"; ctx.beginPath(); ctx.arc(-5, -117, 1.8, 0, 7); ctx.arc(5, -117, 1.8, 0, 7); ctx.fill();
-  ctx.strokeStyle = "#222"; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.arc(0, -112, 4, .1, Math.PI - .1); ctx.stroke();
+  // Kaleci hazır bekler; şut anında topun yönüne doğru gövdesini uzatıp
+  // kollarını ve bacaklarını ayrı ayrı hamle ettirir.
+  const active = ease(clamp(dive, 0, 1));
+  const moving = dive > 0.02 && dir !== 0;
+  const side = moving ? dir : 1;
+  const reach = moving ? active : 0;
+  const bob = Math.sin(t * 4.2) * 2.2;
+  const crouch = moving ? 1 - reach : 0;
+  const cx = 480 + (moving ? dir * 112 * reach : Math.sin(t * 1.7) * 3);
+  const cy = GOAL.line - 5 + bob + (moving ? 12 * reach : 0);
+
+  ctx.save();
+  ctx.translate(cx, cy);
+  // Sağa doğru çizilen dalışı sola çevirmek için koordinat sistemini aynala.
+  if (moving && dir < 0) ctx.scale(-1, 1);
+  const lean = moving ? 0.92 * reach : 0;
+  ctx.rotate(lean);
+
+  // Uyluk ve alt bacaklar: dalışta arkadaki bacak geriye, öndeki bacak açılır.
+  ctx.lineCap = "round";
+  ctx.lineJoin = "round";
+  ctx.strokeStyle = "#172033";
+  ctx.lineWidth = 13;
+  ctx.beginPath();
+  ctx.moveTo(-10, -39);
+  ctx.quadraticCurveTo(-24 - 15 * reach, -19, -42 - 26 * reach, -3 + 12 * reach);
+  ctx.moveTo(10, -39);
+  ctx.quadraticCurveTo(27 + 24 * reach, -23 - 10 * reach, 48 + 34 * reach, -8 + 17 * reach);
+  ctx.stroke();
+
+  // Yeşil kaleci şortu ve çoraplar
+  ctx.fillStyle = "#172033";
+  roundRect(-23, -53, 46, 19, 6); ctx.fill();
+  ctx.strokeStyle = "#20a65a"; ctx.lineWidth = 9;
+  ctx.beginPath();
+  ctx.moveTo(-42 - 26 * reach, -8 + 12 * reach);
+  ctx.lineTo(-47 - 28 * reach, 0 + 13 * reach);
+  ctx.moveTo(48 + 34 * reach, -8 + 17 * reach);
+  ctx.lineTo(56 + 35 * reach, 0 + 18 * reach);
+  ctx.stroke();
+
+  // Gövde: omuzlar geniş, bel kısmı dar kaleci forması
+  ctx.fillStyle = "#f4c52e";
+  ctx.beginPath();
+  ctx.moveTo(-25, -104); ctx.quadraticCurveTo(0, -116, 25, -104);
+  ctx.lineTo(20, -48); ctx.quadraticCurveTo(0, -39, -20, -48); ctx.closePath(); ctx.fill();
+  ctx.fillStyle = "#168447";
+  ctx.fillRect(-4, -101, 8, 45);
+  ctx.strokeStyle = "#d89b20"; ctx.lineWidth = 2;
+  ctx.beginPath(); ctx.moveTo(-20, -91); ctx.lineTo(20, -91); ctx.stroke();
+
+  // Dalış yönündeki kol topa doğru tam uzanır; diğer kol denge sağlar.
+  const shoulderX = 19, shoulderY = -96;
+  const reachX = 78 + 32 * reach, reachY = -105 - 12 * reach;
+  ctx.strokeStyle = "#f4c52e"; ctx.lineWidth = 12;
+  ctx.beginPath();
+  ctx.moveTo(shoulderX, shoulderY);
+  ctx.quadraticCurveTo(48 + 28 * reach, -118 - 8 * reach, reachX, reachY);
+  ctx.moveTo(-shoulderX, shoulderY);
+  ctx.quadraticCurveTo(-45, -115 - 12 * reach, -58 - 8 * reach, -83 + 15 * reach);
+  ctx.stroke();
+
+  // Eldivenler ve parmaklar
+  ctx.fillStyle = "#f7f7f2";
+  ctx.beginPath(); ctx.arc(reachX, reachY, 11, 0, Math.PI * 2); ctx.fill();
+  ctx.strokeStyle = "#f7f7f2"; ctx.lineWidth = 4;
+  for (let j = 0; j < 4; j++) {
+    const spread = (j - 1.5) * 5;
+    ctx.beginPath();
+    ctx.moveTo(reachX + spread * .35, reachY - 3);
+    ctx.lineTo(reachX + spread, reachY - 14 - Math.max(0, reach) * 3);
+    ctx.stroke();
+  }
+  ctx.beginPath(); ctx.arc(-58 - 8 * reach, -83 + 15 * reach, 10, 0, Math.PI * 2); ctx.fill();
+
+  // Baş ve saç
+  ctx.fillStyle = "#e0ac84";
+  ctx.beginPath(); ctx.arc(-2, -123, 15, 0, Math.PI * 2); ctx.fill();
+  ctx.fillStyle = "#22160c";
+  ctx.beginPath(); ctx.arc(-2, -128, 15, Math.PI, Math.PI * 2); ctx.fill();
+  ctx.fillRect(-17, -128, 30, 5);
+
   ctx.restore();
-  if (G && G.freezeActive && G.phase === "shot") { ctx.save();ctx.strokeStyle="#9be7ff";ctx.lineWidth=4;ctx.shadowColor="#38bdf8";ctx.shadowBlur=18;ctx.beginPath();ctx.arc(480,GOAL.line-72,47,0,Math.PI*2);ctx.stroke();ctx.font="bold 17px system-ui";ctx.textAlign="center";ctx.fillStyle="#dff8ff";ctx.fillText("❄ DONDU",480,GOAL.line-150);ctx.restore(); }
+
+  // Buz özel hakkı görünür kaldığı sürece kaleciyi kristal bir halkayla belirt.
+  if (G && G.freezeActive && G.phase === "shot") {
+    ctx.save(); ctx.strokeStyle="#9be7ff"; ctx.lineWidth=4; ctx.shadowColor="#38bdf8"; ctx.shadowBlur=18;
+    ctx.beginPath(); ctx.arc(480,GOAL.line-72,47,0,Math.PI*2); ctx.stroke();
+    ctx.font="bold 17px system-ui"; ctx.textAlign="center"; ctx.fillStyle="#dff8ff";
+    ctx.fillText("❄ DONDU",480,GOAL.line-150); ctx.restore();
+  }
 }
 
 function drawShooter(P, kick) {
