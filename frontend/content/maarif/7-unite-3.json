@@ -29,28 +29,48 @@
       "sections": [
         {
           "type": "EXPLANATION",
+          "title": "🗺️ Sistemin haritası",
+          "bodyHtml": "<p>Sindirim sistemi iki gruptan oluşur: besinin içinden geçtiği <b>sindirim kanalı</b> ve salgılarıyla yardım eden <b>yardımcı organlar</b>.</p><figure style='margin:14px auto;max-width:460px'><img src='/animasyonlar/sindirim-3d/vucut.jpg' alt='Sindirim sisteminin vücuttaki yeri' loading='lazy' style='width:100%;height:auto;border-radius:16px;margin:0'/><figcaption style='text-align:center'>Sindirim sisteminin vücuttaki yeri</figcaption></figure><div style='display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px;margin:12px 0'><span style='border:2px solid #0d9488;border-radius:999px;padding:6px 12px;font-weight:700'>Ağız</span><b>➜</b><span style='border:2px solid #0d9488;border-radius:999px;padding:6px 12px;font-weight:700'>Yutak</span><b>➜</b><span style='border:2px solid #0d9488;border-radius:999px;padding:6px 12px;font-weight:700'>Yemek borusu</span><b>➜</b><span style='border:2px solid #0d9488;border-radius:999px;padding:6px 12px;font-weight:700'>Mide</span><b>➜</b><span style='border:2px solid #0d9488;border-radius:999px;padding:6px 12px;font-weight:700'>İnce bağırsak</span><b>➜</b><span style='border:2px solid #0d9488;border-radius:999px;padding:6px 12px;font-weight:700'>Kalın bağırsak</span><b>➜</b><span style='border:2px solid #0d9488;border-radius:999px;padding:6px 12px;font-weight:700'>Anüs</span></div>"
+        },
+        {
+          "type": "EXPLANATION",
           "title": "🍎 Sindirim neden gereklidir?",
           "bodyHtml": "<p>Yediğimiz besinler; büyüme, gelişme, hareket etme ve yaşamsal faaliyetlerimizi sürdürme için enerji ve yapı maddesi sağlar. Ancak besinlerin büyük bir kısmı, hücrelerin doğrudan kullanabileceği kadar küçük değildir. <strong>Sindirim</strong>, büyük besin moleküllerinin yapı taşlarına kadar parçalanmasıdır.</p><div style='display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:12px 0'><div style='background:#fff7ed;padding:14px;border-radius:14px;text-align:center'><div style='font-size:2.4rem'>🥪</div><b>Büyük besinler</b><p>Parçalanması gerekir.</p></div><div style='background:#ecfdf5;padding:14px;border-radius:14px;text-align:center'><div style='font-size:2.4rem'>🧩</div><b>Küçük yapı taşları</b><p>Emilerek kana geçebilir.</p></div></div><p>Sindirim sonunda oluşan küçük moleküller ince bağırsakta emilir ve dolaşım sistemiyle hücrelere taşınır.</p>"
         },
         {
           "type": "EXPLANATION",
           "title": "🦷 Sindirim nerede başlar? Ağız",
-          "bodyHtml": "<p>Sindirim <strong>ağızda</strong> başlar. Dişler besinleri küçük parçalara ayırarak fiziksel sindirim yapar. Dil besinleri tükürükle karıştırır ve yutmaya yardımcı olur. Tükürükte bulunan enzimler karbonhidratların kimyasal sindirimini başlatır.</p><div style='background:#eff6ff;padding:14px;border-radius:14px;text-align:center'><div style='font-size:2.5rem'>👄 🦷 💧</div><b>Dişler parçalar · Dil karıştırır · Tükürük kimyasal sindirimi başlatır</b></div><p>Besinler yutulduktan sonra yutak ve yemek borusundan geçerek mideye ulaşır. Yemek borusunda kasların dalga şeklindeki hareketleri besini ilerletir.</p>"
+          "bodyHtml": "<p>Sindirim <strong>ağızda</strong> başlar. Dişler besinleri küçük parçalara ayırarak fiziksel sindirim yapar. Dil besinleri tükürükle karıştırır ve yutmaya yardımcı olur. Tükürükte bulunan enzimler karbonhidratların kimyasal sindirimini başlatır.</p><div style='background:#eff6ff;padding:14px;border-radius:14px;text-align:center'><div style='font-size:2.5rem'>👄 🦷 💧</div><b>Dişler parçalar · Dil karıştırır · Tükürük kimyasal sindirimi başlatır</b></div><p>Besinler yutulduktan sonra yutak ve yemek borusundan geçerek mideye ulaşır. Yemek borusunda kasların dalga şeklindeki hareketleri besini ilerletir.</p><figure style='margin:14px auto;max-width:460px'><img src='/animasyonlar/sindirim-3d/agiz.jpg' alt='Ağız: dişler, dil ve yutak girişi' loading='lazy' style='width:100%;height:auto;border-radius:16px;margin:0'/><figcaption style='text-align:center'>Ağız: dişler, dil ve yutak girişi</figcaption></figure>"
         },
         {
           "type": "EXPLANATION",
           "title": "🫃 Mide: Karıştırma ve sindirim",
-          "bodyHtml": "<p><strong>Mide</strong>, kasılıp gevşeyerek besinleri çalkalar ve mide öz suyu ile karıştırır. Mide öz suyundaki asit ve enzimler özellikle proteinlerin kimyasal sindiriminde görev alır. Mide, besinleri bulamaç hâline getirerek ince bağırsağa aktarır.</p><div style='background:#fef2f2;padding:14px;border-radius:14px;text-align:center'><div style='font-size:2.5rem'>🥣 ➜ 🫃</div><b>Mide: Karıştırma + kimyasal sindirim</b><p>Besinler burada tamamen sindirilmez; sindirim ince bağırsakta devam eder.</p></div>"
+          "bodyHtml": "<p><strong>Mide</strong>, kasılıp gevşeyerek besinleri çalkalar ve mide öz suyu ile karıştırır. Mide öz suyundaki asit ve enzimler özellikle proteinlerin kimyasal sindiriminde görev alır. Mide, besinleri bulamaç hâline getirerek ince bağırsağa aktarır.</p><div style='background:#fef2f2;padding:14px;border-radius:14px;text-align:center'><div style='font-size:2.5rem'>🥣 ➜ 🫃</div><b>Mide: Karıştırma + kimyasal sindirim</b><p>Besinler burada tamamen sindirilmez; sindirim ince bağırsakta devam eder.</p></div><figure style='margin:14px auto;max-width:460px'><img src='/animasyonlar/sindirim-3d/mide.jpg' alt='Midenin iç yapısı' loading='lazy' style='width:100%;height:auto;border-radius:16px;margin:0'/><figcaption style='text-align:center'>Midenin iç yapısı</figcaption></figure>"
         },
         {
           "type": "EXPLANATION",
           "title": "🌀 İnce bağırsak: Sindirimin tamamlanması ve emilim",
-          "bodyHtml": "<p><strong>İnce bağırsakta</strong> karbonhidrat, protein ve yağların kimyasal sindirimi tamamlanır. Pankreasın salgıladığı pankreas öz suyu ve karaciğerin ürettiği safra sindirime yardımcı olur. Safra, yağları küçük damlacıklara ayırarak enzimlerin etkisini kolaylaştırır; enzim değildir.</p><div style='background:#ecfdf5;padding:14px;border-radius:14px'><div style='font-size:2.2rem;text-align:center'>🌀</div><b>İnce bağırsak iç yüzeyindeki villuslar</b><p>Parmak benzeri çıkıntılar emilim yüzeyini artırır. Sindirim ürünleri buradan kan ve lenf dolaşımına geçerek vücuda taşınır.</p></div>"
+          "bodyHtml": "<p><strong>İnce bağırsakta</strong> karbonhidrat, protein ve yağların kimyasal sindirimi tamamlanır. Pankreasın salgıladığı pankreas öz suyu ve karaciğerin ürettiği safra sindirime yardımcı olur. Safra, yağları küçük damlacıklara ayırarak enzimlerin etkisini kolaylaştırır; enzim değildir.</p><div style='background:#ecfdf5;padding:14px;border-radius:14px'><div style='font-size:2.2rem;text-align:center'>🌀</div><b>İnce bağırsak iç yüzeyindeki villuslar</b><p>Parmak benzeri çıkıntılar emilim yüzeyini artırır. Sindirim ürünleri buradan kan ve lenf dolaşımına geçerek vücuda taşınır.</p></div><figure style='margin:14px auto;max-width:460px'><img src='/animasyonlar/sindirim-3d/ince.jpg' alt='İnce bağırsak' loading='lazy' style='width:100%;height:auto;border-radius:16px;margin:0'/><figcaption style='text-align:center'>İnce bağırsak</figcaption></figure>"
         },
         {
           "type": "EXPLANATION",
           "title": "💧 Kalın bağırsak ve yardımcı organlar",
-          "bodyHtml": "<p><strong>Kalın bağırsak</strong>, sindirilemeyen artıkların içindeki su ve bazı minerallerin emilmesinde görevlidir. Atıklar dışkı hâline getirilir ve anüsten vücuttan uzaklaştırılır.</p><ul><li><strong>Karaciğer:</strong> Safra üretir.</li><li><strong>Safra kesesi:</strong> Safrayı depolar ve ince bağırsağa gönderir.</li><li><strong>Pankreas:</strong> Sindirim enzimleri içeren salgısını ince bağırsağa verir.</li></ul><p>Karaciğer, safra kesesi ve pankreas besinlerin geçtiği sindirim kanalı üzerinde değildir; sindirime yardımcı organlardır.</p>"
+          "bodyHtml": "<p><strong>Kalın bağırsak</strong>, sindirilemeyen artıkların içindeki su ve bazı minerallerin emilmesinde görevlidir. Atıklar dışkı hâline getirilir ve anüsten vücuttan uzaklaştırılır.</p><ul><li><strong>Karaciğer:</strong> Safra üretir.</li><li><strong>Safra kesesi:</strong> Safrayı depolar ve ince bağırsağa gönderir.</li><li><strong>Pankreas:</strong> Sindirim enzimleri içeren salgısını ince bağırsağa verir.</li></ul><p>Karaciğer, safra kesesi ve pankreas besinlerin geçtiği sindirim kanalı üzerinde değildir; sindirime yardımcı organlardır.</p><figure style='margin:14px auto;max-width:460px'><img src='/animasyonlar/sindirim-3d/kalin.jpg' alt='Kalın bağırsak' loading='lazy' style='width:100%;height:auto;border-radius:16px;margin:0'/><figcaption style='text-align:center'>Kalın bağırsak</figcaption></figure>"
+        },
+        {
+          "type": "EXPLANATION",
+          "title": "🥤 Yemek borusu: Besinin taşınma yolu",
+          "bodyHtml": "<p>Yemek borusu yutağı mideye bağlar. Burada kimyasal sindirimi sağlayan bir salgı üretilmez; kasların sırayla kasılıp gevşemesi besini mideye iter. Bu yüzden yatarken bile lokma mideye ilerleyebilir.</p><figure style='margin:14px auto;max-width:460px'><img src='/animasyonlar/sindirim-3d/yemekborusu.jpg' alt='Yemek borusu ve midenin girişi' loading='lazy' style='width:100%;height:auto;border-radius:16px;margin:0'/><figcaption style='text-align:center'>Yemek borusu ve midenin girişi</figcaption></figure>"
+        },
+        {
+          "type": "EXPLANATION",
+          "title": "🫀 Yardımcı organlar yakından",
+          "bodyHtml": "<figure style='margin:14px auto;max-width:460px'><img src='/animasyonlar/sindirim-3d/karaciger.jpg' alt='Karaciğer ve altındaki safra kesesi' loading='lazy' style='width:100%;height:auto;border-radius:16px;margin:0'/><figcaption style='text-align:center'>Karaciğer ve altındaki safra kesesi</figcaption></figure><p>Karaciğerin ürettiği safra, safra kesesinde depolanır ve ince bağırsağa dökülür. Büyük yağ damlalarını küçük damlacıklara ayırır.</p><figure style='margin:14px auto;max-width:460px'><img src='/animasyonlar/sindirim-3d/pankreas.jpg' alt='Pankreas ve onikiparmak bağırsağı' loading='lazy' style='width:100%;height:auto;border-radius:16px;margin:0'/><figcaption style='text-align:center'>Pankreas ve onikiparmak bağırsağı</figcaption></figure><p>Pankreas öz suyu ince bağırsağa dökülür; karbonhidrat, protein ve yağların sindiriminde görevli enzimler içerir.</p>"
+        },
+        {
+          "type": "EXPLANATION",
+          "title": "🧩 Hangi besin nerede sindirilir?",
+          "bodyHtml": "<div style='overflow-x:auto'><table><thead><tr><th>Besin</th><th>Kimyasal sindirimin başladığı yer</th><th>Tamamlandığı yer</th><th>Yapı taşı</th></tr></thead><tbody><tr><td>Karbonhidrat</td><td>Ağız</td><td>İnce bağırsak</td><td>Basit şeker (ör. glikoz)</td></tr><tr><td>Protein</td><td>Mide</td><td>İnce bağırsak</td><td>Amino asit</td></tr><tr><td>Yağ</td><td>İnce bağırsak</td><td>İnce bağırsak</td><td>Yağ asidi ve gliserol</td></tr></tbody></table></div><p><b>Vitamin, su ve mineraller</b> sindirime uğramadan emilebilir.</p>"
         },
         {
           "type": "IMPORTANT_INFO",
@@ -127,9 +147,98 @@
           "answer": 2,
           "explanation": "Kimyasal sindirimde enzimler büyük besin moleküllerini daha küçük moleküllere parçalar.",
           "difficulty": "MEDIUM"
+        },
+        {
+          "body": "Bir öğrenci ekmeği uzun süre çiğneyince ağzında hafif tatlı bir tat hissediyor. Bunun nedeni nedir?",
+          "options": [
+            "Karbonhidratların kimyasal sindiriminin ağızda başlaması",
+            "Yağların tükürükle emilmesi",
+            "Dişlerin şeker üretmesi",
+            "Proteinlerin ağızda tamamen sindirilmesi"
+          ],
+          "answer": 0,
+          "explanation": "Tükürükteki enzim nişastayı daha küçük şekerlere parçalamaya başlar.",
+          "difficulty": "MEDIUM"
+        },
+        {
+          "body": "Proteinlerin kimyasal sindirimi hangi organda başlar?",
+          "options": [
+            "Mide",
+            "Ağız",
+            "Kalın bağırsak",
+            "Yemek borusu"
+          ],
+          "answer": 0,
+          "explanation": "Mide öz suyundaki enzimler proteinlerin sindirimini başlatır.",
+          "difficulty": "EASY"
+        },
+        {
+          "body": "Yağların kimyasal sindirimi hangi organda gerçekleşir?",
+          "options": [
+            "Ağız",
+            "Mide",
+            "İnce bağırsak",
+            "Kalın bağırsak"
+          ],
+          "answer": 2,
+          "explanation": "Yağların kimyasal sindirimi ince bağırsakta başlar ve tamamlanır.",
+          "difficulty": "MEDIUM"
+        },
+        {
+          "body": "Aşağıdakilerden hangisi besinlerin içinden geçmediği yardımcı organdır?",
+          "options": [
+            "İnce bağırsak",
+            "Mide",
+            "Yemek borusu",
+            "Pankreas"
+          ],
+          "answer": 3,
+          "explanation": "Pankreas salgısını ince bağırsağa verir; besin içinden geçmez.",
+          "difficulty": "EASY"
+        },
+        {
+          "body": "Besinlerin izlediği yol hangi seçenekte doğrudur?",
+          "options": [
+            "Ağız → Yutak → Yemek borusu → Mide → Kalın bağırsak → İnce bağırsak → Anüs",
+            "Ağız → Yutak → Yemek borusu → Mide → İnce bağırsak → Kalın bağırsak → Anüs",
+            "Ağız → Yemek borusu → Yutak → Mide → İnce bağırsak → Kalın bağırsak → Anüs",
+            "Ağız → Yutak → Mide → Yemek borusu → İnce bağırsak → Kalın bağırsak → Anüs"
+          ],
+          "answer": 1,
+          "explanation": "Mideden sonra önce ince, sonra kalın bağırsak gelir.",
+          "difficulty": "MEDIUM"
+        },
+        {
+          "body": "Karaciğerin ürettiği safra hangi yapıda depolanır?",
+          "options": [
+            "Mide",
+            "Safra kesesi",
+            "Pankreas",
+            "İdrar kesesi"
+          ],
+          "answer": 1,
+          "explanation": "Safra, safra kesesinde depolanır.",
+          "difficulty": "EASY"
+        },
+        {
+          "body": "Villusları hasar gören bir kişide öncelikle hangi durumun olumsuz etkilenmesi beklenir?",
+          "options": [
+            "Besinin yutulması",
+            "Sindirilmiş besinlerin emilimi",
+            "Besinlerin çiğnenmesi",
+            "Safranın üretilmesi"
+          ],
+          "answer": 1,
+          "explanation": "Villuslar emilim yüzeyini artırır.",
+          "difficulty": "HARD"
         }
       ],
-      "links": []
+      "links": [
+        {
+          "label": "Sindirim Sistemi 3D animasyonu",
+          "href": "/animasyonlar/7/sindirim-sistemi-3d"
+        }
+      ]
     },
     {
       "slug": "dolasim-sistemi",
@@ -153,13 +262,18 @@
       "sections": [
         {
           "type": "EXPLANATION",
+          "title": "🗺️ Sistemin haritası",
+          "bodyHtml": "<p>Damarlar vücudun her yerine ulaşan bir yol ağı gibidir; kalp bu ağda kanı pompalar.</p><figure style='margin:14px auto;max-width:460px'><img src='/animasyonlar/dolasim-laboratuvari/vucut.jpg' alt='Kalp ve damar ağı' loading='lazy' style='width:100%;height:auto;border-radius:16px;margin:0'/><figcaption style='text-align:center'>Kalp ve damar ağı</figcaption></figure>"
+        },
+        {
+          "type": "EXPLANATION",
           "title": "❤️ Dolaşım sistemi ne işe yarar?",
           "bodyHtml": "<p>Dolaşım sistemi; oksijen, besin, hormon ve atık maddelerin vücutta taşınmasını sağlar. Bu sistemin temel yapıları <strong>kalp, kan ve kan damarlarıdır</strong>. Kalp pompa gibi çalışır; damarlar kanın vücutta dolaşmasını sağlar.</p><div style='background:#fff1f2;padding:14px;border-radius:14px;text-align:center'><div style='font-size:2.5rem'>❤️ ➜ 🩸 ➜ 🫁 🧠 💪</div><b>Kalp kanı pompalar, kan maddeleri taşır.</b></div>"
         },
         {
           "type": "EXPLANATION",
           "title": "❤️ Kalbin yapısı ve çalışması",
-          "bodyHtml": "<p>Kalp, göğüs boşluğunda iki akciğer arasında, hafifçe sol tarafa yakın konumda bulunan kaslı bir organdır. Dört odacığı vardır: sağ kulakçık, sağ karıncık, sol kulakçık ve sol karıncık. Kulakçıklar kanı toplar; karıncıklar kanı kalpten gönderir.</p><div style='display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px'><div style='background:#dbeafe;padding:12px;border-radius:12px;text-align:center'><b>Sağ taraf</b><p>Vücuttan gelen oksijence fakir kanı akciğere gönderir.</p></div><div style='background:#fee2e2;padding:12px;border-radius:12px;text-align:center'><b>Sol taraf</b><p>Akciğerden gelen oksijence zengin kanı vücuda gönderir.</p></div></div><p>Kalbin kasılıp gevşemesi kanın damarlar içinde ilerlemesini sağlar. Kapakçıklar kanın geriye kaçmasını önlemeye yardımcı olur.</p>"
+          "bodyHtml": "<p>Kalp, göğüs boşluğunda iki akciğer arasında, hafifçe sol tarafa yakın konumda bulunan kaslı bir organdır. Dört odacığı vardır: sağ kulakçık, sağ karıncık, sol kulakçık ve sol karıncık. Kulakçıklar kanı toplar; karıncıklar kanı kalpten gönderir.</p><div style='display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px'><div style='background:#dbeafe;padding:12px;border-radius:12px;text-align:center'><b>Sağ taraf</b><p>Vücuttan gelen oksijence fakir kanı akciğere gönderir.</p></div><div style='background:#fee2e2;padding:12px;border-radius:12px;text-align:center'><b>Sol taraf</b><p>Akciğerden gelen oksijence zengin kanı vücuda gönderir.</p></div></div><p>Kalbin kasılıp gevşemesi kanın damarlar içinde ilerlemesini sağlar. Kapakçıklar kanın geriye kaçmasını önlemeye yardımcı olur.</p><figure style='margin:14px auto;max-width:460px'><img src='/animasyonlar/dolasim-laboratuvari/kalp.jpg' alt='Kalbin dıştan görünümü' loading='lazy' style='width:100%;height:auto;border-radius:16px;margin:0'/><figcaption style='text-align:center'>Kalbin dıştan görünümü</figcaption></figure>"
         },
         {
           "type": "EXPLANATION",
@@ -175,6 +289,21 @@
           "type": "EXPLANATION",
           "title": "🔁 Küçük ve büyük kan dolaşımı",
           "bodyHtml": "<p><strong>Küçük kan dolaşımı:</strong> Kalbin sağ karıncığından çıkan oksijence fakir kan akciğerlere gider. Akciğerlerde gaz alışverişi gerçekleşir ve oksijence zenginleşen kan kalbin sol kulakçığına döner.</p><p><strong>Büyük kan dolaşımı:</strong> Kalbin sol karıncığından çıkan oksijence zengin kan vücuda gönderilir. Hücrelere oksijen ve besin bırakıp karbondioksit alan kan, kalbin sağ kulakçığına döner.</p><div style='background:#f0fdf4;padding:14px;border-radius:14px;text-align:center'><b>Küçük dolaşım</b><p>Kalp ➜ Akciğer ➜ Kalp</p><div style='font-size:1.8rem'>❤️ ➜ 🫁 ➜ ❤️</div><b>Büyük dolaşım</b><p>Kalp ➜ Vücut ➜ Kalp</p><div style='font-size:1.8rem'>❤️ ➜ 🧍 ➜ ❤️</div></div>"
+        },
+        {
+          "type": "EXPLANATION",
+          "title": "🔍 Kalbin içi: Dört odacık",
+          "bodyHtml": "<figure style='margin:14px auto;max-width:460px'><img src='/animasyonlar/dolasim-laboratuvari/kesit.jpg' alt='Kalbin kesiti: mavi taraf sağ kalp, kırmızı taraf sol kalp (karşıdan bakış)' loading='lazy' style='width:100%;height:auto;border-radius:16px;margin:0'/><figcaption style='text-align:center'>Kalbin kesiti: mavi taraf sağ kalp, kırmızı taraf sol kalp (karşıdan bakış)</figcaption></figure><div style='overflow-x:auto'><table><thead><tr><th>Odacık</th><th>Bağlı damar</th><th>Taşınan kan</th></tr></thead><tbody><tr><td>Sağ kulakçık</td><td>Ana toplardamarlar kanı getirir</td><td>Oksijence fakir</td></tr><tr><td>Sağ karıncık</td><td>Akciğer atardamarı kanı götürür</td><td>Oksijence fakir</td></tr><tr><td>Sol kulakçık</td><td>Akciğer toplardamarları kanı getirir</td><td>Oksijence zengin</td></tr><tr><td>Sol karıncık</td><td>Aort kanı götürür</td><td>Oksijence zengin</td></tr></tbody></table></div><p>Sol karıncığın duvarı daha kalındır çünkü kanı tüm vücuda gönderir.</p>"
+        },
+        {
+          "type": "EXPLANATION",
+          "title": "🔁 Dolaşım yolları adım adım",
+          "bodyHtml": "<h3>Küçük dolaşım</h3><div style='display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px;margin:12px 0'><span style='border:2px solid #0d9488;border-radius:999px;padding:6px 12px;font-weight:700'>Sağ karıncık</span><b>➜</b><span style='border:2px solid #0d9488;border-radius:999px;padding:6px 12px;font-weight:700'>Akciğer atardamarı</span><b>➜</b><span style='border:2px solid #0d9488;border-radius:999px;padding:6px 12px;font-weight:700'>Akciğer kılcalları</span><b>➜</b><span style='border:2px solid #0d9488;border-radius:999px;padding:6px 12px;font-weight:700'>Akciğer toplardamarı</span><b>➜</b><span style='border:2px solid #0d9488;border-radius:999px;padding:6px 12px;font-weight:700'>Sol kulakçık</span></div><h3>Büyük dolaşım</h3><div style='display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px;margin:12px 0'><span style='border:2px solid #0d9488;border-radius:999px;padding:6px 12px;font-weight:700'>Sol karıncık</span><b>➜</b><span style='border:2px solid #0d9488;border-radius:999px;padding:6px 12px;font-weight:700'>Aort</span><b>➜</b><span style='border:2px solid #0d9488;border-radius:999px;padding:6px 12px;font-weight:700'>Vücut kılcalları</span><b>➜</b><span style='border:2px solid #0d9488;border-radius:999px;padding:6px 12px;font-weight:700'>Ana toplardamarlar</span><b>➜</b><span style='border:2px solid #0d9488;border-radius:999px;padding:6px 12px;font-weight:700'>Sağ kulakçık</span></div>"
+        },
+        {
+          "type": "EXPLANATION",
+          "title": "🅰️ Kan grupları ve kan alışverişi",
+          "bodyHtml": "<p>Kan grupları ABO sistemine göre A, B, AB ve 0; Rh sistemine göre Rh(+) ve Rh(−) olarak adlandırılır. Temel kural, kişiye <b>kendi grubundan</b> kan verilmesidir. Uygunluk her zaman sağlık personelince test edilir.</p>"
         },
         {
           "type": "IMPORTANT_INFO",
@@ -255,9 +384,98 @@
           "answer": 1,
           "explanation": "Küçük dolaşımda kan akciğerlere gider ve gaz alışverişi yaparak kalbe döner.",
           "difficulty": "MEDIUM"
+        },
+        {
+          "body": "Vücudu mikroplara karşı savunan kan hücresi hangisidir?",
+          "options": [
+            "Alyuvar",
+            "Kan pulcuğu",
+            "Plazma",
+            "Akyuvar"
+          ],
+          "answer": 3,
+          "explanation": "Akyuvarlar savunmada görevlidir.",
+          "difficulty": "EASY"
+        },
+        {
+          "body": "Parmağı kesilen bir kişide kanamanın durmasına en çok hangi yapı yardımcı olur?",
+          "options": [
+            "Kan pulcukları",
+            "Kapakçıklar",
+            "Atardamarlar",
+            "Alyuvarlar"
+          ],
+          "answer": 0,
+          "explanation": "Kan pulcukları pıhtılaşmada görev alır.",
+          "difficulty": "EASY"
+        },
+        {
+          "body": "Büyük kan dolaşımı kalbin hangi odacığından başlar?",
+          "options": [
+            "Sol karıncık",
+            "Sağ karıncık",
+            "Sol kulakçık",
+            "Sağ kulakçık"
+          ],
+          "answer": 0,
+          "explanation": "Oksijence zengin kan sol karıncıktan aorta pompalanır.",
+          "difficulty": "MEDIUM"
+        },
+        {
+          "body": "Küçük kan dolaşımı kalbin hangi odacığında sona erer?",
+          "options": [
+            "Sağ kulakçık",
+            "Sol kulakçık",
+            "Sol karıncık",
+            "Sağ karıncık"
+          ],
+          "answer": 1,
+          "explanation": "Akciğerden dönen kan sol kulakçığa gelir.",
+          "difficulty": "MEDIUM"
+        },
+        {
+          "body": "Kalpten akciğerlere kan götüren damar için hangisi doğrudur?",
+          "options": [
+            "Atardamardır ve oksijence fakir kan taşır.",
+            "Kılcal damardır ve oksijence zengin kan taşır.",
+            "Atardamardır ve oksijence zengin kan taşır.",
+            "Toplardamardır ve oksijence fakir kan taşır."
+          ],
+          "answer": 0,
+          "explanation": "Kalpten uzaklaştırdığı için atardamardır.",
+          "difficulty": "HARD"
+        },
+        {
+          "body": "Kalpteki kapakçıkların görevi nedir?",
+          "options": [
+            "Kanın geriye kaçmasını önlemek",
+            "Kanı süzmek",
+            "Kana oksijen eklemek",
+            "Mikrop üretmek"
+          ],
+          "answer": 0,
+          "explanation": "Kapakçıklar kanın tek yönde ilerlemesini sağlar.",
+          "difficulty": "EASY"
+        },
+        {
+          "body": "Koşan bir öğrencinin nabzının hızlanmasının nedeni hangisidir?",
+          "options": [
+            "Kan damarlarının kaybolması",
+            "Kalbin dinlenmeye geçmesi",
+            "Kasların oksijen ve besin ihtiyacının artması",
+            "Sindirimin tamamlanması"
+          ],
+          "answer": 2,
+          "explanation": "Kalp, artan ihtiyacı karşılamak için daha hızlı çalışır.",
+          "difficulty": "MEDIUM"
         }
       ],
-      "links": []
+      "links": [
+        {
+          "label": "Dolaşım Sistemi Laboratuvarı",
+          "href": "/animasyonlar/7/dolasim-sistemi-laboratuvari"
+        }
+      ]
     },
     {
       "slug": "solunum-sistemi",
@@ -281,23 +499,38 @@
       "sections": [
         {
           "type": "EXPLANATION",
+          "title": "🗺️ Sistemin haritası",
+          "bodyHtml": "<figure style='margin:14px auto;max-width:460px'><img src='/animasyonlar/solunum-3d/vucut.jpg' alt='Solunum sisteminin vücuttaki yeri' loading='lazy' style='width:100%;height:auto;border-radius:16px;margin:0'/><figcaption style='text-align:center'>Solunum sisteminin vücuttaki yeri</figcaption></figure>"
+        },
+        {
+          "type": "EXPLANATION",
           "title": "🌬️ Solunumun amacı",
           "bodyHtml": "<p>Hücrelerimiz besinlerden enerji elde ederken oksijene ihtiyaç duyar. Solunum sistemi havadaki oksijenin vücuda alınmasını ve hücrelerde oluşan karbondioksitin dışarı atılmasını sağlar. <strong>Soluk alıp verme</strong> ile hücresel solunum aynı olay değildir: Soluk alıp verme gazların taşınması, hücresel solunum ise hücrelerde enerji elde edilmesi sürecidir.</p><div style='background:#eff6ff;padding:14px;border-radius:14px;text-align:center'><div style='font-size:2.3rem'>🌬️ O₂ ➜ 🫁 ➜ 🩸</div><b>Oksijen akciğerlerden kana geçer.</b></div>"
         },
         {
           "type": "EXPLANATION",
           "title": "👃 Havanın izlediği yol",
-          "bodyHtml": "<p>Solunum sırasında hava sırasıyla burun, yutak, gırtlak, soluk borusu ve bronşlardan geçerek akciğerlere ulaşır. Burun havayı süzer, ısıtır ve nemlendirir. Soluk borusundaki kıkırdak halkalar hava yolunun açık kalmasına yardımcı olur.</p><div style='background:#f8fafc;padding:14px;border-radius:14px;text-align:center'><div style='font-size:1.8rem'>👃 ➜ 🗣️ ➜ 🛤️ ➜ 🌿 ➜ 🫁</div><b>Burun → Yutak → Gırtlak → Soluk borusu → Bronşlar → Akciğerler</b></div>"
+          "bodyHtml": "<p>Solunum sırasında hava sırasıyla burun, yutak, gırtlak, soluk borusu ve bronşlardan geçerek akciğerlere ulaşır. Burun havayı süzer, ısıtır ve nemlendirir. Soluk borusundaki kıkırdak halkalar hava yolunun açık kalmasına yardımcı olur.</p><div style='background:#f8fafc;padding:14px;border-radius:14px;text-align:center'><div style='font-size:1.8rem'>👃 ➜ 🗣️ ➜ 🛤️ ➜ 🌿 ➜ 🫁</div><b>Burun → Yutak → Gırtlak → Soluk borusu → Bronşlar → Akciğerler</b></div><figure style='margin:14px auto;max-width:460px'><img src='/animasyonlar/solunum-3d/burun.jpg' alt='Burun boşluğunun kesiti' loading='lazy' style='width:100%;height:auto;border-radius:16px;margin:0'/><figcaption style='text-align:center'>Burun boşluğunun kesiti</figcaption></figure>"
         },
         {
           "type": "EXPLANATION",
           "title": "🫁 Akciğerler ve alveoller",
-          "bodyHtml": "<p>Bronşlar akciğerlerin içinde daha ince bronşçuklara ayrılır. Bronşçukların uçlarında <strong>alveol</strong> adı verilen çok sayıda hava keseciği bulunur. Alveollerin çevresi kılcal damarlarla sarılıdır. Oksijen alveollerden kana, karbondioksit ise kandan alveollere geçer.</p><div style='background:#ecfdf5;padding:14px;border-radius:14px;text-align:center'><div style='font-size:2.2rem'>🫧 🫧 🫧</div><b>Alveoller: Gaz alışverişinin gerçekleştiği yüzey</b><p>Geniş yüzey alanı ve ince duvar, gaz alışverişini kolaylaştırır.</p></div>"
+          "bodyHtml": "<p>Bronşlar akciğerlerin içinde daha ince bronşçuklara ayrılır. Bronşçukların uçlarında <strong>alveol</strong> adı verilen çok sayıda hava keseciği bulunur. Alveollerin çevresi kılcal damarlarla sarılıdır. Oksijen alveollerden kana, karbondioksit ise kandan alveollere geçer.</p><div style='background:#ecfdf5;padding:14px;border-radius:14px;text-align:center'><div style='font-size:2.2rem'>🫧 🫧 🫧</div><b>Alveoller: Gaz alışverişinin gerçekleştiği yüzey</b><p>Geniş yüzey alanı ve ince duvar, gaz alışverişini kolaylaştırır.</p></div><figure style='margin:14px auto;max-width:460px'><img src='/animasyonlar/solunum-3d/akciger.jpg' alt='Soluk borusu, bronşlar ve akciğerler' loading='lazy' style='width:100%;height:auto;border-radius:16px;margin:0'/><figcaption style='text-align:center'>Soluk borusu, bronşlar ve akciğerler</figcaption></figure>"
         },
         {
           "type": "EXPLANATION",
           "title": "⬆️⬇️ Soluk alıp verme nasıl gerçekleşir?",
-          "bodyHtml": "<p><strong>Soluk alırken</strong> diyafram kasılır ve düzleşerek aşağı iner. Göğüs boşluğunun hacmi artar, akciğerlerdeki basınç azalır ve hava içeri girer.</p><p><strong>Soluk verirken</strong> diyafram gevşer ve kubbeleşerek yukarı çıkar. Göğüs boşluğunun hacmi azalır, akciğerlerdeki basınç artar ve hava dışarı çıkar.</p><div style='display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px'><div style='background:#dbeafe;padding:12px;border-radius:12px;text-align:center'><div style='font-size:2rem'>⬇️</div><b>Soluk alma</b><p>Diyafram kasılır, aşağı iner; göğüs hacmi artar.</p></div><div style='background:#fee2e2;padding:12px;border-radius:12px;text-align:center'><div style='font-size:2rem'>⬆️</div><b>Soluk verme</b><p>Diyafram gevşer, yukarı çıkar; göğüs hacmi azalır.</p></div></div>"
+          "bodyHtml": "<p><strong>Soluk alırken</strong> diyafram kasılır ve düzleşerek aşağı iner. Göğüs boşluğunun hacmi artar, akciğerlerdeki basınç azalır ve hava içeri girer.</p><p><strong>Soluk verirken</strong> diyafram gevşer ve kubbeleşerek yukarı çıkar. Göğüs boşluğunun hacmi azalır, akciğerlerdeki basınç artar ve hava dışarı çıkar.</p><div style='display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px'><div style='background:#dbeafe;padding:12px;border-radius:12px;text-align:center'><div style='font-size:2rem'>⬇️</div><b>Soluk alma</b><p>Diyafram kasılır, aşağı iner; göğüs hacmi artar.</p></div><div style='background:#fee2e2;padding:12px;border-radius:12px;text-align:center'><div style='font-size:2rem'>⬆️</div><b>Soluk verme</b><p>Diyafram gevşer, yukarı çıkar; göğüs hacmi azalır.</p></div></div><figure style='margin:14px auto;max-width:460px'><img src='/animasyonlar/solunum-3d/diyafram.jpg' alt='Diyafram: göğüs ve karın boşluğu arasındaki kas' loading='lazy' style='width:100%;height:auto;border-radius:16px;margin:0'/><figcaption style='text-align:center'>Diyafram: göğüs ve karın boşluğu arasındaki kas</figcaption></figure>"
+        },
+        {
+          "type": "EXPLANATION",
+          "title": "🎵 Yutak, gırtlak ve soluk borusu",
+          "bodyHtml": "<figure style='margin:14px auto;max-width:460px'><img src='/animasyonlar/solunum-3d/solukborusu.jpg' alt='Gırtlak, kıkırdak halkalı soluk borusu ve bronşlar' loading='lazy' style='width:100%;height:auto;border-radius:16px;margin:0'/><figcaption style='text-align:center'>Gırtlak, kıkırdak halkalı soluk borusu ve bronşlar</figcaption></figure><div style='overflow-x:auto'><table><thead><tr><th>Yapı</th><th>Görevi</th></tr></thead><tbody><tr><td>Yutak</td><td>Hem havanın hem besinin geçtiği ortak yol</td></tr><tr><td>Gırtlak</td><td>Ses telleri burada bulunur</td></tr><tr><td>Soluk borusu</td><td>Kıkırdak halkaları sayesinde açık kalır</td></tr><tr><td>Bronşlar</td><td>Havayı sağ ve sol akciğere iletir</td></tr></tbody></table></div><p>Yutkunurken <b>küçük dil ve gırtlak kapağı</b> besinin yanlış yola gitmesini önlemeye yardımcı olur.</p>"
+        },
+        {
+          "type": "EXPLANATION",
+          "title": "📊 Soluk alma ve verme karşılaştırması",
+          "bodyHtml": "<div style='overflow-x:auto'><table><thead><tr><th>Özellik</th><th>Soluk alma</th><th>Soluk verme</th></tr></thead><tbody><tr><td>Diyafram</td><td>Kasılır, düzleşir</td><td>Gevşer, kubbeleşir</td></tr><tr><td>Kaburgalar arası kaslar</td><td>Kaburgaları yukarı ve dışa çeker</td><td>Gevşer, kaburgalar iner</td></tr><tr><td>Göğüs boşluğu hacmi</td><td>Artar</td><td>Azalır</td></tr><tr><td>Akciğer içi basınç</td><td>Azalır</td><td>Artar</td></tr><tr><td>Havanın yönü</td><td>İçeri</td><td>Dışarı</td></tr></tbody></table></div>"
         },
         {
           "type": "IMPORTANT_INFO",
@@ -374,9 +607,98 @@
           "answer": 1,
           "explanation": "Soluk alıp verme gazların vücuda alınıp atılmasıdır; hücresel solunum hücrelerde enerji elde edilmesini sağlayan süreçtir.",
           "difficulty": "HARD"
+        },
+        {
+          "body": "Burnun solunumdaki görevlerinden biri değildir:",
+          "options": [
+            "Havayı ısıtmak",
+            "Havadaki karbondioksiti enerjiye çevirmek",
+            "Havayı süzmek",
+            "Havayı nemlendirmek"
+          ],
+          "answer": 1,
+          "explanation": "Burun havayı süzer, ısıtır ve nemlendirir.",
+          "difficulty": "EASY"
+        },
+        {
+          "body": "Havanın akciğerlere giderken izlediği yol hangisidir?",
+          "options": [
+            "Burun → Yutak → Gırtlak → Soluk borusu → Bronş → Bronşçuk → Alveol",
+            "Burun → Yutak → Gırtlak → Bronş → Soluk borusu → Bronşçuk → Alveol",
+            "Burun → Yutak → Soluk borusu → Gırtlak → Bronş → Alveol → Bronşçuk",
+            "Burun → Gırtlak → Yutak → Soluk borusu → Bronş → Bronşçuk → Alveol"
+          ],
+          "answer": 0,
+          "explanation": "Yutaktan sonra gırtlak ve soluk borusu gelir.",
+          "difficulty": "MEDIUM"
+        },
+        {
+          "body": "Soluk borusundaki kıkırdak halkaların görevi nedir?",
+          "options": [
+            "Besini sindirmek",
+            "Gaz alışverişi yapmak",
+            "Kanı pompalamak",
+            "Hava yolunun açık kalmasını sağlamak"
+          ],
+          "answer": 3,
+          "explanation": "Kıkırdak halkalar borunun kapanmasını önler.",
+          "difficulty": "EASY"
+        },
+        {
+          "body": "Alveollerde oksijen hangi yönde geçer?",
+          "options": [
+            "Kandan soluk borusuna",
+            "Alveolden kılcal damardaki kana",
+            "Alveolden mideye",
+            "Kandan alveole"
+          ],
+          "answer": 1,
+          "explanation": "Oksijen kana geçer, karbondioksit alveole geçer.",
+          "difficulty": "MEDIUM"
+        },
+        {
+          "body": "Soluk verme sırasında hangisi gerçekleşir?",
+          "options": [
+            "Akciğer içi basınç azalır.",
+            "Diyafram kasılıp düzleşir.",
+            "Kaburgalar yukarı ve dışa açılır.",
+            "Göğüs boşluğunun hacmi azalır."
+          ],
+          "answer": 3,
+          "explanation": "Diyafram gevşer, hacim azalır, basınç artar.",
+          "difficulty": "MEDIUM"
+        },
+        {
+          "body": "Balonlu akciğer modelinde alttaki lastik zar aşağı çekilince balonlar şişiyor. Zar hangi yapıyı temsil eder?",
+          "options": [
+            "Alveol",
+            "Soluk borusu",
+            "Diyafram",
+            "Bronş"
+          ],
+          "answer": 2,
+          "explanation": "Zarın aşağı inmesi diyaframın kasılmasını modeller.",
+          "difficulty": "HARD"
+        },
+        {
+          "body": "Alveollerin çok sayıda ve ince duvarlı olması neyi kolaylaştırır?",
+          "options": [
+            "Gaz alışverişini",
+            "İdrar depolanmasını",
+            "Besinlerin parçalanmasını",
+            "Ses oluşumunu"
+          ],
+          "answer": 0,
+          "explanation": "Geniş yüzey ve ince duvar alışverişi kolaylaştırır.",
+          "difficulty": "EASY"
         }
       ],
-      "links": []
+      "links": [
+        {
+          "label": "Solunum Sistemi 3D animasyonu",
+          "href": "/animasyonlar/7/solunum-sistemi-3d"
+        }
+      ]
     },
     {
       "slug": "bosaltim-sistemi",
@@ -400,23 +722,38 @@
       "sections": [
         {
           "type": "EXPLANATION",
+          "title": "🗺️ Sistemin haritası",
+          "bodyHtml": "<figure style='margin:14px auto;max-width:460px'><img src='/animasyonlar/bosaltim-3d/vucut.jpg' alt='Boşaltım sisteminin vücuttaki yeri' loading='lazy' style='width:100%;height:auto;border-radius:16px;margin:0'/><figcaption style='text-align:center'>Boşaltım sisteminin vücuttaki yeri</figcaption></figure><div style='display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px;margin:12px 0'><span style='border:2px solid #0d9488;border-radius:999px;padding:6px 12px;font-weight:700'>Böbrek</span><b>➜</b><span style='border:2px solid #0d9488;border-radius:999px;padding:6px 12px;font-weight:700'>Üreter</span><b>➜</b><span style='border:2px solid #0d9488;border-radius:999px;padding:6px 12px;font-weight:700'>İdrar kesesi</span><b>➜</b><span style='border:2px solid #0d9488;border-radius:999px;padding:6px 12px;font-weight:700'>Üretra</span></div>"
+        },
+        {
+          "type": "EXPLANATION",
           "title": "🧹 Boşaltım neden gereklidir?",
           "bodyHtml": "<p>Hücrelerde yaşamsal faaliyetler sonucunda atık maddeler oluşur. Bu maddelerin vücuttan uzaklaştırılması gerekir. <strong>Boşaltım</strong>, metabolizma sonucu oluşan atıkların ve fazla maddelerin vücuttan uzaklaştırılmasıdır. Böbrekler, deri ve akciğerler boşaltıma katkı sağlar.</p><div style='background:#eff6ff;padding:14px;border-radius:14px;text-align:center'><div style='font-size:2.3rem'>🩸 ➜ 🫘 ➜ 💧</div><b>Böbrekler kanı süzer ve idrar oluşumuna katkı sağlar.</b></div>"
         },
         {
           "type": "EXPLANATION",
           "title": "🫘 Böbrekler ve nefronlar",
-          "bodyHtml": "<p>İnsanlarda iki böbrek bulunur. Böbrekler kandaki üre gibi atıkların ve fazla su ile minerallerin uzaklaştırılmasına yardımcı olur. Böbreklerin temel görev birimi <strong>nefron</strong>dur. Nefronlarda kan süzülür; vücudun ihtiyacı olan bazı maddeler geri emilir ve idrarın oluşumu gerçekleşir.</p><div style='background:#f0fdf4;padding:14px;border-radius:14px;text-align:center'><div style='font-size:2.3rem'>🫘 🫘</div><b>Böbrekler: Kanın bileşimini düzenlemeye yardımcı olur.</b><p>Su ve mineral dengesi korunmasında önemli rol oynar.</p></div>"
+          "bodyHtml": "<p>İnsanlarda iki böbrek bulunur. Böbrekler kandaki üre gibi atıkların ve fazla su ile minerallerin uzaklaştırılmasına yardımcı olur. Böbreklerin temel görev birimi <strong>nefron</strong>dur. Nefronlarda kan süzülür; vücudun ihtiyacı olan bazı maddeler geri emilir ve idrarın oluşumu gerçekleşir.</p><div style='background:#f0fdf4;padding:14px;border-radius:14px;text-align:center'><div style='font-size:2.3rem'>🫘 🫘</div><b>Böbrekler: Kanın bileşimini düzenlemeye yardımcı olur.</b><p>Su ve mineral dengesi korunmasında önemli rol oynar.</p></div><figure style='margin:14px auto;max-width:460px'><img src='/animasyonlar/bosaltim-3d/bobrek.jpg' alt='Böbrekler, damarları ve üreterlerin başlangıcı' loading='lazy' style='width:100%;height:auto;border-radius:16px;margin:0'/><figcaption style='text-align:center'>Böbrekler, damarları ve üreterlerin başlangıcı</figcaption></figure>"
         },
         {
           "type": "EXPLANATION",
           "title": "💧 İdrarın izlediği yol",
-          "bodyHtml": "<p>Böbreklerde oluşan idrar, <strong>üreter</strong> adı verilen kanallarla idrar kesesine (mesaneye) taşınır. Mesanede bir süre depolanır ve <strong>üretra</strong> yoluyla vücuttan atılır.</p><div style='background:#f8fafc;padding:14px;border-radius:14px;text-align:center'><div style='font-size:1.8rem'>🫘 ➜〰️➜ 🫙 ➜ ⬇️</div><b>Böbrek → Üreter → Mesane → Üretra</b></div><p>Üreter idrarı böbrekten mesaneye taşır; üretra idrarın vücuttan çıkış yoludur. Bu iki yapı karıştırılmamalıdır.</p>"
+          "bodyHtml": "<p>Böbreklerde oluşan idrar, <strong>üreter</strong> adı verilen kanallarla idrar kesesine (mesaneye) taşınır. Mesanede bir süre depolanır ve <strong>üretra</strong> yoluyla vücuttan atılır.</p><div style='background:#f8fafc;padding:14px;border-radius:14px;text-align:center'><div style='font-size:1.8rem'>🫘 ➜〰️➜ 🫙 ➜ ⬇️</div><b>Böbrek → Üreter → Mesane → Üretra</b></div><p>Üreter idrarı böbrekten mesaneye taşır; üretra idrarın vücuttan çıkış yoludur. Bu iki yapı karıştırılmamalıdır.</p><figure style='margin:14px auto;max-width:460px'><img src='/animasyonlar/bosaltim-3d/ureter.jpg' alt='Üreterler ve idrar kesesi' loading='lazy' style='width:100%;height:auto;border-radius:16px;margin:0'/><figcaption style='text-align:center'>Üreterler ve idrar kesesi</figcaption></figure>"
         },
         {
           "type": "EXPLANATION",
           "title": "🌬️ Deri ve akciğerlerin boşaltıma katkısı",
           "bodyHtml": "<p>Boşaltım yalnızca böbreklerle gerçekleşmez. Akciğerler hücresel faaliyetler sonucu oluşan karbondioksiti ve bir miktar su buharını dışarı verir. Deri, terleme yoluyla su ve bazı tuzların uzaklaştırılmasına katkı sağlar. Bu nedenle boşaltım sistemi konusu, vücudun farklı organlarıyla birlikte değerlendirilir.</p><div style='display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px'><div style='background:#dbeafe;padding:12px;border-radius:12px;text-align:center'><div style='font-size:2rem'>🫁</div><b>Akciğer</b><p>Karbondioksit ve su buharı</p></div><div style='background:#fef3c7;padding:12px;border-radius:12px;text-align:center'><div style='font-size:2rem'>💦</div><b>Deri</b><p>Terle su ve tuz</p></div></div>"
+        },
+        {
+          "type": "EXPLANATION",
+          "title": "🫙 İdrar kesesi ve üretra",
+          "bodyHtml": "<figure style='margin:14px auto;max-width:460px'><img src='/animasyonlar/bosaltim-3d/mesane.jpg' alt='İdrar kesesinin kesiti' loading='lazy' style='width:100%;height:auto;border-radius:16px;margin:0'/><figcaption style='text-align:center'>İdrar kesesinin kesiti</figcaption></figure><p>İdrar kesesi kaslı ve esnek bir torbadır; idrarla doldukça genişler. İdrar, üretra yoluyla vücuttan atılır.</p>"
+        },
+        {
+          "type": "EXPLANATION",
+          "title": "🧪 İdrar nasıl oluşur?",
+          "bodyHtml": "<div style='display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px;margin:12px 0'><span style='border:2px solid #0d9488;border-radius:999px;padding:6px 12px;font-weight:700'>Kan böbreğe gelir</span><b>➜</b><span style='border:2px solid #0d9488;border-radius:999px;padding:6px 12px;font-weight:700'>Nefronda süzülür</span><b>➜</b><span style='border:2px solid #0d9488;border-radius:999px;padding:6px 12px;font-weight:700'>Yararlı maddeler geri emilir</span><b>➜</b><span style='border:2px solid #0d9488;border-radius:999px;padding:6px 12px;font-weight:700'>İdrar oluşur</span></div><div style='overflow-x:auto'><table><thead><tr><th>Madde</th><th>Sağlıklı bir kişide ne olur?</th></tr></thead><tbody><tr><td>Glikoz</td><td>Süzülür, tamamı geri emilir</td></tr><tr><td>Su</td><td>Büyük kısmı geri emilir</td></tr><tr><td>Üre</td><td>Önemli bölümü idrarla atılır</td></tr><tr><td>Kan hücreleri ve büyük proteinler</td><td>Normalde süzülmez</td></tr></tbody></table></div>"
         },
         {
           "type": "IMPORTANT_INFO",
@@ -497,9 +834,98 @@
           "answer": 0,
           "explanation": "Akciğerler karbondioksit ve su buharını dışarı vererek boşaltıma katkı sağlar.",
           "difficulty": "MEDIUM"
+        },
+        {
+          "body": "İdrarın oluşumundan atılmasına kadar doğru sıra hangisidir?",
+          "options": [
+            "Böbrek → Üreter → İdrar kesesi → Üretra",
+            "Üreter → Böbrek → İdrar kesesi → Üretra",
+            "Böbrek → İdrar kesesi → Üreter → Üretra",
+            "Böbrek → Üretra → İdrar kesesi → Üreter"
+          ],
+          "answer": 0,
+          "explanation": "Üreter keseye taşır, üretra dışarı atar.",
+          "difficulty": "EASY"
+        },
+        {
+          "body": "İdrarın geçici olarak depolandığı yapı hangisidir?",
+          "options": [
+            "İdrar kesesi",
+            "Safra kesesi",
+            "Üreter",
+            "Nefron"
+          ],
+          "answer": 0,
+          "explanation": "İdrar mesanede birikir.",
+          "difficulty": "EASY"
+        },
+        {
+          "body": "Sağlıklı bir kişinin idrarında normalde bulunması beklenmeyen madde hangisidir?",
+          "options": [
+            "Üre",
+            "Su",
+            "Tuz",
+            "Glikoz"
+          ],
+          "answer": 3,
+          "explanation": "Glikoz nefronda geri emilir.",
+          "difficulty": "MEDIUM"
+        },
+        {
+          "body": "Sıcak bir günde çok terleyen ve az su içen bir kişinin idrarı için en olası durum hangisidir?",
+          "options": [
+            "Tamamen glikozdan oluşur.",
+            "Miktarı azalır ve rengi koyulaşır.",
+            "Kalın bağırsakta oluşmaya başlar.",
+            "Miktarı artar ve rengi açılır."
+          ],
+          "answer": 1,
+          "explanation": "Vücut suyu korumak için daha az ve yoğun idrar oluşturur.",
+          "difficulty": "HARD"
+        },
+        {
+          "body": "Terleme ile boşaltıma katkı sağlayan organ hangisidir?",
+          "options": [
+            "Pankreas",
+            "Kalp",
+            "Deri",
+            "Mide"
+          ],
+          "answer": 2,
+          "explanation": "Terle su ve tuz atılır.",
+          "difficulty": "EASY"
+        },
+        {
+          "body": "Akciğerlerin boşaltıma katkısı hangisidir?",
+          "options": [
+            "İdrar depolamak",
+            "Dışkıyı şekillendirmek",
+            "Karbondioksit ve su buharını dışarı vermek",
+            "Safra üretmek"
+          ],
+          "answer": 2,
+          "explanation": "Soluk verirken bu atıklar uzaklaştırılır.",
+          "difficulty": "MEDIUM"
+        },
+        {
+          "body": "Aşağıdakilerden hangisi böbrek sağlığını olumsuz etkileyebilir?",
+          "options": [
+            "Doktora danışmadan sık ilaç kullanmak",
+            "Tuz tüketimine dikkat etmek",
+            "Dengeli beslenmek",
+            "Yeterli su içmek"
+          ],
+          "answer": 0,
+          "explanation": "Bilinçsiz ilaç kullanımı böbreklere zarar verebilir.",
+          "difficulty": "EASY"
         }
       ],
-      "links": []
+      "links": [
+        {
+          "label": "Boşaltım Sistemi 3D animasyonu",
+          "href": "/animasyonlar/7/bosaltim-sistemi-3d"
+        }
+      ]
     },
     {
       "slug": "sistem-sagligi-bagis-ve-bagimlilik",
@@ -540,6 +966,21 @@
           "type": "EXPLANATION",
           "title": "🚭 Bağımlılık ve sağlıklı karar verme",
           "bodyHtml": "<p>Bağımlılık, kişinin bir maddeyi kullanma veya bir davranışı sürdürme isteğini kontrol etmekte zorlanması ve bunun yaşamını olumsuz etkilemesidir. Tütün ürünleri, alkol ve diğer zararlı maddeler sağlık üzerinde ciddi riskler oluşturabilir. Teknoloji ve dijital oyunların kontrolsüz kullanımı da günlük yaşam, uyku, öğrenme ve sosyal ilişkileri olumsuz etkileyebilir.</p><p>Riskli bir durumla karşılaşıldığında güvenilir bir yetişkinden, okul rehberlik servisinden veya sağlık uzmanından destek istemek önemlidir. Yardım istemek güçlü ve doğru bir davranıştır.</p>"
+        },
+        {
+          "type": "EXPLANATION",
+          "title": "🩺 Sistem sistem koruyucu davranışlar",
+          "bodyHtml": "<div style='display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:12px 0'><div style='border:2px solid #0d9488;border-radius:14px;padding:12px;text-align:center'><div style='font-size:2rem'>🥦</div><b>Sindirim</b><p>Lifli beslen, iyi çiğne, ellerini yıka.</p></div><div style='border:2px solid #0d9488;border-radius:14px;padding:12px;text-align:center'><div style='font-size:2rem'>❤️</div><b>Dolaşım</b><p>Hareket et; aşırı yağ ve tuzdan kaçın.</p></div><div style='border:2px solid #0d9488;border-radius:14px;padding:12px;text-align:center'><div style='font-size:2rem'>🫁</div><b>Solunum</b><p>Dumandan uzak dur, ortamı havalandır.</p></div><div style='border:2px solid #0d9488;border-radius:14px;padding:12px;text-align:center'><div style='font-size:2rem'>🫘</div><b>Boşaltım</b><p>Yeterli su iç, idrarını uzun süre tutma.</p></div></div><figure style='margin:14px auto;max-width:460px'><img src='/animasyonlar/sindirim-3d/vucut.jpg' alt='Sistemler aynı vücutta birlikte çalışır' loading='lazy' style='width:100%;height:auto;border-radius:16px;margin:0'/><figcaption style='text-align:center'>Sistemler aynı vücutta birlikte çalışır</figcaption></figure>"
+        },
+        {
+          "type": "EXPLANATION",
+          "title": "🔗 Dört sistem birlikte nasıl çalışır?",
+          "bodyHtml": "<div style='overflow-x:auto'><table><thead><tr><th>Sistem</th><th>Diğerlerine katkısı</th></tr></thead><tbody><tr><td>Sindirim</td><td>Besinlerin yapı taşlarını kana kazandırır</td></tr><tr><td>Solunum</td><td>Kana oksijen sağlar, karbondioksiti uzaklaştırır</td></tr><tr><td>Dolaşım</td><td>Maddeleri hücrelere ve organlara taşır</td></tr><tr><td>Boşaltım</td><td>Kandaki atıkları uzaklaştırır</td></tr></tbody></table></div>"
+        },
+        {
+          "type": "EXPLANATION",
+          "title": "📋 Kan ve organ bağışı: Temel bilgiler",
+          "bodyHtml": "<ul><li>Türkiye’de kan bağışı Türk Kızılay aracılığıyla yapılabilir.</li><li>Genel olarak 18–65 yaş arasında, sağlık koşulları uygun kişiler kan bağışçısı olabilir.</li><li>Organ bağışı beyanı için 18 yaşını doldurmuş ve akli dengesi yerinde olmak gerekir.</li><li>Organ bağışı için sağlık kuruluşlarına başvurulabilir.</li></ul>"
         },
         {
           "type": "IMPORTANT_INFO",
@@ -616,6 +1057,90 @@
           "answer": 1,
           "explanation": "Organ bağışı tıbbi ve hukuki boyutları olan bir konudur; resmî ve yetkili kaynaklar esas alınmalıdır.",
           "difficulty": "MEDIUM"
+        },
+        {
+          "body": "Dolaşım sistemi sağlığını destekleyen davranış hangisidir?",
+          "options": [
+            "Uykusuz kalmak",
+            "Çok tuzlu beslenmek",
+            "Sürekli hareketsiz kalmak",
+            "Düzenli fiziksel aktivite yapmak"
+          ],
+          "answer": 3,
+          "explanation": "Hareket kalp ve damar sağlığını destekler.",
+          "difficulty": "EASY"
+        },
+        {
+          "body": "Sigara dumanından uzak durmak öncelikle hangi sistemleri korur?",
+          "options": [
+            "Yalnızca sindirim",
+            "Solunum ve dolaşım",
+            "Hiçbir sistemi",
+            "Yalnızca boşaltım"
+          ],
+          "answer": 1,
+          "explanation": "Duman akciğerlere ve kalp-damar sağlığına zarar verir.",
+          "difficulty": "EASY"
+        },
+        {
+          "body": "Türkiye’de kan bağışı için başvurulabilecek kurum hangisidir?",
+          "options": [
+            "Türk Kızılay",
+            "Marketler",
+            "Yetkisiz internet siteleri",
+            "Spor kulüpleri"
+          ],
+          "answer": 0,
+          "explanation": "Kan bağışı Kızılay kan bağışı noktalarında yapılabilir.",
+          "difficulty": "EASY"
+        },
+        {
+          "body": "Organ bağışı beyanında bulunmak için hangisi gereklidir?",
+          "options": [
+            "Ücret ödemek",
+            "Sporcu olmak",
+            "18 yaşını doldurmuş ve akli dengesi yerinde olmak",
+            "Belirli bir meslekte çalışmak"
+          ],
+          "answer": 2,
+          "explanation": "Yasal koşul yaş ve akli yeterliliktir.",
+          "difficulty": "MEDIUM"
+        },
+        {
+          "body": "Arkadaşı sigara teklif eden bir öğrencinin en doğru davranışı hangisidir?",
+          "options": [
+            "Kimseye söylemeden kabul etmek",
+            "Başkalarına da önermek",
+            "Kararlı biçimde hayır demek ve gerekirse güvendiği bir yetişkinle konuşmak",
+            "Bir kez denemek"
+          ],
+          "answer": 2,
+          "explanation": "Akran baskısına karşı sağlıklı karar korunmalıdır.",
+          "difficulty": "MEDIUM"
+        },
+        {
+          "body": "Uyku saatlerini aksatacak kadar oyun oynayan bir öğrenci için en uygun çözüm hangisidir?",
+          "options": [
+            "Süre planı yapmak ve gerekirse rehberlik servisinden destek almak",
+            "Derslere gitmemek",
+            "Daha geç saatlere kadar oynamak",
+            "Arkadaşlarıyla görüşmeyi bırakmak"
+          ],
+          "answer": 0,
+          "explanation": "Teknoloji kullanımında denge ve destek önemlidir.",
+          "difficulty": "MEDIUM"
+        },
+        {
+          "body": "Solunumla alınan oksijenin ve sindirilen besinlerin hücrelere ulaşmasını sağlayan sistem hangisidir?",
+          "options": [
+            "Solunum sistemi",
+            "Boşaltım sistemi",
+            "Sindirim sistemi",
+            "Dolaşım sistemi"
+          ],
+          "answer": 3,
+          "explanation": "Taşıma görevi dolaşım sistemine aittir.",
+          "difficulty": "HARD"
         }
       ],
       "links": []
