@@ -7,6 +7,8 @@ import { apiFetch } from "@/lib/api";
 import { UnitSummary, TopicSummary } from "@/types/curriculum";
 import { getStaticUnit } from "@/lib/maarifContent";
 import { MaddeEndustriNotes } from "@/components/topic/MaddeEndustriNotes";
+import { TopicActivities } from "@/components/topic/TopicActivities";
+import { BASINC_ETKINLIK } from "@/content/etkinlikler-8-basinc";
 import { BasincNotes } from "@/components/topic/BasincNotes";
 import { DnaGenetikNotes } from "@/components/topic/DnaGenetikNotes";
 import { MevsimIklimNotes } from "@/components/topic/MevsimIklimNotes";
@@ -83,6 +85,7 @@ export default async function UnitPage({ params }: { params: { level: string; un
         </div>
         {level === 8 && params.unitSlug === "madde-ve-endustri" && <MaddeEndustriNotes />}
         {level === 8 && params.unitSlug === "basinc" && <BasincNotes />}
+        {level === 8 && params.unitSlug === "basinc" && <div className="mt-8"><h2 className="mb-4 font-display text-2xl font-bold">🎯 Katı, Sıvı ve Gaz Basıncı Etkinlikleri</h2><TopicActivities data={BASINC_ETKINLIK} title="8. Sınıf Basınç" /></div>}
         {level === 8 && params.unitSlug === "dna-ve-genetik-kod" && <DnaGenetikNotes />}
         {level === 8 && params.unitSlug === "mevsimler-ve-iklim" && <MevsimIklimNotes />}
         {level === 8 && params.unitSlug === "besin-zinciri-ve-enerji-akisi" && <BesinZinciriNotes />}
