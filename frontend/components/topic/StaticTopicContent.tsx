@@ -4,6 +4,7 @@ import { useState } from "react";
 import { TopicActivities } from "@/components/topic/TopicActivities";
 import { ETKINLIKLER } from "@/content/etkinlikler-7-unite-3";
 import { StaticQuiz } from "@/components/topic/StaticQuiz";
+import { SINIR_SISTEMI_ETKINLIK } from "@/content/etkinlikler-6-sinir-sistemi";
 
 export function StaticTopicContent({ level, unitSlug, unitTitle, topic }: { level:number; unitSlug:string; unitTitle:string; topic:any }) {
   const [showQuestions,setShowQuestions]=useState(false);
@@ -15,6 +16,7 @@ export function StaticTopicContent({ level, unitSlug, unitTitle, topic }: { leve
     <section className="mx-auto max-w-4xl space-y-6 px-4 py-10 sm:px-6 lg:px-8">
       {topic.sections.map((section:any,i:number)=><article key={i} className="rounded-2xl border border-lab-paperLine bg-white p-5 shadow-sm dark:border-white/10 dark:bg-lab-inkSoft sm:p-7"><h2 className="mb-4 text-xl font-bold">{section.title}</h2><div className="prose prose-sm max-w-none dark:prose-invert" dangerouslySetInnerHTML={{__html:section.bodyHtml}} /></article>)}
       {unitSlug==="vucudumuzdaki-sistemler"&&ETKINLIKLER[topic.slug]&&<TopicActivities key={topic.slug} data={ETKINLIKLER[topic.slug]} title={topic.title}/>}
+      {level===6&&unitSlug==="canlilarda-sistemler"&&topic.slug==="sinir-sistemi"&&<TopicActivities key={topic.slug} data={SINIR_SISTEMI_ETKINLIK} title={topic.title}/>}
       <article className="rounded-2xl border border-beaker/20 bg-beaker/5 p-5 sm:p-7"><h2 className="text-xl font-bold">🧪 {topic.activity.title}</h2><p className="mt-3"><strong>Gerekli malzemeler:</strong> {topic.activity.materials}</p><p className="mt-2"><strong>Uygulama:</strong> {topic.activity.steps}</p><p className="mt-2 text-sm"><strong>Güvenlik:</strong> {topic.activity.safetyNotes}</p></article>
       {topic.outcome?.details?.length>0&&<article className="rounded-2xl border border-lab-paperLine p-5"><h2 className="font-bold">Bu konuda öğreneceklerin</h2><ul className="mt-3 list-disc space-y-2 pl-5">{topic.outcome.details.map((d:string,i:number)=><li key={i}>{d}</li>)}</ul></article>}
       {unitSlug==="vucudumuzdaki-sistemler"&&<div className="grid gap-3">{topic.links.map((l:{label:string;href:string})=><Link key={l.href} href={l.href} className="flex justify-center rounded-2xl border-2 border-beaker px-5 py-4 text-center font-bold text-beaker-dark">🎬 {l.label} →</Link>)}<button type="button" onClick={()=>setShowQuestions(true)} className="rounded-2xl bg-beaker px-5 py-4 font-bold text-white">✏️ Bu Konudan {topic.quiz.length} Soru Çöz</button></div>}
