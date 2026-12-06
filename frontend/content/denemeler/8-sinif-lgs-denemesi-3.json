@@ -1,0 +1,376 @@
+{
+  "id": "8-sinif-lgs-denemesi-3",
+  "slug": "8-sinif-lgs-denemesi-3",
+  "title": "LGS Denemesi 3",
+  "description": "FenveBilimKulübü LGS Denemesi 3: Mevsimler ve İklim, DNA ve Genetik Kod ile Basınç ünitelerinden 20 görselli yeni nesil soru.",
+  "classLevel": 8,
+  "durationMin": 40,
+  "units": [
+    "Mevsimler ve İklim",
+    "DNA ve Genetik Kod",
+    "Basınç"
+  ],
+  "source": "FenveBilimKulübü 8. Sınıf LGS Denemesi 3",
+  "questions": [
+    {
+      "no": 1,
+      "unit": "Mevsimler ve İklim",
+      "outcome": "",
+      "skill": "",
+      "scenario": "",
+      "image": "/denemeler/8-lgs-3/q01.webp",
+      "imageAlt": "Gölge boyu grafiği",
+      "stem": "Grafiğe göre aşağıdakilerden hangisine ulaşılamaz?",
+      "options": [
+        "Güneş ışınları 21 Haziran’da en büyük açıyla gelir.",
+        "Birim yüzeye en fazla ısı 21 Haziran’da düşer.",
+        "21 Aralık’ta gündüz süresi en kısadır.",
+        "21 Mart ve 21 Haziran’da Güneş ışınlarının geliş açısı aynıdır."
+      ],
+      "answer": 2,
+      "explanation": "Gölge boyu Güneş ışınlarının geliş açısıyla ilgilidir; gölge ne kadar kısaysa ışınlar o kadar dik gelir. Gündüz süresi ise grafikten çıkarılamaz."
+    },
+    {
+      "no": 2,
+      "unit": "DNA ve Genetik Kod",
+      "outcome": "",
+      "skill": "",
+      "scenario": "",
+      "image": "/denemeler/8-lgs-3/q02.webp",
+      "imageAlt": "Kromozom, DNA, gen ve nükleotit şeması",
+      "stem": "Bu yapılarla ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+      "options": [
+        "K, DNA’nın yapı birimidir.",
+        "L, kalıtsal özellikleri belirleyen bölgedir.",
+        "M, bir canlının belirli bir özelliğini şifreleyen gendir.",
+        "N, kromozomun eşlenmesiyle oluşur."
+      ],
+      "answer": 2,
+      "explanation": "K kromozom, L DNA, M gen, N nükleotittir. Gen, belirli bir özelliği şifreleyen DNA parçasıdır."
+    },
+    {
+      "no": 3,
+      "unit": "Basınç",
+      "outcome": "",
+      "skill": "",
+      "scenario": "",
+      "image": "/denemeler/8-lgs-3/q03.webp",
+      "imageAlt": "Farklı şekilli iki kap",
+      "stem": "Buna göre kapların tabanındaki sıvı basınçları ile ilgili aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "K kabının tabanındaki sıvı basıncı daha büyüktür.",
+        "L kabının tabanındaki sıvı basıncı daha büyüktür.",
+        "Her iki kabın tabanındaki sıvı basıncı eşittir.",
+        "Sıvı basıncı kabın şekline ve taban alanına bağlıdır."
+      ],
+      "answer": 2,
+      "explanation": "Sıvı basıncı, sıvının yoğunluğuna ve derinliğine bağlıdır. Sıvı aynı ve yükseklik h aynı olduğundan basınçlar eşittir."
+    },
+    {
+      "no": 4,
+      "unit": "Mevsimler ve İklim",
+      "outcome": "",
+      "skill": "",
+      "scenario": "Güneş ışınlarının geliş açısı, birim yüzeye düşen ısı miktarını ve aynı cisim için oluşan gölge boyunu etkiler.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Güneş ışınlarının geliş açısı ve Dünya’nın konumu dikkate alındığında aşağıdakilerden hangisi yanlıştır?",
+      "options": [
+        "Güneş ışınlarının geliş açısı büyüdükçe gölge boyu uzar.",
+        "Dönenceler üzerinde yılda bir kez Güneş ışınları başucundan (90°) gelir.",
+        "21 Aralık’ta Oğlak Dönencesi’nde Güneş ışınları 90° ile gelir.",
+        "Güneş ışınları en eğik açıyla kutup bölgelerine gelir."
+      ],
+      "answer": 0,
+      "explanation": "Geliş açısı büyüdükçe ışınlar daha dik gelir ve gölge boyu kısalır. Bu yüzden A seçeneği yanlıştır."
+    },
+    {
+      "no": 5,
+      "unit": "Mevsimler ve İklim",
+      "outcome": "",
+      "skill": "",
+      "scenario": "",
+      "image": "/denemeler/8-lgs-3/q05.webp",
+      "imageAlt": "Hava olayları ve iklim örnekleri",
+      "stem": "Buna göre iklim ve hava olaylarıyla ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+      "options": [
+        "Hava olayları, uzun yılların ortalama verilerine dayanır.",
+        "İklim, gün içinde sık sık değişir.",
+        "İklim, bir bölgede beklenen hava olaylarının genel özelliğidir.",
+        "Hava olayları sadece sıcaklık değişimini içerir."
+      ],
+      "answer": 2,
+      "explanation": "İklim uzun yılların ortalamasına dayanan genel özelliktir. Hava olayları kısa süreli ve değişkendir."
+    },
+    {
+      "no": 6,
+      "unit": "Basınç",
+      "outcome": "",
+      "skill": "",
+      "scenario": "",
+      "image": "/denemeler/8-lgs-3/q06.webp",
+      "imageAlt": "Farklı yüksekliklerde açık hava basıncı",
+      "stem": "Buna göre açık hava basıncının yükseklikle değişimiyle ilgili çıkarımlardan hangisi yanlıştır?",
+      "options": [
+        "Yükseldikçe açık hava basıncı azalır.",
+        "En yüksek basınç A noktasındadır.",
+        "A ile B noktaları arasındaki basınç farkı ≈ 163 hPa’dır.",
+        "C noktasındaki açık hava basıncı, B noktasına göre daha fazladır."
+      ],
+      "answer": 3,
+      "explanation": "Yükseldikçe açık hava basıncı azalır. C noktası (700 hPa) B noktasından (850 hPa) daha yüksektedir; basıncı B’den azdır."
+    },
+    {
+      "no": 7,
+      "unit": "DNA ve Genetik Kod",
+      "outcome": "",
+      "skill": "",
+      "scenario": "",
+      "image": "/denemeler/8-lgs-3/q07.webp",
+      "imageAlt": "Canlı türlerinin kromozom sayıları tablosu",
+      "stem": "Tablodaki bilgilerden hareketle kromozom sayısıyla ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+      "options": [
+        "Kromozom sayısı, canlının gelişmişliği arttıkça mutlaka artar.",
+        "Her canlı türünün kromozom sayısı farklıdır.",
+        "Kromozom sayısı, bir türdeki birey sayısına göre değişir.",
+        "Kromozom sayısı, canlının büyüklüğüyle doğru orantılıdır."
+      ],
+      "answer": 1,
+      "explanation": "Tabloda her türün kromozom sayısı farklıdır. Sayı, gelişmişlik veya büyüklükle doğru orantılı değildir (köpek 78, insan 46)."
+    },
+    {
+      "no": 8,
+      "unit": "Basınç",
+      "outcome": "",
+      "skill": "",
+      "scenario": "",
+      "image": "/denemeler/8-lgs-3/q08.webp",
+      "imageAlt": "Farklı yerleştirilmiş tuğlalar ve basınç değerleri",
+      "stem": "Buna göre katı basıncının yüzey alanına bağlı değişimiyle ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+      "options": [
+        "Yüzey alanı arttıkça basınç artar.",
+        "Yüzey alanı azaldıkça basınç artar.",
+        "I ve II’deki basınçlar eşittir.",
+        "Basınç, cismin ağırlığına bağlı değildir."
+      ],
+      "answer": 1,
+      "explanation": "Ağırlık sabitken yüzey alanı azaldıkça katı basıncı artar (P = F / A)."
+    },
+    {
+      "no": 9,
+      "unit": "DNA ve Genetik Kod",
+      "outcome": "",
+      "skill": "",
+      "scenario": "",
+      "image": "/denemeler/8-lgs-3/q09.webp",
+      "imageAlt": "Kerem ve Emre hikâyesi",
+      "stem": "Buna göre aşağıdaki ifadelerden hangisi doğrudur?",
+      "options": [
+        "Kerem’deki çillilik modifikasyona, Emre’deki ten koyulaşması mutasyona örnektir.",
+        "Emre’deki ten koyulaşması modifikasyona örnektir ve kalıcı değildir.",
+        "Kerem’deki çillilik çevre etkisiyle sonradan oluşmuştur.",
+        "Modifikasyonlar kalıcıdır ve nesilden nesile aktarılır."
+      ],
+      "answer": 1,
+      "explanation": "Güneş’in etkisiyle oluşan ten koyulaşması çevre etkisiyle olan, kalıtsal olmayan ve geçici bir değişimdir (modifikasyon). Çillilik doğuştandır."
+    },
+    {
+      "no": 10,
+      "unit": "Basınç",
+      "outcome": "",
+      "skill": "",
+      "scenario": "",
+      "image": "/denemeler/8-lgs-3/q10.webp",
+      "imageAlt": "Katı basıncını artıran ve azaltan örnekler",
+      "stem": "Buna göre verilen örneklerden hangileri katı basıncını azaltmaya yöneliktir?",
+      "options": [
+        "I ve II",
+        "I ve III",
+        "II ve IV",
+        "I, III ve IV"
+      ],
+      "answer": 3,
+      "explanation": "Yüzey alanını artırmak katı basıncını azaltır. I, III ve IV’te yüzey alanı artırılmıştır. Çivinin ucunu sivri yapmak yüzey alanını küçülterek basıncı artırır."
+    },
+    {
+      "no": 11,
+      "unit": "Basınç",
+      "outcome": "",
+      "skill": "",
+      "scenario": "",
+      "image": "/denemeler/8-lgs-3/q11.webp",
+      "imageAlt": "A ve B şehirleri, basınç ve rüzgâr yönü",
+      "stem": "Buna göre aşağıdaki ifadelerden hangisi doğrudur?",
+      "options": [
+        "A şehri alçak basınç, B şehri yüksek basınç alanıdır.",
+        "Rüzgâr, B şehrinden A şehrine doğru eser.",
+        "A şehrinde hava genellikle açık ve güneşliyken, B şehrinde bulutlu ve yağışlıdır.",
+        "Basınç farkı oluşmasının nedeni, B şehrinin deniz seviyesinden daha yüksek olmasıdır."
+      ],
+      "answer": 2,
+      "explanation": "A (1020 hPa) yüksek, B (996 hPa) alçak basınçlıdır. Rüzgâr yüksek basınçtan alçak basınca eser; A’da hava açık, B’de bulutlu ve yağışlıdır."
+    },
+    {
+      "no": 12,
+      "unit": "Basınç",
+      "outcome": "",
+      "skill": "",
+      "scenario": "",
+      "image": "/denemeler/8-lgs-3/q12.webp",
+      "imageAlt": "Hidrolik pres sistemi",
+      "stem": "Buna göre sistemle ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+      "options": [
+        "Büyük pistona etki eden kuvvet 100 N’dur.",
+        "Sıvı, uygulanan basıncı her yöne aynı büyüklükte iletir.",
+        "Küçük pistona daha büyük kuvvet uygulanırsa büyük pistondaki kuvvet azalır.",
+        "Pascal prensibi, yalnızca gazlar için geçerlidir."
+      ],
+      "answer": 1,
+      "explanation": "Pascal prensibine göre sıvılar basıncı her yöne aynen iletir. Büyük pistondaki kuvvet F₂ = 100 × 25 / 5 = 500 N’dur; kuvvet büyük pistonda artar."
+    },
+    {
+      "no": 13,
+      "unit": "Basınç",
+      "outcome": "",
+      "skill": "",
+      "scenario": "",
+      "image": "/denemeler/8-lgs-3/q13.webp",
+      "imageAlt": "K, L ve M cıva boruları",
+      "stem": "Bu deneyle ilgili aşağıdaki çıkarımlardan hangisi doğrudur?",
+      "options": [
+        "Açık hava basıncı, cıvayı her üç boruda da 76 cm yüksekliğinde dengede tutar.",
+        "Borunun şekli değiştiğinde açık hava basıncı da değişir.",
+        "Cıva yüksekliği, yalnızca borunun kalınlığına bağlıdır.",
+        "En fazla basınç, M borusunda etki eder."
+      ],
+      "answer": 0,
+      "explanation": "Cıva yüksekliği borunun şekline, eğimine ve kalınlığına bağlı değildir; açık hava basıncı üç boruda da cıvayı 76 cm’de dengede tutar."
+    },
+    {
+      "no": 14,
+      "unit": "DNA ve Genetik Kod",
+      "outcome": "",
+      "skill": "",
+      "scenario": "",
+      "image": "/denemeler/8-lgs-3/q14.webp",
+      "imageAlt": "Gen aktarımı, gen tedavisi ve biyoteknolojik ürün",
+      "stem": "Buna göre biyoteknoloji ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+      "options": [
+        "Gen aktarımı ile canlılara istenilen özellik kazandırılabilir.",
+        "Gen tedavisi, kalıtsal hastalıkların tedavisinde kullanılır.",
+        "Biyoteknoloji ürünleri sağlık, tarım ve gıda alanlarında kullanılabilir.",
+        "Gen aktarımı yalnızca aynı tür canlılar arasında yapılabilir."
+      ],
+      "answer": 3,
+      "explanation": "Gen aktarımı farklı türler arasında da yapılabilir (ör. zararlı böceklere dayanıklı mısır)."
+    },
+    {
+      "no": 15,
+      "unit": "DNA ve Genetik Kod",
+      "outcome": "",
+      "skill": "",
+      "scenario": "",
+      "image": "/denemeler/8-lgs-3/q15.webp",
+      "imageAlt": "Kutup ayısı, kaktüs ve deve adaptasyonları",
+      "stem": "Bu örneklerden hareketle adaptasyonla ilgili aşağıdakilerden hangisi söylenemez?",
+      "options": [
+        "Adaptasyonlar, canlıların hayatta kalma şansını artırır.",
+        "Adaptasyonlar, bulunduğu çevre koşullarına göre farklılık gösterebilir.",
+        "Adaptasyonlar, sonradan ortaya çıkar ve tüm bireylerde kısa sürede gelişir.",
+        "Adaptasyonlar, kalıtsal olup nesilden nesile aktarılır."
+      ],
+      "answer": 2,
+      "explanation": "Adaptasyonlar uzun zaman içinde oluşan kalıtsal özelliklerdir; kısa sürede tüm bireylerde gelişmez."
+    },
+    {
+      "no": 16,
+      "unit": "DNA ve Genetik Kod",
+      "outcome": "",
+      "skill": "",
+      "scenario": "",
+      "image": "/denemeler/8-lgs-3/q16.webp",
+      "imageAlt": "A ve B ortamlarındaki güve kelebekleri",
+      "stem": "Buna göre doğal seçilimle ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+      "options": [
+        "A ortamında koyu renkli bireylerin sayısı zamanla artar.",
+        "B ortamında açık renkli bireylerin hayatta kalma şansı daha fazladır.",
+        "Ortam koşullarına daha iyi uyum sağlayan bireyler yaşamını sürdürerek genlerini aktarır.",
+        "Doğal seçilim, canlıların genetik yapısında ani ve rastgele değişikliklere neden olur."
+      ],
+      "answer": 2,
+      "explanation": "Doğal seçilimde ortama uygun bireyler hayatta kalır ve genlerini sonraki nesillere aktarır."
+    },
+    {
+      "no": 17,
+      "unit": "DNA ve Genetik Kod",
+      "outcome": "",
+      "skill": "",
+      "scenario": "",
+      "image": "/denemeler/8-lgs-3/q17.webp",
+      "imageAlt": "Mm × Mm bezelye çaprazlaması",
+      "stem": "Buna göre oluşan yavru bezelyelerle ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+      "options": [
+        "Yavruların tamamı mor çiçekli olur.",
+        "Mor çiçekli olma olasılığı %75’tir.",
+        "Beyaz çiçekli olma olasılığı %75’tir.",
+        "Mor ve beyaz çiçekli bireylerin sayısı eşittir."
+      ],
+      "answer": 1,
+      "explanation": "Çaprazlama sonucu MM, Mm, Mm, mm oluşur. 3 mor çiçekli, 1 beyaz çiçekli olduğundan mor olasılığı %75’tir."
+    },
+    {
+      "no": 18,
+      "unit": "Mevsimler ve İklim",
+      "outcome": "",
+      "skill": "",
+      "scenario": "",
+      "image": "/denemeler/8-lgs-3/q18.webp",
+      "imageAlt": "Doğal sera etkisi şeması",
+      "stem": "Buna göre doğal sera etkisiyle ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+      "options": [
+        "Zararlı bir olaydır ve Dünya’nın sıcaklığını sürekli artırır.",
+        "Atmosferdeki sera gazları, yerden çıkan ısı ışınlarının tamamını uzaya gönderir.",
+        "Dünya’nın, yaşanabilir sıcaklıkta kalmasını sağlar.",
+        "Sera gazlarının azalması, Dünya’nın ortalama sıcaklığını artırır."
+      ],
+      "answer": 2,
+      "explanation": "Doğal sera etkisi, yerden çıkan ısının bir kısmını atmosferde tutarak Dünya’yı yaşanabilir sıcaklıkta tutar."
+    },
+    {
+      "no": 19,
+      "unit": "DNA ve Genetik Kod",
+      "outcome": "",
+      "skill": "",
+      "scenario": "",
+      "image": "/denemeler/8-lgs-3/q19.webp",
+      "imageAlt": "Kk × kk çaprazlaması",
+      "stem": "Bu çaprazlama sonucunda oluşacak çocuklarla ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+      "options": [
+        "Çocukların tamamı kıvırcık saçlı olur.",
+        "Çocukların %50’si kıvırcık, %50’si düz saçlı olur.",
+        "Çocukların %75’i düz saçlı olur.",
+        "Çocukların %25’i kıvırcık saçlı olur."
+      ],
+      "answer": 1,
+      "explanation": "Kk × kk çaprazlamasında yavruların yarısı Kk (kıvırcık), yarısı kk (düz saçlı) olur."
+    },
+    {
+      "no": 20,
+      "unit": "Basınç",
+      "outcome": "",
+      "skill": "",
+      "scenario": "",
+      "image": "/denemeler/8-lgs-3/q20.webp",
+      "imageAlt": "K, L ve M cisimleri ve basınç tablosu",
+      "stem": "Buna göre katı basıncının ağırlığa bağlı değişimiyle ilgili aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "Ağırlık arttıkça basınç azalır.",
+        "Basınç, cismin ağırlığıyla doğru orantılıdır.",
+        "Basınç, cismin yüzey alanına bağlıdır, ağırlığa bağlı değildir.",
+        "K, L ve M cisimlerinin zemine temas eden yüzey alanları farklıdır."
+      ],
+      "answer": 1,
+      "explanation": "Taban alanları aynı olduğundan basınç ağırlıkla doğru orantılı artar (10 N → P, 20 N → 2P, 30 N → 3P)."
+    }
+  ]
+}

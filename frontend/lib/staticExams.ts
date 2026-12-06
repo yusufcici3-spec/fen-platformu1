@@ -6,6 +6,7 @@ import examSiviBasinci1 from "@/content/denemeler/konu-tarama-sivi-basinci-1.jso
 import examAcikHava1 from "@/content/denemeler/konu-tarama-acik-hava-basinci-1.json";
 import examFenBilimKulubu3 from "@/content/denemeler/8-sinif-fenvebilimkulubu-1-2-unite-deneme-3.json";
 import examLgs1 from "@/content/denemeler/8-sinif-lgs-denemesi-1.json";
+import examLgs3 from "@/content/denemeler/8-sinif-lgs-denemesi-3.json";
 
 export interface StaticExamQuestion {
   no: number;
@@ -48,6 +49,7 @@ const ACTIVE_EXAMS: StaticExam[] = [
   examIlkUcUnite as unknown as StaticExam,
   examLgs2 as unknown as StaticExam,
   examLgs1 as unknown as StaticExam,
+  examLgs3 as unknown as StaticExam,
 ];
 
 export const KONU_TARAMA_EXAMS: StaticExam[] = ACTIVE_EXAMS.filter((e) => e.category === "konu-tarama");
