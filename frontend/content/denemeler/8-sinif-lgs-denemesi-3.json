@@ -18,17 +18,17 @@
       "outcome": "",
       "skill": "",
       "scenario": "",
-      "image": "/denemeler/8-lgs-3/q01.webp",
+      "image": "/denemeler/8-lgs-3/q01-fixed.svg",
       "imageAlt": "Gölge boyu grafiği",
       "stem": "Grafiğe göre aşağıdakilerden hangisine ulaşılamaz?",
       "options": [
         "Güneş ışınları 21 Haziran’da en büyük açıyla gelir.",
         "Birim yüzeye en fazla ısı 21 Haziran’da düşer.",
         "21 Aralık’ta gündüz süresi en kısadır.",
-        "21 Mart ve 21 Haziran’da Güneş ışınlarının geliş açısı aynıdır."
+        "21 Mart ve 21 Eylül’de Güneş ışınlarının geliş açısı aynıdır."
       ],
       "answer": 2,
-      "explanation": "Gölge boyu Güneş ışınlarının geliş açısıyla ilgilidir; gölge ne kadar kısaysa ışınlar o kadar dik gelir. Gündüz süresi ise grafikten çıkarılamaz."
+      "explanation": "Gölge boyu Güneş ışınlarının geliş açısıyla ilişkilidir; gölge kısaldıkça ışınlar daha dik gelir. 21 Haziran’da gölge en kısa, 21 Aralık’ta en uzundur. 21 Mart ve 21 Eylül ekinokslarında Güneş ışınlarının geliş açıları ve gölge boyları eşittir. Gündüz süresi ise yalnızca gölge boyu grafiğinden belirlenemez."
     },
     {
       "no": 2,
