@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560">
+<rect width="900" height="560" rx="24" fill="#fff"/>
+<g font-family="Arial, sans-serif" fill="#172033">
+<text x="70" y="52" font-size="27" font-weight="700">Gölge boyu (cm)</text>
+</g>
+<g stroke="#263445" stroke-width="4" fill="none"><path d="M120 90 V430 H830"/><path d="M108 105 L120 85 L132 105"/><path d="M810 418 L835 430 L810 442"/></g>
+<g font-family="Arial, sans-serif" font-size="22" fill="#263445" text-anchor="end">
+<text x="100" y="438">0</text><text x="100" y="374">20</text><text x="100" y="310">40</text><text x="100" y="246">60</text><text x="100" y="182">80</text><text x="100" y="118">100</text>
+</g>
+<g stroke="#d8e0ea" stroke-width="2"><path d="M120 366 H815 M120 302 H815 M120 238 H815 M120 174 H815 M120 110 H815"/></g>
+<g>
+<rect x="180" y="302" width="100" height="128" rx="8" fill="#39a9d6"/><rect x="345" y="174" width="100" height="256" rx="8" fill="#f2b544"/><rect x="510" y="110" width="100" height="320" rx="8" fill="#a77bb8"/><rect x="675" y="174" width="100" height="256" rx="8" fill="#78b978"/>
+</g>
+<g font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="middle" fill="#172033"><text x="230" y="288">40</text><text x="395" y="160">80</text><text x="560" y="96">100</text><text x="725" y="160">80</text></g>
+<g font-family="Arial, sans-serif" font-size="24" text-anchor="middle" fill="#172033"><text x="230" y="468">21 Haziran</text><text x="395" y="468">21 Eylül</text><text x="560" y="468">21 Aralık</text><text x="725" y="468">21 Mart</text></g>
+<text x="450" y="525" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#64748b">Aynı noktada ve aynı saatte ölçülen gölge boyları</text>
+</svg>
