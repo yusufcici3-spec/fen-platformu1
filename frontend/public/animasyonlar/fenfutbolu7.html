@@ -412,7 +412,7 @@ function resetMatch() {
   clearTimeout(roundTimer); clearTimeout(shotTimer);
   G = { phase: "intro", goals: [0, 0], stats: stats(), cur: null, asker: 0, answerer: 0, stolen: false, wrong: [], deadline: 0, qTotal: 0,
         qCount: 0, aimStart: 0, shot: null, shooter: 0, lastAim: 0, streak: [0,0], freezeTokens: [0,0], freezeActive: false, fireTokens: [0,0], fireActive: false };
-  setCrowd(false); updateFreezeButton();
+  setCrowd(false); updateFreezeButton(); updateFireButton();
   particles = []; banner = null;
   const src = BANK.filter(q => selectedUnits.includes(q.u));
   pool = shuffle(src); pi = 0;
