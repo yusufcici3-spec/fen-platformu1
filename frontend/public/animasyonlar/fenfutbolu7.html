@@ -62,6 +62,8 @@ canvas{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:20px
 .shootbtn.show{display:block}
 .freezeBtn{display:none;width:100%;margin-top:8px;font:inherit;font-weight:850;color:#dff8ff;border:1px solid #7dd3fc;border-radius:14px;padding:.75em 1em;cursor:pointer;background:linear-gradient(135deg,#075985,#164e63);box-shadow:0 5px 18px #0ea5e944}
 .freezeBtn.show{display:block}.freezeBtn:disabled{opacity:.55;cursor:default}
+.fireBtn{display:none;width:100%;margin-top:8px;font:inherit;font-weight:900;color:#fff4d6;border:1px solid #fb923c;border-radius:14px;padding:.75em 1em;cursor:pointer;background:linear-gradient(135deg,#9a3412,#ea580c);box-shadow:0 5px 18px #f9731644}
+.fireBtn.show{display:block}.fireBtn:disabled{opacity:.55;cursor:default}
 @keyframes pulse{to{filter:brightness(1.15);box-shadow:0 6px 0 #8a5a00,0 0 30px #ffd23f}}
 .hint{font-size:.8rem;color:#9db9e6;text-align:center;margin-top:6px}
 .tools{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
@@ -119,6 +121,7 @@ html.embedded .modal{max-height:none}
   <canvas id="cv" width="960" height="540" aria-label="Penaltı sahası animasyonu"></canvas>
   <button class="shootbtn" id="shoot">⚽ ŞUT ÇEK!</button>
   <button class="freezeBtn" id="freezeBtn">🧊 Kaleciyi Dondur · Özel Hak</button>
+  <button class="fireBtn" id="fireBtn">🔥 Ateşli Şut · Özel Hak</button>
 
   <div class="panel">
     <div class="qhead"><span class="who w1" id="who">RONALDO</span><span class="chip" id="unit"></span><span class="steal" id="steal">🔁 Rakipten gelen soru</span></div>
@@ -149,8 +152,9 @@ html.embedded .modal{max-height:none}
       1. Sırayla soru gelir; cevabı doğru bulan oyuncu <b>penaltı</b> kazanır.<br>
       2. Yanlış cevap verirse soru <b>rakibe</b> geçer; o bilirse şutu o çeker.<br>
       3. Şutta hedef çubuğu gidip gelir. <b>Tam zamanında durdur!</b> Direğin dışına atarsan aut olur, kaleci de uçabilir.<br>
-      4. Aynı oyuncu kendi cevapladığı iki soruyu üst üste doğru bilirse <b>kaleciyi dondurma</b> hakkı kazanır. Şut öncesi buz düğmesine basarak kullanabilir.<br>
-      5. <b>İlk 3 golü atan maçı kazanır.</b>
+      4. Aynı oyuncu iki soruyu üst üste doğru bilirse <b>kaleciyi dondurma</b> ve <b>ateşli şut</b> hakları kazanır.<br>
+      5. Ateşli şutta top daha hızlı gider ve arkasında alev izi bırakır.<br>
+      6. <b>İlk 3 golü atan maçı kazanır.</b>
     </div>
     <p style="margin-top:14px"><b>🌦️ Hava durumunu seç</b></p>
     <div class="weather-picks" role="group" aria-label="Maç hava durumu">
@@ -347,6 +351,18 @@ function shuffle(a) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { co
 
 // ---------- ses ----------
 let sound = true, ac = null, crowdSource = null, crowdGain = null, crowdLfo = null;
+function speak(text, pitch = 1, rate = .88) {
+  if (!sound || !("speechSynthesis" in window) || !text) return;
+  try { const u = new SpeechSynthesisUtterance(text); u.lang = "tr-TR"; u.pitch = pitch; u.rate = rate; u.volume = .95;
+    const tr = speechSynthesis.getVoices().find(v => /^tr/i.test(v.lang)); if (tr) u.voice = tr; speechSynthesis.speak(u);
+  } catch (e) {}
+}
+function goalCommentary(player) {
+  speak("GOOOL! " + player.name + " ağları havalandırdı!");
+  speak("Gooooool!", .72, .72);
+  if (player.name === "RONALDO") speak("SİİİUUUU!", 1.18, .78);
+}
+function stopSpeech() { try { if ("speechSynthesis" in window) speechSynthesis.cancel(); } catch (e) {} }
 function setCrowd(active) {
   if (!sound || !active) { if (crowdGain && ac) { try { crowdGain.gain.setTargetAtTime(0, ac.currentTime, .18); } catch(e) {} } if (crowdSource) { const old=crowdSource; crowdSource=null; setTimeout(()=>{try{old.stop()}catch(e){}},800); } if (crowdLfo) { try{crowdLfo.stop()}catch(e){} crowdLfo=null; } return; }
   try { ac=ac || new (window.AudioContext || window.webkitAudioContext)(); if(ac.state==="suspended") ac.resume(); if(crowdSource){crowdGain.gain.setTargetAtTime(.045,ac.currentTime,.35);return;}
@@ -395,7 +411,7 @@ let G;  // oyun durumu
 function resetMatch() {
   clearTimeout(roundTimer); clearTimeout(shotTimer);
   G = { phase: "intro", goals: [0, 0], stats: stats(), cur: null, asker: 0, answerer: 0, stolen: false, wrong: [], deadline: 0, qTotal: 0,
-        qCount: 0, aimStart: 0, shot: null, shooter: 0, lastAim: 0, streak: [0,0], freezeTokens: [0,0], freezeActive: false };
+        qCount: 0, aimStart: 0, shot: null, shooter: 0, lastAim: 0, streak: [0,0], freezeTokens: [0,0], freezeActive: false, fireTokens: [0,0], fireActive: false };
   setCrowd(false); updateFreezeButton();
   particles = []; banner = null;
   const src = BANK.filter(q => selectedUnits.includes(q.u));
@@ -424,7 +440,7 @@ function renderBoard() {
 
 // ---------- soru akışı ----------
 function nextQuestion() {
-  G.freezeActive = false; updateFreezeButton();
+  G.freezeActive = false; G.fireActive = false; updateFreezeButton(); updateFireButton();
   G.cur = pickQ(); G.asker = G.qCount % 2; G.qCount++;
   G.answerer = G.asker; G.stolen = false; G.wrong = [];
   G.phase = "question"; G.deadline = performance.now() + Q_TIME; G.total = Q_TIME; G.shot = null; banner = null;
@@ -452,6 +468,8 @@ function renderQuestion() {
 }
 function setFb(kind, html) { const f = $("fb"); f.className = "fb " + kind; f.innerHTML = html; }
 function updateFreezeButton() { const b=$("freezeBtn"); if(!b||!G)return; const p=G.shooter; b.classList.toggle("show",G.phase==="aim"&&G.freezeTokens[p]>0&&!G.freezeActive); b.textContent=G.freezeActive?"🧊 Kaleci dondu!":"🧊 Kaleciyi Dondur · "+(G.freezeTokens[p]||0)+" hak"; b.disabled=G.freezeActive; }
+function updateFireButton() { const b=$("fireBtn"); if(!b||!G)return; const p=G.shooter; b.classList.toggle("show",G.phase==="aim"&&G.fireTokens[p]>0&&!G.fireActive); b.textContent=G.fireActive?"🔥 Ateşli şut hazır!":"🔥 Ateşli Şut · "+(G.fireTokens[p]||0)+" hak"; b.disabled=G.fireActive; }
+function useFire() { if(G.phase!=="aim"||G.fireTokens[G.shooter]<1||G.fireActive)return; G.fireTokens[G.shooter]--;G.fireActive=true;updateFireButton();$("hint").textContent="🔥 Ateşli şut hazır! Şimdi şutunu çek.";setFb("ok","🔥 <b>Ateşli şut aktif!</b> Top daha hızlı gidecek ve alev izi bırakacak."); }
 function useFreeze() { if(G.phase!=="aim"||G.freezeTokens[G.shooter]<1||G.freezeActive)return; G.freezeTokens[G.shooter]--;G.freezeActive=true;updateFreezeButton();$("hint").textContent="🧊 Kaleci dondu! Şutunu çek.";setFb("ok","🧊 <b>Özel güç kullanıldı!</b> Rakip kaleci dondu; şimdi penaltını kullan."); }
 function lockOptions(showCorrect) {
   [...$("opts").children].forEach((b, i) => {
@@ -465,7 +483,7 @@ function answer(i) {
   const o = G.cur.opts[i], p = G.answerer, btn = $("opts").children[i];
   if (o.ok) {
     G.stats[p].ok++; G.streak[p]++;
-    let reward=""; if(G.streak[p]>=2){G.freezeTokens[p]++;G.streak[p]=0;reward=" 🧊 <b>Arka arkaya 2 doğru! Kaleciyi dondurma hakkı kazandın.</b>";}
+    let reward=""; if(G.streak[p]>=2){G.freezeTokens[p]++;G.fireTokens[p]++;G.streak[p]=0;reward=" 🧊🔥 <b>Arka arkaya 2 doğru! Kaleciyi dondurma ve ateşli şut hakkı kazandın.</b>";}
     btn.classList.add("ok"); lockOptions(true); sfx.ok();
     setFb("ok", "✔ <b>Doğru!</b> " + PLAYERS[p].name + " penaltı kazandı! " + esc(G.cur.n) + reward);
     startAim(p);
@@ -489,7 +507,7 @@ function wrongAnswer(i, timeout) {
 // ---------- nişan ve şut ----------
 function startAim(p) {
   setCrowd(false); G.phase = "aim"; G.shooter = p; G.aimStart = performance.now();
-  $("shoot").classList.add("show"); updateFreezeButton();
+  $("shoot").classList.add("show"); updateFreezeButton(); updateFireButton();
   $("hint").textContent = (TOUCH ? "Çubuk kale içindeyken ŞUT düğmesine ya da sahaya dokun!" : "Çubuk kale içindeyken Boşluk tuşuna ya da ŞUT düğmesine bas!");
   renderBoard();
 }
@@ -502,18 +520,18 @@ function shoot() {
   if (Math.abs(x) > 1) outcome = "out";
   else if (G.freezeActive) outcome = "goal";
   else outcome = colOf(x) === col ? "save" : "goal";
-  G.shot = { start: now, x, h, col, outcome, shooter: G.shooter, done: false };
-  G.phase = "shot"; $("shoot").classList.remove("show"); $("freezeBtn").classList.remove("show"); $("hint").textContent = "";
+  const fire = !!G.fireActive; G.shot = { start: now, x, h, col, outcome, shooter: G.shooter, fire, done: false }; G.fireActive = false;
+  G.phase = "shot"; $("shoot").classList.remove("show"); $("freezeBtn").classList.remove("show"); $("fireBtn").classList.remove("show"); $("hint").textContent = "";
   sfx.kick();
-  const mine = G.shot; shotTimer = setTimeout(() => { if (G.shot === mine && !mine.done) resolveShot(); }, 1450);
+  const mine = G.shot; shotTimer = setTimeout(() => { if (G.shot === mine && !mine.done) resolveShot(); }, fire ? 1120 : 1450);
 }
 function resolveShot() {
   const s = G.shot, p = s.shooter; s.done = true;
   if (s.outcome === "goal") {
-    G.goals[p]++; sfx.goal(); banner = { t: performance.now(), text: "GOOOL!", color: "#ffd23f" }; burst(p);
+    G.goals[p]++; sfx.goal(); goalCommentary(PLAYERS[p]); banner = { t: performance.now(), text: "GOOOL!", color: "#ffd23f" }; burst(p);
     setFb("ok", "⚽ <b>GOOOL!</b> " + PLAYERS[p].name + " topu ağlara gönderdi!");
   } else if (s.outcome === "save") {
-    sfx.save(); banner = { t: performance.now(), text: "KURTARDI!", color: "#7ed0ff" };
+    sfx.save(); speak("Kaleci çıkardı! Harika kurtarış!", .92, .9); banner = { t: performance.now(), text: "KURTARDI!", color: "#7ed0ff" };
     setFb("bad", "🧤 <b>Kaleci kurtardı!</b> Şut kalecinin uçtuğu bölgeye gitti.");
   } else {
     sfx.out(); banner = { t: performance.now(), text: s.h < .5 ? "DIŞARI! (üstten)" : "DIŞARI!", color: "#ff8a8a" };
@@ -639,7 +657,7 @@ function drawKeeper(t, dive, dir) {
   const moving = dive > 0.02 && dir !== 0;
   const side = moving ? dir : 1;
   const reach = moving ? active : 0;
-  const bob = Math.sin(t * 4.2) * 2.2;
+  const bob = G && G.freezeActive ? 0 : Math.sin(t * 4.2) * 2.2;
   const crouch = moving ? 1 - reach : 0;
   const cx = 480 + (moving ? dir * 112 * reach : Math.sin(t * 1.7) * 3);
   const cy = GOAL.line - 5 + bob + (moving ? 12 * reach : 0);
@@ -781,6 +799,18 @@ function drawShooter(P, kick) {
   ctx.restore();
 }
 
+function drawFireTrail(x, y, r, fromX, fromY, t) {
+  const angle = Math.atan2(y - fromY, x - fromX) + Math.PI;
+  ctx.save(); ctx.translate(x, y); ctx.rotate(angle);
+  const pulse = .82 + .18 * Math.sin(t * 30);
+  const grad = ctx.createLinearGradient(-58, 0, 5, 0);
+  grad.addColorStop(0, "#dc262600"); grad.addColorStop(.35, "#ef4444cc"); grad.addColorStop(.72, "#fb923cdd"); grad.addColorStop(1, "#fef08a");
+  ctx.globalAlpha = .9; ctx.fillStyle = grad;
+  ctx.beginPath(); ctx.moveTo(-58 * pulse, 0); ctx.quadraticCurveTo(-34, -17 * pulse, -12, -r * .55); ctx.quadraticCurveTo(-20, 0, -12, r * .55); ctx.quadraticCurveTo(-38, 18 * pulse, -58 * pulse, 0); ctx.fill();
+  ctx.fillStyle = "#fde68a"; ctx.globalAlpha = .8;
+  for (let i = 0; i < 3; i++) { const yy = (i - 1) * 7; ctx.beginPath(); ctx.moveTo(-34 - i * 5, yy); ctx.lineTo(-52 - i * 3, yy - 4 * pulse); ctx.lineTo(-44 - i * 4, yy + 4 * pulse); ctx.closePath(); ctx.fill(); }
+  ctx.restore();
+}
 function drawBall(x, y, r, rot) {
   r = Math.max(2, r || 2);
   ctx.fillStyle = "#0004"; ctx.beginPath(); ctx.ellipse(x, Math.max(y, 300) + r * .9, r * .9, r * .3, 0, 0, 7); ctx.fill();
@@ -803,7 +833,7 @@ function frame(now) {
   if (sh) {
     const el = (now - sh.start) / 1000;
     kick = clamp(Math.sin(clamp((el - .02) / .28, 0, 1) * Math.PI), 0, 1);
-    tp = (el - .18) / .62;
+    tp = (el - .18) / (sh.fire ? .38 : .62);
     keeperDive = G.freezeActive ? 0 : clamp((el - .22) / .42, 0, 1); keeperDir = sh.col;
     const tx = gx(sh.x), ty = sh.outcome === "out" ? (sh.h < .5 ? 120 : 235) : 195 + sh.h * 85;
     if (tp >= 0 && tp <= 1) {
@@ -824,6 +854,7 @@ function frame(now) {
   drawKeeper(t, keeperDive, keeperDir);
   // gol sonrası top ağın içinde: önce top, sonra direkler
   const behind = sh && sh.outcome === "goal" && tp > 0.9;
+  if (sh && sh.fire && tp >= 0 && tp <= 1) drawFireTrail(ball.x, ball.y, ball.r, SPOT.x, SPOT.y, t);
   if (behind) drawBall(ball.x, ball.y, ball.r, ball.rot);
   drawPosts();
   if (!behind) drawBall(ball.x, ball.y, ball.r, ball.rot);
@@ -908,11 +939,14 @@ $("bRestart").onclick = () => {
   $("q").textContent = "";
 };
 $("shoot").onclick = shoot;
+$("freezeBtn").onclick = useFreeze;
+$("fireBtn").onclick = useFire;
 cv.addEventListener("pointerdown", () => {
   if (G.phase === "aim") shoot();
 });
 $("bSound").onclick = () => {
   sound = !sound;
+  if (!sound) stopSpeech();
   $("bSound").textContent = sound ? "🔊 Ses açık" : "🔇 Ses kapalı";
 };
 document.addEventListener("keydown", e => {
