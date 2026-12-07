@@ -1,6 +1,7 @@
 import type * as React from "react";
 import { Arrow, Box, Fig, Section, T } from "./BasitMakinelerNotes";
 
+import { TopicVideoCard } from "@/components/topic/TopicVideoCard";
 const BLUE = "#2563eb";
 const RED = "#dc2626";
 const GREEN = "#16a34a";
@@ -311,6 +312,7 @@ export function DnaGenetikNotes() {
       </Section>
 
       <Section no="5" title="Biyoteknoloji">
+        <TopicVideoCard videoId="biyoteknoloji" note="Biyoteknolojinin ne olduğunu ve günlük hayattaki uygulamalarını izle." />
         <p><b>Biyoteknoloji</b>, canlıların ya da canlılardan elde edilen maddelerin insan yararına ürün ve hizmet üretmekte kullanılmasıdır.</p>
         <div className="grid gap-3 sm:grid-cols-2">
           <Box tone="info" title="Geleneksel biyoteknoloji">Mayalanma ile yoğurt, peynir, ekmek, sirke, turşu, şalgam üretimi; bitki ve hayvan ıslahı (aşılama, seçilim).</Box>

@@ -14,6 +14,8 @@ import { DnaGenetikNotes } from "@/components/topic/DnaGenetikNotes";
 import { MevsimIklimNotes } from "@/components/topic/MevsimIklimNotes";
 import { BesinZinciriNotes } from "@/components/topic/BesinZinciriNotes";
 import { UnitTopicImages } from "@/components/topic/UnitTopicImages";
+import { TopicVideoCard } from "@/components/topic/TopicVideoCard";
+import { getTopicVideo } from "@/content/topic-videos";
 
 export const dynamic = "force-dynamic";
 
@@ -83,6 +85,7 @@ export default async function UnitPage({ params }: { params: { level: string; un
           <Link href={`/sinif/${level}`} className="text-sm font-semibold text-beaker hover:underline">← Tüm Ünitelere Dön</Link>
           {level === 8 && ["mevsimler-ve-iklim","dna-ve-genetik-kod","basinc","madde-ve-endustri","basit-makineler"].includes(params.unitSlug) ? <Link href={`/sinif/8/${params.unitSlug}/soru-coz`} className="inline-flex items-center gap-2 rounded-full bg-beaker px-5 py-2.5 text-sm font-semibold text-white hover:bg-beaker-dark">📝 Soru Çöz · 80 Görselli Soru</Link> : level === 8 && (unit.code?.startsWith("F.8.6") || unit.title.toLocaleLowerCase("tr-TR").includes("besin zinciri") || params.unitSlug.includes("besin-zinciri") || params.unitSlug.includes("enerji-donusumleri")) ? <Link href="/sinif/8/enerji-donusumleri-ve-cevre-bilimi/soru-coz" className="inline-flex items-center gap-2 rounded-full bg-beaker px-5 py-2.5 text-sm font-semibold text-white hover:bg-beaker-dark">📝 Bu Üniteden 100 Soru Çöz</Link> : unit.topics.length > 0 && <Link href={`/pratik?unitId=${unit.id}&title=${encodeURIComponent(unit.title + " - Soru Çöz")}`} className="inline-flex items-center gap-2 rounded-full border border-beaker px-5 py-2.5 text-sm font-semibold text-beaker">📝 Genel Soru Çöz</Link>}
         </div>
+        {(()=>{const v=getTopicVideo(level,params.unitSlug);return v?<div className="mt-8"><TopicVideoCard videoId={v.videoId} note={v.note}/></div>:null;})()}
         {level === 8 && params.unitSlug === "madde-ve-endustri" && <MaddeEndustriNotes />}
         {level === 8 && params.unitSlug === "basinc" && <BasincNotes />}
         {level === 8 && params.unitSlug === "basinc" && <div className="mt-8"><h2 className="mb-4 font-display text-2xl font-bold">🎯 Katı, Sıvı ve Gaz Basıncı Etkinlikleri</h2><TopicActivities data={BASINC_ETKINLIK} title="8. Sınıf Basınç" /></div>}

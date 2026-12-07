@@ -5,15 +5,19 @@ import { TopicActivities } from "@/components/topic/TopicActivities";
 import { ETKINLIKLER } from "@/content/etkinlikler-7-unite-3";
 import { StaticQuiz } from "@/components/topic/StaticQuiz";
 import { SINIR_SISTEMI_ETKINLIK } from "@/content/etkinlikler-6-sinir-sistemi";
+import { TopicVideoCard } from "@/components/topic/TopicVideoCard";
+import { getTopicVideo } from "@/content/topic-videos";
 
 export function StaticTopicContent({ level, unitSlug, unitTitle, topic }: { level:number; unitSlug:string; unitTitle:string; topic:any }) {
   const [showQuestions,setShowQuestions]=useState(false);
+  const topicVideo=getTopicVideo(level,unitSlug,topic.slug);
   return <>
     <div className="grid-paper-bg border-b border-lab-paperLine/70 dark:border-white/10"><div className="mx-auto max-w-4xl px-4 py-10 sm:px-6 lg:px-8">
       <nav className="flex flex-wrap items-center gap-2 text-xs text-lab-inkMuted dark:text-lab-paper/50"><Link href={`/sinif/${level}`}>{level}. Sınıf</Link><span>/</span><Link href={`/sinif/${level}/${unitSlug}`}>{unitTitle}</Link><span>/</span><span>{topic.title}</span></nav>
       <h1 className="mt-4 font-display text-3xl font-bold sm:text-4xl">{topic.title}</h1><p className="mt-3 max-w-2xl text-lab-inkMuted dark:text-lab-paper/70">{topic.summary}</p>
     </div></div>
     <section className="mx-auto max-w-4xl space-y-6 px-4 py-10 sm:px-6 lg:px-8">
+      {topicVideo&&<TopicVideoCard videoId={topicVideo.videoId} note={topicVideo.note}/>}
       {topic.sections.map((section:any,i:number)=><article key={i} className="rounded-2xl border border-lab-paperLine bg-white p-5 shadow-sm dark:border-white/10 dark:bg-lab-inkSoft sm:p-7"><h2 className="mb-4 text-xl font-bold">{section.title}</h2><div className="prose prose-sm max-w-none dark:prose-invert" dangerouslySetInnerHTML={{__html:section.bodyHtml}} /></article>)}
       {unitSlug==="vucudumuzdaki-sistemler"&&ETKINLIKLER[topic.slug]&&<TopicActivities key={topic.slug} data={ETKINLIKLER[topic.slug]} title={topic.title}/>}
       {level===6&&unitSlug==="canlilarda-sistemler"&&topic.slug==="sinir-sistemi"&&<TopicActivities key={topic.slug} data={SINIR_SISTEMI_ETKINLIK} title={topic.title}/>}
