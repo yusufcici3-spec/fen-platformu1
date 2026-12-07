@@ -953,6 +953,17 @@ document.addEventListener("visibilitychange", () => {
 
 // ---------- olaylar ----------
 function begin() {
+  // Mobil tarayıcılarda kullanıcı etkileşimi sırasında ses öğelerinin kilidini aç.
+  [goalAudio, keeperSaveAudio].forEach(audio => {
+    try {
+      const oldVolume = audio.volume;
+      audio.volume = 0;
+      const unlock = audio.play();
+      if (unlock && unlock.then) unlock.then(() => {
+        audio.pause(); audio.currentTime = 0; audio.volume = oldVolume;
+      }).catch(err => { audio.volume = oldVolume; console.warn("Ses kilidi açılamadı:", err); });
+    } catch (err) { console.warn("Ses başlatılamadı:", err); }
+  });
   try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();if(ac.state==="suspended")ac.resume();}catch(e){}
   selectedUnits = [...document.querySelectorAll('input[name="u"]:checked')].map(box => Number(box.value));
   weather = document.querySelector('input[name="weather"]:checked')?.value || "sunny";
