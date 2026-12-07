@@ -113,6 +113,6 @@ export function TopicActivities({ data, title }: { data: Etkinlik; title: string
     <Bosluk data={data.bosluk} title={title} />
     <DogruYanlis data={data.dogruYanlis} title={title} />
     <Eslestirme data={data.eslestirme} title={title} />
-    <AcikUclu data={data.acikUclu} />
+    {data.acikUclu.length > 0 && <AcikUclu data={data.acikUclu} />}
   </div>;
 }
