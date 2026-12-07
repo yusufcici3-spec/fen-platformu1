@@ -351,27 +351,6 @@ function shuffle(a) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { co
 
 // ---------- ses ----------
 let sound = true, ac = null, crowdSource = null, crowdGain = null, crowdLfo = null;
-function speak(text, pitch = 1, rate = .88) {
-  if (!sound || !("speechSynthesis" in window) || !text) return;
-  try { const u = new SpeechSynthesisUtterance(text); u.lang = "tr-TR"; u.pitch = pitch; u.rate = rate; u.volume = .95;
-    const tr = speechSynthesis.getVoices().find(v => /^tr/i.test(v.lang)); if (tr) u.voice = tr; speechSynthesis.speak(u);
-  } catch (e) {}
-}
-function goalCommentary(player) {
-  speak("GOOOL! " + player.name + " ağları havalandırdı!");
-  speak("Gooooool!", .72, .72);
-  if (player.name === "RONALDO") speak("SİİİUUUU!", 1.18, .78);
-}
-function stopSpeech() { try { if ("speechSynthesis" in window) speechSynthesis.cancel(); } catch (e) {} }
-function setCrowd(active) {
-  if (!sound || !active) { if (crowdGain && ac) { try { crowdGain.gain.setTargetAtTime(0, ac.currentTime, .18); } catch(e) {} } if (crowdSource) { const old=crowdSource; crowdSource=null; setTimeout(()=>{try{old.stop()}catch(e){}},800); } if (crowdLfo) { try{crowdLfo.stop()}catch(e){} crowdLfo=null; } return; }
-  try { ac=ac || new (window.AudioContext || window.webkitAudioContext)(); if(ac.state==="suspended") ac.resume(); if(crowdSource){crowdGain.gain.setTargetAtTime(.045,ac.currentTime,.35);return;}
-    const length=ac.sampleRate*3, buffer=ac.createBuffer(1,length,ac.sampleRate), data=buffer.getChannelData(0);
-    for(let i=0;i<length;i++) data[i]=(Math.random()*2-1)*(.45+.25*Math.sin(i/ac.sampleRate*2*Math.PI*.7));
-    const src=ac.createBufferSource(), band=ac.createBiquadFilter(), low=ac.createBiquadFilter(), gain=ac.createGain(); src.buffer=buffer;src.loop=true;band.type="bandpass";band.frequency.value=680;band.Q.value=.65;low.type="lowpass";low.frequency.value=1500;gain.gain.value=0;src.connect(band);band.connect(low);low.connect(gain);gain.connect(ac.destination);src.start();
-    const lfo=ac.createOscillator(),lg=ac.createGain();lfo.frequency.value=.22;lg.gain.value=.012;lfo.connect(lg);lg.connect(gain.gain);lfo.start();crowdSource=src;crowdGain=gain;crowdLfo=lfo;gain.gain.setTargetAtTime(.045,ac.currentTime,.5);
-  } catch(e) {}
-}
 function tone(f, d, type = "sine", v = .07, delay = 0, f2) {
   if (!sound) return;
   try {
@@ -528,10 +507,10 @@ function shoot() {
 function resolveShot() {
   const s = G.shot, p = s.shooter; s.done = true;
   if (s.outcome === "goal") {
-    G.goals[p]++; sfx.goal(); goalCommentary(PLAYERS[p]); banner = { t: performance.now(), text: "GOOOL!", color: "#ffd23f" }; burst(p);
+    G.goals[p]++; sfx.goal(); banner = { t: performance.now(), text: "GOOOL!", color: "#ffd23f" }; burst(p);
     setFb("ok", "⚽ <b>GOOOL!</b> " + PLAYERS[p].name + " topu ağlara gönderdi!");
   } else if (s.outcome === "save") {
-    sfx.save(); speak("Kaleci çıkardı! Harika kurtarış!", .92, .9); banner = { t: performance.now(), text: "KURTARDI!", color: "#7ed0ff" };
+    sfx.save(); banner = { t: performance.now(), text: "KURTARDI!", color: "#7ed0ff" };
     setFb("bad", "🧤 <b>Kaleci kurtardı!</b> Şut kalecinin uçtuğu bölgeye gitti.");
   } else {
     sfx.out(); banner = { t: performance.now(), text: s.h < .5 ? "DIŞARI! (üstten)" : "DIŞARI!", color: "#ff8a8a" };
@@ -946,7 +925,6 @@ cv.addEventListener("pointerdown", () => {
 });
 $("bSound").onclick = () => {
   sound = !sound;
-  if (!sound) stopSpeech();
   $("bSound").textContent = sound ? "🔊 Ses açık" : "🔇 Ses kapalı";
 };
 document.addEventListener("keydown", e => {
