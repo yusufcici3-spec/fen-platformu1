@@ -1,0 +1,21 @@
+// Hangi ünitenin (veya tek konunun) sayfasında hangi video oynatılır.
+// Anahtar: "sınıf/ünite-slug" ya da "sınıf/ünite-slug/konu-slug". Değer: content/videos.ts içindeki video id'si.
+export const TOPIC_VIDEOS: Record<string, { videoId: string; note?: string }> = {
+  "5/kuvveti-taniyalim/kutle-ve-agirlik": { videoId: "yercekimi", note: "Yerçekimi olmasaydı ağırlığa ve cisimlere ne olurdu?" },
+  "6/gunes-sistemi-ve-tutulmalar": { videoId: "6-sinif-1-unite" },
+  "6/kuvvetin-etkisinde-hareket": { videoId: "6-sinif-2-unite" },
+  "6/canlilarda-sistemler": { videoId: "6-sinif-3-unite" },
+  "7/uzay-cagi": { videoId: "7-sinif-1-unite" },
+  "7/kuvvet-ve-enerjiyi-kesfedelim": { videoId: "7-sinif-2-unite" },
+  "7/vucudumuzdaki-sistemler": { videoId: "7-sinif-3-unite" },
+  "8/mevsimler-ve-iklim": { videoId: "8-sinif-1-unite" },
+  "8/dna-ve-genetik-kod": { videoId: "8-sinif-2-unite" },
+  "8/basinc": { videoId: "8-sinif-3-unite" },
+  "8/madde-ve-endustri": { videoId: "8-sinif-4-unite" },
+  "8/basit-makineler": { videoId: "8-sinif-5-unite" },
+  "8/besin-zinciri-ve-enerji-akisi": { videoId: "8-sinif-6-unite" },
+};
+
+export function getTopicVideo(level: number, unitSlug: string, topicSlug?: string) {
+  return (topicSlug && TOPIC_VIDEOS[`${level}/${unitSlug}/${topicSlug}`]) || TOPIC_VIDEOS[`${level}/${unitSlug}`] || null;
+}
