@@ -499,7 +499,7 @@ function shoot() {
   let outcome;
   if (Math.abs(x) > 1) outcome = "out";
   else if (G.freezeActive) outcome = "goal";
-  else outcome = (colOf(x) === col && h > 0.25 && h < 0.78) ? "save" : "goal";
+  else outcome = (colOf(x) === col && Math.random() < 0.35) ? "save" : "goal";
   const fire = !!G.fireActive; G.shot = { start: now, x, h, col, outcome, shooter: G.shooter, fire, done: false }; G.fireActive = false;
   G.phase = "shot"; $("shoot").classList.remove("show"); $("freezeBtn").classList.remove("show"); $("fireBtn").classList.remove("show"); $("hint").textContent = "";
   sfx.kick();
