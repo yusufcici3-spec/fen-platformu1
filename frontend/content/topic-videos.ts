@@ -15,6 +15,7 @@ export const TOPIC_VIDEOS: Record<string, { videoId: string; note?: string }> = 
   "8/madde-ve-endustri": { videoId: "8-sinif-4-unite" },
   "8/basit-makineler": { videoId: "8-sinif-5-unite" },
   "8/besin-zinciri-ve-enerji-akisi": { videoId: "8-sinif-6-unite" },
+  "8/elektrik-yukleri-ve-elektrik-enerjisi": { videoId: "8-sinif-7-unite" },
 };
 
 export function getTopicVideo(level: number, unitSlug: string, topicSlug?: string) {

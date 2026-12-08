@@ -133,4 +133,13 @@ export const videos = [
     poster: "/videolar/8-sinif-6-unite-enerji-donusumleri-ve-cevre-bilimi.jpg",
     link: { href: "/sinif/8/besin-zinciri-ve-enerji-akisi", label: "Enerji Dönüşümleri konusuna git" },
   },
+  {
+    id: "8-sinif-7-unite",
+    grade: "8. SINIF · 7. ÜNİTE",
+    title: "Elektrik Yükleri ve Elektrik Enerjisi",
+    description: "8. sınıf 7. ünite: elektrik yükleri ve elektriklenme çeşitleri, elektroskop ve topraklama, elektrik enerjisinin dönüşümü, güç santralleri ve tasarruf; kısa bir soru turu.",
+    src: "/videolar/8-sinif-7-unite-elektrik.mp4",
+    poster: "/videolar/8-sinif-7-unite-elektrik.jpg",
+    link: { href: "/sinif/8/elektrik-yukleri-ve-elektrik-enerjisi", label: "Konu anlatımını aç" },
+  },
 ];
