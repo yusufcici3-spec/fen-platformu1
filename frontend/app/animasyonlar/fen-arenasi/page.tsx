@@ -17,7 +17,7 @@ export default function FenArenasiPage() {
           <span aria-current="page">Fen Arenası</span>
         </nav>
         <header className={styles.hero}>
-          <span className={styles.eyebrow}>5–8. SINIF · 1'E 1 MÜCADELE · BİLİM ARENASI</span>
+          <span className={styles.eyebrow}>5–8. SINIF · 1&apos;E 1 MÜCADELE · BİLİM ARENASI</span>
           <h1>Fen Arenası</h1>
           <p>Bilgini enerjiye dönüştür, taktik kartlarını doğru zamanda kullan ve rakibinin enerji kalkanını aş. Bilgisayara karşı veya iki kişilik düelloda arena şampiyonluğunu kazan.</p>
         </header>
