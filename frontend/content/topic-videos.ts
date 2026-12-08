@@ -8,6 +8,7 @@ export const TOPIC_VIDEOS: Record<string, { videoId: string; note?: string }> = 
   "7/uzay-cagi": { videoId: "7-sinif-1-unite" },
   "7/kuvvet-ve-enerjiyi-kesfedelim": { videoId: "7-sinif-2-unite" },
   "7/vucudumuzdaki-sistemler": { videoId: "7-sinif-3-unite" },
+  "7/maddenin-dogasina-yolculuk": { videoId: "7-sinif-5-unite" },
   "8/mevsimler-ve-iklim": { videoId: "8-sinif-1-unite" },
   "8/dna-ve-genetik-kod": { videoId: "8-sinif-2-unite" },
   "8/basinc": { videoId: "8-sinif-3-unite" },

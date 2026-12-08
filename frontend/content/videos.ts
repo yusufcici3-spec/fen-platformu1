@@ -71,6 +71,15 @@ export const videos = [
     link: { href: "/sinif/7/vucudumuzdaki-sistemler", label: "Konu anlatımını aç" },
   },
   {
+    id: "7-sinif-5-unite",
+    grade: "7. SINIF · 5. ÜNİTE",
+    title: "Maddenin Doğasına Yolculuk",
+    description: "7. sınıf 5. ünite: atomun yapısı ve atom modelleri, element, molekül ve bileşik, semboller, periyodik tablo ve formüller, karışımlar ve çözeltiler, çözünme hızı ve karışımların ayrılması; kısa bir soru turu.",
+    src: "/videolar/7-sinif-5-unite-madde.mp4",
+    poster: "/videolar/7-sinif-5-unite-madde.jpg",
+    link: { href: "/sinif/7/maddenin-dogasina-yolculuk", label: "Konu anlatımını aç" },
+  },
+  {
     id: "8-sinif-1-unite",
     grade: "8. SINIF · 1. ÜNİTE",
     title: "Mevsimler ve İklim",
