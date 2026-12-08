@@ -34,6 +34,14 @@ const TYPE_ICONS: Record<string, string> = {
 // Veritabanına bağlı olmayan, doğrudan sayfa olarak yayınlanan oyunlar.
 const STATIC_GAMES = [
   {
+    href: "/animasyonlar/fen-arenasi",
+    icon: "⚛️",
+    label: "5–8. Sınıf · Düello",
+    title: "Fen Arenası",
+    description:
+      "Bilgisayara karşı veya iki kişilik bilim düellosu. Doğru cevaplarla rakibin enerji kalkanını düşür; kalkan, ipucu ve çift enerji taktiklerini kullanarak şampiyon ol.",
+  },
+  {
     href: "/animasyonlar/5/fen-yarisi5",
     icon: "🏎️",
     label: "5. Sınıf · İki Kişilik",
