@@ -57,9 +57,9 @@
   },
   "dogruYanlis": [
    {
-    "ifade": "Üreme, canlının yaşaması için şarttır.",
+    "ifade": "Eşeysiz üremede yavrular arasında çeşitlilik fazladır.",
     "dogru": false,
-    "aciklama": "Üreme türün devamı için şarttır; bir birey hiç üremese de yaşayabilir."
+    "aciklama": "Eşeysiz üremede yavrular ebeveynle aynıdır; çeşitlilik eşeyli üremede fazladır."
    },
    {
     "ifade": "Eşeysiz üremede üreme hücreleri birleşmez.",
@@ -77,9 +77,9 @@
     "aciklama": "Amip ve bakteri kendini ikiye bölerek çoğalır."
    },
    {
-    "ifade": "Hidra rejenerasyonla çoğalır.",
-    "dogru": false,
-    "aciklama": "Hidra tomurcuklanarak çoğalır."
+    "ifade": "Maya mantarı tomurcuklanarak çoğalır.",
+    "dogru": true,
+    "aciklama": "Maya mantarında vücutta oluşan çıkıntı ayrılarak yeni birey olur."
    },
    {
     "ifade": "Kertenkelenin kopan kuyruğunu yenilemesi bir üreme çeşididir.",
@@ -751,6 +751,1644 @@
    {
     "sol": "Hormon sistemi",
     "sag": "Kanla taşınan kimyasallarla daha yavaş ama uzun süreli etki eder"
+   }
+  ],
+  "acikUclu": []
+ },
+ "6/cocukluktan-ergenlige-gecis": {
+  "bosluk": {
+   "kelimeler": [
+    "Ergenlik",
+    "hormon",
+    "adet",
+    "sivilce",
+    "ter kokusu",
+    "sperm",
+    "8-10 saat"
+   ],
+   "cumleler": [
+    {
+     "once": "",
+     "sonra": "dönemi, çocukluktan yetişkinliğe geçiş dönemidir.",
+     "cevap": "Ergenlik",
+     "ipucu": "Çocukluk ile yetişkinlik arasındadır."
+    },
+    {
+     "once": "Ergenlikteki değişimleri başlatan kimyasal habercilere",
+     "sonra": "denir.",
+     "cevap": "hormon",
+     "ipucu": "Kanla taşınır."
+    },
+    {
+     "once": "Kızlarda rahim iç duvarının dökülmesine",
+     "sonra": "denir.",
+     "cevap": "adet",
+     "ipucu": "Kızlarda ergenlikte başlar."
+    },
+    {
+     "once": "Ergenlikte yağ bezlerinin çalışmasıyla ciltte",
+     "sonra": "oluşabilir.",
+     "cevap": "sivilce",
+     "ipucu": "Yüzde çıkan küçük kabarcıklar."
+    },
+    {
+     "once": "Ergenlikte ter bezleri çalışmaya başlar ve",
+     "sonra": "oluşur.",
+     "cevap": "ter kokusu",
+     "ipucu": "Duş almak bu kokuyu azaltır."
+    },
+    {
+     "once": "Erkeklerde ergenlikte",
+     "sonra": "üretimi başlar.",
+     "cevap": "sperm",
+     "ipucu": "Erkeklerde üreme hücresidir."
+    },
+    {
+     "once": "Ergenlikte yeterli uyku süresi yaklaşık",
+     "sonra": "kadardır.",
+     "cevap": "8-10 saat",
+     "ipucu": "Metinde uyku için verilen süre."
+    }
+   ]
+  },
+  "dogruYanlis": [
+   {
+    "ifade": "Ergenlik, bedensel, duygusal ve sosyal değişimlerin hızlandığı dönemdir.",
+    "dogru": true,
+    "aciklama": "Ergenlik çocukluktan yetişkinliğe geçiş dönemidir."
+   },
+   {
+    "ifade": "Ergenlikteki değişimler herkeste aynı yaşta ve aynı hızda olur.",
+    "dogru": false,
+    "aciklama": "Yaş aralıkları kişiden kişiye değişir; herkes değişimi kendi hızında yaşar."
+   },
+   {
+    "ifade": "Ses kalınlaşması erkeklere özgü değişimlerden biridir.",
+    "dogru": true,
+    "aciklama": "Bıyık, sakal ve ses kalınlaşması erkeklerde görülür."
+   },
+   {
+    "ifade": "Adet döngüsünün başlaması hem kızlarda hem erkeklerde görülür.",
+    "dogru": false,
+    "aciklama": "Adet döngüsü yalnızca kızlarda başlar."
+   },
+   {
+    "ifade": "Boy ve kilo artışı hem kızlarda hem erkeklerde görülür.",
+    "dogru": true,
+    "aciklama": "Boy ve kilo artışı ortak değişimlerdendir."
+   },
+   {
+    "ifade": "Ergenlikte duygular çabuk değişebilir, bu doğaldır.",
+    "dogru": true,
+    "aciklama": "Sevinç, öfke ve üzüntü yoğun yaşanabilir."
+   },
+   {
+    "ifade": "Ergenlikte ter bezleri çalışmaz, bu yüzden duş almaya gerek kalmaz.",
+    "dogru": false,
+    "aciklama": "Ter bezleri çalışmaya başlar; düzenli duş ve temizlik gerekir."
+   },
+   {
+    "ifade": "Ergenlikte boy uzama hızı hiç değişmez.",
+    "dogru": false,
+    "aciklama": "Boy uzama hızı ergenlikte artar, sonra yavaşlar."
+   }
+  ],
+  "eslestirme": [
+   {
+    "sol": "Hormon",
+    "sag": "Değişimleri başlatan kimyasal haberci"
+   },
+   {
+    "sol": "Adet",
+    "sag": "Kızlarda rahim iç duvarının dökülmesi"
+   },
+   {
+    "sol": "Sivilce",
+    "sag": "Yağ bezlerinin çalışmasıyla oluşan cilt sorunu"
+   },
+   {
+    "sol": "Örüntü",
+    "sag": "Verilerdeki tekrar eden düzen"
+   },
+   {
+    "sol": "Genelleme",
+    "sag": "Örüntülerden genel sonuç çıkarma"
+   },
+   {
+    "sol": "Omuz genişlemesi",
+    "sag": "Erkeklere özgü bedensel değişimlerden biri"
+   }
+  ],
+  "acikUclu": []
+ },
+ "6/denetleyici-duzenleyici-sistem-sagligi": {
+  "bosluk": {
+   "kelimeler": [
+    "kask",
+    "bağımlılık",
+    "doğrulama",
+    "güvenilir kaynak",
+    "stres",
+    "tiroit",
+    "hareket"
+   ],
+   "cumleler": [
+    {
+     "once": "Başa gelen darbeyi azaltmak için",
+     "sonra": "takılmalıdır.",
+     "cevap": "kask",
+     "ipucu": "Bisiklete binerken kullanılır."
+    },
+    {
+     "once": "Sigara, alkol ve uyuşturucu sinir hücrelerinde kalıcı hasar ve",
+     "sonra": "yapar.",
+     "cevap": "bağımlılık",
+     "ipucu": "Vazgeçememe durumu."
+    },
+    {
+     "once": "Bilginin doğruluğunu başka kaynaklarla kontrol etmeye",
+     "sonra": "denir.",
+     "cevap": "doğrulama",
+     "ipucu": "En az iki güvenilir kaynakla yapılır."
+    },
+    {
+     "once": "Uzman ve kurumlardan gelen kanıtlı bilgiye",
+     "sonra": "denir.",
+     "cevap": "güvenilir kaynak",
+     "ipucu": "Sağlık Bakanlığı gibi."
+    },
+    {
+     "once": "Zorlanma durumunda vücudun verdiği tepkiye",
+     "sonra": "denir.",
+     "cevap": "stres",
+     "ipucu": "Sürekli olursa hormon dengesini bozabilir."
+    },
+    {
+     "once": "İyot eksikliğinde",
+     "sonra": "bezi ile ilgili sorunlar görülebilir.",
+     "cevap": "tiroit",
+     "ipucu": "Boyundaki bez."
+    },
+    {
+     "once": "Sinir sistemi ve hormon sistemini korumak için düzenli",
+     "sonra": "etmek gerekir.",
+     "cevap": "hareket",
+     "ipucu": "Spor ve yürüyüş gibi."
+    }
+   ]
+  },
+  "dogruYanlis": [
+   {
+    "ifade": "Sinir sistemi ve iç salgı bezleri birbirine bağlıdır.",
+    "dogru": true,
+    "aciklama": "Birinin sağlığı diğerini etkiler."
+   },
+   {
+    "ifade": "Uykusuzluk ve aşırı ekran kullanımı dikkati ve öğrenmeyi olumsuz etkileyebilir.",
+    "dogru": true,
+    "aciklama": "Hormon dengesinde de bozulma olabilir."
+   },
+   {
+    "ifade": "Sosyal medyadaki mucize tedavi iddiaları çoğunlukla doğrudur.",
+    "dogru": false,
+    "aciklama": "Bu tür iddialar çoğunlukla yanlıştır; doğrulamadan paylaşılmamalıdır."
+   },
+   {
+    "ifade": "Doktora gitmeden internetten ilaç seçmek doğru bir yoldur.",
+    "dogru": false,
+    "aciklama": "Doğru yol bilgiyi doğrulayıp uzmana danışmaktır."
+   },
+   {
+    "ifade": "Kask ve emniyet kemeri beyin ve omuriliği korumaya yardımcı olur.",
+    "dogru": true,
+    "aciklama": "Başa gelen darbeyi azaltırlar."
+   },
+   {
+    "ifade": "Bir bilgiyi doğrulamak için tek bir kaynak yeterlidir.",
+    "dogru": false,
+    "aciklama": "En az iki güvenilir kaynakla karşılaştırmak gerekir."
+   },
+   {
+    "ifade": "Okulda rehber öğretmenle konuşmak stresle başa çıkmaya yardımcı olabilir.",
+    "dogru": true,
+    "aciklama": "Rehber öğretmen güvenilir bir destek kaynağıdır."
+   },
+   {
+    "ifade": "Dengesiz beslenme hormon üretimini etkilemez.",
+    "dogru": false,
+    "aciklama": "Örneğin iyot eksikliğinde tiroit sorunu görülebilir."
+   }
+  ],
+  "eslestirme": [
+   {
+    "sol": "Kask",
+    "sag": "Başa gelen darbeyi azaltır"
+   },
+   {
+    "sol": "Bağımlılık",
+    "sag": "Zararlı olduğunu bilsen de bir maddeden vazgeçememe"
+   },
+   {
+    "sol": "Travma",
+    "sag": "Beyne ya da vücuda gelen sert darbe"
+   },
+   {
+    "sol": "Stres",
+    "sag": "Zorlanma durumunda vücudun verdiği tepki"
+   },
+   {
+    "sol": "Güvenilir kaynak",
+    "sag": "Uzman ve kurumlardan gelen kanıtlı bilgi"
+   },
+   {
+    "sol": "İyotlu tuz",
+    "sag": "Tiroit sağlığı için önemli bir besin"
+   }
+  ],
+  "acikUclu": []
+ },
+ "6/isigin-farkli-yuzeylerde-yansimasi": {
+  "bosluk": {
+   "kelimeler": [
+    "yansıma",
+    "düzgün yansıma",
+    "dağınık yansıma",
+    "pürüzlü",
+    "doğrultuda",
+    "farklı yönlere",
+    "görebiliriz"
+   ],
+   "cumleler": [
+    {
+     "once": "Işığın bir yüzeye çarpıp geldiği ortama geri dönmesine",
+     "sonra": "denir.",
+     "cevap": "yansıma",
+     "ipucu": "Aynada kendimizi görmemizi sağlar."
+    },
+    {
+     "once": "Cam ayna ve durgun su gibi düz yüzeylerde",
+     "sonra": "gerçekleşir.",
+     "cevap": "düzgün yansıma",
+     "ipucu": "Yansıyan ışınlar düzenlidir."
+    },
+    {
+     "once": "Duvar ve kâğıt gibi pürüzlü yüzeylerde ışığın farklı yönlere yansımasına",
+     "sonra": "denir.",
+     "cevap": "dağınık yansıma",
+     "ipucu": "Net görüntü oluşmaz."
+    },
+    {
+     "once": "Yansımanın nasıl olacağı yüzeyin düz ya da",
+     "sonra": "olmasına bağlıdır.",
+     "cevap": "pürüzlü",
+     "ipucu": "Düzgün kelimesinin zıttı."
+    },
+    {
+     "once": "Düzgün yüzeylerde yansıyan ışınlar düzenli bir",
+     "sonra": "ilerler.",
+     "cevap": "doğrultuda",
+     "ipucu": "Yön anlamına gelir."
+    },
+    {
+     "once": "Dağınık yansımada ışık yok olmaz, yalnızca",
+     "sonra": "dağılır.",
+     "cevap": "farklı yönlere",
+     "ipucu": "Tek bir yöne gitmez."
+    },
+    {
+     "once": "Dağınık yansıma sayesinde mat bir duvarı",
+     "sonra": "ama görüntümüzü göremeyiz.",
+     "cevap": "görebiliriz",
+     "ipucu": "Duvardan gözümüze ışık gelir."
+    }
+   ]
+  },
+  "dogruYanlis": [
+   {
+    "ifade": "Yansıma, ışığın bir yüzeye çarpıp geldiği ortama geri dönmesidir.",
+    "dogru": true,
+    "aciklama": "Bu olaya yansıma denir."
+   },
+   {
+    "ifade": "Dağınık yansımada ışık yok olur.",
+    "dogru": false,
+    "aciklama": "Işık yok olmaz; farklı yönlere yansır."
+   },
+   {
+    "ifade": "Duvar gibi pürüzlü yüzeylerde dağınık yansıma olur.",
+    "dogru": true,
+    "aciklama": "Pürüzlü yüzeyde ışınlar farklı yönlere dağılır."
+   },
+   {
+    "ifade": "Durgun suda düzgün yansıma görülebilir.",
+    "dogru": true,
+    "aciklama": "Durgun su düz bir yüzey gibi davranır ve görüntü oluşabilir."
+   },
+   {
+    "ifade": "Kâğıt yüzeyinde net bir ayna görüntüsü oluşur.",
+    "dogru": false,
+    "aciklama": "Kâğıt pürüzlüdür; ışık dağınık yansır ve net görüntü oluşmaz."
+   },
+   {
+    "ifade": "Yalnızca parlak görünmek, yansımanın düzgün olması için tek başına yeterlidir.",
+    "dogru": false,
+    "aciklama": "Yüzeyin pürüzsüz olması yansımanın düzenini etkiler."
+   },
+   {
+    "ifade": "Düzgün yansımada net görüntü oluşabilir.",
+    "dogru": true,
+    "aciklama": "Yansıyan ışınlar düzenli ilerler."
+   },
+   {
+    "ifade": "Mat bir duvarı görebilmemizin nedeni dağınık yansımadır.",
+    "dogru": true,
+    "aciklama": "Işık duvardan farklı yönlere yansıdığı için duvarı görürüz."
+   }
+  ],
+  "eslestirme": [
+   {
+    "sol": "Ayna",
+    "sag": "Düzenli ve net görüntü verir"
+   },
+   {
+    "sol": "Durgun su",
+    "sag": "Yansıma görülebilen düzgün yüzey"
+   },
+   {
+    "sol": "Duvar",
+    "sag": "Işığı farklı yönlere yansıtan pürüzlü yüzey"
+   },
+   {
+    "sol": "Düzgün yansıma",
+    "sag": "Düz yüzeyden ışığın düzenli yansıması"
+   },
+   {
+    "sol": "Dağınık yansıma",
+    "sag": "Pürüzlü yüzeyden ışığın farklı yönlere yansıması"
+   },
+   {
+    "sol": "Yansıma",
+    "sag": "Işığın çarpıp geldiği ortama geri dönmesi"
+   }
+  ],
+  "acikUclu": []
+ },
+ "6/yansima-kanunlari": {
+  "bosluk": {
+   "kelimeler": [
+    "gelen ışın",
+    "yansıyan ışın",
+    "yüzey normali",
+    "gelme açısı",
+    "yansıma açısı",
+    "35°",
+    "normale"
+   ],
+   "cumleler": [
+    {
+     "once": "Aynaya doğru ilerleyen ışına",
+     "sonra": "denir.",
+     "cevap": "gelen ışın",
+     "ipucu": "Yansımadan önceki ışın."
+    },
+    {
+     "once": "Aynadan geri dönen ışına",
+     "sonra": "denir.",
+     "cevap": "yansıyan ışın",
+     "ipucu": "Yansımadan sonraki ışın."
+    },
+    {
+     "once": "Işığın çarptığı noktada yüzeye dik çizilen hayalî çizgiye",
+     "sonra": "denir.",
+     "cevap": "yüzey normali",
+     "ipucu": "Açılar bu çizgiye göre ölçülür."
+    },
+    {
+     "once": "Gelen ışın ile normal arasındaki açıya",
+     "sonra": "denir.",
+     "cevap": "gelme açısı",
+     "ipucu": "Normal ile gelen ışın arasında."
+    },
+    {
+     "once": "Yansıyan ışın ile normal arasındaki açıya",
+     "sonra": "denir.",
+     "cevap": "yansıma açısı",
+     "ipucu": "Normal ile yansıyan ışın arasında."
+    },
+    {
+     "once": "Gelme açısı 35° ise yansıma açısı da",
+     "sonra": "olur.",
+     "cevap": "35°",
+     "ipucu": "İki açı birbirine eşittir."
+    },
+    {
+     "once": "Açılar yüzeye göre değil,",
+     "sonra": "göre ölçülür.",
+     "cevap": "normale",
+     "ipucu": "Yüzeye dik çizgi."
+    }
+   ]
+  },
+  "dogruYanlis": [
+   {
+    "ifade": "Gelme açısı ile yansıma açısı birbirine eşittir.",
+    "dogru": true,
+    "aciklama": "Her durumda gelme açısı yansıma açısına eşittir."
+   },
+   {
+    "ifade": "Gelme açısı 40° ise yansıma açısı 50° olur.",
+    "dogru": false,
+    "aciklama": "Açılar eşittir; yansıma açısı da 40° olur."
+   },
+   {
+    "ifade": "Açılar ayna yüzeyi ile ışın arasında ölçülür.",
+    "dogru": false,
+    "aciklama": "Açılar yüzeyle değil, normal ile ışın arasında ölçülür."
+   },
+   {
+    "ifade": "Normal, yüzeye dik kabul edilen hayalî bir çizgidir.",
+    "dogru": true,
+    "aciklama": "Işığın çarptığı noktada yüzeye dik çizilir."
+   },
+   {
+    "ifade": "Işığın aynaya geliş yönü değişirse yansıma yönü de değişir.",
+    "dogru": true,
+    "aciklama": "Ancak iki açı yine birbirine eşit kalır."
+   },
+   {
+    "ifade": "Gelme açısı 60° iken yansıma açısı 60°’dir.",
+    "dogru": true,
+    "aciklama": "Tablodaki ölçüm verileri de eşitliği gösterir."
+   },
+   {
+    "ifade": "Yansıyan ışın aynaya doğru ilerleyen ışındır.",
+    "dogru": false,
+    "aciklama": "Aynaya doğru ilerleyen ışın gelen ışındır."
+   },
+   {
+    "ifade": "Periskoplarda aynalar ışığın yönünü değiştirmek için kullanılır.",
+    "dogru": true,
+    "aciklama": "Bunda geliş ve yansıma yönleri arasındaki ilişki önemlidir."
+   }
+  ],
+  "eslestirme": [
+   {
+    "sol": "Gelen ışın",
+    "sag": "Yansıtıcı yüzeye doğru ilerleyen ışın"
+   },
+   {
+    "sol": "Yansıyan ışın",
+    "sag": "Yüzeye çarptıktan sonra geri dönen ışın"
+   },
+   {
+    "sol": "Yüzey normali",
+    "sag": "Çarpma noktasında yüzeye dik çizilen hayalî doğru"
+   },
+   {
+    "sol": "Gelme açısı",
+    "sag": "Gelen ışın ile normal arasındaki açı"
+   },
+   {
+    "sol": "Yansıma açısı",
+    "sag": "Yansıyan ışın ile normal arasındaki açı"
+   },
+   {
+    "sol": "Açıölçer",
+    "sag": "Açıları ölçmek için kullanılan araç"
+   }
+  ],
+  "acikUclu": []
+ },
+ "6/ayna-cesitleri": {
+  "bosluk": {
+   "kelimeler": [
+    "düz ayna",
+    "çukur ayna",
+    "tümsek ayna",
+    "sanal",
+    "küçük",
+    "görüş alanı",
+    "İbnü’l-Heysem"
+   ],
+   "cumleler": [
+    {
+     "once": "Yansıtıcı yüzeyi düz olan aynaya",
+     "sonra": "denir.",
+     "cevap": "düz ayna",
+     "ipucu": "Ev aynaları böyledir."
+    },
+    {
+     "once": "Yansıtıcı yüzeyi içe doğru kıvrık olan aynaya",
+     "sonra": "denir.",
+     "cevap": "çukur ayna",
+     "ipucu": "Dişçi aynası böyledir."
+    },
+    {
+     "once": "Yansıtıcı yüzeyi dışa doğru bombeli olan aynaya",
+     "sonra": "denir.",
+     "cevap": "tümsek ayna",
+     "ipucu": "Araç yan aynası böyledir."
+    },
+    {
+     "once": "Düz aynada görüntü aynanın arkasındaymış gibi görünür ve",
+     "sonra": "oluşur.",
+     "cevap": "sanal",
+     "ipucu": "Işınların kendisi değil uzantıları kesişiyormuş gibi."
+    },
+    {
+     "once": "Tümsek aynada görüntü her zaman düz ve cisimden",
+     "sonra": "oluşur.",
+     "cevap": "küçük",
+     "ipucu": "Büyük kelimesinin zıttı."
+    },
+    {
+     "once": "Tümsek aynalar daha geniş bir",
+     "sonra": "sağlar.",
+     "cevap": "görüş alanı",
+     "ipucu": "Sürücüler yan aynadan bakar."
+    },
+    {
+     "once": "Işık ve görme üzerine deneysel çalışmalar yapan bilim insanı",
+     "sonra": "’dir.",
+     "cevap": "İbnü’l-Heysem",
+     "ipucu": "Optik biliminin gelişimine katkı sağlamıştır."
+    }
+   ]
+  },
+  "dogruYanlis": [
+   {
+    "ifade": "Düz aynada görüntü düz ve cisimle aynı boydadır.",
+    "dogru": true,
+    "aciklama": "Görüntü ayrıca sanaldır."
+   },
+   {
+    "ifade": "Tümsek aynada görüntü bazen büyük, bazen ters olur.",
+    "dogru": false,
+    "aciklama": "Tümsek aynada görüntü her zaman düz ve küçüktür."
+   },
+   {
+    "ifade": "Çukur aynada görüntünün özellikleri cismin uzaklığına göre değişebilir.",
+    "dogru": true,
+    "aciklama": "Görüntü büyük veya küçük, düz veya ters olabilir."
+   },
+   {
+    "ifade": "Araç yan aynalarında tümsek ayna kullanılır.",
+    "dogru": true,
+    "aciklama": "Böylece sürücü daha geniş bir alanı görür."
+   },
+   {
+    "ifade": "Diş hekimleri ağız içini büyük görmek için tümsek ayna kullanır.",
+    "dogru": false,
+    "aciklama": "Bunun için çukur ayna kullanılabilir."
+   },
+   {
+    "ifade": "Düz aynada görüntü aynanın önünde oluşan gerçek bir görüntüdür.",
+    "dogru": false,
+    "aciklama": "Görüntü sanaldır; aynanın arkasındaymış gibi görünür."
+   },
+   {
+    "ifade": "Keskin virajlardaki trafik aynaları tümsek aynadır.",
+    "dogru": true,
+    "aciklama": "Tümsek ayna geniş görüş alanı sağlar."
+   },
+   {
+    "ifade": "Kuaförde boy aynası olarak düz ayna kullanılır.",
+    "dogru": true,
+    "aciklama": "Düz ayna cisimle aynı boyda görüntü verir."
+   }
+  ],
+  "eslestirme": [
+   {
+    "sol": "Düz ayna",
+    "sag": "Düz ve aynı boyda görüntü verir"
+   },
+   {
+    "sol": "Çukur ayna",
+    "sag": "Yüzeyi içe doğru kıvrık olan ayna"
+   },
+   {
+    "sol": "Tümsek ayna",
+    "sag": "Daima düz ve küçük görüntü verir"
+   },
+   {
+    "sol": "Sanal görüntü",
+    "sag": "Aynanın arkasındaymış gibi görünen görüntü"
+   },
+   {
+    "sol": "Araç yan aynası",
+    "sag": "Tümsek aynaya örnek"
+   },
+   {
+    "sol": "Dişçi aynası",
+    "sag": "Çukur aynaya örnek"
+   }
+  ],
+  "acikUclu": []
+ },
+ "6/isigin-sogurulmasi": {
+  "bosluk": {
+   "kelimeler": [
+    "soğurulma",
+    "sıcaklığını",
+    "koyu renkli",
+    "yansıtır",
+    "ısınabilir",
+    "sabit",
+    "soğurulmasından"
+   ],
+   "cumleler": [
+    {
+     "once": "Işık enerjisinin madde tarafından alınmasına",
+     "sonra": "denir.",
+     "cevap": "soğurulma",
+     "ipucu": "Yansımanın zıttı gibi düşünülebilir."
+    },
+    {
+     "once": "Soğurulan ışık enerjisi maddenin",
+     "sonra": "artırabilir.",
+     "cevap": "sıcaklığını",
+     "ipucu": "Madde ısınır."
+    },
+    {
+     "once": "Aynı koşullarda",
+     "sonra": "yüzeyler ışığın daha büyük bölümünü soğurur.",
+     "cevap": "koyu renkli",
+     "ipucu": "Siyah gibi."
+    },
+    {
+     "once": "Açık renkli ve beyaz yüzeyler ışığın daha büyük bölümünü",
+     "sonra": "",
+     "cevap": "yansıtır",
+     "ipucu": "Soğurmak değil, geri döndürmek."
+    },
+    {
+     "once": "Güneş altında siyah yüzey, beyaz yüzeye göre daha fazla",
+     "sonra": "",
+     "cevap": "ısınabilir",
+     "ipucu": "Sıcaklığı daha çok artar."
+    },
+    {
+     "once": "Adil bir deneyde yalnızca yüzey rengi değişir, diğer koşullar",
+     "sonra": "tutulur.",
+     "cevap": "sabit",
+     "ipucu": "Değişmeyen anlamına gelir."
+    },
+    {
+     "once": "Güneş kolektörlerinde ışığın",
+     "sonra": "yararlanılır.",
+     "cevap": "soğurulmasından",
+     "ipucu": "Su ısıtmada kullanılır."
+    }
+   ]
+  },
+  "dogruYanlis": [
+   {
+    "ifade": "Soğurulan ışık enerjisi maddenin sıcaklığını artırabilir.",
+    "dogru": true,
+    "aciklama": "Güneş altındaki koyu yüzeyin ısınması buna örnektir."
+   },
+   {
+    "ifade": "Aynı koşullarda beyaz yüzey siyah yüzeyden daha fazla ışık soğurur.",
+    "dogru": false,
+    "aciklama": "Koyu yüzeyler daha çok soğurur; beyaz yüzeyler daha çok yansıtır."
+   },
+   {
+    "ifade": "Açık renkli yüzeyler ışığın daha büyük bölümünü yansıtır.",
+    "dogru": true,
+    "aciklama": "Bu yüzden daha az ısınabilirler."
+   },
+   {
+    "ifade": "Deneyde siyah ve beyaz kabın ışığa uzaklığı farklı olmalıdır.",
+    "dogru": false,
+    "aciklama": "Uzaklık, süre ve su miktarı sabit tutulmalıdır."
+   },
+   {
+    "ifade": "Yazın açık renkli kıyafet tercih etmek, açık renklerin ışığı çok yansıtmasıyla ilişkilidir.",
+    "dogru": true,
+    "aciklama": "Böylece kıyafet daha az ısınır."
+   },
+   {
+    "ifade": "Koyu renkli asfaltın güneşli havada ısınması soğurulmaya örnektir.",
+    "dogru": true,
+    "aciklama": "Koyu yüzey ışığı soğurup ısınır."
+   },
+   {
+    "ifade": "Soğurulma, ışığın yüzeye çarpıp geri dönmesidir.",
+    "dogru": false,
+    "aciklama": "Geri dönmesi yansımadır; soğurulma ışık enerjisinin madde tarafından alınmasıdır."
+   },
+   {
+    "ifade": "Adil deneyde aynı anda hem yüzey rengi hem su miktarı değiştirilir.",
+    "dogru": false,
+    "aciklama": "Yalnızca bir şey değiştirilir; böylece yüzey renginin etkisi incelenir."
+   }
+  ],
+  "eslestirme": [
+   {
+    "sol": "Soğurulma",
+    "sag": "Işık enerjisinin madde tarafından alınması"
+   },
+   {
+    "sol": "Yansıtma",
+    "sag": "Işığın yüzeye çarpıp geri dönmesi"
+   },
+   {
+    "sol": "Siyah yüzey",
+    "sag": "Işığın daha fazlasını soğurabilir"
+   },
+   {
+    "sol": "Beyaz yüzey",
+    "sag": "Işığın daha fazlasını yansıtabilir"
+   },
+   {
+    "sol": "Güneş kolektörü",
+    "sag": "Soğurulan ışıkla suyu ısıtan sistem"
+   },
+   {
+    "sol": "Sabit tutulan koşul",
+    "sag": "Deneyde değiştirilmeyen ışık kaynağı, süre veya su miktarı"
+   }
+  ],
+  "acikUclu": []
+ },
+ "6/beyaz-isik-ve-renkler": {
+  "bosluk": {
+   "kelimeler": [
+    "beyaz ışık",
+    "gökkuşağı",
+    "renk çarkı",
+    "yansıyan",
+    "soğurur",
+    "kırmızı",
+    "koyu"
+   ],
+   "cumleler": [
+    {
+     "once": "Güneş ışığı farklı ışık renklerinin birleşiminden oluşan",
+     "sonra": "tır.",
+     "cevap": "beyaz ışık",
+     "ipucu": "Renksiz görünür."
+    },
+    {
+     "once": "Yağmur damlalarının ışığı ayırmasıyla gökyüzünde",
+     "sonra": "görülür.",
+     "cevap": "gökkuşağı",
+     "ipucu": "Yağmurdan sonra çıkar."
+    },
+    {
+     "once": "Hızlı döndürülen",
+     "sonra": "açık ya da beyaza yakın görünür.",
+     "cevap": "renk çarkı",
+     "ipucu": "Newton’un çarkı."
+    },
+    {
+     "once": "Cismin görünen rengini, gözümüze ulaşan",
+     "sonra": "ışığın rengi belirler.",
+     "cevap": "yansıyan",
+     "ipucu": "Soğurulmayan ışık."
+    },
+    {
+     "once": "Siyah cisim üzerine gelen ışığın büyük bölümünü",
+     "sonra": "",
+     "cevap": "soğurur",
+     "ipucu": "Çok azını yansıtır."
+    },
+    {
+     "once": "Kırmızı cisim beyaz ışık altında",
+     "sonra": "ışığı yansıtır.",
+     "cevap": "kırmızı",
+     "ipucu": "Cismin rengi budur."
+    },
+    {
+     "once": "Kırmızı cisim yalnızca yeşil ışık altında",
+     "sonra": "görünebilir.",
+     "cevap": "koyu",
+     "ipucu": "Kırmızı ışığı yansıtamaz."
+    }
+   ]
+  },
+  "dogruYanlis": [
+   {
+    "ifade": "Beyaz ışık, farklı ışık renklerinin birleşimidir.",
+    "dogru": true,
+    "aciklama": "Gökkuşağı bunu gösterir."
+   },
+   {
+    "ifade": "Beyaz cisim üzerine gelen ışığın büyük bölümünü soğurur.",
+    "dogru": false,
+    "aciklama": "Beyaz cisim ışığın büyük bölümünü yansıtır."
+   },
+   {
+    "ifade": "Siyah cisim ışığın büyük bölümünü soğurur.",
+    "dogru": true,
+    "aciklama": "Çok azını yansıtır."
+   },
+   {
+    "ifade": "Kırmızı cisim beyaz ışık altında kırmızı ışığı yansıtır.",
+    "dogru": true,
+    "aciklama": "Diğer renklerin önemli bölümünü soğurur."
+   },
+   {
+    "ifade": "Beyaz kâğıt kırmızı ışık altında kırmızımsı görünür.",
+    "dogru": true,
+    "aciklama": "Beyaz cisim düşen ışığın rengini yansıtır."
+   },
+   {
+    "ifade": "Cismin rengi hangi ışık altında olursa olsun hep aynı görünür.",
+    "dogru": false,
+    "aciklama": "Cismin görünen rengi, üzerine düşen ışığın rengine göre değişebilir."
+   },
+   {
+    "ifade": "Kırmızı cisim yalnızca yeşil ışık altında parlak kırmızı görünür.",
+    "dogru": false,
+    "aciklama": "Kırmızı ışığı yansıtamadığı için koyu görünebilir."
+   },
+   {
+    "ifade": "Gökkuşağı beyaz ışığın renklerine ayrılmasına örnektir.",
+    "dogru": true,
+    "aciklama": "Bu gözlem beyaz ışığın birden fazla rengi içerdiğini gösterir."
+   }
+  ],
+  "eslestirme": [
+   {
+    "sol": "Beyaz ışık",
+    "sag": "Farklı ışık renklerinin birleşimi"
+   },
+   {
+    "sol": "Gökkuşağı",
+    "sag": "Beyaz ışığın renklerine ayrılmasına örnek"
+   },
+   {
+    "sol": "Renk çarkı",
+    "sag": "Hızlı dönünce renklerin birleşmiş gibi göründüğü araç"
+   },
+   {
+    "sol": "Beyaz cisim",
+    "sag": "Işığın büyük bölümünü yansıtır"
+   },
+   {
+    "sol": "Siyah cisim",
+    "sag": "Işığın büyük bölümünü soğurur"
+   },
+   {
+    "sol": "Yansıyan renk",
+    "sag": "Cisimden gözümüze ulaşan ışığın rengi"
+   }
+  ],
+  "acikUclu": []
+ },
+ "6/gunes-enerjisi-uygulamalari": {
+  "bosluk": {
+   "kelimeler": [
+    "güneş paneli",
+    "güneş kolektörü",
+    "yenilenebilir enerji",
+    "üretim yapamaz",
+    "üretimini",
+    "fosil yakıt",
+    "hesap makinesi"
+   ],
+   "cumleler": [
+    {
+     "once": "Güneş ışığını elektrik enerjisine dönüştüren sisteme",
+     "sonra": "denir.",
+     "cevap": "güneş paneli",
+     "ipucu": "Çatılarda görülür."
+    },
+    {
+     "once": "Güneş enerjisiyle suyu ısıtan sisteme",
+     "sonra": "denir.",
+     "cevap": "güneş kolektörü",
+     "ipucu": "Kullanım suyunu ısıtır."
+    },
+    {
+     "once": "Doğal süreçlerle sürekli yenilenebilen kaynaklardan elde edilen enerjiye",
+     "sonra": "denir.",
+     "cevap": "yenilenebilir enerji",
+     "ipucu": "Güneş enerjisi bunlardandır."
+    },
+    {
+     "once": "Güneş panelleri gece",
+     "sonra": "",
+     "cevap": "üretim yapamaz",
+     "ipucu": "Işık olmaz."
+    },
+    {
+     "once": "Bulut ve mevsim koşulları güneş enerjisi",
+     "sonra": "etkiler.",
+     "cevap": "üretimini",
+     "ipucu": "Elektriğin ne kadar elde edildiği."
+    },
+    {
+     "once": "Güneş enerjisi kullanmak",
+     "sonra": "kullanımını azaltmaya yardımcı olabilir.",
+     "cevap": "fosil yakıt",
+     "ipucu": "Kömür ve petrol gibi."
+    },
+    {
+     "once": "Küçük güneş hücreleri",
+     "sonra": "gibi cihazlara enerji sağlayabilir.",
+     "cevap": "hesap makinesi",
+     "ipucu": "Pil gerektirmeyen küçük cihaz."
+    }
+   ]
+  },
+  "dogruYanlis": [
+   {
+    "ifade": "Güneş panelleri ışık enerjisini elektrik enerjisine dönüştürebilir.",
+    "dogru": true,
+    "aciklama": "Evlerde, okullarda ve santrallerde kullanılır."
+   },
+   {
+    "ifade": "Güneş kolektörleri elektrik üretmek için kullanılır.",
+    "dogru": false,
+    "aciklama": "Kolektörler suyu veya başka bir akışkanı ısıtmak için kullanılır."
+   },
+   {
+    "ifade": "Güneş enerjisi yenilenebilir bir kaynaktır.",
+    "dogru": true,
+    "aciklama": "Güneş enerjisi doğal süreçlerle sürekli yenilenir."
+   },
+   {
+    "ifade": "Güneş panelleri gece de aynı miktarda elektrik üretir.",
+    "dogru": false,
+    "aciklama": "Gece üretim olmaz."
+   },
+   {
+    "ifade": "Bazı uyduların elektrik ihtiyacı güneş panelleriyle karşılanır.",
+    "dogru": true,
+    "aciklama": "Uzay araçlarında da güneş panelleri kullanılır."
+   },
+   {
+    "ifade": "Güneş enerjisi teknolojilerinin kurulum maliyeti olabilir.",
+    "dogru": true,
+    "aciklama": "Depolama ve kurulum maliyeti sınırlılıklardandır."
+   },
+   {
+    "ifade": "Bulutlu hava güneş enerjisi üretimini etkilemez.",
+    "dogru": false,
+    "aciklama": "Bulut ve mevsim koşulları üretimi etkiler."
+   },
+   {
+    "ifade": "Güneş enerjisi kullanmak fosil yakıt kullanımını azaltmaya yardımcı olabilir.",
+    "dogru": true,
+    "aciklama": "Bu, sürdürülebilir yaşamı destekler."
+   }
+  ],
+  "eslestirme": [
+   {
+    "sol": "Güneş paneli",
+    "sag": "Güneş ışığını elektrik enerjisine dönüştüren sistem"
+   },
+   {
+    "sol": "Güneş kolektörü",
+    "sag": "Güneş enerjisiyle su veya akışkan ısıtan sistem"
+   },
+   {
+    "sol": "Yenilenebilir enerji",
+    "sag": "Sürekli yenilenebilen kaynaklardan elde edilen enerji"
+   },
+   {
+    "sol": "Sokak aydınlatması",
+    "sag": "Gündüz depolanan enerjiyle gece yanabilir"
+   },
+   {
+    "sol": "Uzay aracı",
+    "sag": "Elektriğini güneş panelleriyle karşılayabilir"
+   },
+   {
+    "sol": "Enerji depolama",
+    "sag": "Gece de enerji kullanabilmek için gereken çözüm"
+   }
+  ],
+  "acikUclu": []
+ },
+ "6/biyocesitlilik-ve-dogal-yasam": {
+  "bosluk": {
+   "kelimeler": [
+    "biyoçeşitlilik",
+    "habitat",
+    "ekosistem",
+    "endemik tür",
+    "tozlaşmasına",
+    "toprak verimliliğine",
+    "besin ağı"
+   ],
+   "cumleler": [
+    {
+     "once": "Canlıların tür, kalıtsal özellik ve ekosistem çeşitliliğine",
+     "sonra": "denir.",
+     "cevap": "biyoçeşitlilik",
+     "ipucu": "Canlı çeşitliliği."
+    },
+    {
+     "once": "Bir canlının doğal olarak yaşadığı ve ihtiyaçlarını karşıladığı yaşam alanına",
+     "sonra": "denir.",
+     "cevap": "habitat",
+     "ipucu": "Canlının doğal yuvası."
+    },
+    {
+     "once": "Canlılar ile cansız çevre faktörlerinin karşılıklı etkileşimine",
+     "sonra": "denir.",
+     "cevap": "ekosistem",
+     "ipucu": "Orman ve göl örnektir."
+    },
+    {
+     "once": "Doğal yayılışı belirli bir bölgeyle sınırlı olan türe",
+     "sonra": "denir.",
+     "cevap": "endemik tür",
+     "ipucu": "Van ters lalesi örnektir."
+    },
+    {
+     "once": "Arılar ve bazı böcekler bitkilerin",
+     "sonra": "yardımcı olur.",
+     "cevap": "tozlaşmasına",
+     "ipucu": "Çiçeklerden polen taşırlar."
+    },
+    {
+     "once": "Ayrıştırıcı canlılar organik maddeleri parçalayarak",
+     "sonra": "katkı sağlar.",
+     "cevap": "toprak verimliliğine",
+     "ipucu": "Toprağı besleyici hâle getirir."
+    },
+    {
+     "once": "Ekosistemdeki beslenme ilişkilerinin oluşturduğu ağa",
+     "sonra": "denir.",
+     "cevap": "besin ağı",
+     "ipucu": "Bir türün azalması bunu etkiler."
+    }
+   ]
+  },
+  "dogruYanlis": [
+   {
+    "ifade": "Biyoçeşitlilik yalnızca canlı türlerinin sayısıdır.",
+    "dogru": false,
+    "aciklama": "Genetik farklılıklar ve ekosistemler de biyoçeşitliliğin içindedir."
+   },
+   {
+    "ifade": "Ekosistem, canlı ve cansız bileşenlerin etkileşiminden oluşur.",
+    "dogru": true,
+    "aciklama": "Su, hava, toprak, ışık ve sıcaklık cansız faktörlerdir."
+   },
+   {
+    "ifade": "Gölde suyun kirlenmesi balıkları ve balıkla beslenen kuşları etkileyebilir.",
+    "dogru": true,
+    "aciklama": "Ekosistemde bir bileşendeki değişim diğerlerini de etkileyebilir."
+   },
+   {
+    "ifade": "Endemik türler dünyanın her yerinde yaşar.",
+    "dogru": false,
+    "aciklama": "Endemik türün doğal yayılışı belirli bir bölgeyle sınırlıdır."
+   },
+   {
+    "ifade": "Van ters lalesi endemik bir bitki örneğidir.",
+    "dogru": true,
+    "aciklama": "Belirli yörelerle özdeşleşmiştir."
+   },
+   {
+    "ifade": "Habitat, bir canlının doğal yaşam alanıdır.",
+    "dogru": true,
+    "aciklama": "Canlı ihtiyaçlarını burada karşılar."
+   },
+   {
+    "ifade": "Türkiye’nin biyoçeşitliliği çok azdır.",
+    "dogru": false,
+    "aciklama": "Farklı iklimleri ve yaşam alanları sayesinde zengin bir biyoçeşitliliğe sahiptir."
+   },
+   {
+    "ifade": "Biyoçeşitlilik, doğal dengenin önemli unsurlarından biridir.",
+    "dogru": true,
+    "aciklama": "Türler arasındaki etkileşimler ekosistemlerin işleyişini destekler."
+   }
+  ],
+  "eslestirme": [
+   {
+    "sol": "Biyoçeşitlilik",
+    "sag": "Canlıların genetik, tür ve ekosistem çeşitliliği"
+   },
+   {
+    "sol": "Habitat",
+    "sag": "Bir canlının doğal yaşam alanı"
+   },
+   {
+    "sol": "Ekosistem",
+    "sag": "Canlı ve cansız çevrenin etkileşim bütünü"
+   },
+   {
+    "sol": "Endemik tür",
+    "sag": "Doğal yayılışı belirli bir bölgeyle sınırlı tür"
+   },
+   {
+    "sol": "Abant alabalığı",
+    "sag": "Belirli su sistemleriyle ilişkili endemik balık"
+   },
+   {
+    "sol": "Besin ağı",
+    "sag": "Ekosistemdeki beslenme ilişkilerinin oluşturduğu ağ"
+   }
+  ],
+  "acikUclu": []
+ },
+ "6/biyocesitliligi-tehdit-eden-faktorler": {
+  "bosluk": {
+   "kelimeler": [
+    "habitat kaybı",
+    "habitat parçalanması",
+    "kirliliğe",
+    "iklim değişikliğidir",
+    "istilacı tür",
+    "popülasyon",
+    "tahmin"
+   ],
+   "cumleler": [
+    {
+     "once": "Bir canlının yaşam alanının daralması, bozulması veya yok olmasına",
+     "sonra": "denir.",
+     "cevap": "habitat kaybı",
+     "ipucu": "Ormanların yerleşim için açılması örnektir."
+    },
+    {
+     "once": "Büyük bir yaşam alanının yollar yüzünden küçük parçalara ayrılmasına",
+     "sonra": "denir.",
+     "cevap": "habitat parçalanması",
+     "ipucu": "Canlıların geçişini zorlaştırır."
+    },
+    {
+     "once": "Atıkların suya karışması su canlılarına zarar verebilen",
+     "sonra": "yol açar.",
+     "cevap": "kirliliğe",
+     "ipucu": "Su, hava ve toprak için görülür."
+    },
+    {
+     "once": "Sıcaklık ve yağış düzenlerini değiştirebilen çevre sorunu",
+     "sonra": "",
+     "cevap": "iklim değişikliğidir",
+     "ipucu": "Yaşam koşullarını değiştirir."
+    },
+    {
+     "once": "Yeni bir alana yayılıp yerel türlere zarar verebilen türe",
+     "sonra": "denir.",
+     "cevap": "istilacı tür",
+     "ipucu": "Yerel türler üzerinde baskı kurar."
+    },
+    {
+     "once": "Belirli bir alanda yaşayan aynı türe ait bireyler topluluğuna",
+     "sonra": "denir.",
+     "cevap": "popülasyon",
+     "ipucu": "Balık sayısı bununla ilgilidir."
+    },
+    {
+     "once": "Mevcut kanıtlardan hareketle geleceğe yönelik öngörüye",
+     "sonra": "denir.",
+     "cevap": "tahmin",
+     "ipucu": "Ölçüm ve gözlemle desteklenmelidir."
+    }
+   ]
+  },
+  "dogruYanlis": [
+   {
+    "ifade": "Habitat kaybı biyoçeşitliliği tehdit edebilir.",
+    "dogru": true,
+    "aciklama": "Canlıların barınma, beslenme ve üreme alanları azalır."
+   },
+   {
+    "ifade": "Biyoçeşitliliği tehdit eden faktörler hiçbir zaman birlikte etkili olmaz.",
+    "dogru": false,
+    "aciklama": "Bu faktörler tek başına ya da birlikte etkili olabilir."
+   },
+   {
+    "ifade": "Yaşam alanının yollarla bölünmesi canlıların hareketini zorlaştırabilir.",
+    "dogru": true,
+    "aciklama": "Güvenli geçiş ve kaynaklara ulaşma zorlaşır."
+   },
+   {
+    "ifade": "İklim değişikliği tüm türlere yarar sağlar.",
+    "dogru": false,
+    "aciklama": "Bazı türler yeni koşullara uyum sağlayamayabilir."
+   },
+   {
+    "ifade": "Tahmin yaparken ölçüm, gözlem ve güvenilir araştırma sonuçları kullanılır.",
+    "dogru": true,
+    "aciklama": "Tahmin veriyle desteklenmelidir."
+   },
+   {
+    "ifade": "Tek bir örnekten bütün ekosistemler için kesin sonuç çıkarılabilir.",
+    "dogru": false,
+    "aciklama": "Tek bir örnekten kesin sonuç çıkarılmamalıdır."
+   },
+   {
+    "ifade": "Atıkları doğru ayırmak biyoçeşitliliğin korunmasına katkı sağlar.",
+    "dogru": true,
+    "aciklama": "Doğal alanları temiz tutmak da katkı sağlar."
+   },
+   {
+    "ifade": "Sadece göldeki atığın arttığını görmek, kirliliğin balıkları azalttığını kesin kanıtlar.",
+    "dogru": false,
+    "aciklama": "Birlikte değişen iki durumda biri diğerinin nedeni olduğunu söylemek için ek kanıt gerekir."
+   }
+  ],
+  "eslestirme": [
+   {
+    "sol": "Habitat kaybı",
+    "sag": "Yaşam alanının daralması, bozulması veya yok olması"
+   },
+   {
+    "sol": "İstilacı tür",
+    "sag": "Yerel türlere baskı yapabilen, yayılan tür"
+   },
+   {
+    "sol": "Popülasyon",
+    "sag": "Aynı türe ait bireylerin oluşturduğu topluluk"
+   },
+   {
+    "sol": "Tahmin",
+    "sag": "Kanıtlardan hareketle yapılan öngörü"
+   },
+   {
+    "sol": "Kirlilik",
+    "sag": "Su, hava ve toprağın zararlı maddelerle bozulması"
+   },
+   {
+    "sol": "Habitat parçalanması",
+    "sag": "Büyük yaşam alanının küçük parçalara bölünmesi"
+   }
+  ],
+  "acikUclu": []
+ },
+ "6/isinma-amacli-yakitlarin-etkileri": {
+  "bosluk": {
+   "kelimeler": [
+    "yakıt",
+    "yanma",
+    "hava kirliliği",
+    "zararlı ürünlerin",
+    "ısı yalıtımı",
+    "sera gazı",
+    "katı"
+   ],
+   "cumleler": [
+    {
+     "once": "Enerji elde etmek için kullanılan ve uygun koşullarda yanabilen maddeye",
+     "sonra": "denir.",
+     "cevap": "yakıt",
+     "ipucu": "Doğal gaz ve odun gibi."
+    },
+    {
+     "once": "Bir maddenin oksijenle tepkimeye girip enerji açığa çıkarmasına",
+     "sonra": "denir.",
+     "cevap": "yanma",
+     "ipucu": "Oksijen gerekir."
+    },
+    {
+     "once": "Havanın canlılara zarar verebilecek maddelerle kirlenmesine",
+     "sonra": "denir.",
+     "cevap": "hava kirliliği",
+     "ipucu": "Görüş mesafesini azaltabilir."
+    },
+    {
+     "once": "Yetersiz yanma bazı",
+     "sonra": "oluşmasına yol açabilir.",
+     "cevap": "zararlı ürünlerin",
+     "ipucu": "Oksijen az olduğunda görülür."
+    },
+    {
+     "once": "Isı geçişini azaltmaya yönelik uygulamaya",
+     "sonra": "denir.",
+     "cevap": "ısı yalıtımı",
+     "ipucu": "Isı kaybını azaltır."
+    },
+    {
+     "once": "Karbondioksit gibi atmosferde ısı tutulumunu etkileyen gazlara",
+     "sonra": "denir.",
+     "cevap": "sera gazı",
+     "ipucu": "İklim değişikliğini etkiler."
+    },
+    {
+     "once": "Isıtmada odun ve kömür",
+     "sonra": "yakıt örnekleridir.",
+     "cevap": "katı",
+     "ipucu": "Gaz ve sıvıdan farklı hâl."
+    }
+   ]
+  },
+  "dogruYanlis": [
+   {
+    "ifade": "Yanma için oksijen gerekir.",
+    "dogru": true,
+    "aciklama": "Yetersiz yanma zararlı ürünlerin oluşmasına yol açabilir."
+   },
+   {
+    "ifade": "Tüm yakıtların çevreye etkisi aynıdır.",
+    "dogru": false,
+    "aciklama": "Çevresel etkiler yakıt türüne ve yanma koşullarına göre değişir."
+   },
+   {
+    "ifade": "Karbondioksit gibi sera gazlarının artması iklim değişikliğini etkiler.",
+    "dogru": true,
+    "aciklama": "Atmosferdeki ısı tutulumunu etkilerler."
+   },
+   {
+    "ifade": "Hava kirleticileri solunum yollarını tahriş edebilir.",
+    "dogru": true,
+    "aciklama": "Mevcut solunum sorunlarını da ağırlaştırabilir."
+   },
+   {
+    "ifade": "Isı yalıtımı yakıt tüketimini artırır.",
+    "dogru": false,
+    "aciklama": "Isı yalıtımı ısı kaybını azaltır ve yakıt tüketimini azaltabilir."
+   },
+   {
+    "ifade": "Bir yakıtın ekonomik olması çevreye etkisinin önemsiz olduğunu gösterir.",
+    "dogru": false,
+    "aciklama": "Maliyetle birlikte hava kalitesi, sağlık ve uzun vadeli etkiler de değerlendirilmelidir."
+   },
+   {
+    "ifade": "Havadaki kirleticiler görüş mesafesini azaltabilir.",
+    "dogru": true,
+    "aciklama": "Çevre kalitesini ve insan sağlığını da olumsuz etkileyebilir."
+   },
+   {
+    "ifade": "Yenilenebilir enerji uygun koşullarda fosil yakıtlara bağımlılığı azaltabilir.",
+    "dogru": true,
+    "aciklama": "Alternatif bir kaynak sağlar."
+   }
+  ],
+  "eslestirme": [
+   {
+    "sol": "Yakıt",
+    "sag": "Enerji elde etmek için kullanılan, yanabilen madde"
+   },
+   {
+    "sol": "Yanma",
+    "sag": "Maddenin oksijenle tepkimeye girip enerji açığa çıkarması"
+   },
+   {
+    "sol": "Hava kirliliği",
+    "sag": "Havanın zararlı maddelerle kirlenmesi"
+   },
+   {
+    "sol": "Isı yalıtımı",
+    "sag": "Isı geçişini azaltmaya yönelik uygulama"
+   },
+   {
+    "sol": "Sera gazı",
+    "sag": "Atmosferde ısı tutulumunu etkileyen gaz"
+   },
+   {
+    "sol": "Doğal gaz",
+    "sag": "Gaz yakıt örneği"
+   }
+  ],
+  "acikUclu": []
+ },
+ "6/cevre-sorunlari-ve-cozumleri": {
+  "bosluk": {
+   "kelimeler": [
+    "çevre kirliliği",
+    "ormansızlaşma",
+    "tanımlamalıyız",
+    "nedenine",
+    "izlenmelidir",
+    "sürdürülebilirlik",
+    "sosyal sorumluluk projesi"
+   ],
+   "cumleler": [
+    {
+     "once": "Çevrenin canlılara zarar verecek biçimde kirlenmesine",
+     "sonra": "denir.",
+     "cevap": "çevre kirliliği",
+     "ipucu": "Su, toprak ve hava kirliliği örnektir."
+    },
+    {
+     "once": "Orman alanlarının azalmasına",
+     "sonra": "denir.",
+     "cevap": "ormansızlaşma",
+     "ipucu": "Ormanlar başka kullanıma dönüşebilir."
+    },
+    {
+     "once": "Çözüm geliştirmek için önce sorunu açık ve ölçülebilir biçimde",
+     "sonra": "",
+     "cevap": "tanımlamalıyız",
+     "ipucu": "Nerede, ne zaman, kimi etkiliyor?"
+    },
+    {
+     "once": "Çözüm önerisi sorunun",
+     "sonra": "yönelik olmalıdır.",
+     "cevap": "nedenine",
+     "ipucu": "Belirtiyi değil kaynağı hedefler."
+    },
+    {
+     "once": "Çözümün işe yarayıp yaramadığı verilerle",
+     "sonra": "",
+     "cevap": "izlenmelidir",
+     "ipucu": "Uygulamadan sonra yeniden ölçülür."
+    },
+    {
+     "once": "Bugünün ihtiyaçlarını karşılarken gelecek kuşakları da gözetme yaklaşımına",
+     "sonra": "denir.",
+     "cevap": "sürdürülebilirlik",
+     "ipucu": "Uzun vadeli düşünmeyi içerir."
+    },
+    {
+     "once": "Toplumsal veya çevresel bir ihtiyaca çözüm üretmeyi amaçlayan planlı çalışmaya",
+     "sonra": "denir.",
+     "cevap": "sosyal sorumluluk projesi",
+     "ipucu": "Okulda yapılabilir."
+    }
+   ]
+  },
+  "dogruYanlis": [
+   {
+    "ifade": "Orman yangınları toprağa ve hava kalitesine zarar verebilir.",
+    "dogru": true,
+    "aciklama": "Canlıların yaşam alanlarına da zarar verirler."
+   },
+   {
+    "ifade": "Çevre sorunlarının çözümü için sorunun nedenini araştırmaya gerek yoktur.",
+    "dogru": false,
+    "aciklama": "Çözüm, sorunun nedenine yönelik olmalıdır."
+   },
+   {
+    "ifade": "Gözlem, fotoğraf, anket ve ölçüm problem hakkında bilgi sağlayabilir.",
+    "dogru": true,
+    "aciklama": "Güvenilir raporlar da bilgi sağlar."
+   },
+   {
+    "ifade": "Çözüm önerisinin uygulanabilir olması gerekmez.",
+    "dogru": false,
+    "aciklama": "Çözüm önerisi uygulanabilir ve sonuçları izlenebilir olmalıdır."
+   },
+   {
+    "ifade": "Çözümün maliyeti ve olası etkileri değerlendirilmelidir.",
+    "dogru": true,
+    "aciklama": "Uygulanabilirlik de karşılaştırılmalıdır."
+   },
+   {
+    "ifade": "Hava kirliliği çevre sorunlarına bir örnektir.",
+    "dogru": true,
+    "aciklama": "Su, toprak kirliliği ve ormansızlaşma da örneklerdir."
+   },
+   {
+    "ifade": "Çalışma sonunda ölçüm yapmak gerekmez, slogan üretmek yeterlidir.",
+    "dogru": false,
+    "aciklama": "Başta ve sonda ölçüm yaparak etkisi değerlendirilebilen bir çalışma yapılmalıdır."
+   },
+   {
+    "ifade": "Ormanları korumak için yangın riskini artıran davranışlardan kaçınılmalıdır.",
+    "dogru": true,
+    "aciklama": "Orman alanlarını kirletmemek de önemlidir."
+   }
+  ],
+  "eslestirme": [
+   {
+    "sol": "Ormansızlaşma",
+    "sag": "Orman alanlarının azalması"
+   },
+   {
+    "sol": "Çevre kirliliği",
+    "sag": "Çevrenin canlılara zarar verecek biçimde kirlenmesi"
+   },
+   {
+    "sol": "Sürdürülebilirlik",
+    "sag": "Gelecek kuşakların ihtiyaçlarını da gözetme yaklaşımı"
+   },
+   {
+    "sol": "Sosyal sorumluluk projesi",
+    "sag": "Toplumsal veya çevresel ihtiyaca çözüm üreten planlı çalışma"
+   },
+   {
+    "sol": "Problem tanımlama",
+    "sag": "Sorunun nerede, ne zaman ve kimi etkilediğini belirleme"
+   },
+   {
+    "sol": "Çözümü izleme",
+    "sag": "Çözümün işe yarayıp yaramadığını verilerle kontrol etme"
+   }
+  ],
+  "acikUclu": []
+ },
+ "7/sistem-sagligi-bagis-ve-bagimlilik": {
+  "bosluk": {
+   "kelimeler": [
+    "kan bağışı",
+    "organ bağışı",
+    "bağımlılık",
+    "Yeşilay",
+    "koruyucu sağlık",
+    "sağlık personeli",
+    "karbondioksiti"
+   ],
+   "cumleler": [
+    {
+     "once": "Uygun koşullarda gönüllü olarak kan verilmesine",
+     "sonra": "denir.",
+     "cevap": "kan bağışı",
+     "ipucu": "Türk Kızılay aracılığıyla yapılır."
+    },
+    {
+     "once": "Organların nakil bekleyen hastalara umut olması için yapılan gönüllü karara",
+     "sonra": "denir.",
+     "cevap": "organ bağışı",
+     "ipucu": "Yaşam umududur."
+    },
+    {
+     "once": "Bir madde veya davranışı kontrol etmekte zorlanma durumuna",
+     "sonra": "denir.",
+     "cevap": "bağımlılık",
+     "ipucu": "Yaşamı olumsuz etkiler."
+    },
+    {
+     "once": "Bağımlılıklarla mücadele için çalışan sivil toplum kuruluşu",
+     "sonra": "’dır.",
+     "cevap": "Yeşilay",
+     "ipucu": "Sağlıklı yaşam bilincini geliştirir."
+    },
+    {
+     "once": "Hastalık riskini azaltmaya yönelik davranışlara",
+     "sonra": "denir.",
+     "cevap": "koruyucu sağlık",
+     "ipucu": "Hasta olmadan önce alınan önlemler."
+    },
+    {
+     "once": "Kan bağışında bağışçının uygunluğunu",
+     "sonra": "değerlendirir.",
+     "cevap": "sağlık personeli",
+     "ipucu": "Yetkili kurumda çalışır."
+    },
+    {
+     "once": "Solunum sistemi kana oksijen sağlar ve",
+     "sonra": "uzaklaştırır.",
+     "cevap": "karbondioksiti",
+     "ipucu": "Vücuttan atılan gaz."
+    }
+   ]
+  },
+  "dogruYanlis": [
+   {
+    "ifade": "Sindirim, dolaşım, solunum ve boşaltım sistemleri birlikte çalışır.",
+    "dogru": true,
+    "aciklama": "Bir sistemdeki aksaklık diğerlerini de etkileyebilir."
+   },
+   {
+    "ifade": "Kan bağışı gönüllü olarak yapılır.",
+    "dogru": true,
+    "aciklama": "Uygun koşullarda ve yetkili sağlık kuruluşlarında gerçekleşir."
+   },
+   {
+    "ifade": "Kan bağışına uygunluğu bağışçı kendi başına belirler.",
+    "dogru": false,
+    "aciklama": "Uygunluk ölçütlerini sağlık personeli değerlendirir."
+   },
+   {
+    "ifade": "Türkiye’de kan bağışı Türk Kızılay aracılığıyla yapılabilir.",
+    "dogru": true,
+    "aciklama": "Genel olarak 18–65 yaş arasındaki uygun kişiler bağışçı olabilir."
+   },
+   {
+    "ifade": "Organ bağışı, nakil bekleyen hastalara umut olabilmesi için verilen bir karardır.",
+    "dogru": true,
+    "aciklama": "Organ bağışı gönüllü bir karardır."
+   },
+   {
+    "ifade": "Teknolojinin kontrolsüz kullanımı uykuyu ve öğrenmeyi etkilemez.",
+    "dogru": false,
+    "aciklama": "Günlük yaşamı, uykuyu, öğrenmeyi ve sosyal ilişkileri olumsuz etkileyebilir."
+   },
+   {
+    "ifade": "Riskli bir durumda yardım istemek zayıflık göstergesidir.",
+    "dogru": false,
+    "aciklama": "Yardım istemek güçlü ve doğru bir davranıştır."
+   },
+   {
+    "ifade": "Boşaltım sistemi için yeterli su içmek ve idrarı uzun süre tutmamak önemlidir.",
+    "dogru": true,
+    "aciklama": "Boşaltım sistemi kandaki atıkları uzaklaştırır."
+   }
+  ],
+  "eslestirme": [
+   {
+    "sol": "Sindirim sistemi",
+    "sag": "Besinlerin yapı taşlarını kana kazandırır"
+   },
+   {
+    "sol": "Solunum sistemi",
+    "sag": "Kana oksijen sağlar"
+   },
+   {
+    "sol": "Dolaşım sistemi",
+    "sag": "Maddeleri hücrelere ve organlara taşır"
+   },
+   {
+    "sol": "Boşaltım sistemi",
+    "sag": "Kandaki atıkları uzaklaştırır"
+   },
+   {
+    "sol": "Türk Kızılay",
+    "sag": "Türkiye’de kan bağışının yapılabildiği kurum"
+   },
+   {
+    "sol": "Yeşilay",
+    "sag": "Bağımlılıklarla mücadele eden sivil toplum kuruluşu"
    }
   ],
   "acikUclu": []
