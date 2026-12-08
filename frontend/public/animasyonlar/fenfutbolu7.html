@@ -394,8 +394,6 @@ function shuffle(a) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { co
 
 // ---------- ses ----------
 let sound = true, ac = null, crowdSource = null, crowdGain = null, crowdLfo = null;
-const goalAudio = new Audio("/animasyonlar/7/audio/goal.mp3"); goalAudio.preload = "auto";
-const keeperSaveAudio = new Audio("/animasyonlar/7/audio/save.mp3"); keeperSaveAudio.preload = "auto";
 function tone(f, d, type = "sine", v = .07, delay = 0, f2) {
   if (!sound) return;
   try {
@@ -440,8 +438,8 @@ const sfx = {
   bad: () => tone(180, .35, "sawtooth", .05),
   whistle: () => { tone(2200, .12, "sine", .05); tone(2400, .35, "sine", .05, .14); },
   kick: () => { tone(120, .12, "sine", .15, 0, 50); noise(.08, .1, 0, 900); },
-  goal: () => { if (!sound) return; crowdCheer(); try { goalAudio.currentTime = 0; const p = goalAudio.play(); if (p && p.catch) p.catch(() => {}); } catch (e) {} },
-  save: () => { if (!sound) return; try { keeperSaveAudio.currentTime = 0; const p = keeperSaveAudio.play(); if (p && p.catch) p.catch(() => {}); } catch (e) {} },
+  goal: () => { if (!sound) return; crowdCheer(); },
+  save: () => {},
   out: () => tone(330, .4, "triangle", .06, 0, 150)
 };
 
@@ -996,17 +994,6 @@ document.addEventListener("visibilitychange", () => {
 
 // ---------- olaylar ----------
 function begin() {
-  // Mobil tarayıcılarda kullanıcı etkileşimi sırasında ses öğelerinin kilidini aç.
-  [goalAudio, keeperSaveAudio].forEach(audio => {
-    try {
-      const oldVolume = audio.volume;
-      audio.volume = 0;
-      const unlock = audio.play();
-      if (unlock && unlock.then) unlock.then(() => {
-        audio.pause(); audio.currentTime = 0; audio.volume = oldVolume;
-      }).catch(err => { audio.volume = oldVolume; console.warn("Ses kilidi açılamadı:", err); });
-    } catch (err) { console.warn("Ses başlatılamadı:", err); }
-  });
   try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();if(ac.state==="suspended")ac.resume();}catch(e){}
   selectedUnits = [...document.querySelectorAll('input[name="u"]:checked')].map(box => Number(box.value));
   weather = document.querySelector('input[name="weather"]:checked')?.value || "sunny";
