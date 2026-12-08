@@ -1,0 +1,2018 @@
+{
+ "5/tanecikli-yapi": {
+  "bosluk": {
+   "kelimeler": [
+    "taneciklerden",
+    "boşluk",
+    "hareket",
+    "titreşim",
+    "katı",
+    "sıvı",
+    "gaz"
+   ],
+   "cumleler": [
+    {
+     "once": "Maddeler",
+     "sonra": "oluşur.",
+     "cevap": "taneciklerden",
+     "ipucu": "Maddeyi oluşturan çok küçük yapı birimleri."
+    },
+    {
+     "once": "Tanecikler arasında",
+     "sonra": "vardır.",
+     "cevap": "boşluk",
+     "ipucu": "Taneciklerin arasındaki aralık."
+    },
+    {
+     "once": "Tanecikler",
+     "sonra": "ederler.",
+     "cevap": "hareket",
+     "ipucu": "Tanecikler yerlerinde durmaz."
+    },
+    {
+     "once": "Katı maddelerde tanecikler yakındır ve yerinde",
+     "sonra": "yapar.",
+     "cevap": "titreşim",
+     "ipucu": "Küçük ileri geri oynama hareketi."
+    },
+    {
+     "once": "Belirli şekli ve hacmi olan madde hâli",
+     "sonra": "hâlidir.",
+     "cevap": "katı",
+     "ipucu": "Taş, buz ve tahta bu hâldedir."
+    },
+    {
+     "once": "Kabın şeklini alan ve belirli hacmi olan madde hâli",
+     "sonra": "hâlidir.",
+     "cevap": "sıvı",
+     "ipucu": "Su bardağa konunca bardağın şeklini alır."
+    },
+    {
+     "once": "Bulunduğu kabı dolduran madde hâli",
+     "sonra": ".",
+     "cevap": "gaz",
+     "ipucu": "Balonun içindeki hava bu hâldedir."
+    }
+   ]
+  },
+  "dogruYanlis": [
+   {
+    "ifade": "Maddeler taneciklerden oluşur.",
+    "dogru": true,
+    "aciklama": "Maddeler çok küçük taneciklerden oluşur."
+   },
+   {
+    "ifade": "Tanecikler arasında boşluk yoktur.",
+    "dogru": false,
+    "aciklama": "Tanecikler arasında boşluk vardır."
+   },
+   {
+    "ifade": "Taneciklerin dizilişi ve hareketi maddenin hâline göre değişir.",
+    "dogru": true,
+    "aciklama": "Katı, sıvı ve gazda tanecikler farklı dizilir ve farklı hareket eder."
+   },
+   {
+    "ifade": "Sıvılar belirli bir şekle sahiptir.",
+    "dogru": false,
+    "aciklama": "Sıvılar bulundukları kabın şeklini alır."
+   },
+   {
+    "ifade": "Gazlar bulundukları kabı doldurur.",
+    "dogru": true,
+    "aciklama": "Gaz tanecikleri birbirinden uzaktır ve kabı doldurur."
+   },
+   {
+    "ifade": "Katılarda tanecikler birbirinden çok uzaktır.",
+    "dogru": false,
+    "aciklama": "Katılarda tanecikler birbirine yakındır."
+   },
+   {
+    "ifade": "Katıların belirli şekli ve hacmi vardır.",
+    "dogru": true,
+    "aciklama": "Katılar şekil ve hacimlerini korur."
+   },
+   {
+    "ifade": "Gaz hâlindeki tanecikler, katı hâldekilerden birbirine daha yakındır.",
+    "dogru": false,
+    "aciklama": "Gazlarda tanecikler katılara göre daha uzaktır."
+   }
+  ],
+  "eslestirme": [
+   {
+    "sol": "Katı",
+    "sag": "Belirli şekli ve hacmi olan hâl"
+   },
+   {
+    "sol": "Sıvı",
+    "sag": "Kabın şeklini alan, hacmi belirli olan hâl"
+   },
+   {
+    "sol": "Gaz",
+    "sag": "Bulunduğu kabı dolduran hâl"
+   },
+   {
+    "sol": "Tanecik",
+    "sag": "Maddeyi oluşturan çok küçük yapı birimi"
+   },
+   {
+    "sol": "Boşluk",
+    "sag": "Taneciklerin arasında bulunan aralık"
+   },
+   {
+    "sol": "Titreşim",
+    "sag": "Katıdaki taneciklerin yerinde yaptığı hareket"
+   }
+  ],
+  "acikUclu": []
+ },
+ "5/isi-hal-degisimi-yalitim": {
+  "bosluk": {
+   "kelimeler": [
+    "ısı",
+    "sıcaklık",
+    "termometre",
+    "erime",
+    "yoğuşma",
+    "süblimleşme",
+    "ısı yalıtımı"
+   ],
+   "cumleler": [
+    {
+     "once": "Sıcaklık farkı nedeniyle bir maddeden diğerine aktarılan enerjiye",
+     "sonra": "denir.",
+     "cevap": "ısı",
+     "ipucu": "Genellikle sıcaktan soğuğa aktarılır."
+    },
+    {
+     "once": "Maddenin ne kadar sıcak veya soğuk olduğunu gösteren büyüklüğe",
+     "sonra": "denir.",
+     "cevap": "sıcaklık",
+     "ipucu": "Termometreyle ölçülür."
+    },
+    {
+     "once": "Sıcaklık",
+     "sonra": "ile ölçülür.",
+     "cevap": "termometre",
+     "ipucu": "Sıcaklık ölçen alet."
+    },
+    {
+     "once": "Katıdan sıvıya geçişe",
+     "sonra": "denir.",
+     "cevap": "erime",
+     "ipucu": "Buzun suya dönüşmesi."
+    },
+    {
+     "once": "Gazdan sıvıya geçişe",
+     "sonra": "denir.",
+     "cevap": "yoğuşma",
+     "ipucu": "Soğuk bardağın dışında su damlaları oluşur."
+    },
+    {
+     "once": "Katıdan doğrudan gaza geçişe",
+     "sonra": "denir.",
+     "cevap": "süblimleşme",
+     "ipucu": "Sıvı hâl atlanır."
+    },
+    {
+     "once": "Binalarda",
+     "sonra": "enerji tasarrufuna yardımcı olur.",
+     "cevap": "ısı yalıtımı",
+     "ipucu": "Isı aktarımını azaltmak için yapılır."
+    }
+   ]
+  },
+  "dogruYanlis": [
+   {
+    "ifade": "Isı genellikle sıcak olandan soğuk olana aktarılır.",
+    "dogru": true,
+    "aciklama": "Isı, sıcaklık farkı nedeniyle sıcaktan soğuğa aktarılır."
+   },
+   {
+    "ifade": "Isı termometreyle ölçülür.",
+    "dogru": false,
+    "aciklama": "Termometre sıcaklığı ölçer."
+   },
+   {
+    "ifade": "Buharlaşma sıvıdan gaza geçiştir.",
+    "dogru": true,
+    "aciklama": "Buharlaşmada sıvı gaz hâline geçer."
+   },
+   {
+    "ifade": "Donma, katıdan sıvıya geçiştir.",
+    "dogru": false,
+    "aciklama": "Donma sıvıdan katıya geçiştir."
+   },
+   {
+    "ifade": "Kırağılaşma, katıdan doğrudan gaza geçiştir.",
+    "dogru": false,
+    "aciklama": "Kırağılaşma gazdan doğrudan katıya geçiştir."
+   },
+   {
+    "ifade": "Metaller ısıyı görece kolay iletir.",
+    "dogru": true,
+    "aciklama": "Metaller iyi ısı iletkenidir."
+   },
+   {
+    "ifade": "Yün ve köpük ısı aktarımını azaltmak için kullanılabilir.",
+    "dogru": true,
+    "aciklama": "Bu maddeler yalıtım için kullanılabilir."
+   },
+   {
+    "ifade": "Isı yalıtımı binalarda enerji tasarrufunu azaltır.",
+    "dogru": false,
+    "aciklama": "Isı yalıtımı enerji tasarrufuna yardımcı olur."
+   }
+  ],
+  "eslestirme": [
+   {
+    "sol": "Erime",
+    "sag": "Katıdan sıvıya geçiş"
+   },
+   {
+    "sol": "Donma",
+    "sag": "Sıvıdan katıya geçiş"
+   },
+   {
+    "sol": "Buharlaşma",
+    "sag": "Sıvıdan gaza geçiş"
+   },
+   {
+    "sol": "Yoğuşma",
+    "sag": "Gazdan sıvıya geçiş"
+   },
+   {
+    "sol": "Süblimleşme",
+    "sag": "Katıdan doğrudan gaza geçiş"
+   },
+   {
+    "sol": "Kırağılaşma",
+    "sag": "Gazdan doğrudan katıya geçiş"
+   }
+  ],
+  "acikUclu": []
+ },
+ "5/elektrik-devresinin-elemanlari": {
+  "bosluk": {
+   "kelimeler": [
+    "pil",
+    "ampul",
+    "bağlantı kabloları",
+    "anahtar",
+    "kapalı devre",
+    "açık devre",
+    "devre şeması"
+   ],
+   "cumleler": [
+    {
+     "once": "Elektrik devresinde elektrik enerjisi sağlayan elemana",
+     "sonra": "denir.",
+     "cevap": "pil",
+     "ipucu": "Artı ve eksi kutupları vardır."
+    },
+    {
+     "once": "Elektrik enerjisini ışık enerjisine dönüştüren devre elemanı:",
+     "sonra": "",
+     "cevap": "ampul",
+     "ipucu": "Yanınca ışık verir."
+    },
+    {
+     "once": "Devre elemanları arasında iletken yol oluşturan elemanlara",
+     "sonra": "denir.",
+     "cevap": "bağlantı kabloları",
+     "ipucu": "Elemanları birbirine bağlar."
+    },
+    {
+     "once": "Devreyi açıp kapatmaya yarayan elemanın adı",
+     "sonra": ".",
+     "cevap": "anahtar",
+     "ipucu": "Oda lambasını yakıp söndürmeye yarar."
+    },
+    {
+     "once": "Elektrik akımının dolaşabileceği kesintisiz yola sahip devreye",
+     "sonra": "denir.",
+     "cevap": "kapalı devre",
+     "ipucu": "Yol tamamdır."
+    },
+    {
+     "once": "Yolu kesik olan ve ampulün yanmadığı devreye",
+     "sonra": "denir.",
+     "cevap": "açık devre",
+     "ipucu": "Yol kesilmiştir."
+    },
+    {
+     "once": "Devre elemanlarını standart sembollerle gösteren çizime",
+     "sonra": "denir.",
+     "cevap": "devre şeması",
+     "ipucu": "Elemanların nasıl bağlandığını gösterir."
+    }
+   ]
+  },
+  "dogruYanlis": [
+   {
+    "ifade": "Anahtar kapalı konumdayken devre yolu tamamlanır.",
+    "dogru": true,
+    "aciklama": "Kapalı anahtar yolu tamamlar."
+   },
+   {
+    "ifade": "Anahtar açıkken uygun bir devrede ampul yanar.",
+    "dogru": false,
+    "aciklama": "Anahtar açıkken yol kesilir ve ampul yanmaz."
+   },
+   {
+    "ifade": "Pilin artı (+) ve eksi (−) kutupları vardır.",
+    "dogru": true,
+    "aciklama": "Pilin iki kutbu vardır."
+   },
+   {
+    "ifade": "Devre şeması gerçek devrenin görünüşünü birebir gösterir.",
+    "dogru": false,
+    "aciklama": "Devre şeması elemanların nasıl bağlandığını gösterir."
+   },
+   {
+    "ifade": "Ampul yanmıyorsa pil, ampul, kablo ve anahtar bağlantılarını kontrol ederiz.",
+    "dogru": true,
+    "aciklama": "Bu, sistemli problem çözmeye örnektir."
+   },
+   {
+    "ifade": "Evdeki prizler deney yapmak için kullanılabilir.",
+    "dogru": false,
+    "aciklama": "Deneylerde yalnızca öğretmenin sağladığı düşük gerilimli pil devreleri kullanılır."
+   },
+   {
+    "ifade": "Pil, elektrik enerjisini ışık enerjisine dönüştürür.",
+    "dogru": false,
+    "aciklama": "Bunu ampul yapar; pil enerji sağlar."
+   },
+   {
+    "ifade": "Sınıf etkinliklerinde yalnızca düşük gerilimli pil devreleri kullanılmalıdır.",
+    "dogru": true,
+    "aciklama": "Güvenlik için priz kullanılmaz."
+   }
+  ],
+  "eslestirme": [
+   {
+    "sol": "Pil",
+    "sag": "Elektrik enerjisi sağlar"
+   },
+   {
+    "sol": "Ampul",
+    "sag": "Elektrik enerjisini ışık enerjisine dönüştürür"
+   },
+   {
+    "sol": "Bağlantı kablosu",
+    "sag": "Elemanlar arasında iletken yol oluşturur"
+   },
+   {
+    "sol": "Anahtar",
+    "sag": "Devreyi açıp kapatır"
+   },
+   {
+    "sol": "Açık devre",
+    "sag": "Yolu kesik olan, ampulün yanmadığı devre"
+   },
+   {
+    "sol": "Kapalı devre",
+    "sag": "Kesintisiz yolu olan devre"
+   }
+  ],
+  "acikUclu": []
+ },
+ "5/devre-semasi-ve-parlaklik": {
+  "bosluk": {
+   "kelimeler": [
+    "bağlantı çizgilerini",
+    "tamamlanmış",
+    "açık",
+    "aynı",
+    "pil sayısı",
+    "gerçek devre",
+    "mühendislik tasarım süreci"
+   ],
+   "cumleler": [
+    {
+     "once": "Devre şemasında kesintisiz bir yol olup olmadığını anlamak için",
+     "sonra": "takip ederiz.",
+     "cevap": "bağlantı çizgilerini",
+     "ipucu": "Elemanları birleştiren çizgiler."
+    },
+    {
+     "once": "Bir ampulün yanması için devrenin",
+     "sonra": "olması gerekir.",
+     "cevap": "tamamlanmış",
+     "ipucu": "Yol eksiksiz olmalıdır."
+    },
+    {
+     "once": "Anahtar",
+     "sonra": "konumdaysa ampul yanmayabilir.",
+     "cevap": "açık",
+     "ipucu": "Yol kesilmiştir."
+    },
+    {
+     "once": "Bir değişkenin etkisini araştırırken diğer koşulları",
+     "sonra": "tutarız.",
+     "cevap": "aynı",
+     "ipucu": "Değişmeyen koşullar."
+    },
+    {
+     "once": "İki devrede de aynı ampul kullanılıp yalnızca",
+     "sonra": "değiştirilirse gözlem daha anlamlı olur.",
+     "cevap": "pil sayısı",
+     "ipucu": "Enerji kaynağıyla ilgili."
+    },
+    {
+     "once": "Her pil ve ampulün özellikleri sonucu etkileyebileceğinden gözlem",
+     "sonra": "üzerinde yapılmalıdır.",
+     "cevap": "gerçek devre",
+     "ipucu": "Çizim ya da şema değildir."
+    },
+    {
+     "once": "İhtiyacı belirleme, model tasarlama, deneme ve geliştirme döngüsüne",
+     "sonra": "denir.",
+     "cevap": "mühendislik tasarım süreci",
+     "ipucu": "El feneri tasarımı buna örnektir."
+    }
+   ]
+  },
+  "dogruYanlis": [
+   {
+    "ifade": "Ampulün yanması için devrenin tamamlanmış olması gerekir.",
+    "dogru": true,
+    "aciklama": "Yol kesintisizse ampul yanabilir."
+   },
+   {
+    "ifade": "Bağlantı kopuksa ampul yanar.",
+    "dogru": false,
+    "aciklama": "Bağlantı kopuksa ampul yanmaz."
+   },
+   {
+    "ifade": "Anahtar açıksa ampul yanmayabilir.",
+    "dogru": true,
+    "aciklama": "Açık anahtar devre yolunu keser."
+   },
+   {
+    "ifade": "Bilimsel karşılaştırmada bütün koşulları aynı anda değiştiririz.",
+    "dogru": false,
+    "aciklama": "Yalnızca bir değişken değiştirilir, diğer koşullar aynı tutulur."
+   },
+   {
+    "ifade": "Bir değişkenin etkisini araştırırken diğer koşullar aynı tutulur.",
+    "dogru": true,
+    "aciklama": "Böylece gözlem daha anlamlı olur."
+   },
+   {
+    "ifade": "Mühendislik tasarımında model denenmez.",
+    "dogru": false,
+    "aciklama": "Tasarımcı modeli dener ve gerekirse geliştirir."
+   },
+   {
+    "ifade": "Mühendislik tasarım süreci ihtiyacı belirlemekle başlar.",
+    "dogru": true,
+    "aciklama": "Önce ihtiyaç belirlenir, sonra model tasarlanır."
+   },
+   {
+    "ifade": "Devre şemasını okurken pil ve ampul sembollerine bakmak gerekmez.",
+    "dogru": false,
+    "aciklama": "Önce pil, ampul ve anahtar sembolleri bulunur."
+   }
+  ],
+  "eslestirme": [
+   {
+    "sol": "Devre şeması",
+    "sag": "Elemanları sembollerle gösteren çizim"
+   },
+   {
+    "sol": "Kopuk bağlantı",
+    "sag": "Ampulün yanmamasına neden olabilir"
+   },
+   {
+    "sol": "Tamamlanmış devre",
+    "sag": "Ampulün yanabileceği devre"
+   },
+   {
+    "sol": "Değişken",
+    "sag": "Etkisi araştırılan koşul"
+   },
+   {
+    "sol": "Gerçek devre",
+    "sag": "Parlaklık gözleminin yapılması gereken devre"
+   },
+   {
+    "sol": "Mühendislik tasarımı",
+    "sag": "İhtiyaç, model, deneme ve geliştirme döngüsü"
+   }
+  ],
+  "acikUclu": []
+ },
+ "5/kaynaklari-verimli-kullanma": {
+  "bosluk": {
+   "kelimeler": [
+    "doğal kaynaklar",
+    "gelecek kuşakların",
+    "ışıkları",
+    "musluğu",
+    "azaltırız",
+    "yeniden kullanma",
+    "geri dönüşüm"
+   ],
+   "cumleler": [
+    {
+     "once": "Su, toprak, hava ve ormanlar gibi yaşamımızı sürdürmemize yardımcı olan varlıklara",
+     "sonra": "denir.",
+     "cevap": "doğal kaynaklar",
+     "ipucu": "Doğada bulunan, ihtiyacımızı karşılayan varlıklar."
+    },
+    {
+     "once": "Kaynakları bilinçli kullanmak",
+     "sonra": "ihtiyaçlarını da gözetmektir.",
+     "cevap": "gelecek kuşakların",
+     "ipucu": "Bizden sonra gelenler."
+    },
+    {
+     "once": "Kullanılmayan",
+     "sonra": "kapatmak kaynak tüketimini azaltır.",
+     "cevap": "ışıkları",
+     "ipucu": "Boş odada yanan şey."
+    },
+    {
+     "once": "Su kullanırken gereksiz akışı önlemek için",
+     "sonra": "açık bırakmayız.",
+     "cevap": "musluğu",
+     "ipucu": "Suyun akmasını sağlayan parça."
+    },
+    {
+     "once": "En başta daha az atık oluşturmak için tüketimi",
+     "sonra": ".",
+     "cevap": "azaltırız",
+     "ipucu": "İlk ve genellikle en etkili adım."
+    },
+    {
+     "once": "Eşyaya başka bir kullanım olanağı vermeye",
+     "sonra": "denir.",
+     "cevap": "yeniden kullanma",
+     "ipucu": "Atmak yerine yeni bir amaçla kullanmak."
+    },
+    {
+     "once": "Uygun atığı işleyerek ham maddeye dönüştürmeye",
+     "sonra": "denir.",
+     "cevap": "geri dönüşüm",
+     "ipucu": "Atık işlenir, yeni ham madde olur."
+    }
+   ]
+  },
+  "dogruYanlis": [
+   {
+    "ifade": "Güneş ışığı yenilenebilir bir enerji kaynağıdır.",
+    "dogru": true,
+    "aciklama": "Güneş ışığı yenilenebilir enerji kaynağıdır."
+   },
+   {
+    "ifade": "Bütün kaynaklar kısa sürede yenilenir.",
+    "dogru": false,
+    "aciklama": "Bazı kaynakların oluşması çok uzun zaman alır, bu yüzden sınırlıdır."
+   },
+   {
+    "ifade": "Genellikle en etkili ilk adım gereksiz tüketimi azaltmaktır.",
+    "dogru": true,
+    "aciklama": "Önce daha az atık oluşturmak gerekir."
+   },
+   {
+    "ifade": "Tek kullanımlık ürünler yeniden kullanılabilir ürünlerden daha uygundur.",
+    "dogru": false,
+    "aciklama": "Yeniden kullanılabilir ürün seçmek atığı azaltır."
+   },
+   {
+    "ifade": "Kâğıdın iki yüzünü de kullanmak kaynak tüketimini azaltır.",
+    "dogru": true,
+    "aciklama": "Daha az kâğıt harcanır."
+   },
+   {
+    "ifade": "Boş odadaki ışığı açık bırakmak kaynak tasarrufu sağlar.",
+    "dogru": false,
+    "aciklama": "Işığı kapatmak tasarruf sağlar."
+   },
+   {
+    "ifade": "Verileri toplayıp karşılaştırmak önlemin etkisini değerlendirmemizi sağlar.",
+    "dogru": true,
+    "aciklama": "Önce ve sonra verileri karşılaştırılır."
+   },
+   {
+    "ifade": "Küçük adımlar düzenli uygulansa bile hiçbir sonuç doğurmaz.",
+    "dogru": false,
+    "aciklama": "Küçük adımlar düzenli uygulanırsa anlamlı sonuçlar doğurabilir."
+   }
+  ],
+  "eslestirme": [
+   {
+    "sol": "Azalt",
+    "sag": "En başta daha az atık oluşturmak"
+   },
+   {
+    "sol": "Yeniden kullan",
+    "sag": "Eşyaya başka bir kullanım olanağı vermek"
+   },
+   {
+    "sol": "Geri dönüştür",
+    "sag": "Uygun atığı işleyerek ham maddeye dönüştürmek"
+   },
+   {
+    "sol": "Güneş",
+    "sag": "Yenilenebilir enerji kaynağı"
+   },
+   {
+    "sol": "Orman",
+    "sag": "Canlılara yaşam alanı sağlayan kaynak"
+   },
+   {
+    "sol": "Su",
+    "sag": "Yaşam için gerekli kaynak"
+   }
+  ],
+  "acikUclu": []
+ },
+ "5/atik-ayirma-ve-geri-donusum": {
+  "bosluk": {
+   "kelimeler": [
+    "toplama noktalarına",
+    "organik",
+    "geri dönüşüm",
+    "yeniden kullanım",
+    "toprağı ve suyu",
+    "açıklamaları",
+    "plastik ambalajlar"
+   ],
+   "cumleler": [
+    {
+     "once": "Pil ve elektronik atıklar sıradan çöpe değil, uygun",
+     "sonra": "teslim edilmelidir.",
+     "cevap": "toplama noktalarına",
+     "ipucu": "Bu atıkların özel bırakıldığı yerler."
+    },
+    {
+     "once": "Mutfakta oluşan",
+     "sonra": "atıklar farklı biçimde değerlendirilebilir.",
+     "cevap": "organik",
+     "ipucu": "Sebze ve meyve kabukları gibi."
+    },
+    {
+     "once": "Kullanılmış malzemenin işlenerek ham maddeye dönüştürülmesine",
+     "sonra": "denir.",
+     "cevap": "geri dönüşüm",
+     "ipucu": "Malzeme işlenir."
+    },
+    {
+     "once": "Bir kavanozu temizleyip saklama kabı olarak kullanmak",
+     "sonra": "örneğidir.",
+     "cevap": "yeniden kullanım",
+     "ipucu": "Ürün işlenmeden başka amaçla kullanılır."
+    },
+    {
+     "once": "Atıkların gelişigüzel bırakılması",
+     "sonra": "kirletebilir.",
+     "cevap": "toprağı ve suyu",
+     "ipucu": "Doğadaki iki önemli kaynak."
+    },
+    {
+     "once": "Toplama kutularının renkleri değişebileceğinden kutuların üzerindeki",
+     "sonra": "izlemek gerekir.",
+     "cevap": "açıklamaları",
+     "ipucu": "Kutuya yazılan bilgiler."
+    },
+    {
+     "once": "Cam, metal, kağıt-karton ve uygun",
+     "sonra": "ayrı biriktirilebilir.",
+     "cevap": "plastik ambalajlar",
+     "ipucu": "Şişe ve kaplar gibi ambalajlar."
+    }
+   ]
+  },
+  "dogruYanlis": [
+   {
+    "ifade": "Pil sıradan çöpe atılmamalıdır.",
+    "dogru": true,
+    "aciklama": "Pil uygun toplama noktasına teslim edilmelidir."
+   },
+   {
+    "ifade": "Toplama kutularının renkleri her yerde aynıdır.",
+    "dogru": false,
+    "aciklama": "Renkler belediyeye veya uygulamaya göre değişebilir."
+   },
+   {
+    "ifade": "Geri dönüşüm bazı ham maddelerin çıkarılmasını azaltabilir.",
+    "dogru": true,
+    "aciklama": "Atıklar işlenip yeniden kullanılır."
+   },
+   {
+    "ifade": "Kavanozu temizleyip saklama kabı yapmak geri dönüşümdür.",
+    "dogru": false,
+    "aciklama": "Bu yeniden kullanıma örnektir."
+   },
+   {
+    "ifade": "Yeniden kullanım ile geri dönüşüm aynı şey değildir.",
+    "dogru": true,
+    "aciklama": "Yeniden kullanımda ürün işlenmez; geri dönüşümde işlenir."
+   },
+   {
+    "ifade": "Gelişigüzel bırakılan atıklar toprağı ve suyu kirletmez.",
+    "dogru": false,
+    "aciklama": "Atıklar toprağı ve suyu kirletebilir."
+   },
+   {
+    "ifade": "Bir nesneyi atmadan önce başka amaçla kullanıp kullanamayacağımızı düşünmeliyiz.",
+    "dogru": true,
+    "aciklama": "Bu soru doğru karar vermeyi kolaylaştırır."
+   },
+   {
+    "ifade": "Elektronik eşyalar sıradan çöpe atılabilir.",
+    "dogru": false,
+    "aciklama": "Elektronik atıklar uygun toplama noktalarına teslim edilmelidir."
+   }
+  ],
+  "eslestirme": [
+   {
+    "sol": "Geri dönüşüm",
+    "sag": "Malzemenin işlenerek ham maddeye dönüştürülmesi"
+   },
+   {
+    "sol": "Yeniden kullanım",
+    "sag": "Ürünü işlemeden başka amaçla değerlendirmek"
+   },
+   {
+    "sol": "Organik atık",
+    "sag": "Mutfaktan çıkan, farklı biçimde değerlendirilebilen atık"
+   },
+   {
+    "sol": "Pil",
+    "sag": "Uygun toplama noktasına teslim edilmesi gereken atık"
+   },
+   {
+    "sol": "Gelişigüzel atık",
+    "sag": "Toprağı ve suyu kirletebilir"
+   },
+   {
+    "sol": "Toplama kutusu",
+    "sag": "Rengi belediyeye göre değişebilir"
+   }
+  ],
+  "acikUclu": []
+ },
+ "6/gunes-sistemi-ve-gezegenler": {
+  "bosluk": {
+   "kelimeler": [
+    "Güneş",
+    "Merkür",
+    "Jüpiter",
+    "Neptün",
+    "karasal",
+    "asteroit kuşağı",
+    "meteorit"
+   ],
+   "cumleler": [
+    {
+     "once": "Güneş Sistemi’nin merkezinde kendi ışığını üreten",
+     "sonra": "bulunur.",
+     "cevap": "Güneş",
+     "ipucu": "Sistemin tek yıldızı."
+    },
+    {
+     "once": "Güneş’e en yakın ve en küçük gezegen",
+     "sonra": "’dür.",
+     "cevap": "Merkür",
+     "ipucu": "Birinci sıradaki gezegen."
+    },
+    {
+     "once": "Güneş Sistemi’nin en büyük gezegeni",
+     "sonra": "’dir.",
+     "cevap": "Jüpiter",
+     "ipucu": "Gazsal gezegenlerden biridir."
+    },
+    {
+     "once": "Güneş’e en uzak gezegen",
+     "sonra": "’dür.",
+     "cevap": "Neptün",
+     "ipucu": "Sekizinci sıradaki gezegen."
+    },
+    {
+     "once": "Merkür, Venüs, Dünya ve Mars’ın katı, kayalık yüzeyleri vardır; bu gezegenlere",
+     "sonra": "gezegenler denir.",
+     "cevap": "karasal",
+     "ipucu": "Kara gibi katı yüzeyleri vardır."
+    },
+    {
+     "once": "Mars ile Jüpiter’in yörüngeleri arasında çok sayıda asteroidin bulunduğu bölgeye",
+     "sonra": "denir.",
+     "cevap": "asteroit kuşağı",
+     "ipucu": "Kuşak gibi çevreleyen bölge."
+    },
+    {
+     "once": "Atmosferden geçip yeryüzüne ulaşan parçaya",
+     "sonra": "denir.",
+     "cevap": "meteorit",
+     "ipucu": "Yere ulaşan parça."
+    }
+   ]
+  },
+  "dogruYanlis": [
+   {
+    "ifade": "Güneş kendi ışığını üretir.",
+    "dogru": true,
+    "aciklama": "Güneş bir yıldızdır ve kendi ışığını üretir."
+   },
+   {
+    "ifade": "Gezegenler kendi ışığını üretir.",
+    "dogru": false,
+    "aciklama": "Gezegenler Güneş’ten gelen ışığı yansıttıkları için görünür."
+   },
+   {
+    "ifade": "Dünya, Güneş’e yakınlık sırasına göre üçüncü gezegendir.",
+    "dogru": true,
+    "aciklama": "Sıra Merkür, Venüs, Dünya şeklindedir."
+   },
+   {
+    "ifade": "Mars, Güneş’e Venüs’ten daha yakındır.",
+    "dogru": false,
+    "aciklama": "Venüs ikinci, Mars dördüncü sıradadır."
+   },
+   {
+    "ifade": "Jüpiter, Satürn, Uranüs ve Neptün’ün halka sistemi vardır.",
+    "dogru": true,
+    "aciklama": "Dış gezegenlerin hepsinde halka sistemi bulunur."
+   },
+   {
+    "ifade": "Karasal gezegenler gazsal gezegenlerden daha büyüktür.",
+    "dogru": false,
+    "aciklama": "Karasal gezegenler gazsal gezegenlere göre daha küçüktür."
+   },
+   {
+    "ifade": "Meteor, gök taşının atmosfere girerken oluşturduğu ışıklı olaydır.",
+    "dogru": true,
+    "aciklama": "Meteor ışıklı iz olayıdır."
+   },
+   {
+    "ifade": "Uydu, gezegenin çevresindeki küçük parçacıkların oluşturduğu yapıdır.",
+    "dogru": false,
+    "aciklama": "Bu tanım halkaya aittir; uydu bir gök cisminin çevresinde dolanır."
+   }
+  ],
+  "eslestirme": [
+   {
+    "sol": "Güneş",
+    "sag": "Merkezdeki, kendi ışığını üreten gök cismi"
+   },
+   {
+    "sol": "Karasal gezegen",
+    "sag": "Katı, kayalık yüzeyli gezegen"
+   },
+   {
+    "sol": "Gazsal gezegen",
+    "sag": "Çok büyük hacimli, kalın gaz katmanlı gezegen"
+   },
+   {
+    "sol": "Asteroit",
+    "sag": "Güneş çevresinde dolanan kayaç yapılı küçük gök cismi"
+   },
+   {
+    "sol": "Meteor",
+    "sag": "Gök taşının atmosferde oluşturduğu ışıklı iz"
+   },
+   {
+    "sol": "Meteorit",
+    "sag": "Atmosferden geçip yeryüzüne ulaşan parça"
+   }
+  ],
+  "acikUclu": []
+ },
+ "6/gunes-ve-ay-tutulmalari": {
+  "bosluk": {
+   "kelimeler": [
+    "Güneş tutulması",
+    "Ay tutulması",
+    "doğrusal",
+    "gölge",
+    "yeni ay",
+    "dolunay",
+    "güneş gözlem filtresi"
+   ],
+   "cumleler": [
+    {
+     "once": "Ay’ın Güneş ile Dünya arasına girmesiyle oluşan olaya",
+     "sonra": "denir.",
+     "cevap": "Güneş tutulması",
+     "ipucu": "Ay’ın gölgesi Dünya’ya düşer."
+    },
+    {
+     "once": "Dünya’nın Güneş ile Ay arasına girmesiyle oluşan olaya",
+     "sonra": "denir.",
+     "cevap": "Ay tutulması",
+     "ipucu": "Dünya’nın gölgesi Ay’a düşer."
+    },
+    {
+     "once": "Işık",
+     "sonra": "yayıldığı için ışık kaynağı ve cisimlerin konumları önemlidir.",
+     "cevap": "doğrusal",
+     "ipucu": "Eğri değil, düz bir yol."
+    },
+    {
+     "once": "Işığın bir cisim tarafından engellenmesiyle oluşan karanlık alana",
+     "sonra": "denir.",
+     "cevap": "gölge",
+     "ipucu": "Işığın ulaşamadığı bölge."
+    },
+    {
+     "once": "Güneş tutulması Ay’ın",
+     "sonra": "evresindeyken olabilir.",
+     "cevap": "yeni ay",
+     "ipucu": "Ay’ın aydınlık yüzü çok az görünür."
+    },
+    {
+     "once": "Ay tutulması Ay’ın",
+     "sonra": "evresindeyken olabilir.",
+     "cevap": "dolunay",
+     "ipucu": "Ay’ın yüzü tamamen aydınlık görünür."
+    },
+    {
+     "once": "Güneş tutulmasını izlemek için yalnızca onaylı özel",
+     "sonra": "kullanılmalıdır.",
+     "cevap": "güneş gözlem filtresi",
+     "ipucu": "Sıradan güneş gözlüğü yeterli değildir."
+    }
+   ]
+  },
+  "dogruYanlis": [
+   {
+    "ifade": "Güneş tutulması gündüz yaşanır.",
+    "dogru": true,
+    "aciklama": "Güneş tutulması gündüz görülür."
+   },
+   {
+    "ifade": "Ay tutulmasında Ay’ın gölgesi Dünya’ya düşer.",
+    "dogru": false,
+    "aciklama": "Ay tutulmasında Dünya’nın gölgesi Ay’a düşer."
+   },
+   {
+    "ifade": "Ay tutulmasını çıplak gözle izlemek güvenlidir.",
+    "dogru": true,
+    "aciklama": "Ay tutulması için özel filtre gerekmez."
+   },
+   {
+    "ifade": "Güneş tutulmasını sıradan güneş gözlüğüyle izlemek güvenlidir.",
+    "dogru": false,
+    "aciklama": "Yalnızca onaylı özel güneş gözlem filtresi kullanılmalıdır."
+   },
+   {
+    "ifade": "Ay’ın yörüngesi eğik olduğu için her ay tutulma olmaz.",
+    "dogru": true,
+    "aciklama": "Üç gök cismi her ay tam hizalanmaz."
+   },
+   {
+    "ifade": "Her yeni ayda Güneş tutulması olur.",
+    "dogru": false,
+    "aciklama": "Yörünge düzlemleri eğik olduğundan her yeni ayda tutulma olmaz."
+   },
+   {
+    "ifade": "Güneş tutulmasında Ay, Güneş ile Dünya arasındadır.",
+    "dogru": true,
+    "aciklama": "Sıralama Güneş – Ay – Dünya şeklindedir."
+   },
+   {
+    "ifade": "Ay tutulmasında Güneş, Dünya ile Ay’ın arasındadır.",
+    "dogru": false,
+    "aciklama": "Ay tutulmasında Dünya, Güneş ile Ay’ın arasındadır."
+   }
+  ],
+  "eslestirme": [
+   {
+    "sol": "Güneş tutulması",
+    "sag": "Sıralama Güneş – Ay – Dünya olan olay"
+   },
+   {
+    "sol": "Ay tutulması",
+    "sag": "Sıralama Güneş – Dünya – Ay olan olay"
+   },
+   {
+    "sol": "Yeni ay",
+    "sag": "Ay’ın görünen aydınlık yüzünün çok az olduğu evre"
+   },
+   {
+    "sol": "Dolunay",
+    "sag": "Ay’ın görünen yüzünün tamamına yakınının aydınlık olduğu evre"
+   },
+   {
+    "sol": "Gölge",
+    "sag": "Işığın engellendiği karanlık alan"
+   },
+   {
+    "sol": "Model",
+    "sag": "Gerçeği anlamak için kullanılan basitleştirilmiş gösterim"
+   }
+  ],
+  "acikUclu": []
+ },
+ "6/kuvvet-ve-bileske-kuvvet": {
+  "bosluk": {
+   "kelimeler": [
+    "kuvvet",
+    "newton",
+    "bileşke kuvvet",
+    "toplanır",
+    "çıkarılır",
+    "yönünü",
+    "0 N"
+   ],
+   "cumleler": [
+    {
+     "once": "Cisimlerin hareketini veya şeklini değiştirebilen itme ya da çekme etkisine",
+     "sonra": "denir.",
+     "cevap": "kuvvet",
+     "ipucu": "Topa vurmak buna örnektir."
+    },
+    {
+     "once": "Kuvvetin birimi",
+     "sonra": "(N)’dur.",
+     "cevap": "newton",
+     "ipucu": "Birimin kısaltması N’dir."
+    },
+    {
+     "once": "Bir cisme etki eden kuvvetlerin toplam etkisini gösteren tek kuvvete",
+     "sonra": "denir.",
+     "cevap": "bileşke kuvvet",
+     "ipucu": "R harfiyle gösterilir."
+    },
+    {
+     "once": "Aynı yönlü kuvvetlerin büyüklükleri",
+     "sonra": ".",
+     "cevap": "toplanır",
+     "ipucu": "4 N ve 3 N için 7 N bulunur."
+    },
+    {
+     "once": "Zıt yönlü kuvvetlerin büyüklükleri",
+     "sonra": ".",
+     "cevap": "çıkarılır",
+     "ipucu": "Büyükten küçük çıkarılır."
+    },
+    {
+     "once": "Kuvveti gösteren okun uzunluğu büyüklüğü, okun baktığı yön ise kuvvetin",
+     "sonra": "gösterir.",
+     "cevap": "yönünü",
+     "ipucu": "Sağa mı sola mı olduğunu belirtir."
+    },
+    {
+     "once": "Eşit büyüklükte ve zıt yönlü iki kuvvetin bileşkesi",
+     "sonra": "olur.",
+     "cevap": "0 N",
+     "ipucu": "Kuvvetler birbirini götürür."
+    }
+   ]
+  },
+  "dogruYanlis": [
+   {
+    "ifade": "Kuvvet, itme veya çekme etkisidir.",
+    "dogru": true,
+    "aciklama": "Kuvvet cisimlerin hareketini veya şeklini değiştirebilir."
+   },
+   {
+    "ifade": "Zıt yönlü kuvvetlerin büyüklükleri toplanır.",
+    "dogru": false,
+    "aciklama": "Zıt yönlü kuvvetlerin büyüklükleri çıkarılır."
+   },
+   {
+    "ifade": "Zıt yönlü 6 N ve 2 N kuvvetin bileşkesi 4 N’dur ve büyük kuvvetin yönündedir.",
+    "dogru": true,
+    "aciklama": "6 − 2 = 4 N bulunur."
+   },
+   {
+    "ifade": "Aynı yönlü 4 N ve 3 N kuvvetlerin bileşkesi 1 N’dur.",
+    "dogru": false,
+    "aciklama": "Aynı yönlü kuvvetler toplanır: 4 + 3 = 7 N."
+   },
+   {
+    "ifade": "Aynı yönlü 4 N ve 3 N kuvvetlerin bileşkesi 7 N’dur.",
+    "dogru": true,
+    "aciklama": "Bileşke aynı yöndedir."
+   },
+   {
+    "ifade": "Bileşke kuvvet bulurken yönlere bakmadan bütün sayıları toplarız.",
+    "dogru": false,
+    "aciklama": "Önce kuvvetlerin aynı mı zıt mı yönlü olduğuna bakılır."
+   },
+   {
+    "ifade": "Sağa 80 N, sola 50 N kuvvet uygulanırsa bileşke 30 N sağadır.",
+    "dogru": true,
+    "aciklama": "80 − 50 = 30 N ve yön büyük kuvvetin yönüdür."
+   },
+   {
+    "ifade": "Kuvvetin birimi kilogramdır.",
+    "dogru": false,
+    "aciklama": "Kuvvetin birimi newtondur."
+   }
+  ],
+  "eslestirme": [
+   {
+    "sol": "Kuvvet",
+    "sag": "İtme ya da çekme etkisi"
+   },
+   {
+    "sol": "Newton",
+    "sag": "Kuvvetin birimi"
+   },
+   {
+    "sol": "Bileşke kuvvet",
+    "sag": "Kuvvetlerin toplam etkisini gösteren tek kuvvet"
+   },
+   {
+    "sol": "R",
+    "sag": "Bileşke kuvvetin gösterildiği harf"
+   },
+   {
+    "sol": "Kuvvet oku",
+    "sag": "Uzunluğu büyüklüğü, yönü kuvvetin yönünü gösterir"
+   },
+   {
+    "sol": "Eşit ve zıt kuvvetler",
+    "sag": "Bileşkesi 0 N olan kuvvetler"
+   }
+  ],
+  "acikUclu": []
+ },
+ "6/dengelenmis-ve-dengelenmemis-kuvvetler": {
+  "bosluk": {
+   "kelimeler": [
+    "dengelenmiş",
+    "dengelenmemiş",
+    "bileşke",
+    "sabit süratle",
+    "dengeler",
+    "sürtünme kuvveti",
+    "yavaşlatır"
+   ],
+   "cumleler": [
+    {
+     "once": "Bileşkesi 0 N olan kuvvetlere",
+     "sonra": "kuvvetler denir.",
+     "cevap": "dengelenmiş",
+     "ipucu": "Birbirini götürürler."
+    },
+    {
+     "once": "Bileşkesi sıfırdan farklı olan kuvvetlere",
+     "sonra": "kuvvetler denir.",
+     "cevap": "dengelenmemiş",
+     "ipucu": "Net bir kuvvet kalır."
+    },
+    {
+     "once": "Bir cisme etki eden kuvvetlerin toplam etkisini gösteren kuvvete",
+     "sonra": "kuvvet denir.",
+     "cevap": "bileşke",
+     "ipucu": "R ile gösterilir."
+    },
+    {
+     "once": "Kuvvetler dengelenmişse duran cisim durur, hareketli cisim ise",
+     "sonra": "hareketini sürdürebilir.",
+     "cevap": "sabit süratle",
+     "ipucu": "Hızı değişmez."
+    },
+    {
+     "once": "Masada duran kitabın ağırlığı ve masanın destek kuvveti birbirini",
+     "sonra": ".",
+     "cevap": "dengeler",
+     "ipucu": "Kitap yerinde durur."
+    },
+    {
+     "once": "Temas eden yüzeyler arasında harekete karşı koyabilen kuvvete",
+     "sonra": "denir.",
+     "cevap": "sürtünme kuvveti",
+     "ipucu": "Fren yaparken bisikleti yavaşlatmaya yardım eder."
+    },
+    {
+     "once": "Bisikletin frenine basıldığında hareket yönüne zıt net kuvvet bisikleti",
+     "sonra": ".",
+     "cevap": "yavaşlatır",
+     "ipucu": "Hız azalır."
+    }
+   ]
+  },
+  "dogruYanlis": [
+   {
+    "ifade": "Bileşke kuvvet 0 N ise kuvvetler dengelenmiştir.",
+    "dogru": true,
+    "aciklama": "Bileşkesi sıfır olan kuvvetler dengelenmiştir."
+   },
+   {
+    "ifade": "Dengelenmiş kuvvetlerin etki ettiği cisim mutlaka durur.",
+    "dogru": false,
+    "aciklama": "Cisim sabit süratle hareket de edebilir."
+   },
+   {
+    "ifade": "Duran bir cisme dengelenmiş kuvvetler etki ederse cisim durmaya devam eder.",
+    "dogru": true,
+    "aciklama": "Hareket durumu değişmez."
+   },
+   {
+    "ifade": "Dengelenmemiş kuvvetlerde bileşke 0 N’dur.",
+    "dogru": false,
+    "aciklama": "Dengelenmemiş kuvvetlerde bileşke sıfırdan farklıdır."
+   },
+   {
+    "ifade": "Duran futbol topuna vurulduğunda kuvvetler dengelenmemiştir.",
+    "dogru": true,
+    "aciklama": "Topun hareket durumu değişir."
+   },
+   {
+    "ifade": "10 N sola ve 10 N sağa kuvvet uygulanan cismin bileşkesi 20 N’dur.",
+    "dogru": false,
+    "aciklama": "Zıt yönlü eşit kuvvetlerin bileşkesi 0 N’dur."
+   },
+   {
+    "ifade": "2 N sola ve 7 N sağa etki eden kuvvetlerin bileşkesi 5 N sağadır.",
+    "dogru": true,
+    "aciklama": "7 − 2 = 5 N ve yön büyük kuvvetin yönüdür."
+   },
+   {
+    "ifade": "Dengelenmiş kuvvetler cismin hızını kendiliğinden artırır.",
+    "dogru": false,
+    "aciklama": "Dengelenmiş kuvvetler hızı kendiliğinden artırmaz veya azaltmaz."
+   }
+  ],
+  "eslestirme": [
+   {
+    "sol": "Dengelenmiş kuvvetler",
+    "sag": "Bileşkesi 0 N olan kuvvetler"
+   },
+   {
+    "sol": "Dengelenmemiş kuvvetler",
+    "sag": "Bileşkesi sıfırdan farklı olan kuvvetler"
+   },
+   {
+    "sol": "Sürtünme kuvveti",
+    "sag": "Temas eden yüzeylerde harekete karşı koyabilen kuvvet"
+   },
+   {
+    "sol": "Masadaki kitap",
+    "sag": "Ağırlığı ve destek kuvveti birbirini dengeler"
+   },
+   {
+    "sol": "Fren yapan bisiklet",
+    "sag": "Hareket yönüne zıt net kuvvet vardır, yavaşlar"
+   },
+   {
+    "sol": "Duran topa vurmak",
+    "sag": "Topun hareket durumunu değiştirir"
+   }
+  ],
+  "acikUclu": []
+ },
+ "6/genlesme-ve-buzulme": {
+  "bosluk": {
+   "kelimeler": [
+    "genleşme",
+    "büzülme",
+    "büyür",
+    "hacim",
+    "termometre",
+    "genleşir",
+    "sarkık"
+   ],
+   "cumleler": [
+    {
+     "once": "Isı alan maddenin boyut veya hacminin artmasına",
+     "sonra": "denir.",
+     "cevap": "genleşme",
+     "ipucu": "Bilye ısıtılınca olur."
+    },
+    {
+     "once": "Isı veren maddenin boyut veya hacminin azalmasına",
+     "sonra": "denir.",
+     "cevap": "büzülme",
+     "ipucu": "Madde soğuyunca olur."
+    },
+    {
+     "once": "Madde ısındığında taneciklerin hareketliliği artar ve tanecikler arasındaki ortalama uzaklık",
+     "sonra": ".",
+     "cevap": "büyür",
+     "ipucu": "Küçülmez."
+    },
+    {
+     "once": "Genleşme ve büzülme madde miktarının değil, boyut veya",
+     "sonra": "değişimidir.",
+     "cevap": "hacim",
+     "ipucu": "Maddenin kapladığı yer."
+    },
+    {
+     "once": "Sıvının sıcaklıkla hacim değiştirmesinden yararlanan, sıcaklık ölçen alete",
+     "sonra": "denir.",
+     "cevap": "termometre",
+     "ipucu": "Hasta ateşini ölçerken kullanılır."
+    },
+    {
+     "once": "Su donarken birçok maddenin aksine",
+     "sonra": ".",
+     "cevap": "genleşir",
+     "ipucu": "Hacmi artar."
+    },
+    {
+     "once": "Yazın elektrik telleri genleştiği için daha",
+     "sonra": "görünür.",
+     "cevap": "sarkık",
+     "ipucu": "Kışın daha gergindir."
+    }
+   ]
+  },
+  "dogruYanlis": [
+   {
+    "ifade": "Isı alan maddelerin çoğu genleşir.",
+    "dogru": true,
+    "aciklama": "Isı alan maddelerin boyut veya hacmi genellikle artar."
+   },
+   {
+    "ifade": "Isı veren maddelerin çoğu genleşir.",
+    "dogru": false,
+    "aciklama": "Isı veren maddelerin çoğu büzülür."
+   },
+   {
+    "ifade": "Genleşme katı, sıvı ve gaz maddelerde gözlenebilir.",
+    "dogru": true,
+    "aciklama": "Her üç hâlde de gözlenebilir."
+   },
+   {
+    "ifade": "Genleşme, maddenin miktarının artmasıdır.",
+    "dogru": false,
+    "aciklama": "Genleşme boyut veya hacim değişimidir."
+   },
+   {
+    "ifade": "Su donarken birçok maddenin aksine genleşir.",
+    "dogru": true,
+    "aciklama": "Buz, aynı miktar sudan daha fazla yer kaplar."
+   },
+   {
+    "ifade": "Isıtılan bilye küçülür ve halkadan daha kolay geçer.",
+    "dogru": false,
+    "aciklama": "Isıtılan bilye genleşir ve halkadan geçmesi zorlaşır."
+   },
+   {
+    "ifade": "Raylar arasında sıcaklık değişimine uygun boşluk bırakılır.",
+    "dogru": true,
+    "aciklama": "Rayların boyu sıcaklıkla değişir."
+   },
+   {
+    "ifade": "Termometre, sıvının sıcaklıkla hacim değiştirmemesinden yararlanır.",
+    "dogru": false,
+    "aciklama": "Termometre sıvının hacim değiştirmesinden yararlanır."
+   }
+  ],
+  "eslestirme": [
+   {
+    "sol": "Genleşme",
+    "sag": "Isı alan maddenin boyut veya hacminin artması"
+   },
+   {
+    "sol": "Büzülme",
+    "sag": "Isı veren maddenin boyut veya hacminin azalması"
+   },
+   {
+    "sol": "Isı alan madde",
+    "sag": "Genleşme eğilimi gösterir"
+   },
+   {
+    "sol": "Isı veren madde",
+    "sag": "Büzülme eğilimi gösterir"
+   },
+   {
+    "sol": "Termometre",
+    "sag": "Sıvının sıcaklıkla hacim değiştirmesinden yararlanır"
+   },
+   {
+    "sol": "Köprü derzi",
+    "sag": "Sıcaklıkla boy değişimini karşılar"
+   }
+  ],
+  "acikUclu": []
+ },
+ "6/hal-degisim-noktalari": {
+  "bosluk": {
+   "kelimeler": [
+    "erime",
+    "donma",
+    "kaynama",
+    "donma noktası",
+    "dış basınca",
+    "buharlaşma",
+    "100 °C"
+   ],
+   "cumleler": [
+    {
+     "once": "Katının ısı alarak sıvıya dönüşmesine",
+     "sonra": "denir.",
+     "cevap": "erime",
+     "ipucu": "Buzun erimesi gibi."
+    },
+    {
+     "once": "Sıvının ısı vererek katıya dönüşmesine",
+     "sonra": "denir.",
+     "cevap": "donma",
+     "ipucu": "Buzlukta suyun buza dönüşmesi."
+    },
+    {
+     "once": "Sıvının belirli bir sıcaklıkta her yerinde gaz hâline geçmesine",
+     "sonra": "denir.",
+     "cevap": "kaynama",
+     "ipucu": "Kaynayan suda kabarcıklar oluşur."
+    },
+    {
+     "once": "Saf maddenin erime noktası, aynı basınçta",
+     "sonra": "ile aynıdır.",
+     "cevap": "donma noktası",
+     "ipucu": "Sıvının katıya döndüğü sıcaklık."
+    },
+    {
+     "once": "Kaynama noktası",
+     "sonra": "bağlıdır.",
+     "cevap": "dış basınca",
+     "ipucu": "Yüksek yerlerde su daha düşük sıcaklıkta kaynayabilir."
+    },
+    {
+     "once": "Sıvının yüzeyinden her sıcaklıkta gaz hâline geçmesine",
+     "sonra": "denir.",
+     "cevap": "buharlaşma",
+     "ipucu": "Kaynamadan farklı bir olaydır."
+    },
+    {
+     "once": "Saf su normal atmosfer basıncında",
+     "sonra": "’de kaynar.",
+     "cevap": "100 °C",
+     "ipucu": "Suyun kaynama noktası."
+    }
+   ]
+  },
+  "dogruYanlis": [
+   {
+    "ifade": "Saf maddelerin erime ve donma noktaları aynı sıcaklıktadır.",
+    "dogru": true,
+    "aciklama": "Aynı basınçta ikisi eşittir."
+   },
+   {
+    "ifade": "Erime sırasında madde ısı verir.",
+    "dogru": false,
+    "aciklama": "Erimede madde ısı alır."
+   },
+   {
+    "ifade": "Saf su normal atmosfer basıncında 0 °C’de donar.",
+    "dogru": true,
+    "aciklama": "Buz da 0 °C’de erir."
+   },
+   {
+    "ifade": "Kaynama noktası dış basınca bağlı değildir.",
+    "dogru": false,
+    "aciklama": "Kaynama noktası dış basınca bağlıdır."
+   },
+   {
+    "ifade": "Kaynama ile buharlaşma aynı olay değildir.",
+    "dogru": true,
+    "aciklama": "Buharlaşma her sıcaklıkta yüzeyde gerçekleşebilir."
+   },
+   {
+    "ifade": "Saf bir madde hâl değiştirirken sıcaklığı sürekli artar.",
+    "dogru": false,
+    "aciklama": "Hâl değişimi sürerken sıcaklık sabit kalır."
+   },
+   {
+    "ifade": "Yüksek yerlerde su daha düşük sıcaklıkta kaynayabilir.",
+    "dogru": true,
+    "aciklama": "Orada atmosfer basıncı daha düşüktür."
+   },
+   {
+    "ifade": "Buharlaşma yalnızca 100 °C’de gerçekleşir.",
+    "dogru": false,
+    "aciklama": "Buharlaşma her sıcaklıkta olabilir."
+   }
+  ],
+  "eslestirme": [
+   {
+    "sol": "Erime",
+    "sag": "Katıdan sıvıya geçiş; ısı alır"
+   },
+   {
+    "sol": "Donma",
+    "sag": "Sıvıdan katıya geçiş; ısı verir"
+   },
+   {
+    "sol": "Kaynama",
+    "sag": "Sıvının her yerinde gaz hâline geçmesi"
+   },
+   {
+    "sol": "Erime noktası",
+    "sag": "Saf katının belirli basınçta sıvıya dönüştüğü sıcaklık"
+   },
+   {
+    "sol": "Kaynama noktası",
+    "sag": "Sıvının belirli basınçta kaynamaya başladığı sıcaklık"
+   },
+   {
+    "sol": "Buharlaşma",
+    "sag": "Sıvının yüzeyinden her sıcaklıkta gaza geçmesi"
+   }
+  ],
+  "acikUclu": []
+ },
+ "6/yogunluk": {
+  "bosluk": {
+   "kelimeler": [
+    "yoğunluk",
+    "hacme",
+    "kütle",
+    "g/cm³",
+    "dereceli silindir",
+    "küçüktür",
+    "yüzer"
+   ],
+   "cumleler": [
+    {
+     "once": "Bir maddenin birim hacimdeki kütlesine",
+     "sonra": "denir.",
+     "cevap": "yoğunluk",
+     "ipucu": "d harfiyle gösterilir."
+    },
+    {
+     "once": "Yoğunluk, kütlenin",
+     "sonra": "bölünmesiyle bulunur.",
+     "cevap": "hacme",
+     "ipucu": "Maddenin kapladığı yer."
+    },
+    {
+     "once": "Maddedeki madde miktarının ölçüsüne",
+     "sonra": "denir.",
+     "cevap": "kütle",
+     "ipucu": "Birimi kilogram ve gramdır."
+    },
+    {
+     "once": "Kütlesi 60 g, hacmi 20 cm³ olan cismin yoğunluğu 3",
+     "sonra": "’tür.",
+     "cevap": "g/cm³",
+     "ipucu": "Yoğunluğun birimi."
+    },
+    {
+     "once": "Düzensiz şekilli bir cismin hacmi",
+     "sonra": "kullanılarak bulunabilir.",
+     "cevap": "dereceli silindir",
+     "ipucu": "Sıvı seviyesi okunan ölçü kabı."
+    },
+    {
+     "once": "Buzun yoğunluğu sıvı suyun yoğunluğundan",
+     "sonra": ".",
+     "cevap": "küçüktür",
+     "ipucu": "Buz sudan daha az yoğundur."
+    },
+    {
+     "once": "Buzun yoğunluğu sudan küçük olduğu için buz suyun üzerinde",
+     "sonra": ".",
+     "cevap": "yüzer",
+     "ipucu": "Batmaz."
+    }
+   ]
+  },
+  "dogruYanlis": [
+   {
+    "ifade": "Yoğunluk, kütlenin hacme bölünmesiyle bulunur.",
+    "dogru": true,
+    "aciklama": "d = m / V"
+   },
+   {
+    "ifade": "Yoğunluk, hacmin kütleye bölünmesiyle bulunur.",
+    "dogru": false,
+    "aciklama": "Doğrusu kütlenin hacme bölünmesidir."
+   },
+   {
+    "ifade": "Eşit hacimdeki maddelerden kütlesi büyük olanın yoğunluğu daha büyüktür.",
+    "dogru": true,
+    "aciklama": "Aynı hacimde kütle büyükse yoğunluk büyüktür."
+   },
+   {
+    "ifade": "Aynı koşullarda bir maddenin miktarı artarsa yoğunluğu da artar.",
+    "dogru": false,
+    "aciklama": "Aynı koşullarda aynı maddenin yoğunluğu değişmez."
+   },
+   {
+    "ifade": "Su donarken genleşir.",
+    "dogru": true,
+    "aciklama": "Buz, aynı miktar sudan daha fazla hacim kaplar."
+   },
+   {
+    "ifade": "Buzun yoğunluğu sıvı suyun yoğunluğundan büyüktür.",
+    "dogru": false,
+    "aciklama": "Buzun yoğunluğu daha küçüktür; bu yüzden buz yüzer."
+   },
+   {
+    "ifade": "Dereceli silindirdeki sıvı seviyesinin değişimi, düzensiz bir cismin hacmini verir.",
+    "dogru": true,
+    "aciklama": "Örneğin 50 mL’den 70 mL’ye çıkarsa hacim 20 mL’dir."
+   },
+   {
+    "ifade": "Yoğunluğun birimi newtondur.",
+    "dogru": false,
+    "aciklama": "Yoğunluk g/cm³ veya g/mL ile ifade edilir."
+   }
+  ],
+  "eslestirme": [
+   {
+    "sol": "Yoğunluk",
+    "sag": "Birim hacimdeki kütle"
+   },
+   {
+    "sol": "Kütle",
+    "sag": "Madde miktarının ölçüsü"
+   },
+   {
+    "sol": "Hacim",
+    "sag": "Maddenin uzayda kapladığı yer"
+   },
+   {
+    "sol": "Dereceli silindir",
+    "sag": "Sıvı seviyesi değişiminden hacim bulmada kullanılır"
+   },
+   {
+    "sol": "Buz",
+    "sag": "Yoğunluğu sıvı sudan küçüktür, suda yüzer"
+   },
+   {
+    "sol": "g/cm³",
+    "sag": "Yoğunluk birimlerinden biri"
+   }
+  ],
+  "acikUclu": []
+ },
+ "6/iletken-ve-yalitkan-maddeler": {
+  "bosluk": {
+   "kelimeler": [
+    "iletken",
+    "yalıtkan",
+    "metaller",
+    "bakır",
+    "ampul",
+    "test edilen madde",
+    "öğretmen gözetiminde"
+   ],
+   "cumleler": [
+    {
+     "once": "Elektrik akımını iyi ileten maddelere",
+     "sonra": "denir.",
+     "cevap": "iletken",
+     "ipucu": "Metaller çoğunlukla böyledir."
+    },
+    {
+     "once": "Elektrik akımını kolay iletmeyen maddelere",
+     "sonra": "denir.",
+     "cevap": "yalıtkan",
+     "ipucu": "Kablonun dış kaplaması böyledir."
+    },
+    {
+     "once": "Demir, bakır ve alüminyum gibi",
+     "sonra": "iyi iletkendir.",
+     "cevap": "metaller",
+     "ipucu": "Parlak ve katı maddeler."
+    },
+    {
+     "once": "Elektrik kablolarının iç iletken bölümünde kullanılan metal",
+     "sonra": ".",
+     "cevap": "bakır",
+     "ipucu": "Kırmızımsı renkli bir metaldir."
+    },
+    {
+     "once": "İletkenlik testinde madde devreye konunca",
+     "sonra": "yanarsa madde iletkendir.",
+     "cevap": "ampul",
+     "ipucu": "Pile bağlı ışık veren eleman."
+    },
+    {
+     "once": "Adil bir deneyde yalnızca",
+     "sonra": "değiştirilir.",
+     "cevap": "test edilen madde",
+     "ipucu": "Diğer her şey aynı kalır."
+    },
+    {
+     "once": "Elektrikle ilgili deneyler yalnızca düşük gerilimli devrelerle ve",
+     "sonra": "yapılmalıdır.",
+     "cevap": "öğretmen gözetiminde",
+     "ipucu": "Güvenlik için gereklidir."
+    }
+   ]
+  },
+  "dogruYanlis": [
+   {
+    "ifade": "Plastik ve kauçuk yalıtkan maddelerdir.",
+    "dogru": true,
+    "aciklama": "Bu maddeler akımı kolay iletmez."
+   },
+   {
+    "ifade": "Cam iyi bir iletkendir.",
+    "dogru": false,
+    "aciklama": "Cam yalıtkandır."
+   },
+   {
+    "ifade": "Metallerin çoğu iyi elektrik iletkenidir.",
+    "dogru": true,
+    "aciklama": "Bakır, alüminyum ve demir iletkendir."
+   },
+   {
+    "ifade": "İletkenlik testinde her maddede farklı bir pil kullanılmalıdır.",
+    "dogru": false,
+    "aciklama": "Aynı pil, ampul ve kablolar kullanılmalıdır."
+   },
+   {
+    "ifade": "Kablonun dışındaki plastik kaplama temas riskini azaltır.",
+    "dogru": true,
+    "aciklama": "Yalıtkan kaplama iletken tele doğrudan temasa karşı korur."
+   },
+   {
+    "ifade": "İletkenlik deneyi şebeke elektriğiyle yapılabilir.",
+    "dogru": false,
+    "aciklama": "Şebeke elektriğiyle deney yapılmaz."
+   },
+   {
+    "ifade": "Ampul yanıyorsa test edilen madde devreyi tamamlayacak ölçüde iletkendir.",
+    "dogru": true,
+    "aciklama": "Devre tamamlandığı için ampul yanar."
+   },
+   {
+    "ifade": "Bir madde iletkense her koşulda güvenlidir.",
+    "dogru": false,
+    "aciklama": "İletken olması her koşulda güvenli olduğu anlamına gelmez."
+   }
+  ],
+  "eslestirme": [
+   {
+    "sol": "İletken",
+    "sag": "Elektrik akımını iyi ileten madde"
+   },
+   {
+    "sol": "Yalıtkan",
+    "sag": "Elektrik akımını kolay iletmeyen madde"
+   },
+   {
+    "sol": "Bakır",
+    "sag": "Kabloların iç iletken kısmında kullanılan metal"
+   },
+   {
+    "sol": "Plastik kaplama",
+    "sag": "Kablonun dışında, tele doğrudan teması önlemeye yardımcı olan yalıtkan"
+   },
+   {
+    "sol": "Ampul",
+    "sag": "Test devresinde yanarsa maddenin iletken olduğunu gösterir"
+   },
+   {
+    "sol": "İletkenlik testi",
+    "sag": "Maddenin devredeki açık bölüme konulduğu basit deney"
+   }
+  ],
+  "acikUclu": []
+ },
+ "6/ampul-parlakligi-ve-direnc": {
+  "bosluk": {
+   "kelimeler": [
+    "elektriksel direnç",
+    "ohm",
+    "uzunluğu",
+    "kesit alanı",
+    "cinsi",
+    "azalabilir",
+    "küçüktür"
+   ],
+   "cumleler": [
+    {
+     "once": "Elektrik akımının geçişine karşı gösterilen zorluğa",
+     "sonra": "denir.",
+     "cevap": "elektriksel direnç",
+     "ipucu": "Akımı zorlaştıran etki."
+    },
+    {
+     "once": "Direncin birimi",
+     "sonra": "(Ω)’dur.",
+     "cevap": "ohm",
+     "ipucu": "Omega simgesiyle gösterilir."
+    },
+    {
+     "once": "Aynı cins ve kalınlıktaki tellerde telin",
+     "sonra": "arttıkça direnç artar.",
+     "cevap": "uzunluğu",
+     "ipucu": "Telin boyu."
+    },
+    {
+     "once": "Aynı cins ve uzunluktaki tellerde telin",
+     "sonra": "arttıkça direnç azalır.",
+     "cevap": "kesit alanı",
+     "ipucu": "Telin kalınlığıyla ilgilidir."
+    },
+    {
+     "once": "Aynı ölçülerdeki tellerin dirençleri farklı olabilir; çünkü telin",
+     "sonra": "de direnci etkiler.",
+     "cevap": "cinsi",
+     "ipucu": "Telin yapıldığı madde."
+    },
+    {
+     "once": "Basit bir devrede direnç arttığında ampulün parlaklığı",
+     "sonra": ".",
+     "cevap": "azalabilir",
+     "ipucu": "Daha az parlak yanar."
+    },
+    {
+     "once": "Aynı cins ve uzunlukta kalın telin direnci ince telin direncinden daha",
+     "sonra": ".",
+     "cevap": "küçüktür",
+     "ipucu": "Kalın tel akıma daha az engel olur."
+    }
+   ]
+  },
+  "dogruYanlis": [
+   {
+    "ifade": "Telin uzunluğu artarsa direnç artar.",
+    "dogru": true,
+    "aciklama": "Aynı cins ve kalınlıkta uzun telin direnci daha büyüktür."
+   },
+   {
+    "ifade": "Kalın telin direnci, aynı cins ve uzunluktaki ince telin direncinden büyüktür.",
+    "dogru": false,
+    "aciklama": "Kalın telin direnci daha küçüktür."
+   },
+   {
+    "ifade": "Direnç arttığında basit devrede ampulün parlaklığı azalabilir.",
+    "dogru": true,
+    "aciklama": "Akım azalınca ampul daha az parlak yanar."
+   },
+   {
+    "ifade": "Direncin birimi newtondur.",
+    "dogru": false,
+    "aciklama": "Direncin birimi ohm (Ω)’dur."
+   },
+   {
+    "ifade": "Telin cinsi direnci etkileyebilir.",
+    "dogru": true,
+    "aciklama": "Her maddenin iletkenlik özelliği farklıdır."
+   },
+   {
+    "ifade": "Aynı cins ve kalınlıktaki tel kısaldıkça direnci artar.",
+    "dogru": false,
+    "aciklama": "Tel kısaldıkça direnç azalır."
+   },
+   {
+    "ifade": "Telin cinsini araştırırken uzunluk ve kesit alanı aynı tutulmalıdır.",
+    "dogru": true,
+    "aciklama": "Böylece farkın nedeni anlaşılır."
+   },
+   {
+    "ifade": "Elektrik akımı ile yoldaki araç hareketi tamamen aynı olaylardır.",
+    "dogru": false,
+    "aciklama": "Yol benzetmesi yalnızca anlamaya yardımcı olur; olaylar tamamen aynı değildir."
+   }
+  ],
+  "eslestirme": [
+   {
+    "sol": "Elektriksel direnç",
+    "sag": "Elektrik akımının geçişine karşı gösterilen zorluk"
+   },
+   {
+    "sol": "Ohm",
+    "sag": "Direncin birimi"
+   },
+   {
+    "sol": "Uzun tel",
+    "sag": "Aynı cins ve kalınlıktaki kısa tele göre direnci daha büyüktür"
+   },
+   {
+    "sol": "Kalın tel",
+    "sag": "Aynı cins ve uzunluktaki ince tele göre direnci daha küçüktür"
+   },
+   {
+    "sol": "Telin cinsi",
+    "sag": "Aynı ölçülerde bile dirençleri farklı kılabilir"
+   },
+   {
+    "sol": "Kontrollü deney",
+    "sag": "Bir değişken incelenirken diğerlerinin sabit tutulduğu deney"
+   }
+  ],
+  "acikUclu": []
+ },
+ "6/ayarlanabilir-direnc-reosta": {
+  "bosluk": {
+   "kelimeler": [
+    "reosta",
+    "ayarlanabilir direnç",
+    "sürgüsü",
+    "azalır",
+    "artar",
+    "parlak",
+    "aynı"
+   ],
+   "cumleler": [
+    {
+     "once": "Devrede direncin ayarlanmasını sağlayan devre elemanına",
+     "sonra": "denir.",
+     "cevap": "reosta",
+     "ipucu": "Ayarlanabilir dirençtir."
+    },
+    {
+     "once": "Reosta, direnci değiştirilebilen bir",
+     "sonra": "elemanıdır.",
+     "cevap": "ayarlanabilir direnç",
+     "ipucu": "Sabit değil, değiştirilebilen."
+    },
+    {
+     "once": "Reostanın hareketli",
+     "sonra": "kullanılarak direnç teli uzunluğu değiştirilir.",
+     "cevap": "sürgüsü",
+     "ipucu": "Konumu değiştirilen parça."
+    },
+    {
+     "once": "Reostanın direnci artırıldığında devredeki akım",
+     "sonra": ".",
+     "cevap": "azalır",
+     "ipucu": "Akım küçülür."
+    },
+    {
+     "once": "Reostanın direnci azaltıldığında devredeki akım",
+     "sonra": ".",
+     "cevap": "artar",
+     "ipucu": "Akım büyür."
+    },
+    {
+     "once": "Akım artınca ampul daha",
+     "sonra": "yanabilir.",
+     "cevap": "parlak",
+     "ipucu": "Işığı daha güçlüdür."
+    },
+    {
+     "once": "Reosta deneyinde pil, ampul ve bağlantılar",
+     "sonra": "tutulur.",
+     "cevap": "aynı",
+     "ipucu": "Değişmeyen koşullar."
+    }
+   ]
+  },
+  "dogruYanlis": [
+   {
+    "ifade": "Reosta ayarlanabilir bir dirençtir.",
+    "dogru": true,
+    "aciklama": "Direnci sürgüyle değiştirilebilir."
+   },
+   {
+    "ifade": "Reostanın direnci artırılınca ampulün parlaklığı artar.",
+    "dogru": false,
+    "aciklama": "Direnç artınca basit devrede parlaklık azalabilir."
+   },
+   {
+    "ifade": "Reostanın sürgüsü hareket ettirilince devrede kullanılan direnç teli uzunluğu değişir.",
+    "dogru": true,
+    "aciklama": "Böylece devrenin direnci ayarlanır."
+   },
+   {
+    "ifade": "Her ses düğmesi doğrudan reostadır.",
+    "dogru": false,
+    "aciklama": "Ses düğmesi benzer bir ayarlama fikrini kullansa da her biri reosta olmak zorunda değildir."
+   },
+   {
+    "ifade": "Direnç azaldığında ampul daha parlak yanabilir.",
+    "dogru": true,
+    "aciklama": "Akım artar ve parlaklık artabilir."
+   },
+   {
+    "ifade": "Reosta deneyinde her sürgü konumunda farklı bir pil kullanılmalıdır.",
+    "dogru": false,
+    "aciklama": "Pil, ampul ve bağlantılar aynı tutulmalıdır."
+   },
+   {
+    "ifade": "Her konumdaki gözlemler tabloya yazılarak karşılaştırılır.",
+    "dogru": true,
+    "aciklama": "Sonuçlar karşılaştırılarak yorumlanır."
+   },
+   {
+    "ifade": "Reosta devredeki direnci hiçbir şekilde değiştiremez.",
+    "dogru": false,
+    "aciklama": "Reostanın görevi direnci ayarlamaktır."
+   }
+  ],
+  "eslestirme": [
+   {
+    "sol": "Reosta",
+    "sag": "Devrenin direncini ayarlamayı sağlayan eleman"
+   },
+   {
+    "sol": "Sürgü",
+    "sag": "Reostada direnç teli uzunluğunu değiştiren hareketli parça"
+   },
+   {
+    "sol": "Direnç artarsa",
+    "sag": "Basit devrede ampul parlaklığı azalabilir"
+   },
+   {
+    "sol": "Direnç azalırsa",
+    "sag": "Basit devrede ampul daha parlak yanabilir"
+   },
+   {
+    "sol": "Deney tablosu",
+    "sag": "Her sürgü konumundaki gözlemlerin yazıldığı yer"
+   },
+   {
+    "sol": "Kontrollü deney",
+    "sag": "Pil, ampul ve bağlantıların aynı tutulduğu deney"
+   }
+  ],
+  "acikUclu": []
+ }
+}

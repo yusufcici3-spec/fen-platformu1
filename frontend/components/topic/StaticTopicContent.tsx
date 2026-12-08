@@ -4,6 +4,7 @@ import { useState } from "react";
 import { TopicActivities } from "@/components/topic/TopicActivities";
 import { ETKINLIKLER } from "@/content/etkinlikler-7-unite-3";
 import { StaticQuiz } from "@/components/topic/StaticQuiz";
+import { GENEL_ETKINLIKLER } from "@/content/etkinlikler-genel";
 import { KUTLE_AGIRLIK_ETKINLIK } from "@/content/etkinlikler-5-kutle-agirlik";
 import { SINIR_SISTEMI_ETKINLIK } from "@/content/etkinlikler-6-sinir-sistemi";
 import { TopicVideoCard } from "@/components/topic/TopicVideoCard";
@@ -21,6 +22,7 @@ export function StaticTopicContent({ level, unitSlug, unitTitle, topic }: { leve
       {topicVideo&&<TopicVideoCard videoId={topicVideo.videoId} note={topicVideo.note}/>}
       {topic.sections.map((section:any,i:number)=><article key={i} className="rounded-2xl border border-lab-paperLine bg-white p-5 shadow-sm dark:border-white/10 dark:bg-lab-inkSoft sm:p-7"><h2 className="mb-4 text-xl font-bold">{section.title}</h2><div className="prose prose-sm max-w-none dark:prose-invert" dangerouslySetInnerHTML={{__html:section.bodyHtml}} /></article>)}
       {unitSlug==="vucudumuzdaki-sistemler"&&ETKINLIKLER[topic.slug]&&<TopicActivities key={topic.slug} data={ETKINLIKLER[topic.slug]} title={topic.title}/>}
+      {GENEL_ETKINLIKLER[`${level}/${topic.slug}`]&&<TopicActivities key={`${level}/${topic.slug}`} data={GENEL_ETKINLIKLER[`${level}/${topic.slug}`]} title={topic.title}/>}
       {level===5&&topic.slug==="kutle-ve-agirlik"&&<TopicActivities key={topic.slug} data={KUTLE_AGIRLIK_ETKINLIK} title={topic.title}/>}
       {level===6&&unitSlug==="canlilarda-sistemler"&&topic.slug==="sinir-sistemi"&&<TopicActivities key={topic.slug} data={SINIR_SISTEMI_ETKINLIK} title={topic.title}/>}
       <article className="rounded-2xl border border-beaker/20 bg-beaker/5 p-5 sm:p-7"><h2 className="text-xl font-bold">🧪 {topic.activity.title}</h2><p className="mt-3"><strong>Gerekli malzemeler:</strong> {topic.activity.materials}</p><p className="mt-2"><strong>Uygulama:</strong> {topic.activity.steps}</p><p className="mt-2 text-sm"><strong>Güvenlik:</strong> {topic.activity.safetyNotes}</p></article>

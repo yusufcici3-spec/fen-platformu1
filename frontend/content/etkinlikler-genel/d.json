@@ -1,0 +1,1766 @@
+{
+ "7/uzay-arastirmalari-teknolojileri": {
+  "bosluk": {
+   "kelimeler": [
+    "yapay uydu",
+    "roket",
+    "uzay istasyonu",
+    "uzay sondası",
+    "teleskop",
+    "gezgin araç",
+    "yörünge"
+   ],
+   "cumleler": [
+    {
+     "once": "İnsanlar tarafından üretilip yörüngeye yerleştirilen uzay aracına",
+     "sonra": "denir.",
+     "cevap": "yapay uydu",
+     "ipucu": "Dünya’nın çevresinde dolanır."
+    },
+    {
+     "once": "Uzay araçlarını uzaya taşıyan araca",
+     "sonra": "denir.",
+     "cevap": "roket",
+     "ipucu": "Yükü uzaya ulaştırır."
+    },
+    {
+     "once": "Astronotların uzayda yaşayıp bilimsel deney yapabildiği büyük yapıya",
+     "sonra": "denir.",
+     "cevap": "uzay istasyonu",
+     "ipucu": "İnsanlı araştırma yapılan yerdir."
+    },
+    {
+     "once": "Genellikle insansız olarak uzayı ve gök cisimlerini uzaktan inceleyen araca",
+     "sonra": "denir.",
+     "cevap": "uzay sondası",
+     "ipucu": "Uzaktan inceleme yapar."
+    },
+    {
+     "once": "Uzak gök cisimlerini gözlemek için",
+     "sonra": "kullanılır.",
+     "cevap": "teleskop",
+     "ipucu": "Gökyüzüne bakmaya yarayan araç."
+    },
+    {
+     "once": "Başka bir gök cisminin yüzeyinde hareket ederek veri toplayan araca",
+     "sonra": "denir.",
+     "cevap": "gezgin araç",
+     "ipucu": "Yüzeyde ilerler."
+    },
+    {
+     "once": "Bir uydu, Dünya’nın çevresinde belirli bir",
+     "sonra": "boyunca dolanır.",
+     "cevap": "yörünge",
+     "ipucu": "Uydunun izlediği yol."
+    }
+   ]
+  },
+  "dogruYanlis": [
+   {
+    "ifade": "Roket, uzay araçlarını taşır.",
+    "dogru": true,
+    "aciklama": "Roketin görevi yükü uzaya taşımaktır."
+   },
+   {
+    "ifade": "Uzay istasyonunda astronotlar bilimsel deney yapabilir.",
+    "dogru": true,
+    "aciklama": "Uzay istasyonu insanlı araştırma yapılan büyük bir yapıdır."
+   },
+   {
+    "ifade": "Meteoroloji uyduları televizyon ve telefon iletişimine katkı sağlar.",
+    "dogru": false,
+    "aciklama": "Bu görev haberleşme uydularınındır; meteoroloji uyduları bulutları izler."
+   },
+   {
+    "ifade": "Uzay sondaları her zaman astronotlarla gönderilir.",
+    "dogru": false,
+    "aciklama": "Uzay sondaları genellikle içinde insan olmadan gönderilir."
+   },
+   {
+    "ifade": "Uzay teleskopları atmosferin dışında gözlem yapar.",
+    "dogru": true,
+    "aciklama": "Bu sayede atmosferin etkilerinden uzakta gözlem yapabilirler."
+   },
+   {
+    "ifade": "Hubble Uzay Teleskobu yer tabanlı bir teleskoptur.",
+    "dogru": false,
+    "aciklama": "Hubble, uzaydan gözlem yapan bir uzay teleskobudur."
+   },
+   {
+    "ifade": "Alper Gezeravcı 2024 yılında Uluslararası Uzay İstasyonu’nda bilimsel deneyler yapmıştır.",
+    "dogru": true,
+    "aciklama": "Bu, Türkiye’nin ilk insanlı uzay misyonudur."
+   },
+   {
+    "ifade": "Göktürk ve İMECE haberleşme uydularıdır.",
+    "dogru": false,
+    "aciklama": "Göktürk ve İMECE, Dünya’yı izleyen gözlem uydularıdır."
+   }
+  ],
+  "eslestirme": [
+   {
+    "sol": "Roket",
+    "sag": "Uzay araçlarını uzaya taşır"
+   },
+   {
+    "sol": "Yapay uydu",
+    "sag": "Yörüngede iletişim veya gözlem görevi yapar"
+   },
+   {
+    "sol": "Uzay istasyonu",
+    "sag": "Astronotların yaşayıp deney yaptığı yapıdır"
+   },
+   {
+    "sol": "Uzay sondası",
+    "sag": "İnsan taşımadan uzayı inceler"
+   },
+   {
+    "sol": "Gezgin araç",
+    "sag": "Başka gök cisminin yüzeyinde hareket eder"
+   },
+   {
+    "sol": "Teleskop",
+    "sag": "Uzak gök cisimlerini gözlemlememizi sağlar"
+   }
+  ],
+  "acikUclu": []
+ },
+ "7/uzay-gozlem-araclari-ve-gozlemevleri": {
+  "bosluk": {
+   "kelimeler": [
+    "çıplak göz",
+    "gözlemevi",
+    "ışık kirliliği",
+    "model",
+    "uzay teleskopları",
+    "yere",
+    "yüksek rakımlı"
+   ],
+   "cumleler": [
+    {
+     "once": "Gök cisimlerini teleskop ve dürbün kullanmadan",
+     "sonra": "de gözlemleyebiliriz.",
+     "cevap": "çıplak göz",
+     "ipucu": "Aracı olmayan gözlem."
+    },
+    {
+     "once": "Gök cisimlerini incelemek için teleskop ve diğer araçların bulunduğu merkeze",
+     "sonra": "denir.",
+     "cevap": "gözlemevi",
+     "ipucu": "Bilim insanlarının gökyüzünü incelediği yerdir."
+    },
+    {
+     "once": "Gereğinden fazla ve yanlış yönlendirilmiş yapay ışığın gökyüzünü aydınlatmasına",
+     "sonra": "denir.",
+     "cevap": "ışık kirliliği",
+     "ipucu": "Sönük yıldızları görmeyi zorlaştırır."
+    },
+    {
+     "once": "Gerçek bir sistemi anlamak veya açıklamak için hazırlanan temsile",
+     "sonra": "denir.",
+     "cevap": "model",
+     "ipucu": "Gözlemevinin küçük bir örneğini yapmak gibi."
+    },
+    {
+     "once": "Atmosferin dışında gözlem yapan teleskoplara",
+     "sonra": "denir.",
+     "cevap": "uzay teleskopları",
+     "ipucu": "Hubble ve James Webb bu gruptadır."
+    },
+    {
+     "once": "Işık kirliliğini azaltmak için ışığı gökyüzüne değil",
+     "sonra": "yönlendirmeliyiz.",
+     "cevap": "yere",
+     "ipucu": "Gökyüzünün tersi yön."
+    },
+    {
+     "once": "Şehir ışıklarından uzak, kuru ve",
+     "sonra": "bölgeler gökyüzü gözlemi için çoğu zaman avantajlıdır.",
+     "cevap": "yüksek rakımlı",
+     "ipucu": "Dağlık yerlerin özelliği."
+    }
+   ]
+  },
+  "dogruYanlis": [
+   {
+    "ifade": "Işık kirliliği sönük yıldızları görmeyi zorlaştırır.",
+    "dogru": true,
+    "aciklama": "Fazla yapay ışık gökyüzünü parlak gösterir."
+   },
+   {
+    "ifade": "Gözlemevleri için ışık kirliliğinin az olduğu yerler tercih edilir.",
+    "dogru": true,
+    "aciklama": "Az ışık kirliliği gözlemi kolaylaştırır."
+   },
+   {
+    "ifade": "Işık kirliliği gökyüzünü daha karanlık gösterir.",
+    "dogru": false,
+    "aciklama": "Işık kirliliği gökyüzünü daha parlak gösterir."
+   },
+   {
+    "ifade": "Model, gerçek sistemin her ayrıntısını içermek zorundadır.",
+    "dogru": false,
+    "aciklama": "Model amacını doğru temsil etmelidir; her ayrıntıyı içermesi gerekmez."
+   },
+   {
+    "ifade": "Bir model amacını doğru temsil etmelidir.",
+    "dogru": true,
+    "aciklama": "Modelin amacı sistemi anlamamıza yardım etmektir."
+   },
+   {
+    "ifade": "Bulutluluk ve nemin çok olduğu yerler gözlemevi için tercih edilir.",
+    "dogru": false,
+    "aciklama": "Bulutluluk ve nemin az olduğu yerler tercih edilir."
+   },
+   {
+    "ifade": "TÜBİTAK Ulusal Gözlemevi Antalya’dadır.",
+    "dogru": true,
+    "aciklama": "Bakırlıtepe’de bulunur."
+   },
+   {
+    "ifade": "Sokak lambalarının her yeri aydınlatacak şekilde tasarlanması ışık kirliliğini azaltır.",
+    "dogru": false,
+    "aciklama": "Lambalar yalnızca gerekli alanı aydınlatacak şekilde tasarlanmalıdır."
+   }
+  ],
+  "eslestirme": [
+   {
+    "sol": "Çıplak göz",
+    "sag": "Geniş bir alanı görmemizi sağlar"
+   },
+   {
+    "sol": "Dürbün",
+    "sag": "Kolay taşınan gözlem aracıdır"
+   },
+   {
+    "sol": "Teleskop",
+    "sag": "Ayrıntılı gözlem yapmaya yardımcı olur"
+   },
+   {
+    "sol": "Gözlemevi",
+    "sag": "Teleskopların bulunduğu araştırma merkezi"
+   },
+   {
+    "sol": "Işık kirliliği",
+    "sag": "Fazla ve yanlış yönlendirilmiş yapay ışık"
+   },
+   {
+    "sol": "Model",
+    "sag": "Bir sistemi anlamak için hazırlanan temsil"
+   }
+  ],
+  "acikUclu": []
+ },
+ "7/uzay-arastirmalarinin-problemleri": {
+  "bosluk": {
+   "kelimeler": [
+    "uzay çöpü",
+    "yörünge",
+    "mezarlık yörüngesi",
+    "çarpışma",
+    "maliyet",
+    "frekans",
+    "veriler"
+   ],
+   "cumleler": [
+    {
+     "once": "Görevini tamamlamış uydular ve roket parçaları gibi Dünya çevresinde kalan parçalara genel olarak",
+     "sonra": "denir.",
+     "cevap": "uzay çöpü",
+     "ipucu": "Yörüngede kalan parçalar."
+    },
+    {
+     "once": "Bir uydunun Dünya çevresinde izlediği yola",
+     "sonra": "denir.",
+     "cevap": "yörünge",
+     "ipucu": "Uydular bu yolda dolanır."
+    },
+    {
+     "once": "Görevi biten bazı uyduların aktif uydulardan uzak tutulmak için taşındığı bölgeye",
+     "sonra": "denir.",
+     "cevap": "mezarlık yörüngesi",
+     "ipucu": "Çalışan uydulardan uzak bir yer."
+    },
+    {
+     "once": "Parçalar çalışan uydulara zarar verebileceği için",
+     "sonra": "riski vardır.",
+     "cevap": "çarpışma",
+     "ipucu": "İki cismin birbirine vurması."
+    },
+    {
+     "once": "Uzay görevleri yüksek bütçe ve zaman gerektirdiği için",
+     "sonra": "açısından da değerlendirilir.",
+     "cevap": "maliyet",
+     "ipucu": "Harcanan para ile ilgilidir."
+    },
+    {
+     "once": "Uydu sayısı arttıkça uygun radyo",
+     "sonra": "yönetimi zorlaşabilir.",
+     "cevap": "frekans",
+     "ipucu": "Radyo sinyallerinin ayarlandığı değer."
+    },
+    {
+     "once": "Çözüm geliştirirken önce güvenilir",
+     "sonra": "toplarız.",
+     "cevap": "veriler",
+     "ipucu": "Bilgi ve ölçümlerin genel adı."
+    }
+   ]
+  },
+  "dogruYanlis": [
+   {
+    "ifade": "Uzay çöpleri çalışan uydulara zarar verebilir.",
+    "dogru": true,
+    "aciklama": "Çarpışma riski oluştururlar."
+   },
+   {
+    "ifade": "Görevini tamamlamış uydular uzay çöpü olabilir.",
+    "dogru": true,
+    "aciklama": "Görevi biten uydular Dünya çevresinde kalabilir."
+   },
+   {
+    "ifade": "Roket fırlatmalarının çevreye hiçbir etkisi yoktur.",
+    "dogru": false,
+    "aciklama": "Roket fırlatmaları atmosfer ve çevre üzerinde etkiler oluşturabilir."
+   },
+   {
+    "ifade": "Bilimsel değerlendirmede yalnızca sorunlar ele alınır.",
+    "dogru": false,
+    "aciklama": "Yararlar ve sorunlar birlikte değerlendirilir."
+   },
+   {
+    "ifade": "Bilimsel değerlendirmede yararlar ve sorunlar birlikte ele alınır.",
+    "dogru": true,
+    "aciklama": "Maliyet, yörünge güvenliği ve çevresel etkiler de dikkate alınır."
+   },
+   {
+    "ifade": "Uydu sayısının artması frekans yönetimini kolaylaştırır.",
+    "dogru": false,
+    "aciklama": "Uydu sayısı arttıkça uygun frekansların yönetimi zorlaşabilir."
+   },
+   {
+    "ifade": "Uzay çöplerinin artmasını önlemek, oluşmuş çöpleri yönetmek kadar önemlidir.",
+    "dogru": true,
+    "aciklama": "Yeni görevlerde daha az atık oluşturan tasarımlar da önemlidir."
+   },
+   {
+    "ifade": "Problem çözerken önce çözüm seçilir, sonra problem tanımlanır.",
+    "dogru": false,
+    "aciklama": "Önce problem tanımlanır, sonra veri toplanır."
+   }
+  ],
+  "eslestirme": [
+   {
+    "sol": "Uzay çöpü",
+    "sag": "Dünya çevresinde kalan görevi bitmiş veya parçalanmış cisim"
+   },
+   {
+    "sol": "Yörünge",
+    "sag": "Uydunun bir cismin çevresinde izlediği yol"
+   },
+   {
+    "sol": "Mezarlık yörüngesi",
+    "sag": "Görevi biten uyduların taşındığı uzak bölge"
+   },
+   {
+    "sol": "Çarpışma riski",
+    "sag": "Çöplerin çalışan uydulara zarar verme ihtimali"
+   },
+   {
+    "sol": "Maliyet",
+    "sag": "Yüksek bütçe, zaman ve uzmanlık gereksinimi"
+   },
+   {
+    "sol": "Çevresel etki",
+    "sag": "Roket fırlatmalarının atmosfere etkisi"
+   }
+  ],
+  "acikUclu": []
+ },
+ "7/yildizlarin-yasami": {
+  "bosluk": {
+   "kelimeler": [
+    "bulutsu",
+    "ana kol",
+    "kırmızı dev",
+    "beyaz cüce",
+    "süpernova",
+    "nötron yıldızı",
+    "kara delik"
+   ],
+   "cumleler": [
+    {
+     "once": "Yıldızlar, gaz ve toz topluluğu olan",
+     "sonra": "içinde oluşur.",
+     "cevap": "bulutsu",
+     "ipucu": "Yıldızların doğduğu bulut."
+    },
+    {
+     "once": "Güneş gibi yıldızlar yaşamlarının büyük bölümünü",
+     "sonra": "evresinde geçirir.",
+     "cevap": "ana kol",
+     "ipucu": "Hidrojenin helyuma dönüştüğü uzun evre."
+    },
+    {
+     "once": "Güneş gibi bir yıldızın çekirdeğinde hidrojen azalınca dış katmanları genişler ve yıldız",
+     "sonra": "evresine geçer.",
+     "cevap": "kırmızı dev",
+     "ipucu": "Rengi ve boyutu adında gizli."
+    },
+    {
+     "once": "Küçük ve orta kütleli yıldızların sonunda kalan sıcak ve yoğun çekirdeğe",
+     "sonra": "denir.",
+     "cevap": "beyaz cüce",
+     "ipucu": "Güneş’in de son durağıdır."
+    },
+    {
+     "once": "Büyük kütleli bir yıldızın yaşamının sonunda gerçekleşebilen çok güçlü patlamaya",
+     "sonra": "denir.",
+     "cevap": "süpernova",
+     "ipucu": "Büyük bir yıldız patlamasıdır."
+    },
+    {
+     "once": "Bazı büyük kütleli yıldızların çökmesiyle oluşan çok yoğun yıldız kalıntısına",
+     "sonra": "denir.",
+     "cevap": "nötron yıldızı",
+     "ipucu": "Adında bir atom altı parçacık geçer."
+    },
+    {
+     "once": "Kütle çekiminin çok güçlü olduğu ve ışığın bile kaçamadığı uzay bölgesine",
+     "sonra": "denir.",
+     "cevap": "kara delik",
+     "ipucu": "Işık bile ondan kaçamaz."
+    }
+   ]
+  },
+  "dogruYanlis": [
+   {
+    "ifade": "Yıldızlar bulutsularda oluşur.",
+    "dogru": true,
+    "aciklama": "Bulutsular gaz ve toz bulutlarıdır."
+   },
+   {
+    "ifade": "Büyük kütleli yıldızlar genellikle daha kısa ömürlüdür.",
+    "dogru": true,
+    "aciklama": "Yakıtlarını daha hızlı tüketirler."
+   },
+   {
+    "ifade": "Güneş büyük kütleli yıldızlara örnektir.",
+    "dogru": false,
+    "aciklama": "Güneş küçük ve orta kütleli yıldızlara örnektir."
+   },
+   {
+    "ifade": "Küçük ve orta kütleli yıldızların yaşamı süpernovayla sona erer.",
+    "dogru": false,
+    "aciklama": "Bu yıldızların son evresinde beyaz cüce oluşabilir."
+   },
+   {
+    "ifade": "Yıldızın başlangıç kütlesi yaşam yolunu belirleyen önemli bir faktördür.",
+    "dogru": true,
+    "aciklama": "Kütle, yaşam süresini ve sonunda oluşacak gök cismini etkiler."
+   },
+   {
+    "ifade": "Büyük kütleli yıldızlar yakıtlarını küçük kütlelilerden daha yavaş tüketir.",
+    "dogru": false,
+    "aciklama": "Büyük kütleli yıldızlar yakıtını daha hızlı tüketir."
+   },
+   {
+    "ifade": "Süpernovadan sonra nötron yıldızı veya kara delik oluşabilir.",
+    "dogru": true,
+    "aciklama": "Sonuç, çekirdeğin kütlesine bağlıdır."
+   },
+   {
+    "ifade": "Işık kara delikten kolayca kaçar.",
+    "dogru": false,
+    "aciklama": "Kara delikte kütle çekimi o kadar güçlüdür ki ışık bile kaçamaz."
+   }
+  ],
+  "eslestirme": [
+   {
+    "sol": "Bulutsu",
+    "sag": "Gaz ve tozdan oluşan büyük bulut"
+   },
+   {
+    "sol": "Ana kol",
+    "sag": "Hidrojenin helyuma dönüştüğü uzun yaşam evresi"
+   },
+   {
+    "sol": "Kırmızı dev",
+    "sag": "Dış katmanları genişleyen yıldız evresi"
+   },
+   {
+    "sol": "Beyaz cüce",
+    "sag": "Küçük veya orta kütleli yıldızdan kalan sıcak çekirdek"
+   },
+   {
+    "sol": "Süpernova",
+    "sag": "Büyük kütleli yıldızın çok güçlü patlaması"
+   },
+   {
+    "sol": "Kara delik",
+    "sag": "Işığın bile kaçamadığı uzay bölgesi"
+   }
+  ],
+  "acikUclu": []
+ },
+ "7/yildiz-galaksi-evren": {
+  "bosluk": {
+   "kelimeler": [
+    "yıldız",
+    "takımyıldız",
+    "galaksi",
+    "evren",
+    "Samanyolu",
+    "Güneş",
+    "uzaklıklarda"
+   ],
+   "cumleler": [
+    {
+     "once": "Kendi kütle çekimiyle bir arada duran ve çekirdeğinde enerji üreten sıcak gaz küresine",
+     "sonra": "denir.",
+     "cevap": "yıldız",
+     "ipucu": "Güneş de bunlardan biridir."
+    },
+    {
+     "once": "Gökyüzünde belirli bir şekle benzetilen yıldız gruplarına",
+     "sonra": "denir.",
+     "cevap": "takımyıldız",
+     "ipucu": "Gökyüzündeki yıldız deseni."
+    },
+    {
+     "once": "Kütle çekimiyle bir arada tutulan yıldızlar, gaz ve tozdan oluşan büyük yapıya",
+     "sonra": "denir.",
+     "cevap": "galaksi",
+     "ipucu": "Milyarlarca yıldız içerir."
+    },
+    {
+     "once": "Uzay, zaman, madde ve enerjinin tamamını kapsayan bütüne",
+     "sonra": "denir.",
+     "cevap": "evren",
+     "ipucu": "En büyük kavramdır."
+    },
+    {
+     "once": "Sarmal yapılı galaksimizin adı",
+     "sonra": "Galaksisi’dir.",
+     "cevap": "Samanyolu",
+     "ipucu": "Güneş Sistemi bu galaksidedir."
+    },
+    {
+     "once": "Dünya’ya en yakın yıldız",
+     "sonra": "’tir.",
+     "cevap": "Güneş",
+     "ipucu": "Gündüz gökyüzünde görürüz."
+    },
+    {
+     "once": "Aynı desendeki yıldızlar gerçekte birbirlerinden çok farklı",
+     "sonra": "bulunabilir.",
+     "cevap": "uzaklıklarda",
+     "ipucu": "Takımyıldızlarda yıldızlar birbirine yakın olmak zorunda değildir."
+    }
+   ]
+  },
+  "dogruYanlis": [
+   {
+    "ifade": "Güneş de bir yıldızdır.",
+    "dogru": true,
+    "aciklama": "Güneş, Dünya’ya en yakın yıldızdır."
+   },
+   {
+    "ifade": "Takımyıldızdaki yıldızların birbirine fiziksel olarak yakın olması gerekmez.",
+    "dogru": true,
+    "aciklama": "Dünya’dan aynı bölgede görünürler ama uzaklıkları çok farklı olabilir."
+   },
+   {
+    "ifade": "Samanyolu Galaksisi, Güneş Sistemi’nin içinde yer alır.",
+    "dogru": false,
+    "aciklama": "Güneş Sistemi, Samanyolu Galaksisi’nin içinde yer alır."
+   },
+   {
+    "ifade": "Evren yalnızca yıldızlardan oluşur.",
+    "dogru": false,
+    "aciklama": "Evren uzay, zaman, madde ve enerjinin tamamını kapsar."
+   },
+   {
+    "ifade": "Galaksiler evrenin içindeki büyük yapılardır.",
+    "dogru": true,
+    "aciklama": "Evrende çok sayıda galaksi bulunur."
+   },
+   {
+    "ifade": "Samanyolu sarmal yapılı bir galaksidir.",
+    "dogru": true,
+    "aciklama": "Güneş Sistemi bu galaksinin içindedir."
+   },
+   {
+    "ifade": "Güneş’e optik araçlarla bakmak güvenlidir.",
+    "dogru": false,
+    "aciklama": "Güneş’e optik araçlarla bakılmaz; gözlere zarar verir."
+   },
+   {
+    "ifade": "Diğer yıldızlar Güneş’ten daha yakın olduğu için küçük görünür.",
+    "dogru": false,
+    "aciklama": "Diğer yıldızlar çok uzakta oldukları için küçük ışık noktaları gibi görünür."
+   }
+  ],
+  "eslestirme": [
+   {
+    "sol": "Yıldız",
+    "sag": "Enerji üreten sıcak gaz küresi"
+   },
+   {
+    "sol": "Takımyıldız",
+    "sag": "Gökyüzünde şekil oluşturan yıldız deseni"
+   },
+   {
+    "sol": "Galaksi",
+    "sag": "Kütle çekimiyle bir arada tutulan büyük yapı"
+   },
+   {
+    "sol": "Evren",
+    "sag": "Uzay, zaman, madde ve enerjinin bütünü"
+   },
+   {
+    "sol": "Samanyolu",
+    "sag": "Güneş Sistemi’nin içinde bulunduğu sarmal galaksi"
+   },
+   {
+    "sol": "Güneş",
+    "sag": "Dünya’ya en yakın yıldız"
+   }
+  ],
+  "acikUclu": []
+ },
+ "7/fiziksel-is-kuvvet-yer-degistirme": {
+  "bosluk": {
+   "kelimeler": [
+    "iş",
+    "kuvvet",
+    "yer değiştirme",
+    "joule",
+    "dik",
+    "aynı yönde",
+    "joule’lük"
+   ],
+   "cumleler": [
+    {
+     "once": "Bir cisme kuvvet uygulanıp cisim kuvvet doğrultusunda yer değiştirirse fiziksel anlamda",
+     "sonra": "yapılmış olur.",
+     "cevap": "iş",
+     "ipucu": "Joule ile ölçülür."
+    },
+    {
+     "once": "Fiziksel iş için cisme",
+     "sonra": "uygulanmalıdır.",
+     "cevap": "kuvvet",
+     "ipucu": "İtme veya çekme."
+    },
+    {
+     "once": "Kuvvet uygulansa bile",
+     "sonra": "olmuyorsa fiziksel iş yapılmaz.",
+     "cevap": "yer değiştirme",
+     "ipucu": "Cismin konumunun değişmesi."
+    },
+    {
+     "once": "Fiziksel işin birimi",
+     "sonra": "(J)’dür.",
+     "cevap": "joule",
+     "ipucu": "SI birimidir."
+    },
+    {
+     "once": "Çantayı yatay taşırken yukarı yönlü kuvvet ile hareket doğrultusu birbirine",
+     "sonra": "doğrultudadır.",
+     "cevap": "dik",
+     "ipucu": "Aralarındaki açı 90 derecedir."
+    },
+    {
+     "once": "Kitabı yukarı kaldırırken kuvvet ve hareket",
+     "sonra": "olduğundan iş yapılır.",
+     "cevap": "aynı yönde",
+     "ipucu": "Yönleri birbiriyle uyumludur."
+    },
+    {
+     "once": "1 newtonluk kuvvet cismi kuvvet doğrultusunda 1 metre yer değiştirirse 1",
+     "sonra": "iş yapılmış olur.",
+     "cevap": "joule’lük",
+     "ipucu": "Bir birim adı: 1 N × 1 m."
+    }
+   ]
+  },
+  "dogruYanlis": [
+   {
+    "ifade": "Duvarı iterken duvar yer değiştirmediği için fiziksel iş yapılmaz.",
+    "dogru": true,
+    "aciklama": "Kuvvet uygulanır ama yer değiştirme yoktur."
+   },
+   {
+    "ifade": "Kitabı raftan kaldırırken fiziksel iş yapılır.",
+    "dogru": true,
+    "aciklama": "Kuvvet ve yer değiştirme aynı yöndedir."
+   },
+   {
+    "ifade": "Hareketsiz tutulan ağır çantada fiziksel iş yapılır.",
+    "dogru": false,
+    "aciklama": "Çanta yer değiştirmediği için fiziksel iş yapılmaz."
+   },
+   {
+    "ifade": "Yalnızca kuvvet uygulamak fiziksel iş için yeterlidir.",
+    "dogru": false,
+    "aciklama": "Cismin kuvvet doğrultusunda yer değiştirmesi de gerekir."
+   },
+   {
+    "ifade": "1 N’luk kuvvet cismi kuvvet doğrultusunda 1 m yer değiştirirse 1 J iş yapılır.",
+    "dogru": true,
+    "aciklama": "1 J = 1 N × 1 m."
+   },
+   {
+    "ifade": "İşin SI birimi newton’dur.",
+    "dogru": false,
+    "aciklama": "İşin birimi joule’dür; newton kuvvetin birimidir."
+   },
+   {
+    "ifade": "Günlük hayattaki “iş” sözcüğü ile fiziksel anlamdaki iş aynı değildir.",
+    "dogru": true,
+    "aciklama": "Fiziksel iş için kuvvet ve yer değiştirme gerekir."
+   },
+   {
+    "ifade": "Kuvvet ve yer değiştirme birbirine dik olduğunda taşıma kuvveti iş yapar.",
+    "dogru": false,
+    "aciklama": "Dik olduğunda taşıma kuvveti bakımından iş yapılmaz."
+   }
+  ],
+  "eslestirme": [
+   {
+    "sol": "Fiziksel iş",
+    "sag": "Kuvvetin cismi kendi doğrultusunda yer değiştirmesi"
+   },
+   {
+    "sol": "Joule",
+    "sag": "İşin SI birimi"
+   },
+   {
+    "sol": "Kuvvet",
+    "sag": "Cismin hareketini, yönünü veya şeklini değiştirebilen etki"
+   },
+   {
+    "sol": "Yer değiştirme",
+    "sag": "Başlangıç konumundan son konuma yönlü değişim"
+   },
+   {
+    "sol": "Duvarı itme",
+    "sag": "Yer değiştirme olmadığı için iş yapılmaz"
+   },
+   {
+    "sol": "Kitabı kaldırma",
+    "sag": "Kuvvet ve hareket aynı yönde olduğu için iş yapılır"
+   }
+  ],
+  "acikUclu": []
+ },
+ "7/kinetik-ve-potansiyel-enerji": {
+  "bosluk": {
+   "kelimeler": [
+    "enerji",
+    "kinetik enerji",
+    "çekim potansiyel enerjisi",
+    "esneklik potansiyel enerjisi",
+    "yüksekliği",
+    "hızı",
+    "sıfır"
+   ],
+   "cumleler": [
+    {
+     "once": "İş yapabilme yeteneğine",
+     "sonra": "denir.",
+     "cevap": "enerji",
+     "ipucu": "Bu ünitenin ana kavramı."
+    },
+    {
+     "once": "Hareket hâlindeki cisimlerin enerjisine",
+     "sonra": "denir.",
+     "cevap": "kinetik enerji",
+     "ipucu": "Hareket enerjisi."
+    },
+    {
+     "once": "Yüksekteki saksının konumundan dolayı sahip olduğu enerjiye",
+     "sonra": "denir.",
+     "cevap": "çekim potansiyel enerjisi",
+     "ipucu": "Yükseklikle ilişkilidir."
+    },
+    {
+     "once": "Sıkıştırılmış veya gerilmiş esnek cismin depoladığı enerjiye",
+     "sonra": "denir.",
+     "cevap": "esneklik potansiyel enerjisi",
+     "ipucu": "Yay ve lastikte görülür."
+    },
+    {
+     "once": "Aynı kütleli bir cismin yerden",
+     "sonra": "arttıkça çekim potansiyel enerjisi artar.",
+     "cevap": "yüksekliği",
+     "ipucu": "Cismin yerden uzaklığı."
+    },
+    {
+     "once": "Aynı koşullarda bir cismin",
+     "sonra": "arttıkça kinetik enerjisi artar.",
+     "cevap": "hızı",
+     "ipucu": "Ne kadar çabuk hareket ettiği."
+    },
+    {
+     "once": "Hareketli cisim durduğunda hareketinden kaynaklanan kinetik enerjisi",
+     "sonra": "olur.",
+     "cevap": "sıfır",
+     "ipucu": "Hiç kalmaz."
+    }
+   ]
+  },
+  "dogruYanlis": [
+   {
+    "ifade": "Hareket eden cisim kinetik enerjiye sahiptir.",
+    "dogru": true,
+    "aciklama": "Kinetik enerji hareket enerjisidir."
+   },
+   {
+    "ifade": "Sıkıştırılmış yay esneklik potansiyel enerjisi depolar.",
+    "dogru": true,
+    "aciklama": "Esnek cismin sıkıştırılması veya gerilmesiyle enerji depolanır."
+   },
+   {
+    "ifade": "Yüksekteki saksının çekim potansiyel enerjisi vardır.",
+    "dogru": true,
+    "aciklama": "Çekim potansiyel enerjisi yükseklikle ilişkilidir."
+   },
+   {
+    "ifade": "Potansiyel enerji cisim hareketsizken de bulunabilir.",
+    "dogru": true,
+    "aciklama": "Potansiyel enerji konum veya esneklikten kaynaklanır."
+   },
+   {
+    "ifade": "Duran cismin hareketinden kaynaklanan kinetik enerjisi vardır.",
+    "dogru": false,
+    "aciklama": "Cisim durduğunda kinetik enerjisi sıfırdır."
+   },
+   {
+    "ifade": "Aynı hızda hareket eden, kütlesi büyük cismin kinetik enerjisi daha azdır.",
+    "dogru": false,
+    "aciklama": "Kütlesi büyük cismin kinetik enerjisi daha fazladır."
+   },
+   {
+    "ifade": "Yükseklik arttıkça çekim potansiyel enerjisi azalır.",
+    "dogru": false,
+    "aciklama": "Yükseklik arttıkça çekim potansiyel enerjisi artar."
+   },
+   {
+    "ifade": "Kinetik enerjinin kaynağı cismin konumudur.",
+    "dogru": false,
+    "aciklama": "Kinetik enerjinin kaynağı harekettir."
+   }
+  ],
+  "eslestirme": [
+   {
+    "sol": "Enerji",
+    "sag": "İş yapabilme yeteneği"
+   },
+   {
+    "sol": "Kinetik enerji",
+    "sag": "Hareket hâlindeki cisimlerin enerjisi"
+   },
+   {
+    "sol": "Çekim potansiyel enerjisi",
+    "sag": "Yükseklik ve kütle arttıkça artan enerji"
+   },
+   {
+    "sol": "Esneklik potansiyel enerjisi",
+    "sag": "Esnek cismin sıkıştırılmasıyla veya gerilmesiyle depolanan enerji"
+   },
+   {
+    "sol": "Potansiyel enerji",
+    "sag": "Cisim dururken de bulunabilen, konum veya esneklikten gelen enerji"
+   },
+   {
+    "sol": "Hızın artması",
+    "sag": "Kinetik enerjiyi artırır"
+   }
+  ],
+  "acikUclu": []
+ },
+ "7/enerji-donusumu-ve-korunumu": {
+  "bosluk": {
+   "kelimeler": [
+    "enerji dönüşümü",
+    "enerjinin korunumu",
+    "mekanik enerji",
+    "kinetik",
+    "potansiyel",
+    "sürtünme",
+    "ısı"
+   ],
+   "cumleler": [
+    {
+     "once": "Bir enerji türünün başka bir enerji türüne dönüşmesine",
+     "sonra": "denir.",
+     "cevap": "enerji dönüşümü",
+     "ipucu": "Türün değişmesi."
+    },
+    {
+     "once": "Enerji yoktan var edilemez, var olan enerji de yok edilemez; bu ilkeye",
+     "sonra": "denir.",
+     "cevap": "enerjinin korunumu",
+     "ipucu": "Enerji yok olmaz."
+    },
+    {
+     "once": "Bir sistemin kinetik ve potansiyel enerjilerinin toplamına",
+     "sonra": "denir.",
+     "cevap": "mekanik enerji",
+     "ipucu": "İki enerjinin toplamı."
+    },
+    {
+     "once": "Aşağı inen lunapark treninde çekim potansiyel enerjisinin bir bölümü",
+     "sonra": "enerjiye dönüşür.",
+     "cevap": "kinetik",
+     "ipucu": "Hızlanan trenin enerjisi."
+    },
+    {
+     "once": "Sarkacın uç noktalarında çekim",
+     "sonra": "enerjisi en fazladır.",
+     "cevap": "potansiyel",
+     "ipucu": "Konumla ilgili enerji."
+    },
+    {
+     "once": "Temas eden yüzeyler arasında harekete karşı koyan etkiye",
+     "sonra": "denir.",
+     "cevap": "sürtünme",
+     "ipucu": "Hareketi yavaşlatır."
+    },
+    {
+     "once": "Hava direnci nedeniyle enerjinin bir bölümü çevreye",
+     "sonra": "olarak aktarılabilir.",
+     "cevap": "ısı",
+     "ipucu": "Enerjinin başka bir türü."
+    }
+   ]
+  },
+  "dogruYanlis": [
+   {
+    "ifade": "Enerji yok olmaz; dönüşür veya aktarılır.",
+    "dogru": true,
+    "aciklama": "Bu, enerjinin korunumu ilkesidir."
+   },
+   {
+    "ifade": "Serbest düşen cismin yüksekliği azaldıkça çekim potansiyel enerjisi azalır.",
+    "dogru": true,
+    "aciklama": "Azalan potansiyel enerji kinetik enerjiye dönüşür."
+   },
+   {
+    "ifade": "Sarkaç orta noktadan geçerken hızı en büyüktür.",
+    "dogru": true,
+    "aciklama": "Orta noktada kinetik enerji fazladır."
+   },
+   {
+    "ifade": "Hava direncinin ihmal edildiği ideal durumda mekanik enerji toplamı korunur.",
+    "dogru": true,
+    "aciklama": "Enerji türleri değişse de toplam sabit kalır."
+   },
+   {
+    "ifade": "Sürtünme enerjiyi yok eder.",
+    "dogru": false,
+    "aciklama": "Sürtünme enerjinin bir bölümünü ısıya dönüştürür; enerji yok olmaz."
+   },
+   {
+    "ifade": "Lunapark treni yükselirken potansiyel enerji kinetik enerjiye dönüşür.",
+    "dogru": false,
+    "aciklama": "Yükselirken kinetik enerji potansiyel enerjiye dönüşür."
+   },
+   {
+    "ifade": "Sarkacın uç noktalarında kinetik enerji en büyüktür.",
+    "dogru": false,
+    "aciklama": "Uç noktalarda potansiyel enerji en büyüktür."
+   },
+   {
+    "ifade": "Salıncak yavaşladığında enerji yok olmuştur.",
+    "dogru": false,
+    "aciklama": "Enerjinin bir bölümü sürtünme nedeniyle çevreye aktarılır."
+   }
+  ],
+  "eslestirme": [
+   {
+    "sol": "Enerji dönüşümü",
+    "sag": "Enerjinin bir türden başka türe geçmesi"
+   },
+   {
+    "sol": "Enerjinin korunumu",
+    "sag": "Enerjinin yok edilememesi, yalnızca dönüşmesi"
+   },
+   {
+    "sol": "Mekanik enerji",
+    "sag": "Kinetik ve potansiyel enerjinin toplamı"
+   },
+   {
+    "sol": "Sürtünme",
+    "sag": "Yüzeyler arasında harekete karşı koyan etki"
+   },
+   {
+    "sol": "Sarkacın orta noktası",
+    "sag": "Kinetik enerjinin fazla olduğu yer"
+   },
+   {
+    "sol": "Sarkacın uç noktası",
+    "sag": "Potansiyel enerjinin fazla olduğu yer"
+   }
+  ],
+  "acikUclu": []
+ },
+ "7/isigin-kirilmasi": {
+  "bosluk": {
+   "kelimeler": [
+    "kırılma",
+    "normal",
+    "gelme açısı",
+    "kırılma açısı",
+    "normale yaklaşarak",
+    "normalden uzaklaşarak",
+    "dik"
+   ],
+   "cumleler": [
+    {
+     "once": "Işığın farklı optik yoğunluktaki saydam ortama geçerken doğrultusunun değişmesine",
+     "sonra": "denir.",
+     "cevap": "kırılma",
+     "ipucu": "Işığın yön değiştirmesi."
+    },
+    {
+     "once": "Işığın yüzeye ulaştığı noktadan yüzeye dik çizilen hayalî doğruya",
+     "sonra": "denir.",
+     "cevap": "normal",
+     "ipucu": "Referans doğrusudur."
+    },
+    {
+     "once": "Gelen ışın ile normal arasındaki açıya",
+     "sonra": "denir.",
+     "cevap": "gelme açısı",
+     "ipucu": "Gelen ışının açısı."
+    },
+    {
+     "once": "Kırılan ışın ile normal arasındaki açıya",
+     "sonra": "denir.",
+     "cevap": "kırılma açısı",
+     "ipucu": "Diğer ortamdaki ışının açısı."
+    },
+    {
+     "once": "Işık az yoğun ortamdan çok yoğun ortama eğik geçerken",
+     "sonra": "kırılır.",
+     "cevap": "normale yaklaşarak",
+     "ipucu": "Normale doğru yönelir."
+    },
+    {
+     "once": "Işık çok yoğun ortamdan az yoğun ortama eğik geçerken",
+     "sonra": "kırılır.",
+     "cevap": "normalden uzaklaşarak",
+     "ipucu": "Normalden ayrılır."
+    },
+    {
+     "once": "Işık ortamların ayırıcı yüzeyine",
+     "sonra": "gelirse doğrultusunu değiştirmeden geçer.",
+     "cevap": "dik",
+     "ipucu": "Yüzeyle 90 derece yapar."
+    }
+   ]
+  },
+  "dogruYanlis": [
+   {
+    "ifade": "Yüzeye dik gelen ışık doğrultusunu değiştirmeden ilerler.",
+    "dogru": true,
+    "aciklama": "Dik gelen ışıkta yön değişimi gözlenmez."
+   },
+   {
+    "ifade": "Havadan suya eğik geçen ışık normale yaklaşarak kırılır.",
+    "dogru": true,
+    "aciklama": "Az yoğun ortamdan çok yoğun ortama geçiştir."
+   },
+   {
+    "ifade": "Su içindeki kalem ışığın kırılması nedeniyle kırık görünür.",
+    "dogru": true,
+    "aciklama": "Işık su ile hava sınırında yön değiştirir."
+   },
+   {
+    "ifade": "Gelme ve kırılma açıları normal ile ışın arasında ölçülür.",
+    "dogru": true,
+    "aciklama": "Açılar yüzeyden değil normalden ölçülür."
+   },
+   {
+    "ifade": "Gelme açısı ışın ile yüzey arasında ölçülür.",
+    "dogru": false,
+    "aciklama": "Açılar normalden ölçülür."
+   },
+   {
+    "ifade": "Sudan havaya eğik geçen ışık normale yaklaşarak kırılır.",
+    "dogru": false,
+    "aciklama": "Çok yoğun ortamdan az yoğun ortama geçerken normalden uzaklaşır."
+   },
+   {
+    "ifade": "Optik yoğunluk, kütle yoğunluğu ile tamamen aynı anlamdadır.",
+    "dogru": false,
+    "aciklama": "Optik yoğunluk ışığın ortamdaki davranışıyla ilgilidir; kütle yoğunluğu değildir."
+   },
+   {
+    "ifade": "Işığın kırılması yalnızca opak ortamlarda gözlenir.",
+    "dogru": false,
+    "aciklama": "Kırılma hava, su ve cam gibi saydam ortamlarda gözlenir."
+   }
+  ],
+  "eslestirme": [
+   {
+    "sol": "Kırılma",
+    "sag": "Işığın ortam değiştirirken doğrultusunun değişmesi"
+   },
+   {
+    "sol": "Normal",
+    "sag": "Yüzeye dik çizilen hayalî doğru"
+   },
+   {
+    "sol": "Gelen ışın",
+    "sag": "Ayırıcı yüzeye ulaşan ışın"
+   },
+   {
+    "sol": "Kırılan ışın",
+    "sag": "Diğer ortama geçtikten sonra ilerleyen ışın"
+   },
+   {
+    "sol": "Gelme açısı",
+    "sag": "Gelen ışın ile normal arasındaki açı"
+   },
+   {
+    "sol": "Kırılma açısı",
+    "sag": "Kırılan ışın ile normal arasındaki açı"
+   }
+  ],
+  "acikUclu": []
+ },
+ "7/mercekler": {
+  "bosluk": {
+   "kelimeler": [
+    "mercek",
+    "ince kenarlı",
+    "kalın kenarlı",
+    "odak noktası",
+    "asal eksen",
+    "büyüteç",
+    "kırılır"
+   ],
+   "cumleler": [
+    {
+     "once": "En az bir yüzeyi küresel olan saydam optik araca",
+     "sonra": "denir.",
+     "cevap": "mercek",
+     "ipucu": "Işığı kırar."
+    },
+    {
+     "once": "Orta kısmı kalın, kenarları ince olan ve ışınları toplamaya yönelten mercek",
+     "sonra": "mercektir.",
+     "cevap": "ince kenarlı",
+     "ipucu": "Büyüteçte kullanılır."
+    },
+    {
+     "once": "Orta kısmı ince, kenarları kalın olan ve ışınları dağıtmaya yönelten mercek",
+     "sonra": "mercektir.",
+     "cevap": "kalın kenarlı",
+     "ipucu": "Kenarları orta kısmından kalındır."
+    },
+    {
+     "once": "Asal eksene paralel ışınların mercekten geçtikten sonra toplandığı noktaya",
+     "sonra": "denir.",
+     "cevap": "odak noktası",
+     "ipucu": "Işınların buluştuğu nokta."
+    },
+    {
+     "once": "Merceğin merkezinden geçen hayalî doğruya",
+     "sonra": "denir.",
+     "cevap": "asal eksen",
+     "ipucu": "Referans doğrusu."
+    },
+    {
+     "once": "Yakındaki küçük ayrıntıları daha büyük gösteren mercekli araca",
+     "sonra": "denir.",
+     "cevap": "büyüteç",
+     "ipucu": "Küçük yazıları okumaya yarar."
+    },
+    {
+     "once": "Işık mercekten geçerken",
+     "sonra": "",
+     "cevap": "kırılır",
+     "ipucu": "Yön değiştirir."
+    }
+   ]
+  },
+  "dogruYanlis": [
+   {
+    "ifade": "İnce kenarlı mercek paralel ışınları bir noktada toplamaya yöneltir.",
+    "dogru": true,
+    "aciklama": "Bu nokta odak noktasıdır."
+   },
+   {
+    "ifade": "Kalın kenarlı merceğin orta kısmı kenarlarından daha incedir.",
+    "dogru": true,
+    "aciklama": "Kalın kenarlı mercekte kenarlar kalındır."
+   },
+   {
+    "ifade": "Mercekleri doğrudan Güneş’e doğrultmamalıyız.",
+    "dogru": true,
+    "aciklama": "Bu, güvenlik için önemlidir."
+   },
+   {
+    "ifade": "Büyüteçte çoğunlukla ince kenarlı mercek kullanılır.",
+    "dogru": true,
+    "aciklama": "Büyüteç küçük ayrıntıları büyük gösterir."
+   },
+   {
+    "ifade": "Kalın kenarlı mercek paralel ışınları bir noktada toplar.",
+    "dogru": false,
+    "aciklama": "Kalın kenarlı mercek ışınları dağıtmaya yöneltir."
+   },
+   {
+    "ifade": "İnce kenarlı merceğin orta kısmı kenarlarından daha incedir.",
+    "dogru": false,
+    "aciklama": "İnce kenarlı merceğin orta kısmı daha kalındır."
+   },
+   {
+    "ifade": "Asal eksen merceğin kenarından geçer.",
+    "dogru": false,
+    "aciklama": "Asal eksen merceğin merkezinden geçer."
+   },
+   {
+    "ifade": "Bu ünitede mercek bağıntılarıyla matematiksel hesaplamalar yapılır.",
+    "dogru": false,
+    "aciklama": "Bu ünitede mercek bağıntılarına yönelik hesaplamalar yapılmaz."
+   }
+  ],
+  "eslestirme": [
+   {
+    "sol": "Mercek",
+    "sag": "Işığı kırarak yönlendiren saydam optik araç"
+   },
+   {
+    "sol": "İnce kenarlı mercek",
+    "sag": "Orta kısmı kalın olan, ışınları toplamaya yönelten mercek"
+   },
+   {
+    "sol": "Kalın kenarlı mercek",
+    "sag": "Orta kısmı ince olan, ışınları dağıtmaya yönelten mercek"
+   },
+   {
+    "sol": "Odak noktası",
+    "sag": "Paralel ışınların toplandığı veya dağılıyormuş gibi göründüğü nokta"
+   },
+   {
+    "sol": "Asal eksen",
+    "sag": "Merceğin merkezinden geçen referans doğrusu"
+   },
+   {
+    "sol": "Büyüteç",
+    "sag": "Küçük ayrıntıları daha büyük gösteren araç"
+   }
+  ],
+  "acikUclu": []
+ },
+ "7/merceklerin-gunluk-hayatta-kullanimi": {
+  "bosluk": {
+   "kelimeler": [
+    "gözlük",
+    "büyüteç",
+    "mikroskop",
+    "fotoğraf makinesi",
+    "teleskop",
+    "optik sistem",
+    "atık toplama"
+   ],
+   "cumleler": [
+    {
+     "once": "Göz sağlığı uzmanı, ince veya kalın kenarlı mercekler içeren",
+     "sonra": "kullanımını belirler.",
+     "cevap": "gözlük",
+     "ipucu": "Görmeyi düzeltmeye yardımcı olur."
+    },
+    {
+     "once": "Yakındaki küçük ayrıntıları büyük gösteren ve çoğunlukla ince kenarlı mercek kullanan araca",
+     "sonra": "denir.",
+     "cevap": "büyüteç",
+     "ipucu": "Tek mercekli basit araç."
+    },
+    {
+     "once": "Birden fazla mercek kullanarak çıplak gözle seçilemeyen çok küçük yapıları incelememizi sağlayan araca",
+     "sonra": "denir.",
+     "cevap": "mikroskop",
+     "ipucu": "Hücreleri incelemekte kullanılır."
+    },
+    {
+     "once": "Mercek sistemiyle ışığı görüntü algılayıcısına yönlendiren araç",
+     "sonra": "olarak bilinir.",
+     "cevap": "fotoğraf makinesi",
+     "ipucu": "Resim çekmeye yarar."
+    },
+    {
+     "once": "Uzak gök cisimlerini gözlemlemeye yarayan ve mercek veya aynalardan yararlanabilen araca",
+     "sonra": "denir.",
+     "cevap": "teleskop",
+     "ipucu": "Gökyüzünü gözlemlemekte kullanılır."
+    },
+    {
+     "once": "Işığı yönlendiren veya görüntü oluşturan optik bileşenlerin bütününe",
+     "sonra": "denir.",
+     "cevap": "optik sistem",
+     "ipucu": "Birden fazla parçadan oluşur."
+    },
+    {
+     "once": "Kırık camlar doğaya bırakılmamalı, uygun",
+     "sonra": "noktalarına teslim edilmelidir.",
+     "cevap": "atık toplama",
+     "ipucu": "Çevreyi korumak için."
+    }
+   ]
+  },
+  "dogruYanlis": [
+   {
+    "ifade": "Mikroskop birden fazla mercekten yararlanır.",
+    "dogru": true,
+    "aciklama": "Böylece çıplak gözle seçilemeyen yapılar incelenebilir."
+   },
+   {
+    "ifade": "Kırık camlar uygun atık toplama noktalarına teslim edilmelidir.",
+    "dogru": true,
+    "aciklama": "Doğada bırakılan cam parçaları çevre için risk oluşturabilir."
+   },
+   {
+    "ifade": "Gözlükte hangi merceğin kullanılacağına göz sağlığı uzmanı karar verir.",
+    "dogru": true,
+    "aciklama": "Bazı gözlüklerde ince, bazılarında kalın kenarlı mercek bulunur."
+   },
+   {
+    "ifade": "Teleskoplarda mercek veya aynalardan yararlanılabilir.",
+    "dogru": true,
+    "aciklama": "Amaç, uzaktaki cisimlerden gelen ışığı toplamaktır."
+   },
+   {
+    "ifade": "Bütün gözlüklerde yalnızca ince kenarlı mercek kullanılır.",
+    "dogru": false,
+    "aciklama": "Bazı gözlüklerde kalın kenarlı mercek de kullanılır."
+   },
+   {
+    "ifade": "Fotoğraf makinelerinde mercek kullanılmaz.",
+    "dogru": false,
+    "aciklama": "Fotoğraf makinelerinde mercekten oluşan optik sistemler bulunur."
+   },
+   {
+    "ifade": "Mercekler yalnızca gözlüklerde kullanılır.",
+    "dogru": false,
+    "aciklama": "Mikroskop, teleskop, kamera gibi birçok araçta da kullanılır."
+   },
+   {
+    "ifade": "Ormanda bırakılan cam parçaları çevre için risk oluşturmaz.",
+    "dogru": false,
+    "aciklama": "Cam parçaları canlılar ve çevre için risk oluşturabilir."
+   }
+  ],
+  "eslestirme": [
+   {
+    "sol": "Gözlük",
+    "sag": "Görmeyi düzeltmeye yardımcı olur"
+   },
+   {
+    "sol": "Büyüteç",
+    "sag": "Yakındaki küçük ayrıntıları daha büyük gösterir"
+   },
+   {
+    "sol": "Mikroskop",
+    "sag": "Çıplak gözle seçilemeyen yapıları incelemeyi sağlar"
+   },
+   {
+    "sol": "Fotoğraf makinesi",
+    "sag": "Görüntüyü algılayıcıya odaklar"
+   },
+   {
+    "sol": "Teleskop",
+    "sag": "Uzak gök cisimlerini gözlemlemeye yarar"
+   },
+   {
+    "sol": "Optik sistem",
+    "sag": "Işığı yönlendiren bileşenlerin bütünü"
+   }
+  ],
+  "acikUclu": []
+ },
+ "8/elektrik-yukleri-ve-elektriklenme": {
+  "bosluk": {
+   "kelimeler": [
+    "proton",
+    "elektron",
+    "nötron",
+    "sürtünme",
+    "dokunması",
+    "etki ile elektriklenme",
+    "iter"
+   ],
+   "cumleler": [
+    {
+     "once": "Atom çekirdeğinde bulunan pozitif yüklü parçacığa",
+     "sonra": "denir.",
+     "cevap": "proton",
+     "ipucu": "Adı “pozitif” ile başlayan sözcüğe benzer: p ile başlar."
+    },
+    {
+     "once": "Atom çekirdeğinin çevresinde bulunan negatif yüklü parçacığa",
+     "sonra": "denir.",
+     "cevap": "elektron",
+     "ipucu": "Elektriklenmede alışverişi yapılan parçacıktır."
+    },
+    {
+     "once": "Atom çekirdeğinde bulunan yüksüz parçacığa",
+     "sonra": "denir.",
+     "cevap": "nötron",
+     "ipucu": "Yükü sıfırdır."
+    },
+    {
+     "once": "Balon ile saç arasında",
+     "sonra": "yoluyla elektron alışverişi olur.",
+     "cevap": "sürtünme",
+     "ipucu": "Balonu saça sürtmek."
+    },
+    {
+     "once": "Yüklü bir cismin iletken nötr bir cisme",
+     "sonra": "yükün bir bölümünü aktarabilir.",
+     "cevap": "dokunması",
+     "ipucu": "Temas etmesi."
+    },
+    {
+     "once": "Cisimler birbirine dokunmadan gerçekleşen elektriklenme türüne",
+     "sonra": "denir.",
+     "cevap": "etki ile elektriklenme",
+     "ipucu": "Yaklaştırmak yeterlidir."
+    },
+    {
+     "once": "Aynı cins elektrik yükleri birbirini",
+     "sonra": "",
+     "cevap": "iter",
+     "ipucu": "Çekmenin tersi."
+    }
+   ]
+  },
+  "dogruYanlis": [
+   {
+    "ifade": "Elektron alan cisim negatif yüklenir.",
+    "dogru": true,
+    "aciklama": "Elektron sayısı proton sayısından fazla olur."
+   },
+   {
+    "ifade": "Proton sayısı elektron sayısına eşitse cisim nötrdür.",
+    "dogru": true,
+    "aciklama": "Nötr cisimde pozitif ve negatif yük miktarları eşittir."
+   },
+   {
+    "ifade": "Zıt cins yükler birbirini çeker.",
+    "dogru": true,
+    "aciklama": "Aynı cins yükler ise iter."
+   },
+   {
+    "ifade": "Sürtünmeyle elektriklenmede toplam yük korunur.",
+    "dogru": true,
+    "aciklama": "Yükler yoktan var olmaz."
+   },
+   {
+    "ifade": "Elektriklenmede protonlar bir cisimden diğerine geçer.",
+    "dogru": false,
+    "aciklama": "Genellikle elektronlar geçer; protonlar çekirdekte kalır."
+   },
+   {
+    "ifade": "Elektron veren cisim negatif yüklenir.",
+    "dogru": false,
+    "aciklama": "Elektron veren cisim pozitif yüklenir."
+   },
+   {
+    "ifade": "Aynı cins yükler birbirini çeker.",
+    "dogru": false,
+    "aciklama": "Aynı cins yükler birbirini iter."
+   },
+   {
+    "ifade": "Etki ile elektriklenmede cisimlerin birbirine dokunması gerekir.",
+    "dogru": false,
+    "aciklama": "Etki ile elektriklenmede cisimler dokunmaz."
+   }
+  ],
+  "eslestirme": [
+   {
+    "sol": "Proton",
+    "sag": "Çekirdekte bulunan pozitif yüklü parçacık"
+   },
+   {
+    "sol": "Elektron",
+    "sag": "Çekirdeğin çevresindeki negatif yüklü parçacık"
+   },
+   {
+    "sol": "Nötron",
+    "sag": "Çekirdekteki yüksüz parçacık"
+   },
+   {
+    "sol": "Sürtünme ile elektriklenme",
+    "sag": "Sürtünme sırasında elektron aktarımıyla yüklenme"
+   },
+   {
+    "sol": "Dokunma ile elektriklenme",
+    "sag": "Yüklü cismin iletkene değerek yük aktarması"
+   },
+   {
+    "sol": "Etki ile elektriklenme",
+    "sag": "Yüklü cisim yaklaşınca iletkendeki yüklerin yeniden dağılması"
+   }
+  ],
+  "acikUclu": []
+ },
+ "8/elektrik-yuklu-cisimler-ve-topraklama": {
+  "bosluk": {
+   "kelimeler": [
+    "pozitif",
+    "negatif",
+    "nötr",
+    "elektroskop",
+    "topraklama",
+    "paratoner",
+    "yapraklar"
+   ],
+   "cumleler": [
+    {
+     "once": "Proton sayısı elektron sayısından fazla olan cisim",
+     "sonra": "yüklüdür.",
+     "cevap": "pozitif",
+     "ipucu": "Artı yük."
+    },
+    {
+     "once": "Elektron sayısı proton sayısından fazla olan cisim",
+     "sonra": "yüklüdür.",
+     "cevap": "negatif",
+     "ipucu": "Eksi yük."
+    },
+    {
+     "once": "Proton ve elektron sayıları eşit olan cisim",
+     "sonra": "’dür.",
+     "cevap": "nötr",
+     "ipucu": "Yük miktarları dengededir."
+    },
+    {
+     "once": "Bir cismin elektrikle yüklü olup olmadığını anlamaya yarayan araca",
+     "sonra": "denir.",
+     "cevap": "elektroskop",
+     "ipucu": "Üstünde metal topuz bulunur."
+    },
+    {
+     "once": "Bir iletkenin iletken bağlantıyla Dünya ile elektriksel olarak ilişkilendirilmesine",
+     "sonra": "denir.",
+     "cevap": "topraklama",
+     "ipucu": "Fazla yükü toprağa aktarır."
+    },
+    {
+     "once": "Yıldırım akımını güvenli bir yoldan toprağa iletmeyi amaçlayan sisteme",
+     "sonra": "denir.",
+     "cevap": "paratoner",
+     "ipucu": "Yıldırımdan korunma sistemidir."
+    },
+    {
+     "once": "Elektroskopta metal topuz, iletken çubuk ve hareket edebilen",
+     "sonra": "bulunur.",
+     "cevap": "yapraklar",
+     "ipucu": "Yüklü cisim yaklaşınca hareket eder."
+    }
+   ]
+  },
+  "dogruYanlis": [
+   {
+    "ifade": "Proton sayısı elektron sayısından fazla olan cisim pozitiftir.",
+    "dogru": true,
+    "aciklama": "p > e ise cisim pozitiftir."
+   },
+   {
+    "ifade": "Nötr cisimde pozitif ve negatif yük miktarları eşittir.",
+    "dogru": true,
+    "aciklama": "Nötr cisimde yük yok değildir; yükler dengelenmiştir."
+   },
+   {
+    "ifade": "Topraklama elektrik çarpması riskini azaltmaya yardımcı olur.",
+    "dogru": true,
+    "aciklama": "Yükler güvenli biçimde toprağa aktarılır."
+   },
+   {
+    "ifade": "Çamaşır makinesi gibi metal gövdeli cihazlarda koruyucu topraklama önemlidir.",
+    "dogru": true,
+    "aciklama": "Topraklama hattı arıza durumunda tehlikeli gerilim riskini azaltır."
+   },
+   {
+    "ifade": "Nötr cisimde hiç elektrik yükü yoktur.",
+    "dogru": false,
+    "aciklama": "Nötr cisimde pozitif ve negatif yükler eşit miktarda bulunur."
+   },
+   {
+    "ifade": "Elektron sayısı proton sayısından fazla olan cisim pozitiftir.",
+    "dogru": false,
+    "aciklama": "Elektron sayısı fazlaysa cisim negatiftir."
+   },
+   {
+    "ifade": "Elektroskop cismin kütlesini ölçmeye yarar.",
+    "dogru": false,
+    "aciklama": "Elektroskop cismin yüklü olup olmadığını anlamaya yarar."
+   },
+   {
+    "ifade": "Prizlere ve kablolara deney amacıyla dokunulabilir.",
+    "dogru": false,
+    "aciklama": "Prizlere ve kablolara deney amacıyla dokunulmaz."
+   }
+  ],
+  "eslestirme": [
+   {
+    "sol": "Pozitif cisim",
+    "sag": "Proton sayısı elektron sayısından fazla"
+   },
+   {
+    "sol": "Negatif cisim",
+    "sag": "Elektron sayısı proton sayısından fazla"
+   },
+   {
+    "sol": "Nötr cisim",
+    "sag": "Pozitif ve negatif yük miktarları eşit"
+   },
+   {
+    "sol": "Elektroskop",
+    "sag": "Cismin yüklü olup olmadığını anlamaya yarar"
+   },
+   {
+    "sol": "Topraklama",
+    "sag": "İletkenin Dünya ile elektriksel bağlantı kurması"
+   },
+   {
+    "sol": "Paratoner",
+    "sag": "Yıldırım akımını güvenle toprağa iletir"
+   }
+  ],
+  "acikUclu": []
+ },
+ "8/elektrik-enerjisinin-donusumu-ve-uretimi": {
+  "bosluk": {
+   "kelimeler": [
+    "jeneratör",
+    "türbin",
+    "ısı",
+    "ışık",
+    "ses",
+    "güneş paneli",
+    "watt"
+   ],
+   "cumleler": [
+    {
+     "once": "Hareket enerjisini elektrik enerjisine dönüştüren araca",
+     "sonra": "denir.",
+     "cevap": "jeneratör",
+     "ipucu": "Santrallerde elektrik üretir."
+    },
+    {
+     "once": "Su veya rüzgârla dönen ve jeneratörü döndüren makineye",
+     "sonra": "denir.",
+     "cevap": "türbin",
+     "ipucu": "Kanatlıdır, döner."
+    },
+    {
+     "once": "Elektrikli ısıtıcıda elektrik enerjisi esas olarak",
+     "sonra": "enerjisine dönüşür.",
+     "cevap": "ısı",
+     "ipucu": "Ortamı ısıtır."
+    },
+    {
+     "once": "LED lambada elektrik enerjisi esas olarak",
+     "sonra": "enerjisine dönüşür.",
+     "cevap": "ışık",
+     "ipucu": "Ortamı aydınlatır."
+    },
+    {
+     "once": "Hoparlörde elektrik enerjisi",
+     "sonra": "enerjisine dönüşür.",
+     "cevap": "ses",
+     "ipucu": "Kulağımızla duyarız."
+    },
+    {
+     "once": "Fotovoltaik paneller ışığı doğrudan elektriğe dönüştüren",
+     "sonra": "olarak da bilinir.",
+     "cevap": "güneş paneli",
+     "ipucu": "Güneşten elektrik üretir."
+    },
+    {
+     "once": "Cihaz etiketlerinde güç çoğunlukla",
+     "sonra": "(W) ile ifade edilir.",
+     "cevap": "watt",
+     "ipucu": "Gücün birimidir."
+    }
+   ]
+  },
+  "dogruYanlis": [
+   {
+    "ifade": "Jeneratör hareket enerjisini elektrik enerjisine dönüştürür.",
+    "dogru": true,
+    "aciklama": "Santrallerde türbin jeneratörü döndürür."
+   },
+   {
+    "ifade": "Hoparlörde elektrik enerjisi ses enerjisine dönüşür.",
+    "dogru": true,
+    "aciklama": "Hoparlör elektrik enerjisinden ses üretir."
+   },
+   {
+    "ifade": "Rüzgâr santralinde rüzgâr türbin kanatlarını döndürür.",
+    "dogru": true,
+    "aciklama": "Dönen türbin jeneratörü çalıştırır."
+   },
+   {
+    "ifade": "Aynı cihaz daha uzun süre çalıştırılırsa genellikle daha fazla elektrik enerjisi tüketir.",
+    "dogru": true,
+    "aciklama": "Tüketim cihazın gücüne ve çalışma süresine bağlıdır."
+   },
+   {
+    "ifade": "Güneş panelleri hareket enerjisini elektrik enerjisine dönüştürür.",
+    "dogru": false,
+    "aciklama": "Güneş panelleri ışık enerjisini elektrik enerjisine dönüştürür."
+   },
+   {
+    "ifade": "Hidroelektrik santralde türbini yakıtın yanması döndürür.",
+    "dogru": false,
+    "aciklama": "Hidroelektrik santralde suyun hareketi türbini döndürür."
+   },
+   {
+    "ifade": "Enerji dönüşümünde enerji yok olur.",
+    "dogru": false,
+    "aciklama": "Enerji yok olmaz; bir türden başka türlere aktarılır."
+   },
+   {
+    "ifade": "Her enerji kaynağının yalnızca avantajları vardır, sınırlılığı yoktur.",
+    "dogru": false,
+    "aciklama": "Her kaynağın çevresel, ekonomik ve coğrafi sınırlılıkları da vardır."
+   }
+  ],
+  "eslestirme": [
+   {
+    "sol": "Jeneratör",
+    "sag": "Hareket enerjisini elektrik enerjisine dönüştürür"
+   },
+   {
+    "sol": "Türbin",
+    "sag": "Akışkanın hareketiyle dönen makine"
+   },
+   {
+    "sol": "Güneş paneli",
+    "sag": "Işık enerjisini doğrudan elektriğe çevirir"
+   },
+   {
+    "sol": "Elektrik motoru",
+    "sag": "Elektrik enerjisini hareket enerjisine çevirir"
+   },
+   {
+    "sol": "Hidroelektrik santral",
+    "sag": "Suyun hareketiyle türbin döner"
+   },
+   {
+    "sol": "Kilovatsaat",
+    "sag": "Elektrik enerjisi tüketiminin ifadesi"
+   }
+  ],
+  "acikUclu": []
+ }
+}

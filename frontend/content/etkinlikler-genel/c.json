@@ -1,0 +1,758 @@
+{
+ "6/esesiz-ve-eseyli-ureme": {
+  "bosluk": {
+   "kelimeler": [
+    "üreme",
+    "eşeyli üreme",
+    "zigot",
+    "tomurcuklanma",
+    "rejenerasyon",
+    "vejetatif üreme",
+    "çeşitlilik"
+   ],
+   "cumleler": [
+    {
+     "once": "Canlıların kendine benzer yeni bireyler oluşturmasına",
+     "sonra": "denir.",
+     "cevap": "üreme",
+     "ipucu": "Türün devamını sağlar."
+    },
+    {
+     "once": "Dişi ve erkek üreme hücrelerinin birleşmesiyle yeni birey oluşmasına",
+     "sonra": "denir.",
+     "cevap": "eşeyli üreme",
+     "ipucu": "Yumurta ile sperm veya polen birleşir."
+    },
+    {
+     "once": "Yumurta ile sperm veya polen hücresinin birleşmesiyle oluşan ilk hücreye",
+     "sonra": "denir.",
+     "cevap": "zigot",
+     "ipucu": "Yeni bireyin ilk hücresidir."
+    },
+    {
+     "once": "Hidra ve maya mantarında vücutta oluşan çıkıntının ayrılıp yeni birey olmasına",
+     "sonra": "denir.",
+     "cevap": "tomurcuklanma",
+     "ipucu": "Vücutta küçük bir çıkıntı büyür."
+    },
+    {
+     "once": "Planaryanın kesilen parçalarının eksik kısımları tamamlayıp ayrı bireyler olması",
+     "sonra": "ile üremedir.",
+     "cevap": "rejenerasyon",
+     "ipucu": "Yenilenme anlamına gelir."
+    },
+    {
+     "once": "Bitkinin gövde, kök veya yaprağından yeni bitki oluşmasına",
+     "sonra": "denir.",
+     "cevap": "vejetatif üreme",
+     "ipucu": "Patates gözlerinden filiz çıkması örnektir."
+    },
+    {
+     "once": "Anne ve babadan özellik alan yavrular arasında",
+     "sonra": "fazladır.",
+     "cevap": "çeşitlilik",
+     "ipucu": "Yavrular birbirinden farklı olabilir."
+    }
+   ]
+  },
+  "dogruYanlis": [
+   {
+    "ifade": "Üreme, canlının yaşaması için şarttır.",
+    "dogru": false,
+    "aciklama": "Üreme türün devamı için şarttır; bir birey hiç üremese de yaşayabilir."
+   },
+   {
+    "ifade": "Eşeysiz üremede üreme hücreleri birleşmez.",
+    "dogru": true,
+    "aciklama": "Eşeysiz üremede sperm, yumurta gibi hücrelerin birleşmesi olmaz."
+   },
+   {
+    "ifade": "Eşeysiz üremeyle oluşan yavrular ebeveynle kalıtsal olarak aynıdır.",
+    "dogru": true,
+    "aciklama": "Eşeysiz üremede yavrular ebeveynin aynı kopyasıdır."
+   },
+   {
+    "ifade": "Amip, bölünerek çoğalır.",
+    "dogru": true,
+    "aciklama": "Amip ve bakteri kendini ikiye bölerek çoğalır."
+   },
+   {
+    "ifade": "Hidra rejenerasyonla çoğalır.",
+    "dogru": false,
+    "aciklama": "Hidra tomurcuklanarak çoğalır."
+   },
+   {
+    "ifade": "Kertenkelenin kopan kuyruğunu yenilemesi bir üreme çeşididir.",
+    "dogru": false,
+    "aciklama": "Yeni bir birey oluşmaz, yalnızca kayıp organ tamamlanır."
+   },
+   {
+    "ifade": "Eşeyli üremede üreme hücrelerinin birleşmesiyle zigot oluşur.",
+    "dogru": true,
+    "aciklama": "Zigot, üreme hücrelerinin birleşmesiyle oluşan ilk hücredir."
+   },
+   {
+    "ifade": "Eşeyli üremede yavrular arasındaki çeşitlilik çok azdır.",
+    "dogru": false,
+    "aciklama": "Eşeyli üremede çeşitlilik fazladır; eşeysiz üremede çok azdır."
+   }
+  ],
+  "eslestirme": [
+   {
+    "sol": "Bölünme",
+    "sag": "Amip ve bakteri gibi canlıların kendini ikiye bölerek çoğalması"
+   },
+   {
+    "sol": "Tomurcuklanma",
+    "sag": "Vücuttaki çıkıntının büyüyüp ayrılarak yeni birey olması"
+   },
+   {
+    "sol": "Rejenerasyon",
+    "sag": "Kopan parçanın eksiklerini tamamlayıp yeni birey oluşturması"
+   },
+   {
+    "sol": "Vejetatif üreme",
+    "sag": "Bitkinin gövde, kök veya yaprağından yeni bitki oluşması"
+   },
+   {
+    "sol": "Zigot",
+    "sag": "Üreme hücrelerinin birleşmesiyle oluşan ilk hücre"
+   },
+   {
+    "sol": "Çeşitlilik",
+    "sag": "Eşeyli üremede yavruların birbirinden farklı olması"
+   }
+  ],
+  "acikUclu": []
+ },
+ "6/bitkilerde-ureme-buyume-gelisme": {
+  "bosluk": {
+   "kelimeler": [
+    "çiçek",
+    "tozlaşma",
+    "döllenme",
+    "çanak yaprak",
+    "tepecik",
+    "meyve",
+    "fide"
+   ],
+   "cumleler": [
+    {
+     "once": "",
+     "sonra": ", çiçekli bitkilerin üreme organıdır.",
+     "cevap": "çiçek",
+     "ipucu": "Taç yaprakları renklidir."
+    },
+    {
+     "once": "Polenlerin dişi organın tepeciğine ulaşmasına",
+     "sonra": "denir.",
+     "cevap": "tozlaşma",
+     "ipucu": "Rüzgâr ve böcekler taşıyabilir."
+    },
+    {
+     "once": "Erkek ve dişi üreme hücrelerinin birleşmesine",
+     "sonra": "denir.",
+     "cevap": "döllenme",
+     "ipucu": "Tozlaşmadan sonra gerçekleşir."
+    },
+    {
+     "once": "Çiçeği tomurcukken kapatıp koruyan kısma",
+     "sonra": "denir.",
+     "cevap": "çanak yaprak",
+     "ipucu": "Çiçeğin en dışındaki koruyucu yapıdır."
+    },
+    {
+     "once": "Dişi organın polenleri tutan ucuna",
+     "sonra": "denir.",
+     "cevap": "tepecik",
+     "ipucu": "Polenler buraya ulaşır."
+    },
+    {
+     "once": "Döllenmeden sonra yumurtalık gelişerek",
+     "sonra": "oluşturur.",
+     "cevap": "meyve",
+     "ipucu": "Tohumları içinde taşır."
+    },
+    {
+     "once": "Çimlenmiş tohumdan çıkan genç bitkiye",
+     "sonra": "denir.",
+     "cevap": "fide",
+     "ipucu": "Tohumla yetişkin bitki arasındaki aşama."
+    }
+   ]
+  },
+  "dogruYanlis": [
+   {
+    "ifade": "Tozlaşma ve döllenme aynı olaydır.",
+    "dogru": false,
+    "aciklama": "Tozlaşma polenin tepeciğe ulaşmasıdır; döllenme üreme hücrelerinin birleşmesidir."
+   },
+   {
+    "ifade": "Önce tozlaşma, sonra döllenme gerçekleşir.",
+    "dogru": true,
+    "aciklama": "Polen tepeciğe ulaşır, sonra yumurta hücresiyle birleşir."
+   },
+   {
+    "ifade": "Taç yapraklar renkli ve kokulu olup böcekleri çeker.",
+    "dogru": true,
+    "aciklama": "Böcekler çiçeğe gelirken polen taşır."
+   },
+   {
+    "ifade": "Polenler yalnızca rüzgârla taşınır.",
+    "dogru": false,
+    "aciklama": "Polenleri rüzgâr, böcekler, su ve hayvanlar taşıyabilir."
+   },
+   {
+    "ifade": "Döllenmeden sonra yumurtalık meyveye dönüşür.",
+    "dogru": true,
+    "aciklama": "Yumurtalık meyveyi, yumurta hücresi tohumu oluşturur."
+   },
+   {
+    "ifade": "Çiçeğin erkek organında yumurta hücresi bulunur.",
+    "dogru": false,
+    "aciklama": "Yumurta hücresi dişi organın yumurtalığındadır; erkek organ başçıkta polen üretir."
+   },
+   {
+    "ifade": "Karanlıkta tutulan fide, ışık alan fideden daha çok uzar.",
+    "dogru": false,
+    "aciklama": "Verilere göre ışık alan fidenin boyu daha çok uzamıştır."
+   },
+   {
+    "ifade": "Bitkiye çok fazla su vermek kökün çürümesine yol açabilir.",
+    "dogru": true,
+    "aciklama": "Su az olursa bitki solar, çok olursa kök çürür."
+   }
+  ],
+  "eslestirme": [
+   {
+    "sol": "Başçık",
+    "sag": "Polen üretir"
+   },
+   {
+    "sol": "Tepecik",
+    "sag": "Polenleri tutar"
+   },
+   {
+    "sol": "Yumurtalık",
+    "sag": "Yumurta hücresini barındırır, sonra meyveye dönüşür"
+   },
+   {
+    "sol": "Taç yaprak",
+    "sag": "Renkli ve kokulu olup böcekleri çeker"
+   },
+   {
+    "sol": "Rüzgârla yayılma",
+    "sag": "Karahindiba gibi hafif ve kanatlı tohumların yolu"
+   },
+   {
+    "sol": "Kendiliğinden yayılma",
+    "sag": "Fasulye ve bezelye kabuğu açılınca tohumların fırlaması"
+   }
+  ],
+  "acikUclu": []
+ },
+ "6/tohumun-cimlenmesi": {
+  "bosluk": {
+   "kelimeler": [
+    "embriyo",
+    "çimlenme",
+    "kökçük",
+    "hipotez",
+    "kontrol grubu",
+    "bağımsız değişken",
+    "oksijen"
+   ],
+   "cumleler": [
+    {
+     "once": "Tohumun içindeki küçük bitkiye",
+     "sonra": "denir.",
+     "cevap": "embriyo",
+     "ipucu": "Besin deposu ve kabukla birlikte tohumda bulunur."
+    },
+    {
+     "once": "Tohumdaki embriyonun uygun koşullarda büyüyerek yeni bitkiye dönüşmesine",
+     "sonra": "denir.",
+     "cevap": "çimlenme",
+     "ipucu": "Tohumdan fide oluşur."
+    },
+    {
+     "once": "Çimlenmede önce toprağa doğru uzayan yapıya",
+     "sonra": "denir.",
+     "cevap": "kökçük",
+     "ipucu": "İlk uzayan kısımdır."
+    },
+    {
+     "once": "Deneyden önce kurulan ve sınanabilen tahmine",
+     "sonra": "denir.",
+     "cevap": "hipotez",
+     "ipucu": "“Eğer … olursa, … olur.” biçiminde yazılabilir."
+    },
+    {
+     "once": "Deneyde tüm koşulların normal tutulduğu karşılaştırma grubuna",
+     "sonra": "denir.",
+     "cevap": "kontrol grubu",
+     "ipucu": "Diğer kaplarla kıyaslanır."
+    },
+    {
+     "once": "Deneyde bilerek değiştirilen faktöre",
+     "sonra": "denir.",
+     "cevap": "bağımsız değişken",
+     "ipucu": "Su deneyinde su miktarıdır."
+    },
+    {
+     "once": "Su altındaki tohum çimlenmez, çünkü embriyo solunum için yeterli",
+     "sonra": "bulamaz.",
+     "cevap": "oksijen",
+     "ipucu": "Embriyo solunum yapar."
+    }
+   ]
+  },
+  "dogruYanlis": [
+   {
+    "ifade": "Çimlenme için su, oksijen ve uygun sıcaklık temel faktörlerdir.",
+    "dogru": true,
+    "aciklama": "Bu üç faktör birlikte sağlanınca çimlenme yüksek olur."
+   },
+   {
+    "ifade": "Susuz tohum çimlenir.",
+    "dogru": false,
+    "aciklama": "Tohum su alınca şişer ve metabolizma başlar; susuz tohum çimlenmez."
+   },
+   {
+    "ifade": "Çimlenmede önce sürgün, sonra kökçük uzar.",
+    "dogru": false,
+    "aciklama": "Önce kökçük toprağa doğru uzar, sonra sürgün yukarı çıkar."
+   },
+   {
+    "ifade": "Her tohumun içinde embriyo, besin deposu ve koruyucu bir kabuk bulunur.",
+    "dogru": true,
+    "aciklama": "Tohumun yapısı bu üç kısımdan oluşur."
+   },
+   {
+    "ifade": "Suya batmış tohum bol oksijen alır.",
+    "dogru": false,
+    "aciklama": "Su altında oksijen azdır; embriyo solunum yapamaz."
+   },
+   {
+    "ifade": "Hipotez deneyden önce kurulur.",
+    "dogru": true,
+    "aciklama": "Hipotez, deneyden önce kurulan ve sınanabilen tahmindir."
+   },
+   {
+    "ifade": "Deneyde sonucu anlamak için aynı anda birden çok faktör değiştirilir.",
+    "dogru": false,
+    "aciklama": "Her seferinde yalnızca bir faktör değiştirilir, diğerleri sabit tutulur."
+   },
+   {
+    "ifade": "Tek seferlik deneye güvenmemek için deney tekrarlanır.",
+    "dogru": true,
+    "aciklama": "Tekrar, sonucun daha güvenilir olmasını sağlar."
+   }
+  ],
+  "eslestirme": [
+   {
+    "sol": "Tohum kabuğu",
+    "sag": "Embriyoyu koruyan dış kısım"
+   },
+   {
+    "sol": "Besin deposu",
+    "sag": "İlk büyüme için embriyoya besin sağlar"
+   },
+   {
+    "sol": "Sürgün",
+    "sag": "Topraktan yukarı çıkan gövde ve yaprak başlangıcı"
+   },
+   {
+    "sol": "Bağımlı değişken",
+    "sag": "Deneyde ölçülen sonuç, örneğin çimlenen tohum sayısı"
+   },
+   {
+    "sol": "Sabit değişken",
+    "sag": "Tüm gruplarda aynı tutulan faktör"
+   },
+   {
+    "sol": "Fide",
+    "sag": "Yaprakları açıp fotosentez yapmaya başlayan genç bitki"
+   }
+  ],
+  "acikUclu": []
+ },
+ "6/hayvanlarda-ureme-buyume-gelisme": {
+  "bosluk": {
+   "kelimeler": [
+    "başkalaşım",
+    "iribaş",
+    "pupa",
+    "plasenta",
+    "kuluçka",
+    "larva",
+    "doğurarak üreme"
+   ],
+   "cumleler": [
+    {
+     "once": "Yavrunun erginden çok farklı göründüğü gelişme türüne",
+     "sonra": "denir.",
+     "cevap": "başkalaşım",
+     "ipucu": "Kurbağa ve kelebekte görülür."
+    },
+    {
+     "once": "Kurbağanın suda yaşayan yavru evresine",
+     "sonra": "denir.",
+     "cevap": "iribaş",
+     "ipucu": "Solungaçla solunur ve yüzer."
+    },
+    {
+     "once": "Kelebeğin koza evresine",
+     "sonra": "denir.",
+     "cevap": "pupa",
+     "ipucu": "Tırtıl ile ergin arasındaki evredir."
+    },
+    {
+     "once": "Anne karnında yavruya besin ve oksijen taşıyan organa",
+     "sonra": "denir.",
+     "cevap": "plasenta",
+     "ipucu": "Doğurarak üreyen hayvanlarda bulunur."
+    },
+    {
+     "once": "Kuşun yumurtaların üzerine yatarak onları ısıtmasına",
+     "sonra": "denir.",
+     "cevap": "kuluçka",
+     "ipucu": "Tavuk bunu yapar."
+    },
+    {
+     "once": "Böceklerde yumurtadan çıkan tırtıl gibi yavrulara",
+     "sonra": "denir.",
+     "cevap": "larva",
+     "ipucu": "Kelebekte sürekli yiyen evredir."
+    },
+    {
+     "once": "Gelişmenin anne vücudu içinde olduğu ve yavrunun süt emdiği üremeye",
+     "sonra": "denir.",
+     "cevap": "doğurarak üreme",
+     "ipucu": "Memeli hayvanlarda görülür."
+    }
+   ]
+  },
+  "dogruYanlis": [
+   {
+    "ifade": "Tavuk ve yılan yumurtayla ürer.",
+    "dogru": true,
+    "aciklama": "Bu hayvanlarda yavru anne vücudunun dışında, yumurta içinde gelişir."
+   },
+   {
+    "ifade": "Memeli hayvanlarda yavru, anne vücudunun dışında yumurta içinde gelişir.",
+    "dogru": false,
+    "aciklama": "Memeliler doğurarak ürer; yavru anne vücudunun içinde gelişir."
+   },
+   {
+    "ifade": "Kurbağa yumurtadan çıkınca iribaş, sonra bacaklı iribaş olur.",
+    "dogru": true,
+    "aciklama": "Kurbağanın yaşam döngüsü yumurta, iribaş, bacaklı iribaş, ergin kurbağa şeklindedir."
+   },
+   {
+    "ifade": "İribaş akciğerle solunur.",
+    "dogru": false,
+    "aciklama": "İribaş solungaçla solunur; ergin kurbağa akciğer ve deriyle solunur."
+   },
+   {
+    "ifade": "Kelebek yaşam döngüsünde yumurtadan sonra önce pupa, sonra tırtıl evresi gelir.",
+    "dogru": false,
+    "aciklama": "Doğru sıra yumurta, tırtıl (larva), pupa, ergin kelebektir."
+   },
+   {
+    "ifade": "Soğukkanlı hayvanlarda gelişme hızı sıcaklığa bağlıdır.",
+    "dogru": true,
+    "aciklama": "Sıcaklık, büyüme ve gelişmeyi etkileyen faktörlerden biridir."
+   },
+   {
+    "ifade": "Beslenme, hayvanların büyümesini etkilemez.",
+    "dogru": false,
+    "aciklama": "Yeterli ve dengeli besin büyümeyi hızlandırır."
+   },
+   {
+    "ifade": "Kuşlar yuva yapar ve kuluçkaya yatar.",
+    "dogru": true,
+    "aciklama": "Kuşlar yavrularının hayatta kalma şansını bu şekilde artırır."
+   }
+  ],
+  "eslestirme": [
+   {
+    "sol": "Yumurtayla üreme",
+    "sag": "Yavrunun anne vücudu dışında, yumurta içinde gelişmesi"
+   },
+   {
+    "sol": "Doğurarak üreme",
+    "sag": "Yavrunun anne vücudu içinde gelişmesi"
+   },
+   {
+    "sol": "Tırtıl",
+    "sag": "Kelebeğin sürekli beslenen larva evresi"
+   },
+   {
+    "sol": "Başkalaşım",
+    "sag": "Yavru ile erginin birbirinden çok farklı görünmesi"
+   },
+   {
+    "sol": "Kuluçka",
+    "sag": "Kuşun yumurtalarının üzerine yatarak ısıtması"
+   },
+   {
+    "sol": "Plasenta",
+    "sag": "Anne karnında yavruya besin ve oksijen taşıyan organ"
+   }
+  ],
+  "acikUclu": []
+ },
+ "6/insanda-ureme-sistemi": {
+  "bosluk": {
+   "kelimeler": [
+    "yumurtalık",
+    "testis",
+    "yumurta kanalı",
+    "rahim",
+    "döllenme",
+    "embriyo",
+    "plasenta"
+   ],
+   "cumleler": [
+    {
+     "once": "Yumurta hücresi üreten organa",
+     "sonra": "denir.",
+     "cevap": "yumurtalık",
+     "ipucu": "Kadın üreme sisteminde, iki taraftadır."
+    },
+    {
+     "once": "Sperm hücresi üreten organa",
+     "sonra": "denir.",
+     "cevap": "testis",
+     "ipucu": "Erkek üreme sisteminde bulunur."
+    },
+    {
+     "once": "Yumurtayı rahme taşıyan ve döllenmenin gerçekleştiği yapıya",
+     "sonra": "denir.",
+     "cevap": "yumurta kanalı",
+     "ipucu": "Yumurtalık ile rahim arasındadır."
+    },
+    {
+     "once": "Bebeğin geliştiği organa",
+     "sonra": "denir.",
+     "cevap": "rahim",
+     "ipucu": "Zigot buraya yerleşir."
+    },
+    {
+     "once": "Sperm ile yumurtanın birleşmesine",
+     "sonra": "denir.",
+     "cevap": "döllenme",
+     "ipucu": "Sonucunda zigot oluşur."
+    },
+    {
+     "once": "Zigottan sonraki ilk 8 haftalık döneme",
+     "sonra": "denir.",
+     "cevap": "embriyo",
+     "ipucu": "8. haftadan sonra fetüs adını alır."
+    },
+    {
+     "once": "Anneden bebeğe besin ve oksijen aktaran organa",
+     "sonra": "denir.",
+     "cevap": "plasenta",
+     "ipucu": "Göbek kordonuyla bebeğe bağlanır."
+    }
+   ]
+  },
+  "dogruYanlis": [
+   {
+    "ifade": "Yumurtalık hormon salgılamaz, yalnızca yumurta hücresi üretir.",
+    "dogru": false,
+    "aciklama": "Yumurtalık yumurta üretir ve kadınlık hormonlarını da salgılar."
+   },
+   {
+    "ifade": "Döllenme yumurta kanalında gerçekleşir.",
+    "dogru": true,
+    "aciklama": "Sperm, yumurta kanalında yumurtayla birleşirse zigot oluşur."
+   },
+   {
+    "ifade": "Zigot bölünerek rahme gelir ve rahim duvarına yerleşir.",
+    "dogru": true,
+    "aciklama": "Bebek rahimde gelişir."
+   },
+   {
+    "ifade": "Bebek anne karnında yaklaşık 9 ay kalır.",
+    "dogru": true,
+    "aciklama": "Gelişme anne karnında, rahimde gerçekleşir."
+   },
+   {
+    "ifade": "Embriyo, 8. haftadan doğuma kadar olan dönemdir.",
+    "dogru": false,
+    "aciklama": "Bu dönem fetüstür; embriyo ilk 8 haftalık dönemdir."
+   },
+   {
+    "ifade": "Testis hem sperm üretir hem de hormon salgılar.",
+    "dogru": true,
+    "aciklama": "Testis erkeklik hormonlarını da salgılar."
+   },
+   {
+    "ifade": "Penis yalnızca sperm çıkışını sağlar.",
+    "dogru": false,
+    "aciklama": "Penis hem idrar hem sperm çıkışını sağlar."
+   },
+   {
+    "ifade": "Vajina yumurta hücresi üreten organdır.",
+    "dogru": false,
+    "aciklama": "Yumurta hücresini yumurtalık üretir; vajina doğum yoludur."
+   }
+  ],
+  "eslestirme": [
+   {
+    "sol": "Vajina",
+    "sag": "Doğum yolu; adet kanının dışarı atıldığı yol"
+   },
+   {
+    "sol": "Sperm kanalı",
+    "sag": "Spermleri testisten dışarı doğru taşır"
+   },
+   {
+    "sol": "Prostat",
+    "sag": "Spermin hareketini ve beslenmesini sağlayan sıvıyı salgılar"
+   },
+   {
+    "sol": "Penis",
+    "sag": "İdrar ve sperm çıkışını sağlar"
+   },
+   {
+    "sol": "Fetüs",
+    "sag": "8. haftadan doğuma kadar olan gelişim dönemi"
+   },
+   {
+    "sol": "Adet",
+    "sag": "Döllenme olmazsa rahim iç duvarının dökülüp vajinadan atılması"
+   }
+  ],
+  "acikUclu": []
+ },
+ "6/ic-salgi-bezleri": {
+  "bosluk": {
+   "kelimeler": [
+    "iç salgı bezleri",
+    "hormon",
+    "hipofiz",
+    "tiroit",
+    "pankreas",
+    "insülin",
+    "adrenalin"
+   ],
+   "cumleler": [
+    {
+     "once": "Salgısını doğrudan kana veren bezlere",
+     "sonra": "denir.",
+     "cevap": "iç salgı bezleri",
+     "ipucu": "Salgıları için kanal kullanmazlar."
+    },
+    {
+     "once": "İç salgı bezlerinin ürettiği ve kanla taşınan kimyasal habercilere",
+     "sonra": "denir.",
+     "cevap": "hormon",
+     "ipucu": "Çok az salgılanır ama çok etkilidir."
+    },
+    {
+     "once": "Büyüme hormonu salgılayan ve diğer bezleri yöneten bezin adı",
+     "sonra": "’dir.",
+     "cevap": "hipofiz",
+     "ipucu": "Yönetici bez olarak bilinir."
+    },
+    {
+     "once": "Vücudun enerji kullanma (metabolizma) hızını düzenleyen bez",
+     "sonra": "’tir.",
+     "cevap": "tiroit",
+     "ipucu": "Boyunda yer alır."
+    },
+    {
+     "once": "Yemekten sonra kan şekerini düzenleyen bez",
+     "sonra": "’tır.",
+     "cevap": "pankreas",
+     "ipucu": "İnsülin üretir."
+    },
+    {
+     "once": "Kan şekerini düşüren hormona",
+     "sonra": "denir.",
+     "cevap": "insülin",
+     "ipucu": "Şeker yükselince salgılanır."
+    },
+    {
+     "once": "Heyecan, korku ve stres anında salgılanan hormon",
+     "sonra": "’dir.",
+     "cevap": "adrenalin",
+     "ipucu": "Kalbin hızlanmasını sağlar."
+    }
+   ]
+  },
+  "dogruYanlis": [
+   {
+    "ifade": "İç salgı bezleri salgılarını kanal olmadan doğrudan kana verir.",
+    "dogru": true,
+    "aciklama": "Bu salgılara hormon denir."
+   },
+   {
+    "ifade": "Tükürük bezleri iç salgı bezidir.",
+    "dogru": false,
+    "aciklama": "Tükürük ve ter bezleri salgılarını kanalla dışarı verir; dış salgı bezidir."
+   },
+   {
+    "ifade": "Hormonlar sinirler aracılığıyla taşınır.",
+    "dogru": false,
+    "aciklama": "Hormonlar kanla taşınır; sinirler elektriksel uyarı taşır."
+   },
+   {
+    "ifade": "Pankreas insülin salgılar ve kan şekerini düşürür.",
+    "dogru": true,
+    "aciklama": "Kan şekeri artınca pankreas insülin salgılar."
+   },
+   {
+    "ifade": "Adrenalin, heyecan ve korku anında vücudu hazırlar.",
+    "dogru": true,
+    "aciklama": "Adrenalini böbreküstü bezleri salgılar."
+   },
+   {
+    "ifade": "Hormon sistemi sinir sisteminden daha hızlı çalışır.",
+    "dogru": false,
+    "aciklama": "Sinir sistemi çok hızlıdır; hormon sistemi daha yavaştır."
+   },
+   {
+    "ifade": "Hormonların etkisi sinir sisteminin etkisinden daha uzun sürer.",
+    "dogru": true,
+    "aciklama": "Sinir sisteminin etki süresi kısa, hormon sisteminin uzundur."
+   },
+   {
+    "ifade": "Tiroit bezi kan şekerini düzenler.",
+    "dogru": false,
+    "aciklama": "Kan şekerini pankreas düzenler; tiroit enerji kullanma hızını düzenler."
+   }
+  ],
+  "eslestirme": [
+   {
+    "sol": "Böbreküstü bezi",
+    "sag": "Adrenalin salgılar"
+   },
+   {
+    "sol": "Yumurtalık",
+    "sag": "Kadınlık özelliklerinin gelişmesini sağlayan hormonları salgılar"
+   },
+   {
+    "sol": "Testis",
+    "sag": "Erkeklik özelliklerinin gelişmesini sağlayan hormonu salgılar"
+   },
+   {
+    "sol": "Büyüme hormonu",
+    "sag": "Hipofizin salgıladığı, büyümeyi sağlayan hormon"
+   },
+   {
+    "sol": "Sinir sistemi",
+    "sag": "Elektriksel uyarılarla çok hızlı ve kısa süreli etki eder"
+   },
+   {
+    "sol": "Hormon sistemi",
+    "sag": "Kanla taşınan kimyasallarla daha yavaş ama uzun süreli etki eder"
+   }
+  ],
+  "acikUclu": []
+ }
+}

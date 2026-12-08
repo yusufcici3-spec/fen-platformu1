@@ -1,0 +1,1262 @@
+{
+ "7/atomun-yapisi-ve-bilimsel-modeller": {
+  "bosluk": {
+   "kelimeler": [
+    "çekirdek",
+    "proton",
+    "nötron",
+    "elektron",
+    "Rutherford",
+    "Bohr",
+    "elektron bulutu"
+   ],
+   "cumleler": [
+    {
+     "once": "Proton ve nötronlar atomun",
+     "sonra": "bölgesinde bulunur.",
+     "cevap": "çekirdek",
+     "ipucu": "Atomun merkezindeki bölge."
+    },
+    {
+     "once": "Çekirdekte bulunan pozitif yüklü parçacığa",
+     "sonra": "denir.",
+     "cevap": "proton",
+     "ipucu": "Pozitif (+) yüklü parçacık."
+    },
+    {
+     "once": "Çekirdekte bulunan yüksüz parçacığa",
+     "sonra": "denir.",
+     "cevap": "nötron",
+     "ipucu": "Elektrik yükü sıfırdır."
+    },
+    {
+     "once": "Çekirdeğin çevresindeki katmanlarda bulunan negatif yüklü parçacığa",
+     "sonra": "denir.",
+     "cevap": "elektron",
+     "ipucu": "Negatif (−) yüklü parçacık."
+    },
+    {
+     "once": "",
+     "sonra": "atomun merkezinde küçük ve yoğun bir çekirdek bulunduğunu gösteren model önerdi.",
+     "cevap": "Rutherford",
+     "ipucu": "Çekirdeği gösteren bilim insanı."
+    },
+    {
+     "once": "",
+     "sonra": "elektronların belirli enerji düzeylerinde veya katmanlarda bulunduğunu açıkladı.",
+     "cevap": "Bohr",
+     "ipucu": "Katmanlı model."
+    },
+    {
+     "once": "Modern atom teorisinde elektronların bulunma olasılığı",
+     "sonra": "ile ifade edilir.",
+     "cevap": "elektron bulutu",
+     "ipucu": "Kesin konum belirlenemez."
+    }
+   ]
+  },
+  "dogruYanlis": [
+   {
+    "ifade": "Atomlar çıplak gözle görülemeyecek kadar küçüktür.",
+    "dogru": true,
+    "aciklama": "Atomlar çok küçük yapı birimleridir."
+   },
+   {
+    "ifade": "Nötr atomda proton sayısı elektron sayısına eşittir.",
+    "dogru": true,
+    "aciklama": "Bu yüzden nötr atomun toplam yükü sıfırdır."
+   },
+   {
+    "ifade": "Elektronlar atomun çekirdeğinde bulunur.",
+    "dogru": false,
+    "aciklama": "Çekirdekte proton ve nötron bulunur; elektronlar çekirdeğin çevresindedir."
+   },
+   {
+    "ifade": "Nötron pozitif yüklü bir parçacıktır.",
+    "dogru": false,
+    "aciklama": "Nötron yüksüzdür; pozitif yüklü olan protondur."
+   },
+   {
+    "ifade": "Yeni kanıtlar geldikçe atom modelleri geliştirilmiştir.",
+    "dogru": true,
+    "aciklama": "Bilimsel açıklamalar yeni deney ve kanıtlarla yenilenir."
+   },
+   {
+    "ifade": "Atom modellerinin değişmesi bilimin güvenilmez olduğunu gösterir.",
+    "dogru": false,
+    "aciklama": "Modellerin gelişmesi, bilimin kanıtlarla ilerlediğini gösterir."
+   },
+   {
+    "ifade": "Demokritos, maddenin bölünemeyen çok küçük taneciklerden oluşabileceğini düşünmüştür.",
+    "dogru": true,
+    "aciklama": "Atom fikrinin ilk düşünürlerinden biri Demokritos’tur."
+   },
+   {
+    "ifade": "Dalton, pozitif yük içinde elektronların bulunduğu bir atom modeli geliştirmiştir.",
+    "dogru": false,
+    "aciklama": "Bu model Thomson’a aittir; Dalton atomu içi dolu küreye benzetmiştir."
+   }
+  ],
+  "eslestirme": [
+   {
+    "sol": "Proton",
+    "sag": "Çekirdekte bulunan pozitif (+) yüklü parçacık"
+   },
+   {
+    "sol": "Nötron",
+    "sag": "Çekirdekte bulunan yüksüz parçacık"
+   },
+   {
+    "sol": "Elektron",
+    "sag": "Çekirdeğin çevresinde bulunan negatif (−) yüklü parçacık"
+   },
+   {
+    "sol": "Dalton",
+    "sag": "Atomu içi dolu küreye benzeten model"
+   },
+   {
+    "sol": "Thomson",
+    "sag": "Pozitif yük içinde elektronların bulunduğu modeli geliştirdi"
+   },
+   {
+    "sol": "Demokritos",
+    "sag": "Maddenin bölünemeyen çok küçük taneciklerden oluşabileceğini düşündü"
+   }
+  ],
+  "acikUclu": []
+ },
+ "7/molekuller-elementler-ve-bilesikler": {
+  "bosluk": {
+   "kelimeler": [
+    "molekül",
+    "element",
+    "bileşik",
+    "sembollerle",
+    "formüllerle",
+    "proton",
+    "kristal örgü"
+   ],
+   "cumleler": [
+    {
+     "once": "İki veya daha fazla atomun belirli bir düzen içinde bir araya gelmesiyle",
+     "sonra": "oluşabilir.",
+     "cevap": "molekül",
+     "ipucu": "Atomların birleşmesiyle oluşan yapı."
+    },
+    {
+     "once": "Tek cins atomdan oluşan saf maddeye",
+     "sonra": "denir.",
+     "cevap": "element",
+     "ipucu": "Demir, bakır ve altın örnektir."
+    },
+    {
+     "once": "Farklı cins atomların belirli oranlarda kimyasal bağlarla birleşmesiyle oluşan saf maddeye",
+     "sonra": "denir.",
+     "cevap": "bileşik",
+     "ipucu": "Su ve karbondioksit örnektir."
+    },
+    {
+     "once": "Elementler",
+     "sonra": "gösterilir.",
+     "cevap": "sembollerle",
+     "ipucu": "Fe, Cu, Au gibi."
+    },
+    {
+     "once": "Bileşikler",
+     "sonra": "gösterilir.",
+     "cevap": "formüllerle",
+     "ipucu": "H₂O ve CO₂ gibi."
+    },
+    {
+     "once": "Bir elementin tüm atomlarının",
+     "sonra": "sayısı aynıdır.",
+     "cevap": "proton",
+     "ipucu": "Atomun hangi element olduğunu belirler."
+    },
+    {
+     "once": "NaCl gibi bazı bileşikler molekül şeklinde değil, iyonik",
+     "sonra": "yapısında bulunur.",
+     "cevap": "kristal örgü",
+     "ipucu": "Düzenli dizilmiş yapı."
+    }
+   ]
+  },
+  "dogruYanlis": [
+   {
+    "ifade": "O₂ aynı cins atomlardan oluşan bir moleküldür.",
+    "dogru": true,
+    "aciklama": "İki oksijen atomu birleşmiştir."
+   },
+   {
+    "ifade": "Su, farklı cins atomlardan oluştuğu için bileşiktir.",
+    "dogru": true,
+    "aciklama": "H₂O’da hidrojen ve oksijen atomları vardır."
+   },
+   {
+    "ifade": "Oksijen gazı O₂ moleküllerinden oluşsa da elementtir.",
+    "dogru": true,
+    "aciklama": "Yalnızca oksijen atomu içerdiği için elementtir."
+   },
+   {
+    "ifade": "Elementler kimyasal yollarla daha basit maddelere ayrılamaz.",
+    "dogru": true,
+    "aciklama": "Element tek cins atomdan oluşur."
+   },
+   {
+    "ifade": "Her molekül bir bileşiktir.",
+    "dogru": false,
+    "aciklama": "O₂ molekülü aynı cins atomlardan oluştuğu için bileşik değil, elementtir."
+   },
+   {
+    "ifade": "Demir bir bileşiktir.",
+    "dogru": false,
+    "aciklama": "Demir tek cins atomdan oluşur; elementtir."
+   },
+   {
+    "ifade": "Bileşikler yalnızca tek cins atom içerir.",
+    "dogru": false,
+    "aciklama": "Bileşikler en az iki farklı cins atom içerir."
+   },
+   {
+    "ifade": "Karbondioksit (CO₂) bir elementtir.",
+    "dogru": false,
+    "aciklama": "CO₂ karbon ve oksijen atomlarından oluşan bir bileşiktir."
+   }
+  ],
+  "eslestirme": [
+   {
+    "sol": "Element",
+    "sag": "Tek cins atomdan oluşan saf madde"
+   },
+   {
+    "sol": "Bileşik",
+    "sag": "Farklı cins atomların belirli oranlarda birleşmesiyle oluşan saf madde"
+   },
+   {
+    "sol": "Molekül",
+    "sag": "İki veya daha fazla atomun belirli düzende bir araya gelmesiyle oluşan yapı"
+   },
+   {
+    "sol": "H₂O",
+    "sag": "Farklı cins atomlardan oluşan, su olarak bilinen bileşik"
+   },
+   {
+    "sol": "O₂",
+    "sag": "Aynı cins atomlardan oluşan moleküler element"
+   },
+   {
+    "sol": "NaCl",
+    "sag": "Molekül şeklinde değil, iyonik kristal örgüde bulunan bileşik"
+   }
+  ],
+  "acikUclu": []
+ },
+ "7/element-sembolleri-periyodik-tablo-ve-formuller": {
+  "bosluk": {
+   "kelimeler": [
+    "büyük",
+    "küçük",
+    "grup",
+    "periyot",
+    "proton",
+    "negatif",
+    "alt indis"
+   ],
+   "cumleler": [
+    {
+     "once": "Element sembolünün ilk harfi",
+     "sonra": "yazılır.",
+     "cevap": "büyük",
+     "ipucu": "Örneğin Ca’daki C."
+    },
+    {
+     "once": "Element sembolünün ikinci harfi varsa",
+     "sonra": "yazılır.",
+     "cevap": "küçük",
+     "ipucu": "Örneğin Ca’daki a."
+    },
+    {
+     "once": "Periyodik tablodaki dikey sütunlara",
+     "sonra": "denir.",
+     "cevap": "grup",
+     "ipucu": "Yukarıdan aşağıya doğru sütun."
+    },
+    {
+     "once": "Periyodik tablodaki yatay satırlara",
+     "sonra": "denir.",
+     "cevap": "periyot",
+     "ipucu": "Soldan sağa doğru satır."
+    },
+    {
+     "once": "Atom numarası atomun",
+     "sonra": "sayısına eşittir.",
+     "cevap": "proton",
+     "ipucu": "Elementleri sıralamada kullanılır."
+    },
+    {
+     "once": "Elektron alan atom",
+     "sonra": "yüklü iyon hâline gelir.",
+     "cevap": "negatif",
+     "ipucu": "Elektron fazlalığı oluşur."
+    },
+    {
+     "once": "Formülde sembolün sağ altındaki küçük sayıya",
+     "sonra": "denir.",
+     "cevap": "alt indis",
+     "ipucu": "Atom sayısını gösterir."
+    }
+   ]
+  },
+  "dogruYanlis": [
+   {
+    "ifade": "Karbonun sembolü C’dir.",
+    "dogru": true,
+    "aciklama": "Karbon tek harfli bir sembolle gösterilir."
+   },
+   {
+    "ifade": "Sodyum atomunun elektron dizilimi 2-8-1’dir.",
+    "dogru": true,
+    "aciklama": "Sodyumun 3 katmanı ve son katmanında 1 elektronu vardır."
+   },
+   {
+    "ifade": "Aynı periyottaki element atomlarının katman sayıları aynıdır.",
+    "dogru": true,
+    "aciklama": "Periyot, atomun katman sayısını gösterir."
+   },
+   {
+    "ifade": "H₂O formülünde 2 hidrojen ve 1 oksijen atomu vardır.",
+    "dogru": true,
+    "aciklama": "Alt indis atom sayısını gösterir; yazılmayan sayı 1’dir."
+   },
+   {
+    "ifade": "Kalsiyumun sembolü CA şeklinde yazılır.",
+    "dogru": false,
+    "aciklama": "İkinci harf küçük yazılır; doğrusu Ca’dır."
+   },
+   {
+    "ifade": "Periyodik tabloda dikey sütunlara periyot denir.",
+    "dogru": false,
+    "aciklama": "Dikey sütunlara grup, yatay satırlara periyot denir."
+   },
+   {
+    "ifade": "CO₂ bileşiğinde 2 karbon atomu vardır.",
+    "dogru": false,
+    "aciklama": "CO₂’de 1 karbon ve 2 oksijen atomu vardır."
+   },
+   {
+    "ifade": "Elektron veren atom negatif yüklü iyon hâline gelir.",
+    "dogru": false,
+    "aciklama": "Elektron veren atom pozitif yüklü iyon olur."
+   }
+  ],
+  "eslestirme": [
+   {
+    "sol": "Au",
+    "sag": "Altın elementinin sembolü"
+   },
+   {
+    "sol": "Fe",
+    "sag": "Demir elementinin sembolü"
+   },
+   {
+    "sol": "Na",
+    "sag": "Sodyum elementinin sembolü"
+   },
+   {
+    "sol": "Cu",
+    "sag": "Bakır elementinin sembolü"
+   },
+   {
+    "sol": "Ag",
+    "sag": "Gümüş elementinin sembolü"
+   },
+   {
+    "sol": "Hg",
+    "sag": "Cıva elementinin sembolü"
+   }
+  ],
+  "acikUclu": []
+ },
+ "7/karisimlar-ve-cozeltiler": {
+  "bosluk": {
+   "kelimeler": [
+    "homojen",
+    "heterojen",
+    "çözelti",
+    "çözücü",
+    "çözünen",
+    "fiziksel",
+    "belirli"
+   ],
+   "cumleler": [
+    {
+     "once": "Her noktasında aynı özelliği gösteren karışımlara",
+     "sonra": "karışım denir.",
+     "cevap": "homojen",
+     "ipucu": "Bileşenleri gözle ayırt edilemez."
+    },
+    {
+     "once": "Bileşenleri farklı bölgelerde ayırt edilebilen karışımlara",
+     "sonra": "karışım denir.",
+     "cevap": "heterojen",
+     "ipucu": "Kum-su buna örnektir."
+    },
+    {
+     "once": "Homojen karışımların diğer adı",
+     "sonra": "dir.",
+     "cevap": "çözelti",
+     "ipucu": "Tuzlu su bir örnektir."
+    },
+    {
+     "once": "Çözeltide çözünen maddeyi içinde dağıtan maddeye",
+     "sonra": "denir.",
+     "cevap": "çözücü",
+     "ipucu": "Tuzlu suda su bu maddedir."
+    },
+    {
+     "once": "Tuzlu suda tuz",
+     "sonra": "maddedir.",
+     "cevap": "çözünen",
+     "ipucu": "Suda dağılan madde."
+    },
+    {
+     "once": "Karışımlar",
+     "sonra": "yöntemlerle bileşenlerine ayrılabilir.",
+     "cevap": "fiziksel",
+     "ipucu": "Kimyasal değil."
+    },
+    {
+     "once": "Bileşiklerde maddeler",
+     "sonra": "oranlarda birleşir.",
+     "cevap": "belirli",
+     "ipucu": "Karışımlarda oran değişebilir."
+    }
+   ]
+  },
+  "dogruYanlis": [
+   {
+    "ifade": "Tuzlu su homojen bir karışımdır.",
+    "dogru": true,
+    "aciklama": "Her noktasında aynı özelliği gösterir."
+   },
+   {
+    "ifade": "Kum-su karışımı heterojendir.",
+    "dogru": true,
+    "aciklama": "Kum ve su farklı bölgelerde ayırt edilebilir."
+   },
+   {
+    "ifade": "Karışımı oluşturan maddeler kendi özelliklerini korur.",
+    "dogru": true,
+    "aciklama": "Karışımda maddeler kimliklerini kaybetmez."
+   },
+   {
+    "ifade": "Hava, gazların oluşturduğu homojen bir karışımdır.",
+    "dogru": true,
+    "aciklama": "Gaz karışımları da homojen olabilir."
+   },
+   {
+    "ifade": "Ayran homojen bir karışımdır.",
+    "dogru": false,
+    "aciklama": "Ayran heterojen karışımlara örnektir."
+   },
+   {
+    "ifade": "Karışımların sabit bir erime ve kaynama noktası vardır.",
+    "dogru": false,
+    "aciklama": "Karışımların sabit erime-kaynama noktası yoktur."
+   },
+   {
+    "ifade": "Bileşiklerde maddeler özelliklerini korur.",
+    "dogru": false,
+    "aciklama": "Bileşiklerde yeni özellikler ortaya çıkar; özelliklerini koruyan karışımlardır."
+   },
+   {
+    "ifade": "Zeytinyağı-su karışımı homojendir.",
+    "dogru": false,
+    "aciklama": "Yağ ve su ayrı katmanlar oluşturur; heterojen karışımdır."
+   }
+  ],
+  "eslestirme": [
+   {
+    "sol": "Karışım",
+    "sag": "Maddelerin özelliklerini kaybetmeden bir araya gelmesi"
+   },
+   {
+    "sol": "Homojen karışım",
+    "sag": "Her noktasında aynı özellik gösteren karışım"
+   },
+   {
+    "sol": "Heterojen karışım",
+    "sag": "Bileşenleri farklı bölgelerde ayırt edilebilen karışım"
+   },
+   {
+    "sol": "Çözelti",
+    "sag": "Homojen karışımın diğer adı"
+   },
+   {
+    "sol": "Çözücü",
+    "sag": "Çözeltide çözünen maddeyi dağıtan madde"
+   },
+   {
+    "sol": "Çözünen",
+    "sag": "Çözeltide çözücü içinde dağılan madde"
+   }
+  ],
+  "acikUclu": []
+ },
+ "7/cozunme-hizi-ve-karisimlarin-ayrilmasi": {
+  "bosluk": {
+   "kelimeler": [
+    "temas",
+    "artar",
+    "bağımsız",
+    "bağımlı",
+    "buharlaştırma",
+    "damıtma",
+    "ayırma hunisi"
+   ],
+   "cumleler": [
+    {
+     "once": "Şeker toz hâline getirilince suyla",
+     "sonra": "yüzeyi artar.",
+     "cevap": "temas",
+     "ipucu": "Suya değen yüzey büyür."
+    },
+    {
+     "once": "Katı maddelerin çoğu için sıcaklık arttığında çözünme hızı",
+     "sonra": "",
+     "cevap": "artar",
+     "ipucu": "Isınan suda şeker daha çabuk çözünür."
+    },
+    {
+     "once": "Araştırmacının deneyde değiştirdiği faktöre",
+     "sonra": "değişken denir.",
+     "cevap": "bağımsız",
+     "ipucu": "Örneğin sıcaklık."
+    },
+    {
+     "once": "Deneyde ölçülen sonuca",
+     "sonra": "değişken denir.",
+     "cevap": "bağımlı",
+     "ipucu": "Örneğin çözünme süresi."
+    },
+    {
+     "once": "Çözücünün buharlaşıp çözünmüş katının geride kalmasıyla ayırma yöntemine",
+     "sonra": "denir.",
+     "cevap": "buharlaştırma",
+     "ipucu": "Tuzlu sudan tuz elde etmek için kullanılır."
+    },
+    {
+     "once": "Kaynama noktası farkından yararlanarak sıvıları ayıran yönteme",
+     "sonra": "denir.",
+     "cevap": "damıtma",
+     "ipucu": "Tuzlu sudan saf su elde edilir."
+    },
+    {
+     "once": "Zeytinyağı ve su, yoğunluk farkından yararlanılarak",
+     "sonra": "ile ayrılır.",
+     "cevap": "ayırma hunisi",
+     "ipucu": "Üst ve alt katmanı ayrı ayrı alırız."
+    }
+   ]
+  },
+  "dogruYanlis": [
+   {
+    "ifade": "Küp şeker, toz şekerden daha küçük temas yüzeyine sahiptir.",
+    "dogru": true,
+    "aciklama": "Toz şekerin suyla temas eden yüzeyi daha büyüktür."
+   },
+   {
+    "ifade": "Bilimsel bir deneyde mümkün olduğunca tek bir bağımsız değişken değiştirilir.",
+    "dogru": true,
+    "aciklama": "Böylece sonuçlar adil karşılaştırılır."
+   },
+   {
+    "ifade": "Zeytinyağı-su karışımında yağ üstte, su altta kalır.",
+    "dogru": true,
+    "aciklama": "Yağ ile su yoğunluk farkı nedeniyle katmanlanır."
+   },
+   {
+    "ifade": "Tuzlu sudan saf su basit damıtmayla elde edilebilir.",
+    "dogru": true,
+    "aciklama": "Buhar soğutulup yeniden sıvı hâle getirilir."
+   },
+   {
+    "ifade": "Aynı miktardaki toz şeker, küp şekerden genellikle daha yavaş çözünür.",
+    "dogru": false,
+    "aciklama": "Toz şeker genellikle daha hızlı çözünür."
+   },
+   {
+    "ifade": "Deneyde kontrol edilen değişkenler sürekli değiştirilir.",
+    "dogru": false,
+    "aciklama": "Kontrol edilen değişkenler sabit tutulur."
+   },
+   {
+    "ifade": "Kum-su karışımı mıknatısla ayrılır.",
+    "dogru": false,
+    "aciklama": "Kum-su karışımı süzme ile ayrılır; mıknatıs demir tozu-kum için uygundur."
+   },
+   {
+    "ifade": "Buharlaştırmada tuz da suyla birlikte buharlaşır.",
+    "dogru": false,
+    "aciklama": "Su buharlaşır, tuz geride kalır."
+   }
+  ],
+  "eslestirme": [
+   {
+    "sol": "Süzme",
+    "sag": "Kum-su karışımını tanecik boyutu farkıyla ayırma"
+   },
+   {
+    "sol": "Mıknatısla ayırma",
+    "sag": "Demir tozu-kum karışımını manyetik özellik farkıyla ayırma"
+   },
+   {
+    "sol": "Ayırma hunisi",
+    "sag": "Birbirine karışmayan sıvıları yoğunluk farkıyla ayırma aracı"
+   },
+   {
+    "sol": "Damıtma",
+    "sag": "Buharın soğutulup yeniden sıvı hâle getirilerek toplandığı yöntem"
+   },
+   {
+    "sol": "Buharlaştırma",
+    "sag": "Çözücünün uçurulup çözünmüş katının geride bırakıldığı yöntem"
+   },
+   {
+    "sol": "Kontrol edilen değişken",
+    "sag": "Deneyde sabit tutulan koşul"
+   }
+  ],
+  "acikUclu": []
+ },
+ "7/elektrik-yukleri-ve-elektriklenme": {
+  "bosluk": {
+   "kelimeler": [
+    "elektriklenme",
+    "pozitif",
+    "negatif",
+    "yoktur",
+    "elektronlar",
+    "eşit",
+    "iter"
+   ],
+   "cumleler": [
+    {
+     "once": "Bir cismin elektron alması ya da vermesi sonucunda yük dengesinin değişmesine",
+     "sonra": "denir.",
+     "cevap": "elektriklenme",
+     "ipucu": "Balonun saça sürtülünce kâğıt çekmesi."
+    },
+    {
+     "once": "Atomda protonlar",
+     "sonra": "yüklüdür.",
+     "cevap": "pozitif",
+     "ipucu": "(+) işaretiyle gösterilir."
+    },
+    {
+     "once": "Atomda elektronlar",
+     "sonra": "yüklüdür.",
+     "cevap": "negatif",
+     "ipucu": "(−) işaretiyle gösterilir."
+    },
+    {
+     "once": "Nötronların elektrik yükü",
+     "sonra": "",
+     "cevap": "yoktur",
+     "ipucu": "Nötronlar yüksüzdür."
+    },
+    {
+     "once": "Katı cisimlerde elektriklenme olayında genellikle",
+     "sonra": "hareket eder.",
+     "cevap": "elektronlar",
+     "ipucu": "Protonlar çekirdekte bağlıdır."
+    },
+    {
+     "once": "Nötr cisimde pozitif ve negatif yük miktarları",
+     "sonra": "dir.",
+     "cevap": "eşit",
+     "ipucu": "Toplam yük sıfırdır."
+    },
+    {
+     "once": "Aynı cins yükler birbirini",
+     "sonra": "",
+     "cevap": "iter",
+     "ipucu": "Zıt yükler ise çeker."
+    }
+   ]
+  },
+  "dogruYanlis": [
+   {
+    "ifade": "Saça sürtülen balon küçük kâğıt parçalarını çekebilir.",
+    "dogru": true,
+    "aciklama": "Bu olay elektriklenmeye örnektir."
+   },
+   {
+    "ifade": "Elektron alan cisim negatif yüklenir.",
+    "dogru": true,
+    "aciklama": "Elektron sayısı proton sayısından fazla olur."
+   },
+   {
+    "ifade": "Elektron veren cisim pozitif yüklenir.",
+    "dogru": true,
+    "aciklama": "Elektron sayısı proton sayısından az olur."
+   },
+   {
+    "ifade": "Zıt cins yükler birbirini çeker.",
+    "dogru": true,
+    "aciklama": "Aynı cins yükler ise birbirini iter."
+   },
+   {
+    "ifade": "Nötr cisimde elektron sayısı proton sayısından fazladır.",
+    "dogru": false,
+    "aciklama": "Nötr cisimde proton ve elektron sayıları eşittir."
+   },
+   {
+    "ifade": "Aynı cins yükler birbirini çeker.",
+    "dogru": false,
+    "aciklama": "Aynı cins yükler birbirini iter."
+   },
+   {
+    "ifade": "Katı cisimlerde elektriklenme sırasında hareket eden parçacıklar genellikle protonlardır.",
+    "dogru": false,
+    "aciklama": "Protonlar çekirdekte bağlıdır; hareket eden genellikle elektronlardır."
+   },
+   {
+    "ifade": "Fırtınada tek başına duran yüksek bir ağacın altında durmak güvenlidir.",
+    "dogru": false,
+    "aciklama": "Fırtınada açık alan ve yüksek nesnelerden uzak durup kapalı güvenli bir yere gidilmelidir."
+   }
+  ],
+  "eslestirme": [
+   {
+    "sol": "Proton",
+    "sag": "Pozitif (+) yüklü parçacık"
+   },
+   {
+    "sol": "Elektron",
+    "sag": "Negatif (−) yüklü parçacık"
+   },
+   {
+    "sol": "Nötron",
+    "sag": "Elektrik yükü olmayan parçacık"
+   },
+   {
+    "sol": "Nötr cisim",
+    "sag": "Pozitif ve negatif yük miktarları eşit olan cisim"
+   },
+   {
+    "sol": "Negatif yüklü cisim",
+    "sag": "Elektron sayısı proton sayısından fazla olan cisim"
+   },
+   {
+    "sol": "Pozitif yüklü cisim",
+    "sag": "Elektron sayısı proton sayısından az olan cisim"
+   }
+  ],
+  "acikUclu": []
+ },
+ "7/elektriklenme-cesitleri": {
+  "bosluk": {
+   "kelimeler": [
+    "elektron",
+    "negatif",
+    "pozitif",
+    "dokunma",
+    "aynı cins",
+    "etki",
+    "temassız"
+   ],
+   "cumleler": [
+    {
+     "once": "İki farklı yalıtkan cisim sürtününce",
+     "sonra": "alışverişi gerçekleşebilir.",
+     "cevap": "elektron",
+     "ipucu": "Atomun negatif yüklü parçacığı."
+    },
+    {
+     "once": "Sürtünmede elektron alan cisim",
+     "sonra": "yüklenir.",
+     "cevap": "negatif",
+     "ipucu": "Elektron fazlalığı olur."
+    },
+    {
+     "once": "Sürtünmede elektron veren cisim",
+     "sonra": "yüklenir.",
+     "cevap": "pozitif",
+     "ipucu": "Elektron eksikliği olur."
+    },
+    {
+     "once": "Yüklü bir cismin nötr iletkene değmesiyle gerçekleşen elektriklenmeye",
+     "sonra": "ile elektriklenme denir.",
+     "cevap": "dokunma",
+     "ipucu": "Yük aktarımı olur."
+    },
+    {
+     "once": "Dokunma sonrasında cisimler genellikle",
+     "sonra": "yükle yüklenir.",
+     "cevap": "aynı cins",
+     "ipucu": "Zıt değil."
+    },
+    {
+     "once": "Yüklü bir cismi nötr iletkene dokundurmadan yaklaştırınca",
+     "sonra": "ile elektriklenme gerçekleşir.",
+     "cevap": "etki",
+     "ipucu": "İletkendeki yükler yer değiştirir."
+    },
+    {
+     "once": "Etki ile elektriklenmede cisimler birbirine dokunmadığı için bu bir",
+     "sonra": "elektriklenmedir.",
+     "cevap": "temassız",
+     "ipucu": "Temas yoktur."
+    }
+   ]
+  },
+  "dogruYanlis": [
+   {
+    "ifade": "Sürtünme ile elektriklenmede elektron alışverişi olur.",
+    "dogru": true,
+    "aciklama": "Bir cisim elektron alır, diğeri verir."
+   },
+   {
+    "ifade": "Dokunma ile elektriklenmede yük aktarımı gerçekleşir.",
+    "dogru": true,
+    "aciklama": "Yüklü cismin yükünün bir kısmı iletkene geçer."
+   },
+   {
+    "ifade": "Etki ile elektriklenmede cisimler arasında doğrudan temas yoktur.",
+    "dogru": true,
+    "aciklama": "Yükler iletken içinde yeniden dağılır."
+   },
+   {
+    "ifade": "Balonun saça sürtülüp duvara tutunması sürtünme ile elektriklenmeye örnektir.",
+    "dogru": true,
+    "aciklama": "Sürtünme sırasında balon elektriklenir."
+   },
+   {
+    "ifade": "Etki ile elektriklenmede yüklü cisim iletkene dokunur.",
+    "dogru": false,
+    "aciklama": "Etki ile elektriklenmede dokunma yoktur."
+   },
+   {
+    "ifade": "Sürtünme ile elektriklenmede yalnızca protonlar aktarılır.",
+    "dogru": false,
+    "aciklama": "Elektronlar aktarılır; protonlar çekirdekte bağlıdır."
+   },
+   {
+    "ifade": "Dokunma sonrasında cisimler genellikle zıt cins yükle yüklenir.",
+    "dogru": false,
+    "aciklama": "Dokunma sonrasında cisimler genellikle aynı cins yükle yüklenir."
+   },
+   {
+    "ifade": "Sürtünmede iki cisim de elektron alarak negatif yüklenir.",
+    "dogru": false,
+    "aciklama": "Biri elektron alır, diğeri elektron verir."
+   }
+  ],
+  "eslestirme": [
+   {
+    "sol": "Sürtünme",
+    "sag": "Yalıtkan iki cismin birbirine sürtülmesiyle elektron alışverişi olması"
+   },
+   {
+    "sol": "Dokunma",
+    "sag": "Yüklü cismin iletkene değerek yükünün bir kısmını aktarması"
+   },
+   {
+    "sol": "Etki",
+    "sag": "Yüklü cismin dokunmadan yaklaşmasıyla iletkendeki yüklerin yer değiştirmesi"
+   },
+   {
+    "sol": "Temaslı elektriklenme",
+    "sag": "Sürtünme ve dokunma yollarına verilen ortak ad"
+   },
+   {
+    "sol": "Elektron alan cisim",
+    "sag": "Sürtünme sonunda negatif yüklenen cisim"
+   },
+   {
+    "sol": "Elektron veren cisim",
+    "sag": "Sürtünme sonunda pozitif yüklenen cisim"
+   }
+  ],
+  "acikUclu": []
+ },
+ "7/elektrik-yuklerinin-siniflandirilmasi-ve-elektroskop": {
+  "bosluk": {
+   "kelimeler": [
+    "nötrdür",
+    "negatif",
+    "pozitif",
+    "elektroskop",
+    "topuz",
+    "iletken çubuk",
+    "yaprakları"
+   ],
+   "cumleler": [
+    {
+     "once": "Proton ve elektron sayısı eşitse cisim",
+     "sonra": "",
+     "cevap": "nötrdür",
+     "ipucu": "Yük durumu sıfırdır."
+    },
+    {
+     "once": "Elektron sayısı proton sayısından fazlaysa cisim",
+     "sonra": "yüklüdür.",
+     "cevap": "negatif",
+     "ipucu": "Elektron fazla."
+    },
+    {
+     "once": "Elektron sayısı proton sayısından azsa cisim",
+     "sonra": "yüklüdür.",
+     "cevap": "pozitif",
+     "ipucu": "Elektron eksik."
+    },
+    {
+     "once": "Bir cismin elektrik yükü taşıyıp taşımadığını anlamak için",
+     "sonra": "kullanılır.",
+     "cevap": "elektroskop",
+     "ipucu": "Metal topuzlu ve yapraklı alet."
+    },
+    {
+     "once": "Elektroskobun üstündeki metal başlığa",
+     "sonra": "denir.",
+     "cevap": "topuz",
+     "ipucu": "Yüklü cisim buraya yaklaştırılır."
+    },
+    {
+     "once": "Elektroskopta topuz ile yaprakları birbirine bağlayan",
+     "sonra": "bulunur.",
+     "cevap": "iletken çubuk",
+     "ipucu": "Metal bir çubuk."
+    },
+    {
+     "once": "Yüklü cisim yaklaştırıldığında elektroskobun",
+     "sonra": "hareket edebilir.",
+     "cevap": "yaprakları",
+     "ipucu": "Konumlarında değişim gözlenir."
+    }
+   ]
+  },
+  "dogruYanlis": [
+   {
+    "ifade": "8 proton ve 8 elektronu olan cisim nötrdür.",
+    "dogru": true,
+    "aciklama": "Proton ve elektron sayıları eşittir."
+   },
+   {
+    "ifade": "8 proton ve 10 elektronu olan cisim negatif yüklüdür.",
+    "dogru": true,
+    "aciklama": "Elektron sayısı proton sayısından fazladır."
+   },
+   {
+    "ifade": "8 proton ve 6 elektronu olan cisim pozitif yüklüdür.",
+    "dogru": true,
+    "aciklama": "Elektron sayısı proton sayısından azdır."
+   },
+   {
+    "ifade": "Elektroskop, bir cismin elektrik yükü taşıyıp taşımadığını anlamaya yardımcı olur.",
+    "dogru": true,
+    "aciklama": "Yaprakların konumundaki değişim gözlenir."
+   },
+   {
+    "ifade": "5 proton ve 7 elektronu olan cisim pozitif yüklüdür.",
+    "dogru": false,
+    "aciklama": "Elektron fazla olduğu için cisim negatif yüklüdür."
+   },
+   {
+    "ifade": "Elektroskop bir cismin sıcaklığını ölçmek için kullanılır.",
+    "dogru": false,
+    "aciklama": "Elektroskop elektrik yükünü incelemek için kullanılır."
+   },
+   {
+    "ifade": "Bu ünitede elektroskobun çalışma prensibi ayrıntılı olarak işlenir.",
+    "dogru": false,
+    "aciklama": "Yalnızca kullanım amacı ve temel parçaları üzerinde durulur."
+   },
+   {
+    "ifade": "Bilimsel sonuca tek bir gözlemle hemen varılmalıdır.",
+    "dogru": false,
+    "aciklama": "Sonuç tek gözlemden aceleyle çıkarılmamalı; deney koşulları not edilmelidir."
+   }
+  ],
+  "eslestirme": [
+   {
+    "sol": "8 proton, 8 elektron",
+    "sag": "Nötr cisim"
+   },
+   {
+    "sol": "8 proton, 10 elektron",
+    "sag": "Negatif yüklü cisim"
+   },
+   {
+    "sol": "8 proton, 6 elektron",
+    "sag": "Pozitif yüklü cisim"
+   },
+   {
+    "sol": "Elektroskop",
+    "sag": "Cismin yüklü olup olmadığını anlamaya yarayan araç"
+   },
+   {
+    "sol": "Elektroskobun parçaları",
+    "sag": "Topuz, iletken çubuk ve yapraklar"
+   },
+   {
+    "sol": "Deney basamakları",
+    "sag": "Önce tahmin, sonra gözlem, sonra sonuçların kaydı"
+   }
+  ],
+  "acikUclu": []
+ },
+ "7/besin-zinciri-ve-enerji-akisi": {
+  "bosluk": {
+   "kelimeler": [
+    "üretici",
+    "tüketici",
+    "ayrıştırıcı",
+    "besin ağı",
+    "ekoloji piramidi",
+    "biyolojik birikim",
+    "azalır"
+   ],
+   "cumleler": [
+    {
+     "once": "Fotosentezle kendi besinini üreten canlılara",
+     "sonra": "denir.",
+     "cevap": "üretici",
+     "ipucu": "Bitkiler gibi."
+    },
+    {
+     "once": "Besinini diğer canlıları tüketerek sağlayan canlılara",
+     "sonra": "denir.",
+     "cevap": "tüketici",
+     "ipucu": "Tavşan ve kartal gibi."
+    },
+    {
+     "once": "Ölü canlı kalıntılarını parçalayan bakteri ve mantarlara",
+     "sonra": "denir.",
+     "cevap": "ayrıştırıcı",
+     "ipucu": "Maddelerin doğaya dönmesini sağlar."
+    },
+    {
+     "once": "Birbirine bağlı çok sayıda besin zincirine",
+     "sonra": "denir.",
+     "cevap": "besin ağı",
+     "ipucu": "Bir canlı birden fazla zincirde yer alabilir."
+    },
+    {
+     "once": "Ekosistemdeki beslenme basamaklarını gösteren şemaya",
+     "sonra": "denir.",
+     "cevap": "ekoloji piramidi",
+     "ipucu": "Üreticiler tabandadır."
+    },
+    {
+     "once": "Zararlı maddelerin besin zinciri boyunca üst basamaklarda daha yüksek miktara ulaşmasına",
+     "sonra": "denir.",
+     "cevap": "biyolojik birikim",
+     "ipucu": "Kolay parçalanmayan maddelerle ilgilidir."
+    },
+    {
+     "once": "Besin basamakları yükseldikçe aktarılabilen enerji",
+     "sonra": "",
+     "cevap": "azalır",
+     "ipucu": "Enerjinin bir bölümü yaşamsal faaliyetlerde kullanılır."
+    }
+   ]
+  },
+  "dogruYanlis": [
+   {
+    "ifade": "Besin zincirinde ok, besinden onu tüketen canlıya doğru çizilir.",
+    "dogru": true,
+    "aciklama": "Ok, besin ve enerji aktarımının yönünü gösterir."
+   },
+   {
+    "ifade": "Bir canlı birden fazla besin zincirinin parçası olabilir.",
+    "dogru": true,
+    "aciklama": "Bu nedenle besin ağları oluşur."
+   },
+   {
+    "ifade": "Ekoloji piramidinde üreticiler genellikle tabanda yer alır.",
+    "dogru": true,
+    "aciklama": "Onları tüketen canlılar üst basamaklardadır."
+   },
+   {
+    "ifade": "Otçul canlıların azalması etçilleri etkileyebilir.",
+    "dogru": true,
+    "aciklama": "Etçillerin besin bulması zorlaşabilir."
+   },
+   {
+    "ifade": "Ayrıştırıcılar fotosentezle kendi besinini üretir.",
+    "dogru": false,
+    "aciklama": "Fotosentezle besin üreten canlılar üreticilerdir."
+   },
+   {
+    "ifade": "Besin basamakları yükseldikçe aktarılabilen enerji artar.",
+    "dogru": false,
+    "aciklama": "Aktarılabilen enerji azalır."
+   },
+   {
+    "ifade": "Zararlı maddeler besin zincirinin üst basamaklarındaki canlıları daha az etkiler.",
+    "dogru": false,
+    "aciklama": "Üst basamaklarda daha yüksek miktarlara ulaşabildiği için daha fazla etkilenebilirler."
+   },
+   {
+    "ifade": "Besin zincirinde ok, tüketiciden besine doğru çizilir.",
+    "dogru": false,
+    "aciklama": "Ok, besinden tüketiciye doğru çizilir."
+   }
+  ],
+  "eslestirme": [
+   {
+    "sol": "Üretici",
+    "sag": "Fotosentezle kendi besinini üreten canlı"
+   },
+   {
+    "sol": "Tüketici",
+    "sag": "Besinini diğer canlıları tüketerek sağlayan canlı"
+   },
+   {
+    "sol": "Ayrıştırıcı",
+    "sag": "Ölü kalıntıları parçalayarak maddelerin doğaya dönmesine katkı sağlayan bakteri ve mantarlar"
+   },
+   {
+    "sol": "Besin ağı",
+    "sag": "Birbirine bağlı çok sayıda besin zinciri"
+   },
+   {
+    "sol": "Ekoloji piramidi",
+    "sag": "Ekosistemdeki beslenme basamaklarını gösteren şema"
+   },
+   {
+    "sol": "Biyolojik birikim",
+    "sag": "Zararlı maddelerin besin zincirinde üst basamaklarda birikmesi"
+   }
+  ],
+  "acikUclu": []
+ },
+ "7/surdurulebilir-yasam-ve-kaynaklar": {
+  "bosluk": {
+   "kelimeler": [
+    "sürdürülebilir yaşam",
+    "azaltmak",
+    "tuzlu su",
+    "tatlı su",
+    "su ayak izi",
+    "atık su",
+    "arıtma"
+   ],
+   "cumleler": [
+    {
+     "once": "Bugünün ihtiyaçlarını karşılarken gelecek nesillerin olanaklarını da koruyan yaşam biçimine",
+     "sonra": "denir.",
+     "cevap": "sürdürülebilir yaşam",
+     "ipucu": "Kaynakları gelecek için de korur."
+    },
+    {
+     "once": "Önce gereksiz tüketimi",
+     "sonra": "gerekir.",
+     "cevap": "azaltmak",
+     "ipucu": "Azalt – Yeniden kullan – Geri dönüştür sırasının ilk adımı."
+    },
+    {
+     "once": "Dünya’daki suyun büyük bölümü",
+     "sonra": "dur.",
+     "cevap": "tuzlu su",
+     "ipucu": "Doğrudan kullanamayız."
+    },
+    {
+     "once": "Akarsular, göller ve yer altı suları",
+     "sonra": "kaynakları arasında sayılır.",
+     "cevap": "tatlı su",
+     "ipucu": "İnsanların doğrudan kullanabildiği su."
+    },
+    {
+     "once": "Doğrudan ve dolaylı su kullanımına",
+     "sonra": "denir.",
+     "cevap": "su ayak izi",
+     "ipucu": "Ürünlerin üretiminde kullanılan su da buna dahildir."
+    },
+    {
+     "once": "Kullanım sonucunda kirlenmiş ve özellikleri değişmiş suya",
+     "sonra": "denir.",
+     "cevap": "atık su",
+     "ipucu": "Evlerden ve sanayiden kaynaklanabilir."
+    },
+    {
+     "once": "Atık suyun çevreye vereceği zararı azaltmak için",
+     "sonra": "işlemi uygulanır.",
+     "cevap": "arıtma",
+     "ipucu": "Kirletici özellikleri azaltır."
+    }
+   ]
+  },
+  "dogruYanlis": [
+   {
+    "ifade": "Tatlı su kaynakları sınırlıdır.",
+    "dogru": true,
+    "aciklama": "Bu yüzden kirlenmeye karşı korunmalıdır."
+   },
+   {
+    "ifade": "Yiyeceklerin üretiminde kullanılan su da su ayak izine dahildir.",
+    "dogru": true,
+    "aciklama": "Su ayak izi dolaylı kullanımı da kapsar."
+   },
+   {
+    "ifade": "Tek kullanımlık ürünleri azaltmak sürdürülebilir yaşama katkı sağlar.",
+    "dogru": true,
+    "aciklama": "Gereksiz tüketimi azaltmak önemlidir."
+   },
+   {
+    "ifade": "Atık suların arıtılması çevreye verilecek zararı azaltır.",
+    "dogru": true,
+    "aciklama": "Arıtma, kirletici özellikleri azaltmayı amaçlar."
+   },
+   {
+    "ifade": "Dünya’daki suyun büyük bölümü tatlı sudur.",
+    "dogru": false,
+    "aciklama": "Suyun büyük bölümü tuzlu sudur."
+   },
+   {
+    "ifade": "Su ayak izi yalnızca musluktan kullandığımız suyu kapsar.",
+    "dogru": false,
+    "aciklama": "Ürünlerin üretiminde kullanılan su da su ayak izine dahildir."
+   },
+   {
+    "ifade": "Sürdürülebilir yaşamda önce geri dönüşüm, sonra tüketimi azaltma yapılır.",
+    "dogru": false,
+    "aciklama": "Önce gereksiz tüketim azaltılır, sonra yeniden kullanılır ve geri dönüştürülür."
+   },
+   {
+    "ifade": "Su sızıntıları fark edilse bile görmezden gelinmelidir.",
+    "dogru": false,
+    "aciklama": "Su sızıntıları fark edilince yetkililere bildirilmelidir."
+   }
+  ],
+  "eslestirme": [
+   {
+    "sol": "Sürdürülebilir yaşam",
+    "sag": "Gelecek nesillerin ihtiyaçlarını da koruyan yaşam biçimi"
+   },
+   {
+    "sol": "Su ayak izi",
+    "sag": "Doğrudan ve dolaylı tatlı su kullanımının tamamı"
+   },
+   {
+    "sol": "Atık su",
+    "sag": "Kullanım sonucunda kirlenmiş ve özellikleri değişmiş su"
+   },
+   {
+    "sol": "Arıtma",
+    "sag": "Atık suyun kirletici özelliklerini azaltma süreci"
+   },
+   {
+    "sol": "Doğrudan su kullanımı",
+    "sag": "Duş, el yıkama ve temizlikte kullanılan su"
+   },
+   {
+    "sol": "Dolaylı su kullanımı",
+    "sag": "Ürünlerin üretiminde kullanılan su"
+   }
+  ],
+  "acikUclu": []
+ }
+}

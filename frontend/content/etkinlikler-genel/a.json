@@ -1,0 +1,1640 @@
+{
+  "5/gunes-yildizimizi-taniyalim": {
+    "bosluk": {
+      "kelimeler": [
+        "8 dakika 20 saniyede",
+        "doğuya",
+        "lekeleri",
+        "yıldızdır",
+        "çekirdek",
+        "fotosfer",
+        "korona"
+      ],
+      "cumleler": [
+        {
+          "once": "Kendi ışığını ve ısısını üreten dev gaz küresi olan Güneş bir",
+          "sonra": ".",
+          "cevap": "yıldızdır",
+          "ipucu": "Gökyüzündeki diğer yıldızlarla aynı türdendir."
+        },
+        {
+          "once": "Güneş’in görünen yüzeyi olarak kabul edilen katmana",
+          "sonra": "denir.",
+          "cevap": "fotosfer",
+          "ipucu": "Işığın büyük bölümü buradan yayılır."
+        },
+        {
+          "once": "Güneş’in en dış katmanı",
+          "sonra": "’dır.",
+          "cevap": "korona",
+          "ipucu": "Çok seyrek gazlardan oluşur."
+        },
+        {
+          "once": "Güneş’in merkezi olan",
+          "sonra": "katmanında enerji üretilir.",
+          "cevap": "çekirdek",
+          "ipucu": "Sıcaklığı yaklaşık 15 milyon °C’dir."
+        },
+        {
+          "once": "Güneş’in yüzeyinde çevresinden daha soğuk olduğu için koyu görünen bölgelere Güneş",
+          "sonra": "denir.",
+          "cevap": "lekeleri",
+          "ipucu": "Bunların yer değiştirmesi Güneş’in döndüğünü gösterir."
+        },
+        {
+          "once": "Güneş’ten çıkan ışık Dünya’ya yaklaşık",
+          "sonra": "ulaşır.",
+          "cevap": "8 dakika 20 saniyede",
+          "ipucu": "Süre dakikayla saniye cinsinden verilir."
+        },
+        {
+          "once": "Güneş, kendi ekseni etrafında batıdan",
+          "sonra": "doğru döner.",
+          "cevap": "doğuya",
+          "ipucu": "Dünya ile aynı yönde döner."
+        }
+      ]
+    },
+    "dogruYanlis": [
+      {
+        "ifade": "Güneş bir gezegendir.",
+        "dogru": false,
+        "aciklama": "Güneş bir yıldızdır; gezegen veya uydu değildir."
+      },
+      {
+        "ifade": "Güneş’in içine yaklaşık 1,3 milyon Dünya sığar.",
+        "dogru": true,
+        "aciklama": "Güneş’in çapı Dünya’nın çapının yaklaşık 109 katıdır."
+      },
+      {
+        "ifade": "Güneş’in Dünya gibi katı bir yüzeyi vardır.",
+        "dogru": false,
+        "aciklama": "Güneş gaz küresidir; katı bir yüzeyi yoktur."
+      },
+      {
+        "ifade": "Güneş lekelerinin yer değiştirmesi Güneş’in döndüğünü gösterir.",
+        "dogru": true,
+        "aciklama": "Lekeler Güneş’in yüzeyine bağlıdır; hareketleri dönmenin kanıtıdır."
+      },
+      {
+        "ifade": "Güneş’in her yeri aynı hızda döner.",
+        "dogru": false,
+        "aciklama": "Güneş gazdan oluştuğu için her yeri aynı hızda dönmez."
+      },
+      {
+        "ifade": "Güneş’in ekvator bölgesi kutup bölgelerinden daha kısa sürede bir tur atar.",
+        "dogru": true,
+        "aciklama": "Ekvator yaklaşık 25 günde, kutuplar yaklaşık 35 günde bir tur atar."
+      },
+      {
+        "ifade": "Güneş’e güneş gözlüğüyle doğrudan bakmak güvenlidir.",
+        "dogru": false,
+        "aciklama": "Güneş’e doğrudan asla bakılmaz; kalıcı göz hasarı oluşabilir."
+      },
+      {
+        "ifade": "Geceleri gökyüzünde gördüğümüz yıldızlar Güneş gibi kendi ışığını üretir.",
+        "dogru": true,
+        "aciklama": "Yıldızlar kendi ışığını üretir; yalnızca çok uzaktadırlar."
+      }
+    ],
+    "eslestirme": [
+      {
+        "sol": "Çekirdek",
+        "sag": "Enerjinin üretildiği Güneş’in merkezi"
+      },
+      {
+        "sol": "Fotosfer",
+        "sag": "Güneş’in görünen yüzeyi"
+      },
+      {
+        "sol": "Korona",
+        "sag": "En dış, çok seyrek gazlı katman"
+      },
+      {
+        "sol": "Güneş lekesi",
+        "sag": "Çevresinden soğuk olduğu için koyu görünen bölge"
+      },
+      {
+        "sol": "Yıldız",
+        "sag": "Kendi ışığını ve ısısını üreten gaz küresi"
+      },
+      {
+        "sol": "Işınım bölgesi",
+        "sag": "Enerjinin ışık biçiminde dışarı doğru ilerlediği bölge"
+      }
+    ],
+    "acikUclu": []
+  },
+  "5/ay-in-ozellikleri-ve-hareketleri": {
+    "bosluk": {
+      "kelimeler": [
+        "krater",
+        "aynı",
+        "altıda",
+        "yansıttığı",
+        "uydusudur",
+        "dolanır",
+        "atmosfer"
+      ],
+      "cumleler": [
+        {
+          "once": "Ay, Dünya’nın tek doğal",
+          "sonra": ".",
+          "cevap": "uydusudur",
+          "ipucu": "Dünya’nın çevresinde dolanır."
+        },
+        {
+          "once": "Ay’ın kendi ışığı yoktur; Güneş’ten gelen ışığı",
+          "sonra": "için parlak görünür.",
+          "cevap": "yansıttığı",
+          "ipucu": "Işığın yüzeye çarpıp geri dönmesi."
+        },
+        {
+          "once": "Ay’da",
+          "sonra": "olmadığı için rüzgâr, bulut ve yağmur yoktur.",
+          "cevap": "atmosfer",
+          "ipucu": "Bir gök cismini saran gaz tabakası."
+        },
+        {
+          "once": "Göktaşlarının çarpmasıyla Ay’da oluşan çukurlara",
+          "sonra": "denir.",
+          "cevap": "krater",
+          "ipucu": "Atmosfer olmadığı için yıllarca erimeden kalırlar."
+        },
+        {
+          "once": "Ay, kendi ekseni etrafında döner ve Dünya’nın çevresinde",
+          "sonra": ".",
+          "cevap": "dolanır",
+          "ipucu": "Bir yörünge boyunca ilerler."
+        },
+        {
+          "once": "Ay’ın çekim kuvveti Dünya’nınkinin yaklaşık",
+          "sonra": "biridir.",
+          "cevap": "altıda",
+          "ipucu": "Kesir olarak söylenir."
+        },
+        {
+          "once": "Ay’ın dönme ve dolanma süreleri eşit olduğu için Dünya’dan hep",
+          "sonra": "yüzünü görürüz.",
+          "cevap": "aynı",
+          "ipucu": "Diğer yüzünü hiç göremeyiz."
+        }
+      ]
+    },
+    "dogruYanlis": [
+      {
+        "ifade": "Ay’ın kendi ışığı vardır.",
+        "dogru": false,
+        "aciklama": "Ay kendi ışığını üretmez; Güneş ışığını yansıtır."
+      },
+      {
+        "ifade": "Ay’da ses yoktur.",
+        "dogru": true,
+        "aciklama": "Ay’da atmosfer olmadığı için ses de yoktur."
+      },
+      {
+        "ifade": "Ay’ın çapı Dünya’nın çapının yaklaşık dörtte biridir.",
+        "dogru": true,
+        "aciklama": "Ay’ın çapı yaklaşık 3474 km’dir."
+      },
+      {
+        "ifade": "Ay denizlerinde su vardır.",
+        "dogru": false,
+        "aciklama": "Ay denizleri, donmuş lavlardan oluşan koyu düz alanlardır; içlerinde su yoktur."
+      },
+      {
+        "ifade": "Ay’ın diğer yüzünü Dünya’dan hiç göremeyiz.",
+        "dogru": true,
+        "aciklama": "Dönme ve dolanma süreleri eşit olduğu için hep aynı yüzü görünür."
+      },
+      {
+        "ifade": "Bir cismin kütlesi Ay’da Dünya’dakinden azdır.",
+        "dogru": false,
+        "aciklama": "Kütle değişmez; değişen ağırlıktır."
+      },
+      {
+        "ifade": "Ay’da gündüz ile gece arasındaki sıcaklık farkı çok küçüktür.",
+        "dogru": false,
+        "aciklama": "Gündüz yaklaşık +127 °C, gece yaklaşık −173 °C olabilir."
+      },
+      {
+        "ifade": "Kraterler göktaşlarının çarpmasıyla oluşur.",
+        "dogru": true,
+        "aciklama": "Çarpma sonucu yüzeyde çukurlar oluşur."
+      }
+    ],
+    "eslestirme": [
+      {
+        "sol": "Uydu",
+        "sag": "Bir gezegenin çevresinde dolanan gök cismi"
+      },
+      {
+        "sol": "Krater",
+        "sag": "Göktaşı çarpmasıyla oluşan çukur"
+      },
+      {
+        "sol": "Ay denizleri",
+        "sag": "Lavların donmasıyla oluşmuş koyu, düz alanlar"
+      },
+      {
+        "sol": "Atmosfer",
+        "sag": "Bir gök cismini saran gaz tabakası"
+      },
+      {
+        "sol": "Dolanma",
+        "sag": "Başka bir cismin çevresinde yörüngede ilerleme"
+      },
+      {
+        "sol": "Dönme",
+        "sag": "Kendi ekseni etrafında dönme"
+      }
+    ],
+    "acikUclu": []
+  },
+  "5/ay-in-evreleri": {
+    "bosluk": {
+      "kelimeler": [
+        "konumunun",
+        "29,5",
+        "daire",
+        "yarısı",
+        "değişmez",
+        "tutulması",
+        "Güneş"
+      ],
+      "cumleler": [
+        {
+          "once": "Ay’ın şekli",
+          "sonra": "; Ay her zaman bir küredir.",
+          "cevap": "değişmez",
+          "ipucu": "Değişen yalnızca görünen aydınlık kısımdır."
+        },
+        {
+          "once": "Ay’ın her zaman",
+          "sonra": "Güneş tarafından aydınlatılır.",
+          "cevap": "yarısı",
+          "ipucu": "Bir bölümünü ifade eder."
+        },
+        {
+          "once": "Evrelerin sebebi Ay’ın, Güneş ve Dünya’ya göre",
+          "sonra": "değişmesidir.",
+          "cevap": "konumunun",
+          "ipucu": "Yerinin değişmesi."
+        },
+        {
+          "once": "Yeni Ay evresinde Ay, Dünya ile",
+          "sonra": "arasındadır.",
+          "cevap": "Güneş",
+          "ipucu": "Gün boyunca gökyüzünde ışık veren yıldız."
+        },
+        {
+          "once": "Dolunayda Ay tam bir",
+          "sonra": "gibi görünür.",
+          "cevap": "daire",
+          "ipucu": "Hilalin tam tersi bir görünüm."
+        },
+        {
+          "once": "Ay’ın evre döngüsü yaklaşık",
+          "sonra": "günde tamamlanır.",
+          "cevap": "29,5",
+          "ipucu": "Yaklaşık bir aya denk gelir."
+        },
+        {
+          "once": "Dünya’nın gölgesinin Ay’a düşmesi olayına Ay",
+          "sonra": "denir.",
+          "cevap": "tutulması",
+          "ipucu": "Evrelerden ayrı bir olaydır."
+        }
+      ]
+    },
+    "dogruYanlis": [
+      {
+        "ifade": "Ay her gün gerçekten şekil değiştirir.",
+        "dogru": false,
+        "aciklama": "Ay’ın şekli değişmez; değişen Dünya’dan görünen aydınlık kısımdır."
+      },
+      {
+        "ifade": "Ay’ın evreleri Dünya’nın gölgesi yüzünden oluşur.",
+        "dogru": false,
+        "aciklama": "Evreler gölgeyle oluşmaz; gölge Ay tutulmasını oluşturur."
+      },
+      {
+        "ifade": "Dolunayda Dünya, Ay ile Güneş arasındadır.",
+        "dogru": true,
+        "aciklama": "Aydınlık yüzün tamamı Dünya’dan görünür."
+      },
+      {
+        "ifade": "Yeni Ay evresinde Ay görünmez.",
+        "dogru": true,
+        "aciklama": "Aydınlık yüz Dünya’ya dönük değildir."
+      },
+      {
+        "ifade": "İlk dördünde Türkiye’den bakınca Ay’ın sağ yarısı aydınlıktır.",
+        "dogru": true,
+        "aciklama": "İlk dördünde sağ yarı, son dördünde sol yarı aydınlık görünür."
+      },
+      {
+        "ifade": "Evrelerin sırası her dönemde değişir.",
+        "dogru": false,
+        "aciklama": "Evrelerin sırası hep aynıdır."
+      },
+      {
+        "ifade": "Hilal, Ay’ın ince bir ışık kıvrımı gibi göründüğü evredir.",
+        "dogru": true,
+        "aciklama": "Hilal ince bir ışık kıvrımıdır."
+      },
+      {
+        "ifade": "Yeni Ay evresinde Ay’ın yarısı aydınlık değildir.",
+        "dogru": false,
+        "aciklama": "Ay’ın yarısı her zaman aydınlıktır; yalnızca aydınlık yüz Dünya’ya dönük değildir."
+      }
+    ],
+    "eslestirme": [
+      {
+        "sol": "Yeni Ay",
+        "sag": "Ay’ın görünmediği evre"
+      },
+      {
+        "sol": "Hilal",
+        "sag": "İnce bir ışık kıvrımı gibi görünen evre"
+      },
+      {
+        "sol": "İlk dördün",
+        "sag": "Yarım daire; Türkiye’den sağ yarısı aydınlık"
+      },
+      {
+        "sol": "Son dördün",
+        "sag": "Yarım daire; Türkiye’den sol yarısı aydınlık"
+      },
+      {
+        "sol": "Dolunay",
+        "sag": "Ay’ın tam daire gibi göründüğü evre"
+      },
+      {
+        "sol": "Evre",
+        "sag": "Ay’ın Dünya’dan görünen aydınlık kısmının aldığı biçim"
+      }
+    ],
+    "acikUclu": []
+  },
+  "5/gunes-dunya-ve-ay-modeli": {
+    "bosluk": {
+      "kelimeler": [
+        "27",
+        "model",
+        "yıl",
+        "geceyi",
+        "ölçek",
+        "109",
+        "Ay"
+      ],
+      "cumleler": [
+        {
+          "once": "Güneş, Dünya ve Ay arasında çapı en küçük olan",
+          "sonra": "’dır.",
+          "cevap": "Ay",
+          "ipucu": "Dünya’nın çapının yaklaşık dörtte biri kadardır."
+        },
+        {
+          "once": "Dünya’nın kendi ekseni etrafında dönmesi",
+          "sonra": "ve gündüzü oluşturur.",
+          "cevap": "geceyi",
+          "ipucu": "Gündüzün karşıtı."
+        },
+        {
+          "once": "Dünya’nın Güneş çevresinde bir tur dolanma süresi bir",
+          "sonra": "’dır.",
+          "cevap": "yıl",
+          "ipucu": "Yaklaşık 365 gün 6 saat sürer."
+        },
+        {
+          "once": "Ay, Dünya’nın çevresinde yaklaşık",
+          "sonra": "günde bir tur dolanır.",
+          "cevap": "27",
+          "ipucu": "Bir ayın günü sayısına yakındır."
+        },
+        {
+          "once": "Güneş’in çapı Dünya’nın çapının yaklaşık",
+          "sonra": "katıdır.",
+          "cevap": "109",
+          "ipucu": "Yüzden büyük bir sayıdır."
+        },
+        {
+          "once": "Gerçek bir olayı anlamak için yapılan basitleştirilmiş temsile",
+          "sonra": "denir.",
+          "cevap": "model",
+          "ipucu": "Gerçeğin kendisi değildir."
+        },
+        {
+          "once": "Model ile gerçek büyüklük arasındaki sabit orana",
+          "sonra": "denir.",
+          "cevap": "ölçek",
+          "ipucu": "Ölçekli modelde kullanılır."
+        }
+      ]
+    },
+    "dogruYanlis": [
+      {
+        "ifade": "Dünya’nın çapı Ay’ın çapının yaklaşık 4 katıdır.",
+        "dogru": true,
+        "aciklama": "Ay’ın çapı Dünya’nın yaklaşık dörtte biridir."
+      },
+      {
+        "ifade": "Dünya’nın içine yaklaşık 50 Ay sığar.",
+        "dogru": true,
+        "aciklama": "Güneş’in içine ise yaklaşık 1,3 milyon Dünya sığar."
+      },
+      {
+        "ifade": "Dünya kendi ekseni etrafında yaklaşık 24 saatte bir tur atar.",
+        "dogru": true,
+        "aciklama": "Bu hareket gece ve gündüzü oluşturur."
+      },
+      {
+        "ifade": "Dünya, Güneş’in çevresinde yaklaşık 27 günde bir tur atar.",
+        "dogru": false,
+        "aciklama": "Dünya Güneş çevresinde yaklaşık 365 gün 6 saatte bir tur atar; 27 gün Ay’ın süresidir."
+      },
+      {
+        "ifade": "Dünya 1 cm çaplı boncukla gösterilirse Güneş yaklaşık 109 cm çaplı olur.",
+        "dogru": true,
+        "aciklama": "Güneş’in çapı Dünya’nın çapının yaklaşık 109 katıdır."
+      },
+      {
+        "ifade": "Modeller gerçeğin kendisidir.",
+        "dogru": false,
+        "aciklama": "Model, gerçeğin basitleştirilmiş temsilidir."
+      },
+      {
+        "ifade": "Ölçekli modelde gök cisimleri arasındaki uzaklıklar boyutlarına göre çok küçüktür.",
+        "dogru": false,
+        "aciklama": "Uzaklıklar boyutlarına göre çok büyüktür."
+      },
+      {
+        "ifade": "Dünya doğudan batıya doğru döner.",
+        "dogru": false,
+        "aciklama": "Dünya batıdan doğuya doğru döner."
+      }
+    ],
+    "eslestirme": [
+      {
+        "sol": "Dünya’nın dönmesi",
+        "sag": "Yaklaşık 24 saat sürer; gece ve gündüzü oluşturur"
+      },
+      {
+        "sol": "Dünya’nın dolanması",
+        "sag": "Güneş’in çevresinde yaklaşık 365 gün 6 saat sürer; yılı oluşturur"
+      },
+      {
+        "sol": "Ay’ın dolanması",
+        "sag": "Dünya’nın çevresinde yaklaşık 27 günde bir tur"
+      },
+      {
+        "sol": "Model",
+        "sag": "Gerçeği anlamak için yapılan basitleştirilmiş temsil"
+      },
+      {
+        "sol": "Ölçek",
+        "sag": "Model ile gerçek büyüklük arasındaki sabit oran"
+      },
+      {
+        "sol": "Yörünge",
+        "sag": "Bir gök cisminin başka bir cismin çevresinde izlediği yol"
+      }
+    ],
+    "acikUclu": []
+  },
+  "5/kuvvet-ve-kuvvetin-olculmesi": {
+    "bosluk": {
+      "kelimeler": [
+        "noktasıdır",
+        "dinamometre",
+        "sıfırı",
+        "itme",
+        "Newton",
+        "büyüklüğünü",
+        "ölçüm"
+      ],
+      "cumleler": [
+        {
+          "once": "Kuvvet, bir cisme uygulanan",
+          "sonra": "veya çekme etkisidir.",
+          "cevap": "itme",
+          "ipucu": "Çekmenin karşıtı."
+        },
+        {
+          "once": "Kuvvetin nitelikleri büyüklük, yön ve uygulama",
+          "sonra": ".",
+          "cevap": "noktasıdır",
+          "ipucu": "Kuvvetin cismin neresine uygulandığını gösterir."
+        },
+        {
+          "once": "Kuvvetin büyüklüğünü ölçen alete",
+          "sonra": "denir.",
+          "cevap": "dinamometre",
+          "ipucu": "İçinde yay bulunur."
+        },
+        {
+          "once": "Kuvvetin birimi",
+          "sonra": "’dur.",
+          "cevap": "Newton",
+          "ipucu": "Sembolü N’dir."
+        },
+        {
+          "once": "Dinamometrede ölçülebilecek en büyük kuvvete",
+          "sonra": "sınırı denir.",
+          "cevap": "ölçüm",
+          "ipucu": "Bu sınır asla aşılmaz."
+        },
+        {
+          "once": "Ölçüme başlamadan önce dinamometre göstergesinin",
+          "sonra": "gösterdiği kontrol edilir.",
+          "cevap": "sıfırı",
+          "ipucu": "Ölçümün başlangıç değeri."
+        },
+        {
+          "once": "Kuvvet ok ile gösterilirken okun uzunluğu kuvvetin",
+          "sonra": "gösterir.",
+          "cevap": "büyüklüğünü",
+          "ipucu": "Ne kadar olduğunu belirtir."
+        }
+      ]
+    },
+    "dogruYanlis": [
+      {
+        "ifade": "Kuvvet bir cismin şeklini değiştirebilir.",
+        "dogru": true,
+        "aciklama": "Yayı germek ve hamuru ezmek buna örnektir."
+      },
+      {
+        "ifade": "Kuvvet yalnızca durgun cisimleri hareket ettirir.",
+        "dogru": false,
+        "aciklama": "Kuvvet hareketli cismin hızını ve yönünü de değiştirebilir, onu durdurabilir."
+      },
+      {
+        "ifade": "Dinamometre kuvveti ölçen bir alettir.",
+        "dogru": true,
+        "aciklama": "Dinamometre kuvvetin büyüklüğünü ölçer."
+      },
+      {
+        "ifade": "Dinamometreye ölçüm sınırından büyük kuvvet uygulanabilir.",
+        "dogru": false,
+        "aciklama": "Ölçüm sınırı aşılırsa yay bozulabilir ve ölçüm güvenilir olmaz."
+      },
+      {
+        "ifade": "Yaklaşık 100 g kütleli cisim dinamometreye asılınca yaklaşık 1 N okunur.",
+        "dogru": true,
+        "aciklama": "100 g kütleli cismin ağırlığı yaklaşık 1 N’dur."
+      },
+      {
+        "ifade": "Kuvvet gösterilirken okun yönü kuvvetin yönünü gösterir.",
+        "dogru": true,
+        "aciklama": "Okun başladığı yer ise uygulama noktasıdır."
+      },
+      {
+        "ifade": "Kuvvetin birimi kilogramdır.",
+        "dogru": false,
+        "aciklama": "Kuvvetin birimi Newton’dur; kilogram kütle birimidir."
+      },
+      {
+        "ifade": "0–5 N’luk dinamometrenin yayı 0–10 N’luk dinamometrenin yayından daha kalındır.",
+        "dogru": false,
+        "aciklama": "0–5 N’luk dinamometrenin yayı daha incedir."
+      }
+    ],
+    "eslestirme": [
+      {
+        "sol": "Kuvvet",
+        "sag": "Cisme uygulanan itme veya çekme etkisi"
+      },
+      {
+        "sol": "Newton (N)",
+        "sag": "Kuvvetin birimi"
+      },
+      {
+        "sol": "Dinamometre",
+        "sag": "Kuvveti ölçen yaylı alet"
+      },
+      {
+        "sol": "Ölçüm sınırı",
+        "sag": "Ölçülebilecek en büyük kuvvet"
+      },
+      {
+        "sol": "Bölme aralığı",
+        "sag": "Skalada iki çizgi arasındaki değer"
+      },
+      {
+        "sol": "Uygulama noktası",
+        "sag": "Kuvvetin cismin hangi noktasına uygulandığı"
+      }
+    ],
+    "acikUclu": []
+  },
+  "5/dinamometre-modeli-tasarlayalim": {
+    "bosluk": {
+      "kelimeler": [
+        "küçük",
+        "güncellemek",
+        "lastik",
+        "bilinen",
+        "0",
+        "askı",
+        "ölçüm"
+      ],
+      "cumleler": [
+        {
+          "once": "Modelde kuvvetle uzayan esnek parça",
+          "sonra": "ya da yaydır.",
+          "cevap": "lastik",
+          "ipucu": "Evde bulunabilen esnek bir malzeme."
+        },
+        {
+          "once": "Modelin sabitlendiği yere",
+          "sonra": "noktası denir.",
+          "cevap": "askı",
+          "ipucu": "Masa kenarı veya çivi olabilir."
+        },
+        {
+          "once": "Hiçbir şey asılı değilken göstergenin yeri ölçeğe",
+          "sonra": "olarak işaretlenir.",
+          "cevap": "0",
+          "ipucu": "Ölçeğin başlangıç değeri."
+        },
+        {
+          "once": "Ölçek hazırlanırken kütlesi",
+          "sonra": "cisimler asılır.",
+          "cevap": "bilinen",
+          "ipucu": "Bu cisimlerin kütlesi önceden bellidir."
+        },
+        {
+          "once": "Ölçeğin ucundaki değer modelin",
+          "sonra": "sınırıdır.",
+          "cevap": "ölçüm",
+          "ipucu": "Ölçülebilecek en büyük kuvveti gösterir."
+        },
+        {
+          "once": "İnce lastik",
+          "sonra": "kuvvetleri ölçmeye uygundur.",
+          "cevap": "küçük",
+          "ipucu": "Kalın lastik ise büyük kuvvetler içindir."
+        },
+        {
+          "once": "Bir modeli yeni kanıta göre",
+          "sonra": "bilimsel çalışmanın bir parçasıdır.",
+          "cevap": "güncellemek",
+          "ipucu": "Modeli geliştirmek anlamına gelir."
+        }
+      ]
+    },
+    "dogruYanlis": [
+      {
+        "ifade": "Esnek parça düzgün uzuyorsa 1 N’luk bölmelerin boyu birbirine eşit çıkar.",
+        "dogru": true,
+        "aciklama": "Yayın uzaması uygulanan kuvvetle birlikte düzgün artar."
+      },
+      {
+        "ifade": "Modelde 100 g kütleli cismin yeri yaklaşık 1 N olarak işaretlenir.",
+        "dogru": true,
+        "aciklama": "200 g için 2 N, 300 g için 3 N işaretlenir."
+      },
+      {
+        "ifade": "Kalın lastik büyük kuvvetleri ölçmeye uygundur.",
+        "dogru": true,
+        "aciklama": "Kalın lastik az uzar; büyük kuvvetleri ölçer."
+      },
+      {
+        "ifade": "Model, gerçek aletin birebir kendisidir.",
+        "dogru": false,
+        "aciklama": "Model basitleştirilmiş bir temsildir ve sınırlılıkları vardır."
+      },
+      {
+        "ifade": "Lastik zamanla gevşeyebilir; bu modelin bir sınırlılığıdır.",
+        "dogru": true,
+        "aciklama": "Uzun süre gerilen lastik kalıcı olarak uzayabilir."
+      },
+      {
+        "ifade": "Ölçek hazırlarken bilinen kütle kullanmak gerekmez.",
+        "dogru": false,
+        "aciklama": "Ölçeği oluştururken bilinen kuvvetler kullanılır."
+      },
+      {
+        "ifade": "Bilimsel modeller hiçbir zaman test edilip geliştirilmez.",
+        "dogru": false,
+        "aciklama": "Bilimsel modeller test edilir ve geliştirilir."
+      },
+      {
+        "ifade": "Lastik çok uzayıp ölçeğin dışına çıkıyorsa daha ince lastik kullanılmalıdır.",
+        "dogru": false,
+        "aciklama": "Daha kalın, yani daha az uzayan bir lastik kullanılmalıdır."
+      }
+    ],
+    "eslestirme": [
+      {
+        "sol": "Askı noktası",
+        "sag": "Modelin sabitlendiği yer"
+      },
+      {
+        "sol": "Esnek parça",
+        "sag": "Kuvvetle uzayan lastik ya da yay"
+      },
+      {
+        "sol": "Gösterge",
+        "sag": "Uzamayı gösteren işaret"
+      },
+      {
+        "sol": "Ölçek",
+        "sag": "Göstergenin yanına konan karton ya da cetvel"
+      },
+      {
+        "sol": "Sıfır noktası",
+        "sag": "Hiçbir şey asılı değilken göstergenin yeri"
+      },
+      {
+        "sol": "Ölçüm sınırı",
+        "sag": "Ölçeğin ucundaki en büyük değer"
+      }
+    ],
+    "acikUclu": []
+  },
+  "5/surtunme-kuvveti": {
+    "bosluk": {
+      "kelimeler": [
+        "pürüzlü",
+        "su direnci",
+        "sürtünme",
+        "zıt",
+        "artırır",
+        "ısı",
+        "hava direnci"
+      ],
+      "cumleler": [
+        {
+          "once": "Birbirine temas eden yüzeyler arasında hareketi engelleyen kuvvete",
+          "sonra": "kuvveti denir.",
+          "cevap": "sürtünme",
+          "ipucu": "Buzda kayarken az, halıda çok hissedilir."
+        },
+        {
+          "once": "Sürtünme kuvveti hareketin yönüne",
+          "sonra": "yöndedir.",
+          "cevap": "zıt",
+          "ipucu": "Hareketi engellediği için ters yöndedir."
+        },
+        {
+          "once": "Ellerimizi birbirine sürttüğümüzde ısındığımız için sürtünme",
+          "sonra": "oluşturur.",
+          "cevap": "ısı",
+          "ipucu": "Ellerimizde hissederiz."
+        },
+        {
+          "once": "Yüzey ne kadar",
+          "sonra": "ise sürtünme kuvveti o kadar büyüktür.",
+          "cevap": "pürüzlü",
+          "ipucu": "Zımpara kâğıdı buna örnektir."
+        },
+        {
+          "once": "Havada hareket eden cisme uygulanan sürtünme kuvvetine",
+          "sonra": "denir.",
+          "cevap": "hava direnci",
+          "ipucu": "Düşen yaprak ve paraşütçüye etki eder."
+        },
+        {
+          "once": "Su içinde hareket eden cisme uygulanan sürtünme kuvvetine",
+          "sonra": "denir.",
+          "cevap": "su direnci",
+          "ipucu": "Yüzücü ve gemiye etki eder."
+        },
+        {
+          "once": "Paraşüt geniş yüzeyi sayesinde hava direncini",
+          "sonra": "; böylece iniş yavaşlar.",
+          "cevap": "artırır",
+          "ipucu": "Azaltmanın karşıtı."
+        }
+      ]
+    },
+    "dogruYanlis": [
+      {
+        "ifade": "Sürtünme kuvveti hareketin yönündedir.",
+        "dogru": false,
+        "aciklama": "Sürtünme kuvveti hareketin yönüne zıttır."
+      },
+      {
+        "ifade": "Buzda sürtünme, zımpara kâğıdındakinden daha azdır.",
+        "dogru": true,
+        "aciklama": "Buz az pürüzlüdür; zımpara kâğıdı çok pürüzlüdür."
+      },
+      {
+        "ifade": "Su ve hava direnci de bir çeşit sürtünme kuvvetidir.",
+        "dogru": true,
+        "aciklama": "Sıvı ve gaz ortamlar da hareket eden cisme zıt yönde kuvvet uygular."
+      },
+      {
+        "ifade": "Sürtünme her zaman zararlıdır.",
+        "dogru": false,
+        "aciklama": "Yürürken ayağımızın kaymaması gibi yararlı durumları da vardır."
+      },
+      {
+        "ifade": "Yağlama sürtünmeyi azaltır.",
+        "dogru": true,
+        "aciklama": "Azaltmak için yağlama, rulman ve cilalama kullanılır."
+      },
+      {
+        "ifade": "Araç frenlerinin tekerleği durdurması sürtünmenin yararlı olduğu bir durumdur.",
+        "dogru": true,
+        "aciklama": "Fren, sürtünme kuvvetiyle çalışır."
+      },
+      {
+        "ifade": "Ortamla temas eden yüzey genişledikçe direnç azalır.",
+        "dogru": false,
+        "aciklama": "Yüzey genişledikçe direnç artar."
+      },
+      {
+        "ifade": "Sürtünme yalnızca katı yüzeyler arasında olur.",
+        "dogru": false,
+        "aciklama": "Sıvı ve gaz ortamlarda da sürtünme vardır."
+      }
+    ],
+    "eslestirme": [
+      {
+        "sol": "Sürtünme kuvveti",
+        "sag": "Temas eden yüzeyler arasında hareketi engelleyen kuvvet"
+      },
+      {
+        "sol": "Pürüzlü yüzey",
+        "sag": "Sürtünmenin büyük olduğu yüzey"
+      },
+      {
+        "sol": "Su direnci",
+        "sag": "Suda hareket eden cisme uygulanan sürtünme kuvveti"
+      },
+      {
+        "sol": "Hava direnci",
+        "sag": "Havada hareket eden cisme uygulanan sürtünme kuvveti"
+      },
+      {
+        "sol": "Genelleme",
+        "sag": "Birçok örnekteki ortak durumdan ulaşılan genel sonuç"
+      },
+      {
+        "sol": "Yağlama",
+        "sag": "Sürtünmeyi azaltmak için kullanılan bir yöntem"
+      }
+    ],
+    "acikUclu": []
+  },
+  "5/bitki-ve-hayvan-hucreleri": {
+    "bosluk": {
+      "kelimeler": [
+        "Robert Hooke",
+        "mitokondri",
+        "organel",
+        "kloroplast",
+        "hücre duvarı",
+        "görev",
+        "çekirdektir"
+      ],
+      "cumleler": [
+        {
+          "once": "Hücre, canlıların yapı ve",
+          "sonra": "birimidir.",
+          "cevap": "görev",
+          "ipucu": "Yapı ile birlikte söylenir."
+        },
+        {
+          "once": "Hücreyi ilk kez 1665’te mikroskopla mantar parçasını inceleyen",
+          "sonra": "gördü.",
+          "cevap": "Robert Hooke",
+          "ipucu": "“Cell” adını o verdi."
+        },
+        {
+          "once": "Hücrenin yönetim merkezi",
+          "sonra": ".",
+          "cevap": "çekirdektir",
+          "ipucu": "Hücrenin tüm etkinliklerini yönetir."
+        },
+        {
+          "once": "Besinlerden hücrenin ihtiyacı olan enerjiyi",
+          "sonra": "sağlar.",
+          "cevap": "mitokondri",
+          "ipucu": "Enerji sağlayan organeldir."
+        },
+        {
+          "once": "Bitki hücresinde sert ve esnek olmayan",
+          "sonra": "şekil verir ve hücreyi korur.",
+          "cevap": "hücre duvarı",
+          "ipucu": "Hücre zarının dışında bulunur."
+        },
+        {
+          "once": "Fotosentez",
+          "sonra": "organelinde yapılır.",
+          "cevap": "kloroplast",
+          "ipucu": "İçinde klorofil bulunur."
+        },
+        {
+          "once": "Hücre içindeki küçük görevli yapılara",
+          "sonra": "denir.",
+          "cevap": "organel",
+          "ipucu": "Mitokondri ve kloroplast bunlara örnektir."
+        }
+      ]
+    },
+    "dogruYanlis": [
+      {
+        "ifade": "Bitki ve hayvan hücrelerinin ikisinde de çekirdek vardır.",
+        "dogru": true,
+        "aciklama": "İkisinde de zar, sitoplazma, çekirdek ve mitokondri bulunur."
+      },
+      {
+        "ifade": "Hücre duvarı hayvan hücresinde bulunur.",
+        "dogru": false,
+        "aciklama": "Hücre duvarı bitki hücresine özgüdür."
+      },
+      {
+        "ifade": "Kloroplast bitki hücrelerinde bulunur.",
+        "dogru": true,
+        "aciklama": "Kloroplast fotosentez yapılan organeldir."
+      },
+      {
+        "ifade": "Hücreler çıplak gözle kolayca görülür.",
+        "dogru": false,
+        "aciklama": "Hücreler çok küçüktür; mikroskopla görülür."
+      },
+      {
+        "ifade": "Bakteri ve amip tek hücreli canlılardır.",
+        "dogru": true,
+        "aciklama": "Vücutları tek hücreden oluşur."
+      },
+      {
+        "ifade": "Hayvan hücresinde genellikle büyük bir koful bulunur.",
+        "dogru": false,
+        "aciklama": "Büyük koful bitki hücresine özgüdür; hayvan hücresinde yok ya da küçüktür."
+      },
+      {
+        "ifade": "Hücre zarı hücreye madde giriş çıkışını kontrol eder.",
+        "dogru": true,
+        "aciklama": "Hücre zarı hücreyi çevreler."
+      },
+      {
+        "ifade": "Mitokondri fotosentez yapar.",
+        "dogru": false,
+        "aciklama": "Mitokondri enerji sağlar; fotosentez kloroplastta yapılır."
+      }
+    ],
+    "eslestirme": [
+      {
+        "sol": "Hücre zarı",
+        "sag": "Hücreyi çevreler; madde giriş çıkışını kontrol eder"
+      },
+      {
+        "sol": "Sitoplazma",
+        "sag": "Zar ile çekirdek arasındaki jel kıvamlı sıvı"
+      },
+      {
+        "sol": "Çekirdek",
+        "sag": "Hücrenin yönetim merkezi"
+      },
+      {
+        "sol": "Mitokondri",
+        "sag": "Hücrenin ihtiyacı olan enerjiyi sağlayan organel"
+      },
+      {
+        "sol": "Kloroplast",
+        "sag": "İçinde klorofil bulunan, fotosentez yapılan organel"
+      },
+      {
+        "sol": "Koful",
+        "sag": "Su ve çeşitli maddeleri depolayan yapı"
+      }
+    ],
+    "acikUclu": []
+  },
+  "5/hucreden-organizmaya": {
+    "bosluk": {
+      "kelimeler": [
+        "doku",
+        "organ sistemi",
+        "yoktur",
+        "iş bölümü",
+        "organizma",
+        "organ",
+        "hücredir"
+      ],
+      "cumleler": [
+        {
+          "once": "Aynı yapı ve görevdeki hücrelerin bir araya gelmesiyle",
+          "sonra": "oluşur.",
+          "cevap": "doku",
+          "ipucu": "Kas dokusu bir örnektir."
+        },
+        {
+          "once": "Farklı dokuların bir araya gelerek belirli bir görevi yapmasıyla",
+          "sonra": "oluşur.",
+          "cevap": "organ",
+          "ipucu": "Kalp ve mide örnektir."
+        },
+        {
+          "once": "Birlikte çalışan organların oluşturduğu gruba",
+          "sonra": "denir.",
+          "cevap": "organ sistemi",
+          "ipucu": "Sindirim sistemi bir örnektir."
+        },
+        {
+          "once": "Tüm sistemlerin birlikte çalıştığı bütün canlıya",
+          "sonra": "denir.",
+          "cevap": "organizma",
+          "ipucu": "İnsan, kedi ve çiçek örnektir."
+        },
+        {
+          "once": "Canlının yapı ve görev birimi",
+          "sonra": ".",
+          "cevap": "hücredir",
+          "ipucu": "Sıralamanın ilk basamağıdır."
+        },
+        {
+          "once": "Amip gibi tek hücreli canlılarda doku ve organ basamakları",
+          "sonra": ".",
+          "cevap": "yoktur",
+          "ipucu": "Tüm işlevleri tek hücre yapar."
+        },
+        {
+          "once": "Hücreler",
+          "sonra": "yapar; her doku ayrı bir iş yapar.",
+          "cevap": "iş bölümü",
+          "ipucu": "Görevlerin paylaşılması."
+        }
+      ]
+    },
+    "dogruYanlis": [
+      {
+        "ifade": "Doku, benzer hücrelerin bir araya gelmesiyle oluşur.",
+        "dogru": true,
+        "aciklama": "Dokular aynı yapı ve görevdeki hücrelerden oluşur."
+      },
+      {
+        "ifade": "Organlar farklı dokulardan oluşur.",
+        "dogru": true,
+        "aciklama": "Organlar farklı dokuların bir araya gelmesiyle oluşur."
+      },
+      {
+        "ifade": "Doğru sıralama: hücre, organ, doku, organ sistemi, organizmadır.",
+        "dogru": false,
+        "aciklama": "Doğru sıralama hücre, doku, organ, organ sistemi, organizmadır."
+      },
+      {
+        "ifade": "Kalp bir organdır.",
+        "dogru": true,
+        "aciklama": "Kalp, mide ve akciğer organlara örnektir."
+      },
+      {
+        "ifade": "Sindirim sistemi bir organ sistemidir.",
+        "dogru": true,
+        "aciklama": "Dolaşım sistemi de bir organ sistemidir."
+      },
+      {
+        "ifade": "Amip, organ sistemlerinden oluşan bir organizmadır.",
+        "dogru": false,
+        "aciklama": "Amip tek hücrelidir; doku, organ ve sistem basamakları yoktur."
+      },
+      {
+        "ifade": "Vücutta bir parça aksarsa diğer parçalar hiç etkilenmez.",
+        "dogru": false,
+        "aciklama": "Bir parça aksarsa tüm vücut etkilenebilir."
+      },
+      {
+        "ifade": "Bitkilerde organ bulunmaz.",
+        "dogru": false,
+        "aciklama": "Yaprak, kök ve gövde bitkinin organlarıdır."
+      }
+    ],
+    "eslestirme": [
+      {
+        "sol": "Hücre",
+        "sag": "Canlının yapı ve görev birimi"
+      },
+      {
+        "sol": "Doku",
+        "sag": "Aynı yapı ve görevdeki hücrelerin oluşturduğu topluluk"
+      },
+      {
+        "sol": "Organ",
+        "sag": "Farklı dokulardan oluşup belirli bir görevi yapan yapı"
+      },
+      {
+        "sol": "Organ sistemi",
+        "sag": "Birlikte çalışan organların oluşturduğu grup"
+      },
+      {
+        "sol": "Organizma",
+        "sag": "Tüm sistemlerin birlikte çalıştığı bütün canlı"
+      },
+      {
+        "sol": "Tek hücreli",
+        "sag": "Vücudu yalnızca tek hücreden oluşan canlı"
+      }
+    ],
+    "acikUclu": []
+  },
+  "5/destek-ve-hareket-sistemi": {
+    "bosluk": {
+      "kelimeler": [
+        "206",
+        "çeker",
+        "kaslardan",
+        "pazı",
+        "eklem",
+        "tendon",
+        "kıkırdak"
+      ],
+      "cumleler": [
+        {
+          "once": "Destek ve hareket sistemi iskelet, eklemler ve",
+          "sonra": "oluşur.",
+          "cevap": "kaslardan",
+          "ipucu": "Kemikleri hareket ettirir."
+        },
+        {
+          "once": "Yetişkin bir insanda yaklaşık",
+          "sonra": "kemik bulunur.",
+          "cevap": "206",
+          "ipucu": "Üç basamaklı bir sayıdır."
+        },
+        {
+          "once": "İki ya da daha fazla kemiğin birleştiği yere",
+          "sonra": "denir.",
+          "cevap": "eklem",
+          "ipucu": "Diz ve dirsek buna örnektir."
+        },
+        {
+          "once": "Kaslar kemiklere",
+          "sonra": "adı verilen yapılarla bağlanır.",
+          "cevap": "tendon",
+          "ipucu": "Kası kemiğe bağlayan yapı."
+        },
+        {
+          "once": "Kemik uçlarını kaplayıp sürtünmeyi azaltan yapıya",
+          "sonra": "denir.",
+          "cevap": "kıkırdak",
+          "ipucu": "Kemikleri darbelerden de korur."
+        },
+        {
+          "once": "Kaslar kasılıp gevşeyerek kemikleri hareket ettirir; yalnızca",
+          "sonra": "ve itemez.",
+          "cevap": "çeker",
+          "ipucu": "İtmenin karşıtı."
+        },
+        {
+          "once": "Kol bükülürken",
+          "sonra": "kası kasılır.",
+          "cevap": "pazı",
+          "ipucu": "Kolun ön tarafındaki kastır."
+        }
+      ]
+    },
+    "dogruYanlis": [
+      {
+        "ifade": "Kafatası iç organlardan beyni korur.",
+        "dogru": true,
+        "aciklama": "Kafatası yassı bir kemiktir ve beyni korur."
+      },
+      {
+        "ifade": "Diz oynar eklemdir.",
+        "dogru": true,
+        "aciklama": "Diz, dirsek ve omuz çok yönlü hareket eder."
+      },
+      {
+        "ifade": "Omurlar yarı oynar eklemlerle birleşir.",
+        "dogru": true,
+        "aciklama": "Yarı oynar eklemler az hareket eder."
+      },
+      {
+        "ifade": "Kaslar hem iter hem çeker.",
+        "dogru": false,
+        "aciklama": "Kaslar yalnızca çeker; bu yüzden zıt çiftler hâlinde çalışır."
+      },
+      {
+        "ifade": "Kalp kası isteğimizle çalışır.",
+        "dogru": false,
+        "aciklama": "Kalp ve bağırsak kasları isteğimiz dışında çalışır."
+      },
+      {
+        "ifade": "Kaburgalar yassı kemiklerdir.",
+        "dogru": true,
+        "aciklama": "Kaburgalar kalp ve akciğerleri korur."
+      },
+      {
+        "ifade": "Kafatası kemikleri oynar eklemle bağlıdır.",
+        "dogru": false,
+        "aciklama": "Kafatası kemikleri oynamaz eklemle bağlıdır."
+      },
+      {
+        "ifade": "Yetişkinlerde kemik sayısı yeni doğan bebeklerden fazladır.",
+        "dogru": false,
+        "aciklama": "Bebeklerde yaklaşık 300 kemik vardır; büyürken bazıları birleşir."
+      }
+    ],
+    "eslestirme": [
+      {
+        "sol": "İskelet",
+        "sag": "Vücuda şekil veren ve onu ayakta tutan kemikler bütünü"
+      },
+      {
+        "sol": "Eklem",
+        "sag": "İki ya da daha fazla kemiğin birleştiği yer"
+      },
+      {
+        "sol": "Kas",
+        "sag": "Kasılıp gevşeyerek kemikleri hareket ettiren yapı"
+      },
+      {
+        "sol": "Tendon",
+        "sag": "Kasları kemiklere bağlayan yapı"
+      },
+      {
+        "sol": "Kıkırdak",
+        "sag": "Kemik uçlarını kaplayıp sürtünmeyi azaltan yapı"
+      },
+      {
+        "sol": "Oynamaz eklem",
+        "sag": "Hareket etmeyen eklem türü"
+      }
+    ],
+    "acikUclu": []
+  },
+  "5/destek-ve-hareket-sistemi-sagligi": {
+    "bosluk": {
+      "kelimeler": [
+        "iki",
+        "alçı",
+        "ısınma",
+        "Protein",
+        "sert",
+        "D",
+        "112"
+      ],
+      "cumleler": [
+        {
+          "once": "Kalsiyum kemikleri",
+          "sonra": "tutar.",
+          "cevap": "sert",
+          "ipucu": "Süt ve yoğurt bu madde bakımından zengindir."
+        },
+        {
+          "once": "",
+          "sonra": "vitamini kalsiyumun kemiklere yerleşmesine yardım eder.",
+          "cevap": "D",
+          "ipucu": "Güneş ışığıyla da üretilir."
+        },
+        {
+          "once": "",
+          "sonra": "kaslar için gereklidir.",
+          "cevap": "Protein",
+          "ipucu": "Et, yumurta ve baklagillerde bulunur."
+        },
+        {
+          "once": "Spora başlamadan önce",
+          "sonra": "hareketleri yapmak kas yaralanmalarını azaltır.",
+          "cevap": "ısınma",
+          "ipucu": "Sporun öncesinde yapılır."
+        },
+        {
+          "once": "Okul çantası",
+          "sonra": "omuza asılarak taşınmalıdır.",
+          "cevap": "iki",
+          "ipucu": "Tek omuzun karşıtı değil, sayısı."
+        },
+        {
+          "once": "Kemik kırığından şüphelenince yaralı hareket ettirilmez ve hemen",
+          "sonra": "aranır.",
+          "cevap": "112",
+          "ipucu": "Acil yardım numarasıdır."
+        },
+        {
+          "once": "Kırık kemikler doktor tarafından",
+          "sonra": "veya atel ile sabitlenir.",
+          "cevap": "alçı",
+          "ipucu": "Kırık bacağa yapılır."
+        }
+      ]
+    },
+    "dogruYanlis": [
+      {
+        "ifade": "Süt, yoğurt ve peynir kalsiyumdan zengindir.",
+        "dogru": true,
+        "aciklama": "Kalsiyum kemikleri sert tutar."
+      },
+      {
+        "ifade": "Uzun süre ekran başında oturmak kasları güçlendirir.",
+        "dogru": false,
+        "aciklama": "Hareketsiz yaşam kasları zayıflatır."
+      },
+      {
+        "ifade": "Bisiklette kask, dizlik ve dirseklik kemik ve eklemleri korur.",
+        "dogru": true,
+        "aciklama": "Koruyucu ekipman kullanılmalıdır."
+      },
+      {
+        "ifade": "Ağır çantayı tek omuzda taşımak omurgayı korur.",
+        "dogru": false,
+        "aciklama": "Çanta iki omuza asılmalı ve çok ağır olmamalıdır."
+      },
+      {
+        "ifade": "Güneş ışığı D vitamini üretimine yardım eder.",
+        "dogru": true,
+        "aciklama": "D vitamini kalsiyumun kemiklere yerleşmesine yardım eder."
+      },
+      {
+        "ifade": "Eğilip yük kaldırırken belden güç almak gerekir.",
+        "dogru": false,
+        "aciklama": "Dizler bükülür ve bacaklardan güç alınır."
+      },
+      {
+        "ifade": "Düzenli egzersiz kemik ve kasları güçlendirir.",
+        "dogru": true,
+        "aciklama": "Yürüyüş, koşu ve yüzme bunlara örnektir."
+      },
+      {
+        "ifade": "Burkulmada zorlayarak hareket etmeye devam etmek gerekir.",
+        "dogru": false,
+        "aciklama": "Burkulma ve incinmelerde zorlamadan dinlenmek gerekir."
+      }
+    ],
+    "eslestirme": [
+      {
+        "sol": "Kalsiyum",
+        "sag": "Kemikleri sert tutar"
+      },
+      {
+        "sol": "D vitamini",
+        "sag": "Kalsiyumun kemiklere yerleşmesine yardım eder"
+      },
+      {
+        "sol": "Protein",
+        "sag": "Kaslar için gerekli besin öğesi"
+      },
+      {
+        "sol": "Isınma",
+        "sag": "Spordan önce yapılır; kas yaralanmalarını azaltır"
+      },
+      {
+        "sol": "Alçı",
+        "sag": "Kırık kemiği sabit tutmak için yapılır"
+      },
+      {
+        "sol": "Omurga eğriliği",
+        "sag": "Yanlış oturma ve ağır yük taşımayla oluşabilir"
+      }
+    ],
+    "acikUclu": []
+  },
+  "5/isigin-yayilmasi": {
+    "bosluk": {
+      "kelimeler": [
+        "doğal",
+        "görmemizi",
+        "ışın",
+        "modellenir",
+        "doğrusal",
+        "gölge",
+        "yapay"
+      ],
+      "cumleler": [
+        {
+          "once": "Işık, çevremizdeki cisimleri",
+          "sonra": "sağlar.",
+          "cevap": "görmemizi",
+          "ipucu": "Gözümüzle ilgilidir."
+        },
+        {
+          "once": "Güneş",
+          "sonra": "ışık kaynağıdır.",
+          "cevap": "doğal",
+          "ipucu": "İnsan yapımı değildir."
+        },
+        {
+          "once": "Ampul",
+          "sonra": "ışık kaynağıdır.",
+          "cevap": "yapay",
+          "ipucu": "İnsan yapımıdır."
+        },
+        {
+          "once": "Işık, saydam ve aynı özellikteki ortamda",
+          "sonra": "yollar boyunca yayılır.",
+          "cevap": "doğrusal",
+          "ipucu": "Eğri değil."
+        },
+        {
+          "once": "Işığın yönünü gösteren oklarla yapılan çizimlere",
+          "sonra": "çizimi denir.",
+          "cevap": "ışın",
+          "ipucu": "Işığın ilerleyişini gösterir."
+        },
+        {
+          "once": "Işığın önüne opak bir cisim konulunca ışığın ulaşamadığı bölgede",
+          "sonra": "oluşabilir.",
+          "cevap": "gölge",
+          "ipucu": "Işığın doğrusal yayılmasının sonucudur."
+        },
+        {
+          "once": "Işık ışınları düz çizgilerle",
+          "sonra": ".",
+          "cevap": "modellenir",
+          "ipucu": "Işığın yayılışı bu şekilde temsil edilir."
+        }
+      ]
+    },
+    "dogruYanlis": [
+      {
+        "ifade": "Güneş doğal bir ışık kaynağıdır.",
+        "dogru": true,
+        "aciklama": "Güneş doğal, ampul yapay ışık kaynağıdır."
+      },
+      {
+        "ifade": "Ampul doğal bir ışık kaynağıdır.",
+        "dogru": false,
+        "aciklama": "Ampul yapay ışık kaynağıdır."
+      },
+      {
+        "ifade": "Işık saydam ve aynı özellikteki ortamda doğrusal yayılır.",
+        "dogru": true,
+        "aciklama": "Işık doğrusal yollar boyunca ilerler."
+      },
+      {
+        "ifade": "Işık eğri yollar boyunca yayılır.",
+        "dogru": false,
+        "aciklama": "Işık doğrusal yollar boyunca yayılır."
+      },
+      {
+        "ifade": "Işın çizimlerinde ışığın yönü okla gösterilir.",
+        "dogru": true,
+        "aciklama": "Oklar ışığın yönünü belirtir."
+      },
+      {
+        "ifade": "Işık, çevremizdeki cisimleri görmemizi sağlar.",
+        "dogru": true,
+        "aciklama": "Işık sayesinde cisimleri görürüz."
+      },
+      {
+        "ifade": "Gölge oluşumunun ışığın doğrusal yayılmasıyla ilgisi yoktur.",
+        "dogru": false,
+        "aciklama": "Gölge oluşumu ışığın doğrusal yayılmasıyla açıklanır."
+      },
+      {
+        "ifade": "Işık ışınları kıvrımlı çizgilerle modellenir.",
+        "dogru": false,
+        "aciklama": "Işık ışınları düz çizgilerle modellenir."
+      }
+    ],
+    "eslestirme": [
+      {
+        "sol": "Doğal ışık kaynağı",
+        "sag": "Güneş gibi insan yapımı olmayan kaynak"
+      },
+      {
+        "sol": "Yapay ışık kaynağı",
+        "sag": "Ampul gibi insan yapımı kaynak"
+      },
+      {
+        "sol": "Işın çizimi",
+        "sag": "Işığın yönünü gösteren oklarla yapılan çizim"
+      },
+      {
+        "sol": "Doğrusal yayılma",
+        "sag": "Işığın düz yollar boyunca ilerlemesi"
+      },
+      {
+        "sol": "Gölge",
+        "sag": "Opak cismin arkasında ışığın ulaşamadığı bölge"
+      },
+      {
+        "sol": "Işık",
+        "sag": "Çevremizdeki cisimleri görmemizi sağlar"
+      }
+    ],
+    "acikUclu": []
+  },
+  "5/isik-ve-golge": {
+    "bosluk": {
+      "kelimeler": [
+        "opak",
+        "Yağlı kâğıt",
+        "net",
+        "yarı",
+        "gölge",
+        "ekrandan",
+        "saydam"
+      ],
+      "cumleler": [
+        {
+          "once": "Işığın büyük bölümünü geçiren maddelere",
+          "sonra": "madde denir.",
+          "cevap": "saydam",
+          "ipucu": "Temiz cam bir örnektir."
+        },
+        {
+          "once": "Buzlu cam ışığın yalnızca bir bölümünü geçirdiği için",
+          "sonra": "saydam maddedir.",
+          "cevap": "yarı",
+          "ipucu": "“Tam” sözcüğünün karşıtı gibi düşün."
+        },
+        {
+          "once": "Karton ışığı hiç geçirmediği için",
+          "sonra": "bir maddedir.",
+          "cevap": "opak",
+          "ipucu": "Tahta ve metal de böyledir."
+        },
+        {
+          "once": "Işığın ulaşamadığı bölgede oluşan koyu alana",
+          "sonra": "denir.",
+          "cevap": "gölge",
+          "ipucu": "Opak cismin arkasında oluşur."
+        },
+        {
+          "once": "Gölge düzeneği ışık kaynağı, opak cisim ve",
+          "sonra": "oluşur.",
+          "cevap": "ekrandan",
+          "ipucu": "Gölgenin düştüğü yerdir."
+        },
+        {
+          "once": "Temiz su ışığın büyük bölümünü geçirdiği için arkasındaki cisimler genellikle",
+          "sonra": "görülür.",
+          "cevap": "net",
+          "ipucu": "Bulanık değil."
+        },
+        {
+          "once": "",
+          "sonra": "yarı saydam maddeye örnektir.",
+          "cevap": "Yağlı kâğıt",
+          "ipucu": "Mutfakta kullanılır."
+        }
+      ]
+    },
+    "dogruYanlis": [
+      {
+        "ifade": "Temiz cam saydam bir maddedir.",
+        "dogru": true,
+        "aciklama": "Temiz cam ışığın büyük bölümünü geçirir."
+      },
+      {
+        "ifade": "Karton ışığı geçirir.",
+        "dogru": false,
+        "aciklama": "Karton opaktır; ışığı geçirmez."
+      },
+      {
+        "ifade": "Buzlu cam ışığın bir bölümünü geçirir.",
+        "dogru": true,
+        "aciklama": "Buzlu cam yarı saydam bir maddedir."
+      },
+      {
+        "ifade": "Opak bir cismin arkasında ışığın ulaşamadığı bölgede gölge oluşabilir.",
+        "dogru": true,
+        "aciklama": "Işık doğrusal yayıldığı için gölge oluşur."
+      },
+      {
+        "ifade": "Gölge düzeneği ışık kaynağı, opak cisim ve ekrandan oluşur.",
+        "dogru": true,
+        "aciklama": "Ekran gölgenin düştüğü yerdir."
+      },
+      {
+        "ifade": "Metal yarı saydam bir maddedir.",
+        "dogru": false,
+        "aciklama": "Metal opaktır; ışığı geçirmez."
+      },
+      {
+        "ifade": "Opak maddeler ışığı tamamen geçirir.",
+        "dogru": false,
+        "aciklama": "Opak maddeler ışığı geçirmez."
+      },
+      {
+        "ifade": "Saydam maddelerin arkasındaki cisimler hiç görülemez.",
+        "dogru": false,
+        "aciklama": "Saydam maddelerin arkasındaki cisimler genellikle net görülür."
+      }
+    ],
+    "eslestirme": [
+      {
+        "sol": "Saydam madde",
+        "sag": "Işığın büyük bölümünü geçirir; temiz cam gibi"
+      },
+      {
+        "sol": "Yarı saydam madde",
+        "sag": "Işığın yalnızca bir bölümünü geçirir; buzlu cam gibi"
+      },
+      {
+        "sol": "Opak madde",
+        "sag": "Işığı geçirmez; tahta ve metal gibi"
+      },
+      {
+        "sol": "Gölge",
+        "sag": "Işığın ulaşamadığı koyu bölge"
+      },
+      {
+        "sol": "Ekran",
+        "sag": "Gölge düzeneğinde gölgenin düştüğü yer"
+      },
+      {
+        "sol": "Işık kaynağı",
+        "sag": "Gölge düzeneğinde ışığı veren parça"
+      }
+    ],
+    "acikUclu": []
+  }
+}
