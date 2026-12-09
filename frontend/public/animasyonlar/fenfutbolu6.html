@@ -97,6 +97,7 @@ canvas{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:20px
 .unit-picker .all-units span{background:#173d77;border-color:#8db8ff;color:#fff;font-weight:800}
 .unit-picker .all-units input:checked+span{background:#ffd23f;border-color:#ffd23f;color:#2b1700}
 .unit-help{font-size:.82rem;color:#b9c9e7;margin:0 0 12px}
+.weather-picker{margin:12px 0 16px;padding:12px;border:1px solid #5a96ff55;border-radius:16px;background:#06112c99}.weather-picker>b{display:block;margin-bottom:8px;color:#ffd23f}.weather-picker .opts2{margin:0}.weather-picker .opts2 span{min-width:112px}
 .big{font:inherit;font-weight:800;font-size:1.15rem;color:#fff;border:0;border-radius:14px;padding:.8em 2.2em;cursor:pointer;background:linear-gradient(#2ecf62,#13873b)}
 .big:hover{filter:brightness(1.12)}
 .trophy{font-size:3.4rem;margin:.1em 0}
@@ -164,6 +165,11 @@ html.embedded .modal{max-height:none}
       <label><input type="checkbox" name="u" value="7" checked><span>7. Ünite</span></label>
     </div>
     <p class="unit-help">İstediğin üniteleri birlikte seçebilirsin. Örneğin 1, 4, 2 ve 6. üniteleri işaretleyebilirsin.</p>
+    <div class="weather-picker"><b>🌦️ Hava durumunu seç</b><div class="opts2" role="group" aria-label="Hava durumu seçimi">
+      <label><input type="radio" name="weather" value="sunny" checked><span>☀️ Güneşli</span></label>
+      <label><input type="radio" name="weather" value="rainy"><span>🌧️ Yağmurlu</span></label>
+      <label><input type="radio" name="weather" value="snowy"><span>❄️ Karlı</span></label>
+    </div></div>
     <button class="big" id="bBegin">Maçı başlat ▶</button>
   </div>
 </div>
@@ -389,6 +395,7 @@ const sfx = {
 let st, pool = [], pi = 0, selectedUnits = [1,2,3,4,5,6,7], roundTimer = null, shotTimer = null, particles = [], banner = null;
 const stats = () => [{ ok: 0, bad: 0 }, { ok: 0, bad: 0 }];
 let G;  // oyun durumu
+let selectedWeather = "sunny"; // maç boyunca sabit kalan hava durumu
 
 function resetMatch() {
   clearTimeout(roundTimer); clearTimeout(shotTimer);
@@ -544,9 +551,12 @@ function endMatch() {
 const crowd = Array.from({ length: 420 }, () => ({ x: rnd(0, CW), y: rnd(8, 150), c: ["#d71920", "#74c0fc", "#fff", "#ffd23f", "#2ecf62", "#8a63d2"][Math.floor(Math.random() * 6)], ph: rnd(0, 6.3) }));
 
 function drawBackground(t) {
-  // gökyüzü / tribün
+  // seçilen hava durumuna göre gökyüzü
   const g = ctx.createLinearGradient(0, 0, 0, GOAL.line);
-  g.addColorStop(0, "#0a1230"); g.addColorStop(1, "#14305a"); ctx.fillStyle = g; ctx.fillRect(0, 0, CW, GOAL.line);
+  if (selectedWeather === "sunny") { g.addColorStop(0, "#397fc0"); g.addColorStop(1, "#b7dff5"); }
+  else if (selectedWeather === "rainy") { g.addColorStop(0, "#26364d"); g.addColorStop(1, "#64798d"); }
+  else { g.addColorStop(0, "#829db5"); g.addColorStop(1, "#dce8f2"); }
+  ctx.fillStyle = g; ctx.fillRect(0, 0, CW, GOAL.line);
   ctx.fillStyle = "#0c1a38"; ctx.fillRect(0, 0, CW, 160);
   crowd.forEach(c => { const b = 0.5 + 0.5 * Math.sin(t * 3 + c.ph); ctx.globalAlpha = 0.35 + 0.45 * b; ctx.fillStyle = c.c; ctx.fillRect(c.x, c.y - (b > .8 ? 2 : 0), 5, 7); });
   ctx.globalAlpha = 1;
@@ -554,9 +564,16 @@ function drawBackground(t) {
   ctx.fillStyle = "#16335f"; ctx.fillRect(0, 150, CW, 18);
   ctx.fillStyle = "#cfe4ff"; ctx.font = "bold 11px system-ui"; ctx.textAlign = "left";
   for (let x = 10; x < CW; x += 160) ctx.fillText("FEN BİLİMLERİ", x, 163);
-  // çim
+  // hava durumuna göre saha zemini
   const gr = ctx.createLinearGradient(0, GOAL.line - 140, 0, CH);
-  gr.addColorStop(0, "#1c7a3e"); gr.addColorStop(1, "#0e5a2a"); ctx.fillStyle = gr; ctx.fillRect(0, 168, CW, CH - 168);
+  if (selectedWeather === "snowy") { gr.addColorStop(0, "#e8f2f8"); gr.addColorStop(1, "#b8cbd9"); }
+  else if (selectedWeather === "rainy") { gr.addColorStop(0, "#24634b"); gr.addColorStop(1, "#123d35"); }
+  else { gr.addColorStop(0, "#1c7a3e"); gr.addColorStop(1, "#0e5a2a"); }
+  ctx.fillStyle = gr; ctx.fillRect(0, 168, CW, CH - 168);
+  if (selectedWeather === "rainy") { ctx.fillStyle = "#8fc9e022"; for (let y = 180; y < CH; y += 34) ctx.fillRect(0, y, CW, 2); }
+  if (selectedWeather === "sunny") { ctx.save(); ctx.globalAlpha = .9; ctx.fillStyle = "#ffe98a"; ctx.shadowColor = "#fff2a8"; ctx.shadowBlur = 28; ctx.beginPath(); ctx.arc(850, 58, 27, 0, Math.PI * 2); ctx.fill(); ctx.restore(); }
+  if (selectedWeather === "snowy") { ctx.fillStyle = "#ffffff"; for (let i = 0; i < 115; i++) { const x = (i * 83 + Math.sin(t * 1.2 + i) * 24 + CW) % CW; const y = (i * 47 + t * (18 + i % 17) * 5) % CH; const rr = 1 + (i % 3) * .65; ctx.globalAlpha = .45 + (i % 5) * .1; ctx.beginPath(); ctx.arc(x, y, rr, 0, Math.PI * 2); ctx.fill(); } ctx.globalAlpha = 1; }
+  if (selectedWeather === "rainy") { ctx.save(); ctx.strokeStyle = "#c7e8ff99"; ctx.lineWidth = 1.4; for (let i = 0; i < 150; i++) { const x = (i * 71 + t * 310) % CW; const y = (i * 43 + t * 520) % CH; ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x - 7, y + 17); ctx.stroke(); } ctx.restore(); }
   for (let i = 0; i < 9; i++) { ctx.fillStyle = i % 2 ? "#ffffff08" : "#00000010"; ctx.fillRect(0, 168 + i * 42, CW, 42); }
   // çizgiler
   ctx.strokeStyle = "#ffffffcc"; ctx.lineWidth = 3;
@@ -783,6 +800,7 @@ function begin() {
   } catch (e) {}
   applyPlayers();
   selectedUnits = [...document.querySelectorAll('input[name="u"]:checked')].map(box => Number(box.value));
+  selectedWeather = document.querySelector('input[name="weather"]:checked')?.value || "sunny";
   if (!selectedUnits.length) {
     alert("Maça başlamak için en az bir ünite seçmelisin.");
     return;
