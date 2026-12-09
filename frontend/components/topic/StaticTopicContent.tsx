@@ -9,6 +9,7 @@ import { KUTLE_AGIRLIK_ETKINLIK } from "@/content/etkinlikler-5-kutle-agirlik";
 import { SINIR_SISTEMI_ETKINLIK } from "@/content/etkinlikler-6-sinir-sistemi";
 import { TopicVideoCard } from "@/components/topic/TopicVideoCard";
 import { getTopicVideo } from "@/content/topic-videos";
+import { SinirSistemiNotes } from "@/components/topic/SinirSistemiNotes";
 
 export function StaticTopicContent({ level, unitSlug, unitTitle, topic }: { level:number; unitSlug:string; unitTitle:string; topic:any }) {
   const [showQuestions,setShowQuestions]=useState(false);
@@ -20,7 +21,7 @@ export function StaticTopicContent({ level, unitSlug, unitTitle, topic }: { leve
     </div></div>
     <section className="mx-auto max-w-4xl space-y-6 px-4 py-10 sm:px-6 lg:px-8">
       {topicVideo&&<TopicVideoCard videoId={topicVideo.videoId} note={topicVideo.note}/>}
-      {topic.sections.map((section:any,i:number)=><article key={i} className="rounded-2xl border border-lab-paperLine bg-white p-5 shadow-sm dark:border-white/10 dark:bg-lab-inkSoft sm:p-7"><h2 className="mb-4 text-xl font-bold">{section.title}</h2><div className="prose prose-sm max-w-none dark:prose-invert" dangerouslySetInnerHTML={{__html:section.bodyHtml}} /></article>)}
+      {level===6&&unitSlug==="canlilarda-sistemler"&&topic.slug==="sinir-sistemi"?<SinirSistemiNotes/>:topic.sections.map((section:any,i:number)=><article key={i} className="rounded-2xl border border-lab-paperLine bg-white p-5 shadow-sm dark:border-white/10 dark:bg-lab-inkSoft sm:p-7"><h2 className="mb-4 text-xl font-bold">{section.title}</h2><div className="prose prose-sm max-w-none dark:prose-invert" dangerouslySetInnerHTML={{__html:section.bodyHtml}} /></article>)}
       {unitSlug==="vucudumuzdaki-sistemler"&&ETKINLIKLER[topic.slug]&&<TopicActivities key={topic.slug} data={ETKINLIKLER[topic.slug]} title={topic.title}/>}
       {GENEL_ETKINLIKLER[`${level}/${topic.slug}`]&&<TopicActivities key={`${level}/${topic.slug}`} data={GENEL_ETKINLIKLER[`${level}/${topic.slug}`]} title={topic.title}/>}
       {level===5&&topic.slug==="kutle-ve-agirlik"&&<TopicActivities key={topic.slug} data={KUTLE_AGIRLIK_ETKINLIK} title={topic.title}/>}
