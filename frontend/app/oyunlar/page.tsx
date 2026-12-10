@@ -34,6 +34,38 @@ const TYPE_ICONS: Record<string, string> = {
 // Veritabanına bağlı olmayan, doğrudan sayfa olarak yayınlanan oyunlar.
 const STATIC_GAMES = [
   {
+    href: "/animasyonlar/5/milyoner",
+    icon: "🏆",
+    label: "5. Sınıf · Bilgi Yarışması",
+    title: "MilyonerFen 5",
+    description:
+      "5. sınıf Fen Bilimleri konularından 15 soruluk bilgi yarışması. Yarı yarıya, seyirciye sor ve telefon jokerlerini kullanarak 1.000.000 ₺ hedefine ulaş.",
+  },
+  {
+    href: "/animasyonlar/6/milyoner",
+    icon: "🏆",
+    label: "6. Sınıf · Bilgi Yarışması",
+    title: "MilyonerFen 6",
+    description:
+      "6. sınıf Fen Bilimleri konularından 15 soruluk bilgi yarışması. Jokerlerini akıllıca kullan, güvenli basamakları geç ve milyonere ulaş.",
+  },
+  {
+    href: "/animasyonlar/7/milyoner",
+    icon: "🏆",
+    label: "7. Sınıf · Bilgi Yarışması",
+    title: "MilyonerFen 7",
+    description:
+      "7. sınıf Fen Bilimleri konularından 15 soruluk bilgi yarışması. Soruları cevapla, jokerlerini kullan ve 1.000.000 ₺ için yarış.",
+  },
+  {
+    href: "/animasyonlar/8/milyoner",
+    icon: "🏆",
+    label: "8. Sınıf · Ünite Seçmeli",
+    title: "MilyonerFen 8",
+    description:
+      "8. sınıfın tüm ünitelerinden seçim yaparak 15 soruluk yarışmaya katıl. Her ünitedeki soru havuzundan yararlan ve jokerlerini kullan.",
+  },
+  {
     href: "/animasyonlar/fen-arenasi",
     icon: "⚛️",
     label: "5–8. Sınıf · Düello",
