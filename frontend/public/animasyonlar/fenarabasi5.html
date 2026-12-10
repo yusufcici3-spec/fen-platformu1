@@ -72,6 +72,10 @@ canvas{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:20px
 .opts2{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:14px 0}
 .opts2 label{cursor:pointer}
 .opts2 input{position:absolute;opacity:0}
+.unit-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;max-width:520px;margin:14px auto}
+.unit-grid label{min-width:0}
+.unit-grid span{text-align:center;padding:.55em .65em!important}
+@media(min-width:600px){.unit-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
 .opts2 span{display:block;padding:.5em 1.1em;border-radius:99px;border:2px solid #4f86e6;background:#030c26;font-size:.9rem}
 .opts2 input:checked+span{background:#ffd23f;color:#2b1700;border-color:#ffd23f;font-weight:700}
 .opts2 input:focus-visible+span{outline:3px solid #fff}
@@ -129,11 +133,16 @@ html.embedded .modal{max-height:none}
       4. <b>10 ödülü ilk toplayan yarışı kazanır.</b>
     </div>
     <p style="margin-top:14px">Konular:</p>
-    <div class="opts2">
-      <label><input type="radio" name="u" value="0" checked><span>İki ünite birden</span></label>
-      <label><input type="radio" name="u" value="1"><span>1. Ünite</span></label>
-      <label><input type="radio" name="u" value="2"><span>2. Ünite</span></label>
+    <div class="opts2 unit-grid">
+      <label><input type="checkbox" name="u" value="1" checked><span>1. Ünite</span></label>
+      <label><input type="checkbox" name="u" value="2" checked><span>2. Ünite</span></label>
+      <label><input type="checkbox" name="u" value="3" checked><span>3. Ünite</span></label>
+      <label><input type="checkbox" name="u" value="4" checked><span>4. Ünite</span></label>
+      <label><input type="checkbox" name="u" value="5" checked><span>5. Ünite</span></label>
+      <label><input type="checkbox" name="u" value="6" checked><span>6. Ünite</span></label>
+      <label><input type="checkbox" name="u" value="7" checked><span>7. Ünite</span></label>
     </div>
+    <p class="hint">Birden fazla üniteyi aynı anda seçebilir, yalnızca istediğin üniteyle de oynayabilirsin.</p>
     <button class="big" id="bBegin">Yarışı başlat ▶</button>
   </div>
 </div>
@@ -154,7 +163,15 @@ html.embedded .modal{max-height:none}
 // u: 1 = Gökyüzündeki Komşularımız ve Biz (FB.5.1.1.1, 5.1.2.1, 5.1.2.2, 5.1.3.1: Güneş, Ay, Ay'ın evreleri, Güneş-Dünya-Ay modeli)
 //    2 = Kuvveti Tanıyalım (FB.5.2.1-4: kuvvet ve dinamometre, dinamometre modeli, kütle ve ağırlık, sürtünme kuvveti)
 // o[0] her zaman doğru cevap; oyun seçenekleri karıştırarak gösterir.
-const UNITS = { 1: "1. Ünite · Gökyüzündeki Komşularımız ve Biz", 2: "2. Ünite · Kuvveti Tanıyalım" };
+const UNITS = {
+  1: "1. Ünite · Gökyüzündeki Komşularımız ve Biz",
+  2: "2. Ünite · Kuvveti Tanıyalım",
+  3: "3. Ünite · Canlıların Yapısına Yolculuk",
+  4: "4. Ünite · Işığın Dünyası",
+  5: "5. Ünite · Maddenin Doğası",
+  6: "6. Ünite · Yaşamımızdaki Elektrik",
+  7: "7. Ünite · Sürdürülebilir Yaşam ve Geri Dönüşüm"
+};
 
 const BANK = [
   // ---------- 1. Ünite: Güneş ----------
@@ -226,6 +243,116 @@ const BANK = [
   { u: 2, q: "Aşağıdakilerden hangisi sürtünme kuvvetinin yararlı olduğu bir durumdur?", o: ["Yürürken ayağımızın kaymaması", "Makine parçalarının aşınması", "Mobilyaların sürüklenmesinin zorlaşması", "Araçların daha çok yakıt harcaması"], n: "Araç frenleri de sürtünmeyle çalışır." },
   { u: 2, q: "Aşağıdakilerden hangisi sürtünmenin zararlı olduğu bir durumdur?", o: ["Makine parçalarının aşınıp ısınması", "Kalemin kâğıda iz bırakması", "Araç frenlerinin tekerleği durdurması", "Kibrit çakılması"], n: "Zararlı sürtünmeyi azaltmak için yağlama yapılır." },
   { u: 2, q: "Sürtünme kuvvetini azaltmak için hangisi yapılabilir?", o: ["Yüzeyleri yağlamak", "Yüzeyleri zımparalamak", "Yüzeyleri pürüzlü yapmak", "Cismin ağırlığını artırmak"], n: "Yağlama, tekerlek ve rulman, cilalama sürtünmeyi azaltır." }
+
+  // ---------- 3. Ünite: Canlıların Yapısına Yolculuk ----------
+  { u: 3, q: "Canlıların en küçük yapı ve görev birimi hangisidir?", o: ["Hücre","Doku","Organ","Sistem"], n: "Canlıların temel birimi hücredir." },
+  { u: 3, q: "Hücreyi dış ortamdan ayıran yapı hangisidir?", o: ["Hücre zarı","Çekirdek","Koful","Mitokondri"], n: "Hücre zarı madde alışverişini düzenler." },
+  { u: 3, q: "Hücrede yönetim ve kalıtsal bilgiyi taşıma görevi hangi yapıya aittir?", o: ["Çekirdek","Hücre duvarı","Koful","Sitoplazma"], n: "Çekirdek hücrenin yönetim merkezidir." },
+  { u: 3, q: "Bitki hücresinde fotosentez yapan organel hangisidir?", o: ["Kloroplast","Mitokondri","Koful","Ribozom"], n: "Kloroplast klorofil içerir." },
+  { u: 3, q: "Bitki hücresini hayvan hücresinden ayıran yapılardan biri hangisidir?", o: ["Hücre duvarı","Hücre zarı","Sitoplazma","Çekirdek"], n: "Bitki hücresinde hücre duvarı bulunur." },
+  { u: 3, q: "Hücrede yaşamsal faaliyetlerin gerçekleştiği jelimsi sıvı hangisidir?", o: ["Sitoplazma","Çekirdek","Hücre duvarı","Kloroplast"], n: "Organeller sitoplazmada bulunur." },
+  { u: 3, q: "Birbirine benzer görev yapan hücrelerin bir araya gelmesiyle ne oluşur?", o: ["Doku","Organ","Sistem","Organizma"], n: "Dokular benzer hücrelerden oluşur." },
+  { u: 3, q: "Farklı dokuların bir araya gelmesiyle hangi yapı oluşur?", o: ["Organ","Hücre","Organizma","Popülasyon"], n: "Kalp ve yaprak birer organdır." },
+  { u: 3, q: "Birden fazla organın birlikte çalışmasıyla ne oluşur?", o: ["Sistem","Doku","Hücre","Organizma"], n: "Sindirim sistemi organlardan oluşur." },
+  { u: 3, q: "Hücreden organizmaya doğru doğru sıralama hangisidir?", o: ["Hücre-doku-organ-sistem-organizma","Doku-hücre-sistem-organ-organizma","Organ-hücre-doku-organizma-sistem","Hücre-organizma-doku-organ-sistem"], n: "Canlılarda yapı düzeyleri bu sırayla düzenlenir." },
+  { u: 3, q: "Mikroskop hangi amaçla kullanılır?", o: ["Çıplak gözle görülemeyen küçük yapıları incelemek","Uzak gezegenleri gözlemek","Sıcaklığı ölçmek","Kütleyi ölçmek"], n: "Mikroskop küçük örnekleri büyüterek gösterir." },
+  { u: 3, q: "Tek hücreli canlıya örnek hangisidir?", o: ["Amip","Çam ağacı","Kedi","Solucan"], n: "Amip tek hücreli bir canlıdır." },
+  { u: 3, q: "Aşağıdakilerden hangisi çok hücreli canlıdır?", o: ["Çınar ağacı","Bakteri","Amip","Öglena"], n: "Çınar ağacı çok sayıda hücreden oluşur." },
+  { u: 3, q: "Bitki hücresinde büyük ve belirgin olan yapı hangisidir?", o: ["Koful","Hücre duvarı","Çekirdekçik","Hücre zarı"], n: "Bitki hücrelerinde genellikle büyük koful bulunur." },
+  { u: 3, q: "Enerji üretiminde görevli organel hangisidir?", o: ["Mitokondri","Kloroplast","Koful","Hücre duvarı"], n: "Mitokondri hücresel solunumda görev alır." },
+  { u: 3, q: "Bir yaprak kesitinde hücre duvarı görülmesi hangi çıkarımı destekler?", o: ["Örneğin bitki hücresi içermesi","Örneğin hayvan hücresi olması","Hücrede çekirdek bulunmaması","Canlının tek hücreli olması"], n: "Hücre duvarı bitki hücresinin ayırt edici yapılarındandır." },
+  { u: 3, q: "Hücre zarı için hangisi doğrudur?", o: ["Seçici geçirgendir","Yalnız bitki hücresinde bulunur","Kalıtsal bilgiyi taşır","Fotosentez yapar"], n: "Hücre zarı madde giriş çıkışını kontrol eder." },
+  { u: 3, q: "Bir organizmanın yaşamsal faaliyetlerini sürdürebilmesi için sistemler nasıl çalışır?", o: ["Birbiriyle uyum içinde","Birbirinden tamamen bağımsız","Yalnız sırayla","Sadece büyüme döneminde"], n: "Sistemler birlikte çalışarak canlılığı sürdürür." },
+  { u: 3, q: "Bitki hücresinde kloroplast bulunması hangi işlevi destekler?", o: ["Fotosentez","Hareket","Ses üretimi","Sindirim"], n: "Kloroplast fotosentezin gerçekleştiği organeldir." },
+  { u: 3, q: "Hücreleri incelemek için alınan örneğin mikroskopta daha net görülmesi için ne yapılır?", o: ["Uygun preparat hazırlanır","Örnek karanlıkta bekletilir","Örnek büyütülmeden incelenir","Mikroskop merceği çıkarılır"], n: "Preparat, örneğin lam ve lamel arasında incelenmesini sağlar." },
+
+  // ---------- 4. Ünite: Işığın Dünyası ----------
+  { u: 4, q: "Işık hangi ortamda doğrusal yayılır?", o: ["Saydam ve homojen ortamda","Yalnız boşlukta","Yalnız sıvılarda","Yalnız katılarda"], n: "Işık saydam ve homojen ortamda doğrusal yayılır." },
+  { u: 4, q: "Bir cismin görülebilmesi için ne gereklidir?", o: ["Cisimden gelen veya yansıyan ışığın göze ulaşması","Cismin ses çıkarması","Cismin hareket etmesi","Ortamın sıcak olması"], n: "Gözümüze ulaşan ışık görmeyi sağlar." },
+  { u: 4, q: "Işığı büyük oranda geçiren madde hangisidir?", o: ["Cam","Tahta","Metal levha","Karton"], n: "Cam saydam maddelere örnektir." },
+  { u: 4, q: "Işığı kısmen geçiren madde hangisidir?", o: ["Buzlu cam","Temiz pencere camı","Hava","Durgun temiz su"], n: "Buzlu cam yarı saydamdır." },
+  { u: 4, q: "Işığı geçirmeyen madde hangisidir?", o: ["Tahta","Temiz cam","Şeffaf poşet","Hava"], n: "Tahta opak maddedir." },
+  { u: 4, q: "Opak bir cismin arkasında oluşan karanlık bölgeye ne denir?", o: ["Tam gölge","Yansıma","Kırılma","Aydınlanma"], n: "Işık opak cisimden geçemediği için gölge oluşur." },
+  { u: 4, q: "Gölgenin boyu hangi durumda büyür?", o: ["Işık kaynağı cisme yaklaştırılırsa","Işık kaynağı çok uzaklaştırılırsa","Cisim kaldırılırsa","Ekran tamamen kaldırılırsa"], n: "Kaynak cisme yaklaştıkça gölge büyüyebilir." },
+  { u: 4, q: "Bir cismin gölgesinin oluşması için hangisi gereklidir?", o: ["Işık kaynağı, opak cisim ve ekran","İki ışık kaynağı ve ayna","Yalnız saydam cisim","Yalnız ekran"], n: "Gölge düzeneğinde bu üç öğe bulunur." },
+  { u: 4, q: "Düz aynada görüntü için hangisi doğrudur?", o: ["Cisimle aynı boydadır","Her zaman daha küçüktür","Her zaman daha büyüktür","Ters ve baş aşağıdır"], n: "Düz ayna aynı boyda ve düz görüntü oluşturur." },
+  { u: 4, q: "Düz aynada sağ elini kaldıran kişinin görüntüsü hangi elini kaldırmış gibi görünür?", o: ["Sol elini","Sağ elini","İki elini","Hiçbirini"], n: "Düz aynada sağ-sol yönleri ters algılanır." },
+  { u: 4, q: "Işık bir yüzeye çarptığında geri dönmesine ne denir?", o: ["Yansıma","Soğurulma","Donma","Buharlaşma"], n: "Yansıma ışığın yüzeyden geri dönmesidir." },
+  { u: 4, q: "Pürüzsüz ve parlak yüzeylerde yansıma nasıldır?", o: ["Düzenli yansıma","Dağınık yansıma","Tam soğurulma","Işık üretimi"], n: "Düzgün yüzeyler düzenli yansımaya elverişlidir." },
+  { u: 4, q: "Pürüzlü yüzeylerde ışığın farklı yönlere dağılmasına ne denir?", o: ["Dağınık yansıma","Düzenli yansıma","Kırılma","Gölge"], n: "Pürüzlü yüzeyler ışığı farklı yönlere yansıtır." },
+  { u: 4, q: "Güneş ışığı beyaz bir yüzeye geldiğinde yüzey neden aydınlık görünür?", o: ["Işığı yansıttığı için","Işığı tamamen yok ettiği için","Kendi ışığını ürettiği için","Işığı sese dönüştürdüğü için"], n: "Aydınlık yüzeylerden yansıyan ışık gözümüze ulaşır." },
+  { u: 4, q: "Gölge boyunu araştırırken hangi değişken tek başına değiştirilmelidir?", o: ["Işık kaynağı ile cisim arasındaki uzaklık","Aynı anda tüm uzaklıklar","Cismin rengi ve şekli birlikte","Ortamın adı"], n: "Adil deneyde bir değişken değiştirilir." },
+  { u: 4, q: "Güneş gün içinde farklı konumdayken bir direğin gölgesi neden değişir?", o: ["Işığın geliş açısı değiştiği için","Direğin kütlesi değiştiği için","Dünya ışık üretmediği için","Direk saydam olduğu için"], n: "Güneş'in gökyüzündeki görünür konumu gölgeyi etkiler." },
+  { u: 4, q: "Bir ışık kaynağı ile duvar arasına opak top konursa duvarda ne gözlenir?", o: ["Topun gölgesi","Topun aynadaki görüntüsü","Renkli ışık demeti","Ses dalgası"], n: "Opak top ışığı engelleyerek gölge oluşturur." },
+  { u: 4, q: "Ayna karşısındaki yazının ters görünmesinin nedeni nedir?", o: ["Işığın düz aynada yansıması","Işığın yok olması","Aynanın ışık üretmesi","Yazının renk değiştirmesi"], n: "Düz aynada görüntüde sağ-sol yön değişimi görülür." },
+  { u: 4, q: "Bir odanın koyu renkli mat duvarı ışığı nasıl yansıtır?", o: ["Daha çok dağınık yansıtır ve bir kısmını soğurur","Tamamını düzenli yansıtır","Işığı üretir","Işığı tamamen geçirir"], n: "Mat yüzeylerde dağınık yansıma ve soğurulma görülür." },
+  { u: 4, q: "Işık kirliliğini azaltmak için sokak lambaları nasıl tasarlanmalıdır?", o: ["Işığı yere yönlendirecek şekilde","Gökyüzüne doğru güçlü ışık verecek şekilde","Her yöne kontrolsüz ışık saçacak şekilde","Gereksiz yere sürekli açık kalacak şekilde"], n: "Işığın ihtiyaç duyulan alana yöneltilmesi kirliliği azaltır." },
+
+  // ---------- 5. Ünite: Maddenin Doğası ----------
+  { u: 5, q: "Maddenin ölçülebilen özelliklerinden biri hangisidir?", o: ["Kütle","Koku anısı","Beğeni","Ses tonu"], n: "Kütle maddenin ölçülebilen özelliklerindendir." },
+  { u: 5, q: "Bir maddenin boşlukta kapladığı yere ne denir?", o: ["Hacim","Sıcaklık","Renk","Esneklik"], n: "Hacim maddenin kapladığı yerdir." },
+  { u: 5, q: "Kütle hangi araçla ölçülür?", o: ["Eşit kollu terazi","Termometre","Dereceli silindir","Kronometre"], n: "Kütle terazi ile ölçülür." },
+  { u: 5, q: "Sıvıların hacmi hangi araçla ölçülebilir?", o: ["Dereceli silindir","Dinamometre","Termometre","Cetvel"], n: "Dereceli silindir sıvı hacmini ölçer." },
+  { u: 5, q: "Maddenin katı hâli için hangisi doğrudur?", o: ["Belirli şekli ve hacmi vardır","Kabın tamamını doldurur","Belirli hacmi yoktur","Kolayca sıkıştırılır"], n: "Katılar belirli şekil ve hacme sahiptir." },
+  { u: 5, q: "Sıvılar için hangisi doğrudur?", o: ["Belirli hacimleri vardır, kabın şeklini alırlar","Belirli şekilleri vardır","Bulundukları kabı tamamen doldururlar","Kolayca sıkıştırılırlar"], n: "Sıvılar akışkandır ve kabın şeklini alır." },
+  { u: 5, q: "Gazlar için hangisi doğrudur?", o: ["Bulundukları kabı doldururlar","Belirli şekil ve hacimleri vardır","Akışkan değildir","Sıkıştırılamazlar"], n: "Gazlar kabın her tarafına yayılır." },
+  { u: 5, q: "Buzun suya dönüşmesi hangi hâl değişimidir?", o: ["Erime","Donma","Yoğuşma","Süblimleşme"], n: "Katıdan sıvıya geçiş erimedir." },
+  { u: 5, q: "Suyun buz hâline geçmesine ne denir?", o: ["Donma","Erime","Buharlaşma","Kaynama"], n: "Sıvıdan katıya geçiş donmadır." },
+  { u: 5, q: "Sıvının yüzeyinden gaz hâline geçişine ne denir?", o: ["Buharlaşma","Yoğuşma","Donma","Erime"], n: "Buharlaşma her sıcaklıkta gerçekleşebilir." },
+  { u: 5, q: "Su buharının soğuyarak sıvı damlacıklara dönüşmesi nedir?", o: ["Yoğuşma","Erime","Donma","Süblimleşme"], n: "Gazdan sıvıya geçiş yoğuşmadır." },
+  { u: 5, q: "Katının doğrudan gaz hâline geçmesine ne denir?", o: ["Süblimleşme","Yoğuşma","Donma","Erime"], n: "Bazı katılar sıvı olmadan gazlaşabilir." },
+  { u: 5, q: "Sıcaklık hangi araçla ölçülür?", o: ["Termometre","Terazi","Dinamometre","Barometre"], n: "Termometre sıcaklığı ölçer." },
+  { u: 5, q: "Isı ve sıcaklık için hangisi doğrudur?", o: ["Isı enerji aktarımıdır, sıcaklık ölçülen bir büyüklüktür","İkisi tamamen aynı kavramdır","Sıcaklık enerji aktarımıdır","Isı termometreyle ölçülür"], n: "Isı alışverişi sıcaklık farkıyla gerçekleşir." },
+  { u: 5, q: "Bir madde ısı aldığında çoğunlukla ne olur?", o: ["Sıcaklığı artabilir veya hâl değiştirebilir","Kütlesi mutlaka iki katına çıkar","Yok olur","Her zaman donar"], n: "Isı alan maddenin sıcaklığı artabilir ya da hâl değişebilir." },
+  { u: 5, q: "Buharlaşma hızını artıran durum hangisidir?", o: ["Sıcaklığın artması","Yüzey alanının azalması","Havanın tamamen durgunlaşması","Sıcaklığın düşmesi"], n: "Sıcaklık ve yüzey alanı artışı buharlaşmayı hızlandırabilir." },
+  { u: 5, q: "Islak çamaşırların rüzgârlı havada daha hızlı kurumasının nedeni nedir?", o: ["Hava akımının buharlaşmayı hızlandırması","Suyun donması","Çamaşırın kütlesinin artması","Yoğuşmanın artması"], n: "Rüzgâr su buharını uzaklaştırarak buharlaşmayı hızlandırır." },
+  { u: 5, q: "Buzdolabından çıkarılan soğuk şişenin dışında su damlacıkları oluşması nedir?", o: ["Havadaki su buharının yoğuşması","Şişenin içinden su sızması","Şişenin erimesi","Suyun donması"], n: "Soğuk yüzey çevresindeki su buharını yoğuşturur." },
+  { u: 5, q: "Saf bir maddenin erime noktası için hangisi söylenebilir?", o: ["Belirli basınçta ayırt edici bir sıcaklıktır","Her madde için aynıdır","Kütleye bağlı olarak sürekli değişir","Hacimle aynı birimdedir"], n: "Saf maddelerin erime noktaları ayırt edici olabilir." },
+  { u: 5, q: "Maddelerin ısı etkisiyle genleşmesi ne demektir?", o: ["Boyutlarının artması","Kütlelerinin yok olması","Renklerinin mutlaka değişmesi","Katıdan doğrudan gaz olmaları"], n: "Isınan maddelerin çoğu genleşir." },
+
+  // ---------- 6. Ünite: Yaşamımızdaki Elektrik ----------
+  { u: 6, q: "Basit bir elektrik devresinde enerji kaynağı hangisidir?", o: ["Pil","Ampul","Anahtar","Bağlantı kablosu"], n: "Pil devreye elektrik enerjisi sağlar." },
+  { u: 6, q: "Elektrik devresinde ışık veren devre elemanı hangisidir?", o: ["Ampul","Pil","Anahtar","Kablo"], n: "Ampul elektrik enerjisini ışık enerjisine dönüştürür." },
+  { u: 6, q: "Devreyi açıp kapatmaya yarayan eleman hangisidir?", o: ["Anahtar","Pil","Ampul","Duy"], n: "Anahtar devreden akım geçişini kontrol eder." },
+  { u: 6, q: "Devre elemanlarını birbirine bağlayan parça hangisidir?", o: ["Bağlantı kablosu","Termometre","Mıknatıs","Mercek"], n: "Kablolar iletken bağlantı sağlar." },
+  { u: 6, q: "Anahtar açıkken basit devrede ampulün durumu nedir?", o: ["Işık vermez","Daha parlak yanar","Pil olmadan yanar","Rengi değişir"], n: "Açık devrede elektrik akımı dolaşamaz." },
+  { u: 6, q: "Anahtar kapatıldığında devre nasıl olur?", o: ["Tamamlanır ve ampul yanabilir","Kopuk hâle gelir","Pil devreden çıkar","Kablo yalıtkan olur"], n: "Kapalı devrede akım için yol tamamlanır." },
+  { u: 6, q: "Bir devrede ampul yanmıyorsa ilk kontrol edilecek durumlardan biri hangisidir?", o: ["Bağlantıların doğru ve tam olması","Ampulün rengini değiştirmek","Devreye su dökmek","Kabloları kesmek"], n: "Gevşek veya hatalı bağlantı devreyi çalıştırmayabilir." },
+  { u: 6, q: "İletken maddeye örnek hangisidir?", o: ["Bakır","Plastik","Kuru tahta","Cam"], n: "Metaller genellikle elektrik iletkenidir." },
+  { u: 6, q: "Yalıtkan maddeye örnek hangisidir?", o: ["Plastik","Bakır","Demir","Alüminyum"], n: "Plastik elektrik yalıtkanıdır." },
+  { u: 6, q: "Elektrik kablolarının dışının plastikle kaplanmasının nedeni nedir?", o: ["Elektrik çarpması riskini azaltmak","Elektriği daha hızlı üretmek","Kabloyu ışık kaynağı yapmak","Pili büyütmek"], n: "Plastik yalıtkan olduğu için güvenlik sağlar." },
+  { u: 6, q: "Devrede pil sayısı artırılırsa uygun koşullarda ampul parlaklığı nasıl değişebilir?", o: ["Artabilir","Kesinlikle azalır","Her zaman aynı kalır","Ampul söner"], n: "Pil sayısı artınca devre gerilimi ve parlaklık artabilir." },
+  { u: 6, q: "Bir devrede ampul sayısı artırılırsa seri bağlı ampullerin parlaklığı genellikle nasıl değişir?", o: ["Azalır","Artar","Her zaman aynı kalır","Pil ışık verir"], n: "Seri devrede ampul sayısı artınca her ampul daha sönük yanabilir." },
+  { u: 6, q: "Elektrik enerjisini güvenli kullanmak için hangisi doğrudur?", o: ["Elektrikli araçlara ıslak elle dokunmamak","Prizlere metal cisim sokmak","Hasarlı kabloyu kullanmaya devam etmek","Elektrikli cihazı su yanında çalıştırmak"], n: "Su ve elektrik birlikte tehlike oluşturabilir." },
+  { u: 6, q: "Atık piller ne yapılmalıdır?", o: ["Pil toplama kutusuna bırakılmalıdır","Evsel çöpe rastgele atılmalıdır","Yakılmalıdır","Toprağa gömülmelidir"], n: "Atık piller uygun toplama noktalarına verilmelidir." },
+  { u: 6, q: "Bir devrede pilin kutupları ters çevrilirse basit ampul için ne gözlenir?", o: ["Ampul yine yanabilir","Pil enerji üretmeyi bırakır","Kablo yalıtkan olur","Anahtar yok olur"], n: "Basit ampul devresinde kutup yönü genellikle yanmayı engellemez." },
+  { u: 6, q: "Elektrik devresinde ampulün duyunun görevi nedir?", o: ["Ampulü devreye bağlayıp sabitlemek","Elektrik üretmek","Akımı ölçmek","Devreyi soğutmak"], n: "Duy ampulün yerleşmesini ve bağlantısını sağlar." },
+  { u: 6, q: "Aynı pil ve ampul kullanıldığında kablonun devredeki temel görevi nedir?", o: ["Elektrik akımının geçebileceği yolu sağlamak","Işık üretmek","Enerjiyi depolamak","Akımı tamamen durdurmak"], n: "İletken kablo devreyi tamamlar." },
+  { u: 6, q: "Elektrik tasarrufu için hangisi yapılmalıdır?", o: ["Kullanılmayan lambaları kapatmak","Gereksiz ışıkları açık bırakmak","Gündüz tüm lambaları yakmak","Boş odaları aydınlatmak"], n: "Gereksiz kullanım enerji tüketimini artırır." },
+  { u: 6, q: "Devre elemanlarının sembollerle gösterilmesinin yararı nedir?", o: ["Devre şemalarını kolay ve ortak biçimde çizmek","Pilin ömrünü uzatmak","Ampulü büyütmek","Elektriği yok etmek"], n: "Semboller devreleri anlaşılır biçimde göstermeyi sağlar." },
+  { u: 6, q: "Bir ampulün ışık vermesi için hangi koşul gerekir?", o: ["Kapalı ve uygun bir devre","Yalnız ampulün masada durması","Anahtarın açık olması","Bağlantı kablosunun kopuk olması"], n: "Devre tamamlanmalı ve enerji kaynağı bulunmalıdır." },
+
+  // ---------- 7. Ünite: Sürdürülebilir Yaşam ve Geri Dönüşüm ----------
+  { u: 7, q: "Kaynakları gelecek nesilleri de düşünerek kullanmaya ne denir?", o: ["Sürdürülebilir yaşam","Aşırı tüketim","Plansız üretim","İsraf"], n: "Sürdürülebilirlik kaynakların uzun vadeli korunmasını amaçlar." },
+  { u: 7, q: "Kullanılmış kâğıtların yeniden değerlendirilmesi hangi uygulamadır?", o: ["Geri dönüşüm","Yakma","Atıkları doğaya bırakma","İsraf"], n: "Kâğıt geri dönüştürülerek yeni ürün yapılabilir." },
+  { u: 7, q: "Atık oluşumunu en başta azaltmaya yönelik davranış hangisidir?", o: ["Tek kullanımlık ürünler yerine yeniden kullanılabilir ürün seçmek","Her alışverişte yeni poşet almak","Gereksiz ambalaj tercih etmek","Kullanılabilir eşyayı atmak"], n: "Atığı kaynağında azaltmak öncelikli yaklaşımdır." },
+  { u: 7, q: "Geri dönüşüm kutularına atıklar neden türlerine göre ayrılır?", o: ["Uygun biçimde işlenmelerini kolaylaştırmak","Atık miktarını artırmak","Hepsini karıştırmak","Doğaya bırakmak"], n: "Ayrıştırma geri dönüşüm kalitesini artırır." },
+  { u: 7, q: "Organik mutfak atıkları uygun koşullarda hangi ürüne dönüştürülebilir?", o: ["Kompost","Plastik","Cam","Metal"], n: "Kompost organik atıklardan elde edilebilir." },
+  { u: 7, q: "Su tasarrufu için hangisi uygundur?", o: ["Diş fırçalarken musluğu kapatmak","Musluğu gereksiz açık bırakmak","Sızıntıları önemsememek","İhtiyaçtan fazla su kullanmak"], n: "Küçük alışkanlıklar su tüketimini azaltır." },
+  { u: 7, q: "Enerji tasarrufu sağlayan davranış hangisidir?", o: ["Gün ışığından yararlanmak","Boş odanın ışığını açık bırakmak","Kapı ve pencereleri açıkken klimayı çalıştırmak","Cihazları gereksiz açık tutmak"], n: "Doğal aydınlatma elektrik tüketimini azaltır." },
+  { u: 7, q: "Doğal kaynakların bilinçsiz tüketimi hangi sonuca yol açabilir?", o: ["Kaynakların azalmasına","Kaynakların sınırsız artmasına","Atıkların yok olmasına","Ekosistemlerin güçlenmesine"], n: "Kaynaklar sınırlıdır ve dikkatli kullanılmalıdır." },
+  { u: 7, q: "Plastik atıkların doğada uzun süre kalması neden sorun oluşturur?", o: ["Canlılara ve çevreye zarar verebilir","Toprağı her zaman verimli yapar","Anında yok olur","Su kaynaklarını temizler"], n: "Plastik kirliliği ekosistemleri olumsuz etkileyebilir." },
+  { u: 7, q: "Tekrar kullanılabilir su matarası kullanmak hangi ilkeye örnektir?", o: ["Yeniden kullanım","Gereksiz tüketim","Atığı artırma","Yakma"], n: "Yeniden kullanım yeni atık oluşumunu azaltır." },
+  { u: 7, q: "Bir ürün satın alırken dayanıklı ve tamir edilebilir olmasına dikkat etmek ne sağlar?", o: ["Ürünün kullanım ömrünü uzatır","Atığı artırır","Kaynak tüketimini zorunlu artırır","Geri dönüşümü engeller"], n: "Uzun ömürlü ürünler kaynak tüketimini azaltmaya yardımcı olur." },
+  { u: 7, q: "Kullanılmış cam şişelerin geri dönüşümü hangi kaynağın korunmasına katkı sağlar?", o: ["Ham madde ve enerji","Gürültü","Gün ışığı","Rüzgâr"], n: "Camın geri dönüşümü ham madde ve enerji tasarrufu sağlayabilir." },
+  { u: 7, q: "Elektronik atıklar neden ayrı toplanmalıdır?", o: ["Değerli maddeler ve zararlı bileşenler içerebildikleri için","Evsel atıklarla aynı şekilde doğaya atılmaları için","Yakılmaları gerektiği için","Suda eritilmeleri için"], n: "Elektronik atıklar özel toplama ve işleme gerektirir." },
+  { u: 7, q: "Ormanları korumak için hangisi yapılmalıdır?", o: ["Kâğıdı tasarruflu kullanmak ve geri dönüştürmek","Gereksiz kâğıt tüketmek","Ağaçları sebepsiz kesmek","Atıkları ormana bırakmak"], n: "Kâğıt tasarrufu odun ve enerji kullanımını azaltabilir." },
+  { u: 7, q: "Sıfır atık yaklaşımının temel amaçlarından biri nedir?", o: ["Atıkları azaltmak ve kaynakları verimli kullanmak","Tüm ürünleri tek kullanımlık yapmak","Atıkları karıştırmak","Tüketimi sınırsız artırmak"], n: "Sıfır atık kaynak verimliliğini ve atık azaltımını hedefler." },
+  { u: 7, q: "Yağmur suyunu biriktirip bahçe sulamada kullanmak neye örnektir?", o: ["Su kaynaklarını verimli kullanmaya","Suyu kirletmeye","Enerjiyi boşa harcamaya","Atığı artırmaya"], n: "Yağmur suyu uygun koşullarda yeniden kullanılabilir." },
+  { u: 7, q: "Bir okulda atık kâğıt, plastik ve cam için ayrı kutular yerleştirmek hangi uygulamadır?", o: ["Atıkları kaynağında ayrıştırma","Atıkları karıştırma","Atıkları yakma","Atıkları gömme"], n: "Kaynağında ayrıştırma geri dönüşümü kolaylaştırır." },
+  { u: 7, q: "Yerel ve mevsiminde üretilen besinleri tercih etmek hangi açıdan yarar sağlayabilir?", o: ["Taşıma kaynaklı çevresel etkiyi azaltabilir","Besinleri otomatik olarak zararlı yapar","Su kullanımını daima artırır","Atık oluşumunu zorunlu artırır"], n: "Yerel tercih uzun taşıma ihtiyacını azaltabilir." },
+  { u: 7, q: "Bir ürünün gereksiz ambalajlı olması neden tercih edilmemelidir?", o: ["Daha fazla atık oluşturabilir","Ürünün ömrünü kesin uzatır","Atıkları yok eder","Enerji tüketimini sıfırlar"], n: "Az ambalaj atık miktarını düşürmeye yardımcı olur." },
+  { u: 7, q: "Sürdürülebilir yaşamda bireyin rolü için hangisi doğrudur?", o: ["Günlük seçimleriyle kaynak tüketimini azaltabilir","Çevreyi korumak yalnız kurumların görevidir","Bireysel davranışların etkisi yoktur","Atıkları doğaya bırakmalıdır"], n: "Bireysel tercihler toplu çevresel etki oluşturur." },
 ];
 
 const $ = id => document.getElementById(id);
@@ -237,7 +364,7 @@ const RUN_MS = 5000;        // sürme hakkı: 5 saniye
 const RUN_DIST = 34;        // 5 saniyede alınan yol (m)
 const R_FIRST = 14, R_STEP = 11, PXM = 17, CAR_X = 250; // ödül aralığı (m), piksel/metre
 const DELAY_MS = 700;       // "Hazır!" bekleme
-const Q_TIME = 20000, STEAL_TIME = 15000, MAX_Q = 30;
+const Q_TIME = 20000, STEAL_TIME = 15000; let MAX_Q = 30;
 const LANE_H = 270;
 const PLAYERS = [
   { name: "1. Oyuncu", col: "#2a8cff", dark: "#154f99", num: 1, cls: "w1", car: "#1d6fe0" },
@@ -292,14 +419,15 @@ const rewardM = k => R_FIRST + R_STEP * k;       // k. ödülün (0'dan) konumu
 const RCOL = ["#ffd23f", "#4fd8ff", "#ff7ad9"];
 
 // ---------- durum ----------
-let G, pool = [], pi = 0, unitMode = 0, roundTimer = null, runTimer = null, particles = [], banner = null, pops = [], dust = [];
+let G, pool = [], pi = 0, unitMode = [1,2,3,4,5,6,7], roundTimer = null, runTimer = null, particles = [], banner = null, pops = [], dust = [];
 
 function resetMatch() {
   clearTimeout(roundTimer); clearTimeout(runTimer);
   G = { phase: "intro", pos: [0, 0], got: [0, 0], stats: [{ ok: 0, bad: 0 }, { ok: 0, bad: 0 }], cur: null, asker: 0, answerer: 0, stolen: false,
         wrong: [], deadline: 0, total: Q_TIME, qCount: 0, run: null, winner: null, runs: [0, 0], tie: false };
   particles = []; pops = []; dust = []; banner = null;
-  pool = shuffle(BANK.filter(q => unitMode === 0 || q.u === unitMode)); pi = 0;
+  pool = shuffle(BANK.filter(q => unitMode.includes(q.u))); pi = 0;
+  MAX_Q = pool.length;
   renderBoard();
 }
 function pickQ() {
@@ -587,7 +715,8 @@ document.addEventListener("visibilitychange", () => {
 
 // ---------- olaylar ----------
 function begin() {
-  unitMode = parseInt(document.querySelector("input[name=u]:checked").value, 10);
+  unitMode = [...document.querySelectorAll("input[name=u]:checked")].map(el => Number(el.value));
+  if (!unitMode.length) { alert("Lütfen en az bir ünite seç."); return; }
   const n0 = $("in0").value.trim() || "1. Oyuncu", n1 = $("in1").value.trim() || "2. Oyuncu";
   PLAYERS[0].name = n0; PLAYERS[1].name = n1 === n0 ? n1 + " (2)" : n1;
   resetMatch();
