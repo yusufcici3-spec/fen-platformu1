@@ -65,8 +65,7 @@ const spots:Record<string,{x:number;y:number;r:number}[]>={
 const cur=spots[active];
 const src="/animasyonlar/6/ic-salgi-bezleri.jpg";
 return <div className="glandwrap" style={{aspectRatio:`${W}/${H}`}}>
-<img src={src} alt="İnsan vücudunda iç salgı bezleri: hipofiz, tiroid, böbrek üstü bezleri, pankreas, eşey bezleri" className="glandimg" style={{filter:cur?"brightness(.72) saturate(.45)":"none"}}/>
-{cur&&cur.map((p,i)=><img key={"h"+i} src={src} alt="" aria-hidden="true" className="glandimg glandhi" style={{clipPath:`ellipse(${p.r/W*100}% ${p.r/H*100}% at ${p.x/W*100}% ${p.y/H*100}%)`}}/>)}
+<img src={src} alt="İnsan vücudunda iç salgı bezleri: hipofiz, tiroid, böbrek üstü bezleri, pankreas, eşey bezleri" className="glandimg" />
 {cur&&cur.map((p,i)=><span key={"r"+i} className="glandring" style={{left:`${p.x/W*100}%`,top:`${p.y/H*100}%`,width:`${p.r*2/W*100}%`,aspectRatio:"1"}}/>)}
 {Object.entries(spots).flatMap(([id,ps])=>ps.map((p,i)=><button key={id+i} type="button" aria-label={id} onClick={()=>onPick(id)} className="glandhit" style={{left:`${p.x/W*100}%`,top:`${p.y/H*100}%`,width:`${Math.max(p.r*1.6,44)/W*100}%`,aspectRatio:"1"}}/>))}
 </div>
