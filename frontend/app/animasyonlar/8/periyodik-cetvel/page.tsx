@@ -135,7 +135,7 @@ export default function PeriyodikCetvelPage(){
  const [query,setQuery]=useState("");
  const [filter,setFilter]=useState("Tümü");
  const [showAll,setShowAll]=useState(true);
- const filtered=useMemo(()=>elements.filter(e=>(filter==="Tümü"||e.t===filter)&&(!query||e.n.toLocaleLowerCase("tr").includes(query.toLocaleLowerCase("tr"))||e.s.toLowerCase().includes(query.toLowerCase())||String(e.z)===query)),[filter,query]);
+ const filtered=useMemo(()=>elements.filter(e=>{const matchesType=filter==="Tümü"||(filter==="Metal"?["Alkali metal","Toprak alkali metal","Geçiş metali","Metal"].includes(e.t)&&!(e.g===1&&e.z===1):filter==="Ametal"?["Ametal","Halojen","Soy gaz"].includes(e.t):e.t===filter);return matchesType&&(!query||e.n.toLocaleLowerCase("tr").includes(query.toLocaleLowerCase("tr"))||e.s.toLowerCase().includes(query.toLowerCase())||String(e.z)===query);}),[filter,query]);
  const visible=new Set(filtered.map(e=>e.z));
  const cell=(e:ElementData,extra="")=><button key={e.z} className={"el "+(selected.z===e.z?"chosen ":"")+extra} style={{background:colors[e.t]||"#e2e8f0",opacity:visible.has(e.z)?1:.18}} onClick={()=>setSelected(e)} aria-label={e.n+" elementini seç"} title={e.n}><span className="num">{e.z}</span><b className="sym">{e.s}</b><span className="ename">{e.n}</span></button>;
  return <main className="ptable-page"><style jsx global>{`
