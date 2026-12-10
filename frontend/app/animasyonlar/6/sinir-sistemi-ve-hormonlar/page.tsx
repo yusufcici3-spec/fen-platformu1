@@ -63,12 +63,12 @@ const spots:Record<string,{x:number;y:number;r:number}[]>={
 "pankreas":[{x:395,y:538,r:66}],
 "esey-bezleri":[{x:322,y:678,r:36},{x:432,y:678,r:36},{x:365,y:775,r:34},{x:397,y:775,r:34}]};
 const cur=spots[active];
-const mask=cur?cur.map(p=>`radial-gradient(ellipse ${p.r/W*100}% ${p.r/H*100}% at ${p.x/W*100}% ${p.y/H*100}%,#000 55%,transparent 100%)`).join(","):"";
+const src="/animasyonlar/6/ic-salgi-bezleri.jpg";
 return <div className="glandwrap" style={{aspectRatio:`${W}/${H}`}}>
-<img src="/animasyonlar/6/ic-salgi-bezleri.jpg" alt="İnsan vücudunda iç salgı bezleri: hipofiz, tiroid, böbrek üstü bezleri, pankreas, eşey bezleri" className="glandimg" style={{filter:cur?"brightness(.5) saturate(.4)":"none"}}/>
-{cur&&<img src="/animasyonlar/6/ic-salgi-bezleri.jpg" alt="" aria-hidden="true" className="glandimg glandhi" style={{WebkitMaskImage:mask,maskImage:mask}}/>}
-{cur&&cur.map((p,i)=><span key={i} className="glandring" style={{left:`${p.x/W*100}%`,top:`${p.y/H*100}%`,width:`${p.r*2/W*100}%`,height:`${p.r*2/W*100}%`}}/>)}
-{Object.entries(spots).flatMap(([id,ps])=>ps.map((p,i)=><button key={id+i} type="button" aria-label={id} onClick={()=>onPick(id)} className="glandhit" style={{left:`${p.x/W*100}%`,top:`${p.y/H*100}%`,width:`${Math.max(p.r*1.6,44)/W*100}%`,height:`${Math.max(p.r*1.6,44)/W*100}%`}}/>))}
+<img src={src} alt="İnsan vücudunda iç salgı bezleri: hipofiz, tiroid, böbrek üstü bezleri, pankreas, eşey bezleri" className="glandimg" style={{filter:cur?"brightness(.72) saturate(.45)":"none"}}/>
+{cur&&cur.map((p,i)=><img key={"h"+i} src={src} alt="" aria-hidden="true" className="glandimg glandhi" style={{clipPath:`ellipse(${p.r/W*100}% ${p.r/H*100}% at ${p.x/W*100}% ${p.y/H*100}%)`}}/>)}
+{cur&&cur.map((p,i)=><span key={"r"+i} className="glandring" style={{left:`${p.x/W*100}%`,top:`${p.y/H*100}%`,width:`${p.r*2/W*100}%`,aspectRatio:"1"}}/>)}
+{Object.entries(spots).flatMap(([id,ps])=>ps.map((p,i)=><button key={id+i} type="button" aria-label={id} onClick={()=>onPick(id)} className="glandhit" style={{left:`${p.x/W*100}%`,top:`${p.y/H*100}%`,width:`${Math.max(p.r*1.6,44)/W*100}%`,aspectRatio:"1"}}/>))}
 </div>
 }
 export default function SinirVeHormonPage(){
