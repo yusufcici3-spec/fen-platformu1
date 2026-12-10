@@ -39,8 +39,8 @@ export function TrueFalseMarathon({
       setSecondsLeft(SECONDS_PER_QUESTION);
       try {
         const params = new URLSearchParams({ type: "TRUE_FALSE" });
-        if (topicId) params.set("topicId", topicId);
-        else if (classLevel) params.set("classLevel", String(classLevel));
+        if (classLevel) params.set("classLevel", String(classLevel));
+        else if (topicId) params.set("topicId", topicId);
         if (excluded.length > 0) params.set("excludeIds", excluded.join(","));
         const res = await apiFetch<Question>(`/sorular/rastgele?${params.toString()}`);
         setQuestion(res.data ?? null);
