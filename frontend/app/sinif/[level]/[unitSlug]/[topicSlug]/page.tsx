@@ -15,6 +15,7 @@ import { decodeStoredHtml } from "@/lib/renderHtml";
 import { getStaticUnit } from "@/lib/maarifContent";
 import { BasitMakinelerNotes } from "@/components/topic/BasitMakinelerNotes";
 import { StaticTopicContent } from "@/components/topic/StaticTopicContent";
+import { UnitActivities } from "@/components/topic/UnitActivities";
 import { TopicVideoCard } from "@/components/topic/TopicVideoCard";
 import { getTopicVideo } from "@/content/topic-videos";
 
@@ -42,6 +43,7 @@ export default async function TopicPage({params}:{params:Params}) {
       {isBasit&&<BasitMakinelerNotes/>}
       {isBasit&&<h2 id="konu-icerigi-resimleri" className="font-display text-2xl font-bold">🖼️ Konu içeriği resimleri</h2>}
       {topic.contents.length>0?<div className="space-y-5">{topic.contents.map(block=><ContentBlock key={block.id} block={block}/>)}</div>:topic.content?<div className="prose prose-sm max-w-none dark:prose-invert" dangerouslySetInnerHTML={{__html:decodeStoredHtml(topic.content)}}/>:null}
+      {level===8&&<UnitActivities unitSlug={params.unitSlug} topicSlug={params.topicSlug}/>}
       <LearningOutcomesList outcomes={topic.learningOutcomes}/><GlossaryList terms={topic.glossaryTerms}/><ExperimentList experiments={topic.experiments}/><ImageGallery images={topic.images}/><VideoList videos={topic.videos}/><PdfList pdfs={topic.pdfs}/><PrevNextNav classLevel={level} unitSlug={params.unitSlug} previous={topic.previousTopic} next={topic.nextTopic}/>
     </section>
   </>;

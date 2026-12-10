@@ -1,0 +1,2702 @@
+{
+ "mevsimler-ve-iklim": [
+  {
+   "slug": "mevsimlerin-olusumu",
+   "title": "Mevsimlerin Oluşumu",
+   "bosluk": {
+    "kelimeler": [
+     "Ekvator'a",
+     "ekinoks",
+     "eğikliği",
+     "artar.",
+     "Oğlak",
+     "Yengeç",
+     "yılda"
+    ],
+    "cumleler": [
+     {
+      "once": "Mevsimlerin oluşmasının temel nedenlerinden biri Dünya'nın eksen",
+      "sonra": "ile Güneş çevresinde dolanmasıdır.",
+      "cevap": "eğikliği",
+      "ipucu": "Dönme ekseni dik değildir."
+     },
+     {
+      "once": "Dünya, Güneş çevresindeki bir tam turunu yaklaşık bir",
+      "sonra": "tamamlar.",
+      "cevap": "yılda",
+      "ipucu": "365 gün 6 saat."
+     },
+     {
+      "once": "21 Haziran'da Güneş ışınları",
+      "sonra": "Dönencesi'ne dik gelir.",
+      "cevap": "Yengeç",
+      "ipucu": "Kuzeydeki dönence."
+     },
+     {
+      "once": "21 Aralık'ta Güneş ışınları",
+      "sonra": "Dönencesi'ne dik gelir.",
+      "cevap": "Oğlak",
+      "ipucu": "Güneydeki dönence."
+     },
+     {
+      "once": "21 Mart ve 23 Eylül tarihlerinde Güneş ışınları",
+      "sonra": "dik düşer.",
+      "cevap": "Ekvator'a",
+      "ipucu": "Dünya'yı iki yarım küreye ayıran çizgi."
+     },
+     {
+      "once": "Gece ve gündüz sürelerinin eşitlendiği tarihlere",
+      "sonra": "denir.",
+      "cevap": "ekinoks",
+      "ipucu": "Gün-tün eşitliği."
+     },
+     {
+      "once": "Güneş ışınlarının dike yakın geldiği yerde birim yüzeye düşen enerji",
+      "sonra": "",
+      "cevap": "artar.",
+      "ipucu": "Dik ışın daha çok ısıtır."
+     }
+    ]
+   },
+   "dogruYanlis": [
+    {
+     "ifade": "Mevsimler, Dünya'nın Güneş'e yaklaşıp uzaklaşmasıyla oluşur.",
+     "dogru": false,
+     "aciklama": "Asıl neden eksen eğikliği ve dolanma hareketidir."
+    },
+    {
+     "ifade": "Kuzey Yarım Küre'de yaz yaşanırken Güney Yarım Küre'de kış yaşanır.",
+     "dogru": true,
+     "aciklama": "İki yarım kürede mevsimler zıttır."
+    },
+    {
+     "ifade": "21 Haziran'da Kuzey Yarım Küre'de en uzun gündüz yaşanır.",
+     "dogru": true,
+     "aciklama": "Bu tarihte yaz başlar."
+    },
+    {
+     "ifade": "21 Mart'ta Güney Yarım Küre'de ilkbahar başlar.",
+     "dogru": false,
+     "aciklama": "Güney Yarım Küre'de sonbahar başlar."
+    },
+    {
+     "ifade": "Eğik gelen Güneş ışınları yüzeyi dik gelen ışınlardan daha çok ısıtır.",
+     "dogru": false,
+     "aciklama": "Eğik ışın geniş alana yayılır, daha az ısıtır."
+    },
+    {
+     "ifade": "Dünya'nın ekseni eğik olmasaydı mevsimler oluşmazdı.",
+     "dogru": true,
+     "aciklama": "Işınların geliş açısı yıl içinde değişmezdi."
+    },
+    {
+     "ifade": "Gece ve gündüz, Dünya'nın Güneş çevresinde dolanmasıyla oluşur.",
+     "dogru": false,
+     "aciklama": "Dünya'nın kendi ekseni etrafında dönmesiyle oluşur."
+    },
+    {
+     "ifade": "Öğle vakti gölge boyu, Güneş ışınları dike yaklaştıkça kısalır.",
+     "dogru": true,
+     "aciklama": "Geliş açısı büyüdükçe gölge kısalır."
+    }
+   ],
+   "eslestirme": [
+    {
+     "sol": "21 Mart",
+     "sag": "Kuzey Yarım Küre'de ilkbaharın başlangıcı"
+    },
+    {
+     "sol": "21 Haziran",
+     "sag": "Kuzey Yarım Küre'de en uzun gündüz"
+    },
+    {
+     "sol": "23 Eylül",
+     "sag": "Kuzey Yarım Küre'de sonbaharın başlangıcı"
+    },
+    {
+     "sol": "21 Aralık",
+     "sag": "Kuzey Yarım Küre'de en uzun gece"
+    },
+    {
+     "sol": "Dönme hareketi",
+     "sag": "Gece ve gündüzün oluşması"
+    },
+    {
+     "sol": "Eksen eğikliği",
+     "sag": "Işınların geliş açısının yıl içinde değişmesi"
+    }
+   ],
+   "acikUclu": []
+  },
+  {
+   "slug": "iklim-ve-hava-hareketleri",
+   "title": "İklim ve Hava Hareketleri",
+   "bosluk": {
+    "kelimeler": [
+     "meteoroloji",
+     "sera",
+     "rüzgâr",
+     "yüksek",
+     "alçak",
+     "klimatoloji",
+     "iklim"
+    ],
+    "cumleler": [
+     {
+      "once": "Geniş bir bölgede uzun yıllar görülen hava olaylarının ortalamasına",
+      "sonra": "denir.",
+      "cevap": "iklim",
+      "ipucu": "Uzun süreli ve geniş alan."
+     },
+     {
+      "once": "İklimi inceleyen bilim dalına",
+      "sonra": "denir.",
+      "cevap": "klimatoloji",
+      "ipucu": "Uzmanı klimatologdur."
+     },
+     {
+      "once": "Hava olaylarını inceleyen bilim dalına",
+      "sonra": "denir.",
+      "cevap": "meteoroloji",
+      "ipucu": "Hava tahmini yapar."
+     },
+     {
+      "once": "Havanın yüksek basınçtan alçak basınca yatay hareketine",
+      "sonra": "denir.",
+      "cevap": "rüzgâr",
+      "ipucu": "Esen hava."
+     },
+     {
+      "once": "Soğuk ve ağırlaşan havanın alçaldığı yerde",
+      "sonra": "basınç alanı oluşur.",
+      "cevap": "yüksek",
+      "ipucu": "Y ile gösterilir."
+     },
+     {
+      "once": "Isınan havanın yükseldiği yerde",
+      "sonra": "basınç alanı oluşur.",
+      "cevap": "alçak",
+      "ipucu": "A ile gösterilir."
+     },
+     {
+      "once": "Atmosferdeki bazı gazların ısıyı tutmasına",
+      "sonra": "etkisi denir.",
+      "cevap": "sera",
+      "ipucu": "Cam bahçelere benzer."
+     }
+    ]
+   },
+   "dogruYanlis": [
+    {
+     "ifade": "Hava olayları kısa süreli ve dar bir alanda görülür.",
+     "dogru": true,
+     "aciklama": "Gün içinde bile değişebilir."
+    },
+    {
+     "ifade": "\"Yarın Ankara'da yağmur bekleniyor.\" ifadesi iklimle ilgilidir.",
+     "dogru": false,
+     "aciklama": "Bu bir hava durumu tahminidir."
+    },
+    {
+     "ifade": "İklim bilgisi tarım ve konut yapımı planlanırken kullanılır.",
+     "dogru": true,
+     "aciklama": "Uzun yıllık veriler yol gösterir."
+    },
+    {
+     "ifade": "Rüzgâr alçak basınçtan yüksek basınca doğru eser.",
+     "dogru": false,
+     "aciklama": "Yüksek basınçtan alçak basınca eser."
+    },
+    {
+     "ifade": "Basınç farkı arttıkça rüzgârın hızı artar.",
+     "dogru": true,
+     "aciklama": "Fark büyüdükçe hava daha hızlı hareket eder."
+    },
+    {
+     "ifade": "Meteoroloji uzmanına klimatolog denir.",
+     "dogru": false,
+     "aciklama": "Meteorolojinin uzmanı meteorologdur."
+    },
+    {
+     "ifade": "Fosil yakıtların aşırı kullanımı küresel iklim değişikliğini hızlandırır.",
+     "dogru": true,
+     "aciklama": "Sera gazı miktarı artar."
+    },
+    {
+     "ifade": "Küresel ısınma buzulların büyümesine yol açar.",
+     "dogru": false,
+     "aciklama": "Buzullar erir."
+    }
+   ],
+   "eslestirme": [
+    {
+     "sol": "İklim",
+     "sag": "Uzun yıllara dayanan ortalama"
+    },
+    {
+     "sol": "Hava durumu",
+     "sag": "Kısa süreli atmosfer olayları"
+    },
+    {
+     "sol": "Klimatolog",
+     "sag": "İklimi inceleyen uzman"
+    },
+    {
+     "sol": "Meteorolog",
+     "sag": "Hava tahmini yapan uzman"
+    },
+    {
+     "sol": "Alçak basınç",
+     "sag": "Isınan havanın yükseldiği alan"
+    },
+    {
+     "sol": "Yüksek basınç",
+     "sag": "Soğuyan havanın alçaldığı alan"
+    }
+   ],
+   "acikUclu": []
+  }
+ ],
+ "dna-ve-genetik-kod": [
+  {
+   "slug": "dnanin-yapisi-dnanin-kendini-eslemesi-nukleotid-gen-kromozom",
+   "title": "DNA, Gen ve Kromozom",
+   "bosluk": {
+    "kelimeler": [
+     "kromozom",
+     "nükleotid",
+     "gen",
+     "sitozin",
+     "deoksiriboz",
+     "eşlemesi",
+     "timin"
+    ],
+    "cumleler": [
+     {
+      "once": "DNA'nın yapı birimine",
+      "sonra": "denir.",
+      "cevap": "nükleotid",
+      "ipucu": "Fosfat, şeker ve bazdan oluşur."
+     },
+     {
+      "once": "DNA üzerinde belirli bir özelliği belirleyen bölüme",
+      "sonra": "denir.",
+      "cevap": "gen",
+      "ipucu": "DNA'nın görev birimi."
+     },
+     {
+      "once": "DNA ve proteinlerden oluşan paketlenmiş yapıya",
+      "sonra": "denir.",
+      "cevap": "kromozom",
+      "ipucu": "Bölünme sırasında belirginleşir."
+     },
+     {
+      "once": "Adenin nükleotidinin karşısına",
+      "sonra": "nükleotidi gelir.",
+      "cevap": "timin",
+      "ipucu": "A ile eşleşen baz."
+     },
+     {
+      "once": "Guanin nükleotidinin karşısına",
+      "sonra": "nükleotidi gelir.",
+      "cevap": "sitozin",
+      "ipucu": "G ile eşleşen baz."
+     },
+     {
+      "once": "DNA'daki şekerin adı",
+      "sonra": "şekeridir.",
+      "cevap": "deoksiriboz",
+      "ipucu": "DNA adındaki D buradan gelir."
+     },
+     {
+      "once": "DNA'nın kendini kopyalamasına DNA'nın kendini",
+      "sonra": "denir.",
+      "cevap": "eşlemesi",
+      "ipucu": "Hücre bölünmesinden önce olur."
+     }
+    ]
+   },
+   "dogruYanlis": [
+    {
+     "ifade": "DNA çift sarmal yapıdadır.",
+     "dogru": true,
+     "aciklama": "İki iplik birbirine sarılmıştır."
+    },
+    {
+     "ifade": "Nükleotidler isimlerini içerdikleri organik bazdan alır.",
+     "dogru": true,
+     "aciklama": "Adenin, timin, guanin, sitozin."
+    },
+    {
+     "ifade": "Büyükten küçüğe sıralama gen, DNA, kromozom, nükleotid şeklindedir.",
+     "dogru": false,
+     "aciklama": "Kromozom, DNA, gen, nükleotid olmalıdır."
+    },
+    {
+     "ifade": "Adenin her zaman sitozin ile eşleşir.",
+     "dogru": false,
+     "aciklama": "Adenin timin ile eşleşir."
+    },
+    {
+     "ifade": "Bir DNA'da adenin sayısı timin sayısına eşittir.",
+     "dogru": true,
+     "aciklama": "Karşılıklı eşleşirler."
+    },
+    {
+     "ifade": "Kromozom sayısı fazla olan canlı her zaman daha gelişmiştir.",
+     "dogru": false,
+     "aciklama": "Kromozom sayısı gelişmişlik ölçüsü değildir."
+    },
+    {
+     "ifade": "DNA eşlenirken iki iplik fermuar gibi birbirinden ayrılır.",
+     "dogru": true,
+     "aciklama": "Her iplik yeni iplik için kalıp olur."
+    },
+    {
+     "ifade": "DNA eşlenmesi sonucunda birbirinden tamamen farklı iki DNA oluşur.",
+     "dogru": false,
+     "aciklama": "Hatasız eşlenmede aynı iki DNA oluşur."
+    }
+   ],
+   "eslestirme": [
+    {
+     "sol": "Nükleotid",
+     "sag": "DNA'nın yapı birimi"
+    },
+    {
+     "sol": "Gen",
+     "sag": "Bir özelliği belirleyen DNA bölümü"
+    },
+    {
+     "sol": "Kromozom",
+     "sag": "DNA'nın proteinlerle paketlenmiş hâli"
+    },
+    {
+     "sol": "A – T",
+     "sag": "Adenin ile timin eşleşmesi"
+    },
+    {
+     "sol": "G – C",
+     "sag": "Guanin ile sitozin eşleşmesi"
+    },
+    {
+     "sol": "Eşlenme",
+     "sag": "DNA'nın kendi kopyasını oluşturması"
+    }
+   ],
+   "acikUclu": []
+  },
+  {
+   "slug": "kalitim",
+   "title": "Kalıtım",
+   "bosluk": {
+    "kelimeler": [
+     "Mendel'dir.",
+     "baskın",
+     "genotip",
+     "fenotip",
+     "kalıtım",
+     "çekinik",
+     "XY"
+    ],
+    "cumleler": [
+     {
+      "once": "Özelliklerin ana babadan yavrulara aktarılmasına",
+      "sonra": "denir.",
+      "cevap": "kalıtım",
+      "ipucu": "Soya çekim."
+     },
+     {
+      "once": "Bezelyelerle çalışarak kalıtımın temellerini atan bilim insanı",
+      "sonra": "",
+      "cevap": "Mendel'dir.",
+      "ipucu": "Gregor ..."
+     },
+     {
+      "once": "Etkisini her durumda gösteren gene",
+      "sonra": "gen denir.",
+      "cevap": "baskın",
+      "ipucu": "Büyük harfle gösterilir."
+     },
+     {
+      "once": "Etkisini yalnızca iki tane olduğunda gösteren gene",
+      "sonra": "gen denir.",
+      "cevap": "çekinik",
+      "ipucu": "Küçük harfle gösterilir."
+     },
+     {
+      "once": "Canlının gen yapısına",
+      "sonra": "denir.",
+      "cevap": "genotip",
+      "ipucu": "Örneğin Aa."
+     },
+     {
+      "once": "Genlerin etkisiyle ortaya çıkan dış görünüşe",
+      "sonra": "denir.",
+      "cevap": "fenotip",
+      "ipucu": "Örneğin sarı tohum."
+     },
+     {
+      "once": "İnsanlarda erkek bireyin eşey kromozomları",
+      "sonra": "şeklindedir.",
+      "cevap": "XY",
+      "ipucu": "Dişide XX bulunur."
+     }
+    ]
+   },
+   "dogruYanlis": [
+    {
+     "ifade": "Mendel çalışmalarında bezelye bitkisini kullanmıştır.",
+     "dogru": true,
+     "aciklama": "Kısa sürede çok döl verir."
+    },
+    {
+     "ifade": "Aa genotipli bir birey çekinik özelliği gösterir.",
+     "dogru": false,
+     "aciklama": "Baskın özelliği gösterir."
+    },
+    {
+     "ifade": "aa genotipi saf (homozigot) çekiniktir.",
+     "dogru": true,
+     "aciklama": "İki gen de aynıdır."
+    },
+    {
+     "ifade": "Çocuğun cinsiyetini anneden gelen kromozom belirler.",
+     "dogru": false,
+     "aciklama": "Babadan gelen X veya Y belirler."
+    },
+    {
+     "ifade": "Aa x Aa çaprazlamasında aa olasılığı %25'tir.",
+     "dogru": true,
+     "aciklama": "AA, Aa, Aa, aa oluşur."
+    },
+    {
+     "ifade": "Akraba evlilikleri kalıtsal hastalık riskini azaltır.",
+     "dogru": false,
+     "aciklama": "Riski artırır."
+    },
+    {
+     "ifade": "İnsan vücut hücrelerinde 46 kromozom bulunur.",
+     "dogru": true,
+     "aciklama": "23 çifttir."
+    },
+    {
+     "ifade": "Her çiftin ilk çocuğu kız olursa ikinci çocuğu mutlaka erkek olur.",
+     "dogru": false,
+     "aciklama": "Her doğumda olasılık %50'dir."
+    }
+   ],
+   "eslestirme": [
+    {
+     "sol": "Genotip",
+     "sag": "Gen yapısı"
+    },
+    {
+     "sol": "Fenotip",
+     "sag": "Dış görünüş"
+    },
+    {
+     "sol": "AA",
+     "sag": "Saf baskın"
+    },
+    {
+     "sol": "Aa",
+     "sag": "Melez (heterozigot)"
+    },
+    {
+     "sol": "aa",
+     "sag": "Saf çekinik"
+    },
+    {
+     "sol": "XX",
+     "sag": "Dişi bireyin eşey kromozomları"
+    }
+   ],
+   "acikUclu": []
+  },
+  {
+   "slug": "mutasyon-ve-modifikasyon",
+   "title": "Mutasyon ve Modifikasyon",
+   "bosluk": {
+    "kelimeler": [
+     "mutasyon",
+     "sıcaklık",
+     "modifikasyon",
+     "üreme",
+     "radyasyon",
+     "aktarılmaz.",
+     "bronzlaşması"
+    ],
+    "cumleler": [
+     {
+      "once": "DNA'nın yapısında meydana gelen değişime",
+      "sonra": "denir.",
+      "cevap": "mutasyon",
+      "ipucu": "Genin yapısı bozulur."
+     },
+     {
+      "once": "Çevre etkisiyle genlerin işleyişinde oluşan değişime",
+      "sonra": "denir.",
+      "cevap": "modifikasyon",
+      "ipucu": "Genin yapısı değişmez."
+     },
+     {
+      "once": "Modifikasyonlar yavrulara",
+      "sonra": "",
+      "cevap": "aktarılmaz.",
+      "ipucu": "Kalıtsal değildir."
+     },
+     {
+      "once": "Mutasyonun kalıtsal olabilmesi için",
+      "sonra": "hücrelerinde gerçekleşmesi gerekir.",
+      "cevap": "üreme",
+      "ipucu": "Yumurta ve sperm."
+     },
+     {
+      "once": "X ışınları gibi",
+      "sonra": "mutasyona neden olabilir.",
+      "cevap": "radyasyon",
+      "ipucu": "Zararlı ışıma."
+     },
+     {
+      "once": "Güneşte kalan derinin",
+      "sonra": "modifikasyona örnektir.",
+      "cevap": "bronzlaşması",
+      "ipucu": "Ten rengi koyulaşır."
+     },
+     {
+      "once": "Çuha çiçeğinde çiçek rengini",
+      "sonra": "etkiler.",
+      "cevap": "sıcaklık",
+      "ipucu": "Ortamın ısısı."
+     }
+    ]
+   },
+   "dogruYanlis": [
+    {
+     "ifade": "Mutasyon genin yapısını değiştirir.",
+     "dogru": true,
+     "aciklama": "DNA'da değişiklik olur."
+    },
+    {
+     "ifade": "Spor yapan birinin kaslarının gelişmesi mutasyondur.",
+     "dogru": false,
+     "aciklama": "Modifikasyondur."
+    },
+    {
+     "ifade": "Arı larvalarının beslenmeye göre kraliçe ya da işçi olması modifikasyondur.",
+     "dogru": true,
+     "aciklama": "Besin gen işleyişini etkiler."
+    },
+    {
+     "ifade": "Bütün mutasyonlar zararlıdır.",
+     "dogru": false,
+     "aciklama": "Bazıları etkisiz ya da yararlıdır."
+    },
+    {
+     "ifade": "Vücut hücrelerindeki mutasyon yavrulara aktarılmaz.",
+     "dogru": true,
+     "aciklama": "Yalnızca üreme hücrelerindeki aktarılır."
+    },
+    {
+     "ifade": "Altı parmaklılık modifikasyona örnektir.",
+     "dogru": false,
+     "aciklama": "Mutasyon sonucudur."
+    },
+    {
+     "ifade": "Orak hücreli anemi mutasyon sonucu oluşan bir hastalıktır.",
+     "dogru": true,
+     "aciklama": "Gen yapısı değişmiştir."
+    },
+    {
+     "ifade": "Modifikasyonla kazanılan özellikler kalıtsaldır.",
+     "dogru": false,
+     "aciklama": "Kalıtsal değildir."
+    }
+   ],
+   "eslestirme": [
+    {
+     "sol": "Mutasyon",
+     "sag": "Genin yapısının değişmesi"
+    },
+    {
+     "sol": "Modifikasyon",
+     "sag": "Genin işleyişinin değişmesi"
+    },
+    {
+     "sol": "Radyasyon",
+     "sag": "Mutasyona yol açabilen etken"
+    },
+    {
+     "sol": "Down sendromu",
+     "sag": "Fazladan bir 21. kromozom"
+    },
+    {
+     "sol": "Bronzlaşma",
+     "sag": "Güneş etkisiyle modifikasyon"
+    },
+    {
+     "sol": "Van kedisinde farklı göz rengi",
+     "sag": "Mutasyon örneği"
+    }
+   ],
+   "acikUclu": []
+  },
+  {
+   "slug": "adaptasyon-cevreye-uyum",
+   "title": "Adaptasyon",
+   "bosluk": {
+    "kelimeler": [
+     "kamuflaja",
+     "seçilim",
+     "yağ",
+     "uyumlar",
+     "diken",
+     "adaptasyon",
+     "kulakları"
+    ],
+    "cumleler": [
+     {
+      "once": "Canlıların yaşama ve üreme şansını artıran kalıtsal özelliklere",
+      "sonra": "denir.",
+      "cevap": "adaptasyon",
+      "ipucu": "Çevreye uyum."
+     },
+     {
+      "once": "Ortama uyum sağlayanların hayatta kalıp çoğalmasına doğal",
+      "sonra": "denir.",
+      "cevap": "seçilim",
+      "ipucu": "Doğanın elemesi."
+     },
+     {
+      "once": "Kaktüs, su kaybını azaltmak için yapraklarını",
+      "sonra": "hâline getirmiştir.",
+      "cevap": "diken",
+      "ipucu": "Sivri yapı."
+     },
+     {
+      "once": "Kutup ayısı kalın",
+      "sonra": "tabakası sayesinde soğuktan korunur.",
+      "cevap": "yağ",
+      "ipucu": "Deri altında depolanır."
+     },
+     {
+      "once": "Bukalemunun renk değiştirerek gizlenmesi",
+      "sonra": "örnektir.",
+      "cevap": "kamuflaja",
+      "ipucu": "Ortama benzeme."
+     },
+     {
+      "once": "Çöl tilkisinin",
+      "sonra": "büyüktür ve ısı kaybını kolaylaştırır.",
+      "cevap": "kulakları",
+      "ipucu": "İşitme organı."
+     },
+     {
+      "once": "Aynı ortamda yaşayan farklı canlılarda benzer",
+      "sonra": "görülebilir.",
+      "cevap": "uyumlar",
+      "ipucu": "Adaptasyon yerine kullanılan sözcük."
+     }
+    ]
+   },
+   "dogruYanlis": [
+    {
+     "ifade": "Adaptasyonlar kalıtsaldır.",
+     "dogru": true,
+     "aciklama": "Nesilden nesile aktarılır."
+    },
+    {
+     "ifade": "Kutup tilkisinin kulakları çöl tilkisinden büyüktür.",
+     "dogru": false,
+     "aciklama": "Kutup tilkisinin kulakları küçüktür."
+    },
+    {
+     "ifade": "Devenin geniş tabanlı ayakları kuma batmasını önler.",
+     "dogru": true,
+     "aciklama": "Basıncı azaltır."
+    },
+    {
+     "ifade": "Bir canlı istediği zaman istediği adaptasyonu kazanabilir.",
+     "dogru": false,
+     "aciklama": "Adaptasyon nesiller boyunca oluşur."
+    },
+    {
+     "ifade": "Nilüferin geniş yaprakları ışıktan daha çok yararlanmasını sağlar.",
+     "dogru": true,
+     "aciklama": "Yüzey alanı büyüktür."
+    },
+    {
+     "ifade": "Doğal seçilimde ortama uyum sağlayamayanların yaşama şansı daha yüksektir.",
+     "dogru": false,
+     "aciklama": "Daha düşüktür."
+    },
+    {
+     "ifade": "Ördeklerin perdeli ayakları yüzmeyi kolaylaştırır.",
+     "dogru": true,
+     "aciklama": "Suda yaşama uyumdur."
+    },
+    {
+     "ifade": "Göç etmek adaptasyon sayılmaz.",
+     "dogru": false,
+     "aciklama": "Davranışsal adaptasyondur."
+    }
+   ],
+   "eslestirme": [
+    {
+     "sol": "Kaktüs",
+     "sag": "Gövdesinde su depolama"
+    },
+    {
+     "sol": "Deve",
+     "sag": "Hörgücünde yağ depolama"
+    },
+    {
+     "sol": "Kutup ayısı",
+     "sag": "Beyaz kürk ve kalın yağ tabakası"
+    },
+    {
+     "sol": "Çöl tilkisi",
+     "sag": "Büyük kulaklar"
+    },
+    {
+     "sol": "Ördek",
+     "sag": "Perdeli ayaklar"
+    },
+    {
+     "sol": "Leylek",
+     "sag": "Mevsime göre göç etme"
+    }
+   ],
+   "acikUclu": []
+  },
+  {
+   "slug": "biyoteknoloji",
+   "title": "Biyoteknoloji",
+   "bosluk": {
+    "kelimeler": [
+     "GDO",
+     "klonlama",
+     "mühendisliği",
+     "seçilim",
+     "biyoteknoloji",
+     "insülin",
+     "tedavisi"
+    ],
+    "cumleler": [
+     {
+      "once": "Canlıları kullanarak yararlı ürün elde edilmesine",
+      "sonra": "denir.",
+      "cevap": "biyoteknoloji",
+      "ipucu": "Biyoloji + teknoloji."
+     },
+     {
+      "once": "Genlerle ilgili değiştirme ve aktarma çalışmalarına genetik",
+      "sonra": "denir.",
+      "cevap": "mühendisliği",
+      "ipucu": "Bir meslek alanı gibi."
+     },
+     {
+      "once": "Genetiği değiştirilmiş organizmalar kısaca",
+      "sonra": "olarak adlandırılır.",
+      "cevap": "GDO",
+      "ipucu": "Üç harfli kısaltma."
+     },
+     {
+      "once": "Şeker hastalığında kullanılan",
+      "sonra": "bakterilere ürettirilebilir.",
+      "cevap": "insülin",
+      "ipucu": "Kan şekerini düzenleyen hormon."
+     },
+     {
+      "once": "Hastalıklı genlerin sağlamlarıyla değiştirilmesine gen",
+      "sonra": "denir.",
+      "cevap": "tedavisi",
+      "ipucu": "İyileştirme."
+     },
+     {
+      "once": "Genetik olarak aynı canlı elde etmeye",
+      "sonra": "denir.",
+      "cevap": "klonlama",
+      "ipucu": "Dolly koyunu."
+     },
+     {
+      "once": "İstenen özellikteki canlıları seçip çoğaltmaya yapay",
+      "sonra": "denir.",
+      "cevap": "seçilim",
+      "ipucu": "Seçmeyi insan yapar."
+     }
+    ]
+   },
+   "dogruYanlis": [
+    {
+     "ifade": "Yoğurt ve peynir yapımı geleneksel biyoteknolojiye örnektir.",
+     "dogru": true,
+     "aciklama": "Mikroorganizmalar kullanılır."
+    },
+    {
+     "ifade": "Biyoteknolojinin hiçbir olumsuz yönü yoktur.",
+     "dogru": false,
+     "aciklama": "Yararları yanında riskleri de vardır."
+    },
+    {
+     "ifade": "DNA parmak izi suçlu tespitinde kullanılabilir.",
+     "dogru": true,
+     "aciklama": "Kişiye özgüdür."
+    },
+    {
+     "ifade": "Yapay seçilimde hangi canlıların üreyeceğine doğa karar verir.",
+     "dogru": false,
+     "aciklama": "İnsan karar verir."
+    },
+    {
+     "ifade": "Genetik mühendisliğiyle zararlılara dayanıklı bitkiler üretilebilir.",
+     "dogru": true,
+     "aciklama": "Gen aktarımı yapılır."
+    },
+    {
+     "ifade": "Klonlama sonucunda genetik yapısı tamamen farklı bir canlı oluşur.",
+     "dogru": false,
+     "aciklama": "Genetik olarak aynı canlı oluşur."
+    },
+    {
+     "ifade": "GDO'lu ürünlerin etkileri etik ve sağlık açısından tartışılmaktadır.",
+     "dogru": true,
+     "aciklama": "Uzun dönem etkileri araştırılır."
+    },
+    {
+     "ifade": "Aşı üretiminde biyoteknolojiden yararlanılmaz.",
+     "dogru": false,
+     "aciklama": "Aşı üretiminde yararlanılır."
+    }
+   ],
+   "eslestirme": [
+    {
+     "sol": "Gen aktarımı",
+     "sag": "Bir canlının genini başka canlıya taşıma"
+    },
+    {
+     "sol": "Klonlama",
+     "sag": "Genetik kopya oluşturma"
+    },
+    {
+     "sol": "Yapay seçilim",
+     "sag": "İnsanın istediği özelliği seçmesi"
+    },
+    {
+     "sol": "Gen tedavisi",
+     "sag": "Hatalı geni sağlamıyla değiştirme"
+    },
+    {
+     "sol": "DNA parmak izi",
+     "sag": "Kimlik belirleme"
+    },
+    {
+     "sol": "Mayalanma",
+     "sag": "Ekmek ve yoğurt yapımı"
+    }
+   ],
+   "acikUclu": []
+  }
+ ],
+ "basinc": [
+  {
+   "slug": "kati-basinci",
+   "title": "Katı Basıncı",
+   "bosluk": {
+    "kelimeler": [
+     "ters",
+     "kuvveti",
+     "artar.",
+     "pascaldır.",
+     "doğru",
+     "basınç",
+     "alanını"
+    ],
+    "cumleler": [
+     {
+      "once": "Birim yüzeye dik etki eden kuvvete",
+      "sonra": "denir.",
+      "cevap": "basınç",
+      "ipucu": "P ile gösterilir."
+     },
+     {
+      "once": "Basıncın SI birimi",
+      "sonra": "",
+      "cevap": "pascaldır.",
+      "ipucu": "Kısaltması Pa."
+     },
+     {
+      "once": "Ağırlık sabitken yüzey alanı küçülürse basınç",
+      "sonra": "",
+      "cevap": "artar.",
+      "ipucu": "Sivri uç batar."
+     },
+     {
+      "once": "Yüzey alanı sabitken ağırlık artarsa basınç da artar; ikisi",
+      "sonra": "orantılıdır.",
+      "cevap": "doğru",
+      "ipucu": "Birlikte artarlar."
+     },
+     {
+      "once": "Basınç ile yüzey alanı",
+      "sonra": "orantılıdır.",
+      "cevap": "ters",
+      "ipucu": "Biri artarken diğeri azalır."
+     },
+     {
+      "once": "Kar ayakkabıları yüzey",
+      "sonra": "artırarak kara batmayı önler.",
+      "cevap": "alanını",
+      "ipucu": "Geniş taban."
+     },
+     {
+      "once": "Katılar üzerlerine uygulanan",
+      "sonra": "aynen iletir.",
+      "cevap": "kuvveti",
+      "ipucu": "Basıncı değil."
+     }
+    ]
+   },
+   "dogruYanlis": [
+    {
+     "ifade": "Bıçak bilendiğinde yaptığı basınç artar.",
+     "dogru": true,
+     "aciklama": "Temas alanı küçülür."
+    },
+    {
+     "ifade": "Tank paletleri basıncı artırmak için geniştir.",
+     "dogru": false,
+     "aciklama": "Basıncı azaltır."
+    },
+    {
+     "ifade": "Pascal, N/m² birimine eşittir.",
+     "dogru": true,
+     "aciklama": "Kuvvet bölü alan."
+    },
+    {
+     "ifade": "Bir tuğla hangi yüzü üzerine konursa konsun basıncı aynıdır.",
+     "dogru": false,
+     "aciklama": "Temas alanı değişir."
+    },
+    {
+     "ifade": "Tek ayak üzerinde durunca yere yapılan basınç artar.",
+     "dogru": true,
+     "aciklama": "Alan yarıya iner."
+    },
+    {
+     "ifade": "Ağırlığı büyük olan cisim her zaman daha büyük basınç yapar.",
+     "dogru": false,
+     "aciklama": "Yüzey alanı da önemlidir."
+    },
+    {
+     "ifade": "Çivinin ucunun sivri olması tahtaya girmesini kolaylaştırır.",
+     "dogru": true,
+     "aciklama": "Basınç artar."
+    },
+    {
+     "ifade": "Tuğla üzerine tuğla konursa zemine yapılan basınç azalır.",
+     "dogru": false,
+     "aciklama": "Ağırlık arttığı için basınç artar."
+    }
+   ],
+   "eslestirme": [
+    {
+     "sol": "P = G / S",
+     "sag": "Katı basıncı bağıntısı"
+    },
+    {
+     "sol": "Pascal",
+     "sag": "Basınç birimi"
+    },
+    {
+     "sol": "Newton",
+     "sag": "Kuvvet birimi"
+    },
+    {
+     "sol": "İğnenin sivri ucu",
+     "sag": "Basıncı artırma"
+    },
+    {
+     "sol": "Kamyonda çok tekerlek",
+     "sag": "Basıncı azaltma"
+    },
+    {
+     "sol": "100 N, 2 m²",
+     "sag": "50 Pa basınç"
+    }
+   ],
+   "acikUclu": []
+  },
+  {
+   "slug": "sivi-basinci",
+   "title": "Sıvı Basıncı",
+   "bosluk": {
+    "kelimeler": [
+     "şekline",
+     "Pascal",
+     "yoğunluğu",
+     "kalın",
+     "yüzeyine",
+     "artar.",
+     "hidrolik"
+    ],
+    "cumleler": [
+     {
+      "once": "Sıvı basıncı derinlik arttıkça",
+      "sonra": "",
+      "cevap": "artar.",
+      "ipucu": "Dibe indikçe."
+     },
+     {
+      "once": "Sıvının",
+      "sonra": "büyüdükçe aynı derinlikteki basınç artar.",
+      "cevap": "yoğunluğu",
+      "ipucu": "d ile gösterilir."
+     },
+     {
+      "once": "Sıvı basıncı kabın",
+      "sonra": "bağlı değildir.",
+      "cevap": "şekline",
+      "ipucu": "Dar ya da geniş olması."
+     },
+     {
+      "once": "Kapalı kaptaki sıvıya uygulanan basınç her yöne aynen iletilir; bu",
+      "sonra": "ilkesidir.",
+      "cevap": "Pascal",
+      "ipucu": "Basınç birimine adını veren bilim insanı."
+     },
+     {
+      "once": "Araç kaldırma liftleri",
+      "sonra": "sistemle çalışır.",
+      "cevap": "hidrolik",
+      "ipucu": "Sıvılı sistem."
+     },
+     {
+      "once": "Barajların alt kısmı daha",
+      "sonra": "yapılır.",
+      "cevap": "kalın",
+      "ipucu": "Dipte basınç büyüktür."
+     },
+     {
+      "once": "Sıvılar basıncı kabın temas ettikleri her",
+      "sonra": "uygular.",
+      "cevap": "yüzeyine",
+      "ipucu": "Taban ve yan duvarlar."
+     }
+    ]
+   },
+   "dogruYanlis": [
+    {
+     "ifade": "Aynı sıvıda aynı derinlikteki noktaların basıncı eşittir.",
+     "dogru": true,
+     "aciklama": "Derinlik ve yoğunluk aynıdır."
+    },
+    {
+     "ifade": "Geniş kaptaki suyun tabana yaptığı basınç, aynı yükseklikteki dar kaptakinden büyüktür.",
+     "dogru": false,
+     "aciklama": "Basınçlar eşittir."
+    },
+    {
+     "ifade": "Dalgıçlar derine indikçe daha büyük basınçla karşılaşır.",
+     "dogru": true,
+     "aciklama": "Derinlik artar."
+    },
+    {
+     "ifade": "Sıvı basıncı yalnızca kabın tabanına etki eder.",
+     "dogru": false,
+     "aciklama": "Yan yüzeylere de etki eder."
+    },
+    {
+     "ifade": "Hidrolik fren Pascal ilkesine göre çalışır.",
+     "dogru": true,
+     "aciklama": "Basınç iletilir."
+    },
+    {
+     "ifade": "Sıvı basıncı sıvının yoğunluğuna bağlı değildir.",
+     "dogru": false,
+     "aciklama": "Yoğunluğa bağlıdır."
+    },
+    {
+     "ifade": "Şişenin alt kısmına açılan delikten su daha uzağa fışkırır.",
+     "dogru": true,
+     "aciklama": "Alt kısımda basınç büyüktür."
+    },
+    {
+     "ifade": "Eşit derinlikte zeytinyağının basıncı tuzlu sudan büyüktür.",
+     "dogru": false,
+     "aciklama": "Yoğunluğu büyük olan tuzlu suyun basıncı büyüktür."
+    }
+   ],
+   "eslestirme": [
+    {
+     "sol": "Derinlik",
+     "sag": "Arttıkça sıvı basıncı artar"
+    },
+    {
+     "sol": "Yoğunluk",
+     "sag": "Sıvının cinsine bağlı özellik"
+    },
+    {
+     "sol": "Pascal ilkesi",
+     "sag": "Basıncın her yöne aynen iletilmesi"
+    },
+    {
+     "sol": "Baraj",
+     "sag": "Tabanı kalın yapılan duvar"
+    },
+    {
+     "sol": "Hidrolik lift",
+     "sag": "Küçük kuvvetle araç kaldırma"
+    },
+    {
+     "sol": "Denizaltı",
+     "sag": "Derinde basınca dayanıklı gövde"
+    }
+   ],
+   "acikUclu": []
+  },
+  {
+   "slug": "acik-hava-basinci-ve-gaz-basinci",
+   "title": "Açık Hava ve Gaz Basıncı",
+   "bosluk": {
+    "kelimeler": [
+     "hava",
+     "76",
+     "çarpmasıyla",
+     "manometre",
+     "azalır.",
+     "barometre",
+     "Torricelli'dir."
+    ],
+    "cumleler": [
+     {
+      "once": "Atmosferdeki gazların ağırlığıyla yeryüzüne yaptığı basınca açık",
+      "sonra": "basıncı denir.",
+      "cevap": "hava",
+      "ipucu": "Atmosfer basıncı."
+     },
+     {
+      "once": "Açık hava basıncını ilk kez ölçen bilim insanı",
+      "sonra": "",
+      "cevap": "Torricelli'dir.",
+      "ipucu": "Cıvalı deney."
+     },
+     {
+      "once": "Deniz seviyesinde 0 °C'de cıva sütununun yüksekliği",
+      "sonra": "cm'dir.",
+      "cevap": "76",
+      "ipucu": "Yetmiş küsur."
+     },
+     {
+      "once": "Yükseklere çıkıldıkça açık hava basıncı",
+      "sonra": "",
+      "cevap": "azalır.",
+      "ipucu": "Üstteki hava azalır."
+     },
+     {
+      "once": "Açık hava basıncını ölçen araca",
+      "sonra": "denir.",
+      "cevap": "barometre",
+      "ipucu": "Baro- ile başlar."
+     },
+     {
+      "once": "Kapalı kaptaki gazın basıncını ölçen araca",
+      "sonra": "denir.",
+      "cevap": "manometre",
+      "ipucu": "Mano- ile başlar."
+     },
+     {
+      "once": "Gaz basıncı, taneciklerin kap çeperlerine",
+      "sonra": "oluşur.",
+      "cevap": "çarpmasıyla",
+      "ipucu": "Sürekli hareket ederler."
+     }
+    ]
+   },
+   "dogruYanlis": [
+    {
+     "ifade": "Pipetle içecek içmek açık hava basıncı sayesinde olur.",
+     "dogru": true,
+     "aciklama": "İçerideki basınç azalır."
+    },
+    {
+     "ifade": "Dağın tepesinde açık hava basıncı deniz kıyısından büyüktür.",
+     "dogru": false,
+     "aciklama": "Daha küçüktür."
+    },
+    {
+     "ifade": "Gazlar bulundukları kabın her yüzeyine basınç yapar.",
+     "dogru": true,
+     "aciklama": "Tanecikler her yöne hareket eder."
+    },
+    {
+     "ifade": "Torricelli deneyinde tüp kalınlaştırılırsa cıva yüksekliği artar.",
+     "dogru": false,
+     "aciklama": "Tüpün kalınlığı etkilemez."
+    },
+    {
+     "ifade": "Kapalı kapta sıcaklık artarsa gaz basıncı artar.",
+     "dogru": true,
+     "aciklama": "Tanecikler hızlanır."
+    },
+    {
+     "ifade": "Balona hava üfledikçe içindeki tanecik sayısı azalır.",
+     "dogru": false,
+     "aciklama": "Artar."
+    },
+    {
+     "ifade": "Vantuzun cama yapışmasında açık hava basıncı etkilidir.",
+     "dogru": true,
+     "aciklama": "Dışarıdaki basınç daha büyüktür."
+    },
+    {
+     "ifade": "Açık hava basıncı yalnızca yukarıdan aşağıya etki eder.",
+     "dogru": false,
+     "aciklama": "Her yöne etki eder."
+    }
+   ],
+   "eslestirme": [
+    {
+     "sol": "Barometre",
+     "sag": "Açık hava basıncını ölçer"
+    },
+    {
+     "sol": "Manometre",
+     "sag": "Kapalı kaptaki gaz basıncını ölçer"
+    },
+    {
+     "sol": "Torricelli",
+     "sag": "Cıva deneyini yapan bilim insanı"
+    },
+    {
+     "sol": "76 cm cıva",
+     "sag": "Deniz seviyesindeki açık hava basıncı"
+    },
+    {
+     "sol": "Şişen lastik",
+     "sag": "Tanecik sayısı artınca basınç artması"
+    },
+    {
+     "sol": "Enjektör",
+     "sag": "Açık hava basıncıyla sıvı çekme"
+    }
+   ],
+   "acikUclu": []
+  }
+ ],
+ "madde-ve-endustri": [
+  {
+   "slug": "periyodik-sistem",
+   "title": "Periyodik Sistem",
+   "bosluk": {
+    "kelimeler": [
+     "soygazlar",
+     "periyot",
+     "numarasına",
+     "ametal",
+     "grup",
+     "metal",
+     "yarı metal"
+    ],
+    "cumleler": [
+     {
+      "once": "Periyodik sistemdeki yatay sıralara",
+      "sonra": "denir.",
+      "cevap": "periyot",
+      "ipucu": "7 tanedir."
+     },
+     {
+      "once": "Periyodik sistemdeki düşey sütunlara",
+      "sonra": "denir.",
+      "cevap": "grup",
+      "ipucu": "18 tanedir."
+     },
+     {
+      "once": "Elementler artan atom",
+      "sonra": "göre sıralanır.",
+      "cevap": "numarasına",
+      "ipucu": "Proton sayısı."
+     },
+     {
+      "once": "Parlak olan, ısı ve elektriği iyi ileten elementlere",
+      "sonra": "denir.",
+      "cevap": "metal",
+      "ipucu": "Demir, bakır."
+     },
+     {
+      "once": "Mat görünümlü, elektriği genellikle iletmeyen elementlere",
+      "sonra": "denir.",
+      "cevap": "ametal",
+      "ipucu": "Kükürt gibi."
+     },
+     {
+      "once": "18. grup elementlerine",
+      "sonra": "denir.",
+      "cevap": "soygazlar",
+      "ipucu": "Kararlıdırlar."
+     },
+     {
+      "once": "Hem metal hem ametal özelliği gösterenlere",
+      "sonra": "denir.",
+      "cevap": "yarı metal",
+      "ipucu": "Silisyum."
+     }
+    ]
+   },
+   "dogruYanlis": [
+    {
+     "ifade": "Aynı gruptaki elementlerin kimyasal özellikleri genellikle benzerdir.",
+     "dogru": true,
+     "aciklama": "Son katman elektron sayıları aynıdır."
+    },
+    {
+     "ifade": "Periyodik sistemde 18 periyot vardır.",
+     "dogru": false,
+     "aciklama": "7 periyot, 18 grup vardır."
+    },
+    {
+     "ifade": "Hidrojen 1. grupta olduğu hâlde ametaldir.",
+     "dogru": true,
+     "aciklama": "Özel bir durumdur."
+    },
+    {
+     "ifade": "Ametaller tel ve levha hâline kolayca getirilebilir.",
+     "dogru": false,
+     "aciklama": "Kırılgandırlar."
+    },
+    {
+     "ifade": "Cıva oda sıcaklığında sıvı olan bir metaldir.",
+     "dogru": true,
+     "aciklama": "İstisnadır."
+    },
+    {
+     "ifade": "Metaller periyodik sistemin sağ tarafında bulunur.",
+     "dogru": false,
+     "aciklama": "Çoğunlukla sol ve orta kısımdadır."
+    },
+    {
+     "ifade": "Helyum bir soygazdır.",
+     "dogru": true,
+     "aciklama": "18. grupta yer alır."
+    },
+    {
+     "ifade": "Günümüzdeki periyodik sistem atom ağırlığına göre dizilmiştir.",
+     "dogru": false,
+     "aciklama": "Atom numarasına göre dizilmiştir."
+    }
+   ],
+   "eslestirme": [
+    {
+     "sol": "Periyot",
+     "sag": "Yatay sıra"
+    },
+    {
+     "sol": "Grup",
+     "sag": "Düşey sütun"
+    },
+    {
+     "sol": "Metal",
+     "sag": "Elektriği iyi ileten parlak element"
+    },
+    {
+     "sol": "Ametal",
+     "sag": "Mat ve kırılgan element"
+    },
+    {
+     "sol": "Soygaz",
+     "sag": "Kararlı 18. grup elementi"
+    },
+    {
+     "sol": "Yarı metal",
+     "sag": "Silisyum ve bor gibi element"
+    }
+   ],
+   "acikUclu": []
+  },
+  {
+   "slug": "fiziksel-ve-kimyasal-degisimler",
+   "title": "Fiziksel ve Kimyasal Değişimler",
+   "bosluk": {
+    "kelimeler": [
+     "fiziksel",
+     "kimyasal",
+     "paslanması",
+     "bağlar",
+     "hâl",
+     "çözünmesi",
+     "mayalanma"
+    ],
+    "cumleler": [
+     {
+      "once": "Maddenin kimliği değişmeden görünüşünün değişmesine",
+      "sonra": "değişim denir.",
+      "cevap": "fiziksel",
+      "ipucu": "Kâğıdı yırtmak."
+     },
+     {
+      "once": "Yeni maddelerin oluştuğu değişime",
+      "sonra": "değişim denir.",
+      "cevap": "kimyasal",
+      "ipucu": "Yanma."
+     },
+     {
+      "once": "Buzun erimesi bir",
+      "sonra": "değişimidir.",
+      "cevap": "hâl",
+      "ipucu": "Katıdan sıvıya."
+     },
+     {
+      "once": "Demirin",
+      "sonra": "kimyasal değişimdir.",
+      "cevap": "paslanması",
+      "ipucu": "Oksijen ve nemle olur."
+     },
+     {
+      "once": "Sütten yoğurt yapılması",
+      "sonra": "olayıdır.",
+      "cevap": "mayalanma",
+      "ipucu": "Bakteriler görev alır."
+     },
+     {
+      "once": "Şekerin suda",
+      "sonra": "fiziksel değişimdir.",
+      "cevap": "çözünmesi",
+      "ipucu": "Gözden kaybolur ama kalır."
+     },
+     {
+      "once": "Kimyasal değişimde atomlar arasındaki",
+      "sonra": "kopar ve yenileri kurulur.",
+      "cevap": "bağlar",
+      "ipucu": "Atomları bir arada tutar."
+     }
+    ]
+   },
+   "dogruYanlis": [
+    {
+     "ifade": "Camın kırılması fiziksel değişimdir.",
+     "dogru": true,
+     "aciklama": "Madde aynı kalır."
+    },
+    {
+     "ifade": "Odunun yanması fiziksel değişimdir.",
+     "dogru": false,
+     "aciklama": "Kimyasal değişimdir."
+    },
+    {
+     "ifade": "Ekmeğin küflenmesi kimyasal değişimdir.",
+     "dogru": true,
+     "aciklama": "Yeni maddeler oluşur."
+    },
+    {
+     "ifade": "Suyun buharlaşmasıyla yeni bir madde oluşur.",
+     "dogru": false,
+     "aciklama": "Yine sudur."
+    },
+    {
+     "ifade": "Gaz çıkışı kimyasal değişimin belirtisi olabilir.",
+     "dogru": true,
+     "aciklama": "Yeni madde oluşabilir."
+    },
+    {
+     "ifade": "Fiziksel değişimde maddenin tanecik yapısı değişir, yeni madde oluşur.",
+     "dogru": false,
+     "aciklama": "Yeni madde oluşmaz."
+    },
+    {
+     "ifade": "Yumurtanın pişmesi kimyasal değişimdir.",
+     "dogru": true,
+     "aciklama": "Eski hâline dönmez."
+    },
+    {
+     "ifade": "Domatesin doğranması kimyasal değişimdir.",
+     "dogru": false,
+     "aciklama": "Fiziksel değişimdir."
+    }
+   ],
+   "eslestirme": [
+    {
+     "sol": "Mumun erimesi",
+     "sag": "Hâl değişimi"
+    },
+    {
+     "sol": "Mumun yanması",
+     "sag": "Yeni maddelerin oluşması"
+    },
+    {
+     "sol": "Kâğıdı yırtma",
+     "sag": "Şekil değişimi"
+    },
+    {
+     "sol": "Gümüşün kararması",
+     "sag": "Metalin havadaki maddelerle tepkimesi"
+    },
+    {
+     "sol": "Tuzun suda çözünmesi",
+     "sag": "Karışım oluşması"
+    },
+    {
+     "sol": "Sütün ekşimesi",
+     "sag": "Tadın kimyasal olarak değişmesi"
+    }
+   ],
+   "acikUclu": []
+  },
+  {
+   "slug": "kimyasal-tepkimeler",
+   "title": "Kimyasal Tepkimeler",
+   "bosluk": {
+    "kelimeler": [
+     "sayısı",
+     "sudur.",
+     "reaktif",
+     "kütle",
+     "ürün",
+     "44",
+     "denkleştirme"
+    ],
+    "cumleler": [
+     {
+      "once": "Tepkimeye giren maddelere",
+      "sonra": "denir.",
+      "cevap": "reaktif",
+      "ipucu": "Girenler."
+     },
+     {
+      "once": "Tepkime sonucunda oluşan maddelere",
+      "sonra": "denir.",
+      "cevap": "ürün",
+      "ipucu": "Çıkanlar."
+     },
+     {
+      "once": "Kimyasal tepkimelerde toplam",
+      "sonra": "korunur.",
+      "cevap": "kütle",
+      "ipucu": "Terazide ölçülür."
+     },
+     {
+      "once": "Tepkimede atomların cinsi ve",
+      "sonra": "korunur.",
+      "cevap": "sayısı",
+      "ipucu": "Kaç tane oldukları."
+     },
+     {
+      "once": "Denklemde atom sayılarını eşitlemeye",
+      "sonra": "denir.",
+      "cevap": "denkleştirme",
+      "ipucu": "Katsayılarla yapılır."
+     },
+     {
+      "once": "2H₂ + O₂ → 2H₂O denkleminde oluşan madde",
+      "sonra": "",
+      "cevap": "sudur.",
+      "ipucu": "H₂O."
+     },
+     {
+      "once": "12 g karbon ile 32 g oksijenden",
+      "sonra": "g karbondioksit oluşur.",
+      "cevap": "44",
+      "ipucu": "Kütleleri topla."
+     }
+    ]
+   },
+   "dogruYanlis": [
+    {
+     "ifade": "Tepkimede atomlar yeniden düzenlenir.",
+     "dogru": true,
+     "aciklama": "Yeni maddeler oluşur."
+    },
+    {
+     "ifade": "Kimyasal tepkimede molekül sayısı her zaman korunur.",
+     "dogru": false,
+     "aciklama": "Korunmak zorunda değildir."
+    },
+    {
+     "ifade": "Denkleştirmede katsayılar değiştirilir.",
+     "dogru": true,
+     "aciklama": "Alt indisler değişmez."
+    },
+    {
+     "ifade": "Denkleştirmek için formüldeki alt indisler değiştirilebilir.",
+     "dogru": false,
+     "aciklama": "Madde değişmiş olur."
+    },
+    {
+     "ifade": "Açık kapta gaz çıkaran tepkimede ölçülen kütle azalabilir.",
+     "dogru": true,
+     "aciklama": "Gaz kaptan ayrılır."
+    },
+    {
+     "ifade": "Tepkimede yeni atom cinsleri oluşur.",
+     "dogru": false,
+     "aciklama": "Atom cinsi korunur."
+    },
+    {
+     "ifade": "Yanma tepkimelerinde oksijen gazı kullanılır.",
+     "dogru": true,
+     "aciklama": "Yakıcı gazdır."
+    },
+    {
+     "ifade": "Girenlerin toplam kütlesi 20 g ise ürünlerinki 25 g olabilir.",
+     "dogru": false,
+     "aciklama": "20 g olmalıdır."
+    }
+   ],
+   "eslestirme": [
+    {
+     "sol": "Reaktif",
+     "sag": "Tepkimeye giren madde"
+    },
+    {
+     "sol": "Ürün",
+     "sag": "Tepkimede oluşan madde"
+    },
+    {
+     "sol": "Ok işareti (→)",
+     "sag": "Tepkimenin yönü"
+    },
+    {
+     "sol": "Katsayı",
+     "sag": "Formülün önündeki sayı"
+    },
+    {
+     "sol": "Kütlenin korunumu",
+     "sag": "Giren kütle = çıkan kütle"
+    },
+    {
+     "sol": "N₂ + 3H₂",
+     "sag": "2NH₃ oluşturur"
+    }
+   ],
+   "acikUclu": []
+  },
+  {
+   "slug": "asitler-ve-bazlar",
+   "title": "Asitler ve Bazlar",
+   "bosluk": {
+    "kelimeler": [
+     "baz",
+     "kırmızıya",
+     "nötrleşme",
+     "asit",
+     "mermer",
+     "nötrdür.",
+     "maviye"
+    ],
+    "cumleler": [
+     {
+      "once": "Suda H⁺ iyonu veren maddelere",
+      "sonra": "denir.",
+      "cevap": "asit",
+      "ipucu": "Ekşi tatlıdır."
+     },
+     {
+      "once": "Suda OH⁻ iyonu veren maddelere",
+      "sonra": "denir.",
+      "cevap": "baz",
+      "ipucu": "Kayganlık hissi verir."
+     },
+     {
+      "once": "pH değeri 7 olan çözelti",
+      "sonra": "",
+      "cevap": "nötrdür.",
+      "ipucu": "Ne asit ne baz."
+     },
+     {
+      "once": "Asitler mavi turnusol kâğıdını",
+      "sonra": "çevirir.",
+      "cevap": "kırmızıya",
+      "ipucu": "Mavinin karşıtı renk."
+     },
+     {
+      "once": "Bazlar kırmızı turnusol kâğıdını",
+      "sonra": "çevirir.",
+      "cevap": "maviye",
+      "ipucu": "Gök rengi."
+     },
+     {
+      "once": "Asit ile bazın tepkimesine",
+      "sonra": "denir.",
+      "cevap": "nötrleşme",
+      "ipucu": "Tuz ve su oluşur."
+     },
+     {
+      "once": "Asit yağmurları",
+      "sonra": "yapıları aşındırır.",
+      "cevap": "mermer",
+      "ipucu": "Heykel yapımında kullanılan taş."
+     }
+    ]
+   },
+   "dogruYanlis": [
+    {
+     "ifade": "Limon suyu asidiktir.",
+     "dogru": true,
+     "aciklama": "pH değeri 7'den küçüktür."
+    },
+    {
+     "ifade": "pH değeri 12 olan çözelti asittir.",
+     "dogru": false,
+     "aciklama": "Bazdır."
+    },
+    {
+     "ifade": "Sabun bazik özellik gösterir.",
+     "dogru": true,
+     "aciklama": "Kaygandır."
+    },
+    {
+     "ifade": "Bir maddenin asit olup olmadığını tadarak anlamalıyız.",
+     "dogru": false,
+     "aciklama": "Kimyasallar asla tadılmaz."
+    },
+    {
+     "ifade": "Asit ve bazların sulu çözeltileri elektriği iletir.",
+     "dogru": true,
+     "aciklama": "İyon içerirler."
+    },
+    {
+     "ifade": "pH 7'den uzaklaşıp 0'a yaklaştıkça asitlik azalır.",
+     "dogru": false,
+     "aciklama": "Asitlik artar."
+    },
+    {
+     "ifade": "Nötrleşme tepkimesinde tuz ve su oluşur.",
+     "dogru": true,
+     "aciklama": "Isı da açığa çıkar."
+    },
+    {
+     "ifade": "Çamaşır suyu ile tuz ruhunu karıştırmak güvenlidir.",
+     "dogru": false,
+     "aciklama": "Zehirli gaz çıkar."
+    }
+   ],
+   "eslestirme": [
+    {
+     "sol": "pH < 7",
+     "sag": "Asit"
+    },
+    {
+     "sol": "pH > 7",
+     "sag": "Baz"
+    },
+    {
+     "sol": "pH = 7",
+     "sag": "Nötr"
+    },
+    {
+     "sol": "Sirke",
+     "sag": "Evde bulunan bir asit"
+    },
+    {
+     "sol": "NaOH",
+     "sag": "Sodyum hidroksit"
+    },
+    {
+     "sol": "HCl",
+     "sag": "Hidroklorik asit"
+    }
+   ],
+   "acikUclu": []
+  },
+  {
+   "slug": "maddenin-isi-ile-etkilesimi",
+   "title": "Maddenin Isı ile Etkileşimi",
+   "bosluk": {
+    "kelimeler": [
+     "donma",
+     "yoğuşma",
+     "sabit",
+     "joule'dür.",
+     "öz ısı",
+     "düşük",
+     "erime"
+    ],
+    "cumleler": [
+     {
+      "once": "1 g maddenin sıcaklığını 1 °C artırmak için gereken ısıya",
+      "sonra": "denir.",
+      "cevap": "öz ısı",
+      "ipucu": "c ile gösterilir."
+     },
+     {
+      "once": "Isı, sıcaklığı yüksek maddeden",
+      "sonra": "olana doğru aktarılır.",
+      "cevap": "düşük",
+      "ipucu": "Soğuk tarafa."
+     },
+     {
+      "once": "Katının sıvıya dönüşmesine",
+      "sonra": "denir.",
+      "cevap": "erime",
+      "ipucu": "Buz suya döner."
+     },
+     {
+      "once": "Sıvının katıya dönüşmesine",
+      "sonra": "denir.",
+      "cevap": "donma",
+      "ipucu": "Su buza döner."
+     },
+     {
+      "once": "Gazın sıvıya dönüşmesine",
+      "sonra": "denir.",
+      "cevap": "yoğuşma",
+      "ipucu": "Camdaki buğu."
+     },
+     {
+      "once": "Saf maddelerde hâl değişimi sırasında sıcaklık",
+      "sonra": "kalır.",
+      "cevap": "sabit",
+      "ipucu": "Değişmez."
+     },
+     {
+      "once": "Isının SI birimi",
+      "sonra": "",
+      "cevap": "joule'dür.",
+      "ipucu": "J ile gösterilir."
+     }
+    ]
+   },
+   "dogruYanlis": [
+    {
+     "ifade": "Öz ısı maddeler için ayırt edici bir özelliktir.",
+     "dogru": true,
+     "aciklama": "Her saf maddede farklıdır."
+    },
+    {
+     "ifade": "Isı ve sıcaklık aynı kavramdır.",
+     "dogru": false,
+     "aciklama": "Isı enerjidir; sıcaklık ölçülen büyüklüktür."
+    },
+    {
+     "ifade": "Öz ısısı küçük olan madde daha çabuk ısınır.",
+     "dogru": true,
+     "aciklama": "Eşit kütle ve eşit ısıda."
+    },
+    {
+     "ifade": "Erime sırasında madde dışarıya ısı verir.",
+     "dogru": false,
+     "aciklama": "Isı alır."
+    },
+    {
+     "ifade": "Suyun öz ısısı yağınkinden büyüktür.",
+     "dogru": true,
+     "aciklama": "Su geç ısınır, geç soğur."
+    },
+    {
+     "ifade": "Buharlaşma sırasında madde çevreye ısı verir.",
+     "dogru": false,
+     "aciklama": "Çevreden ısı alır."
+    },
+    {
+     "ifade": "Donma sırasında madde ısı verir.",
+     "dogru": true,
+     "aciklama": "Taneciklerin hareketi yavaşlar."
+    },
+    {
+     "ifade": "Eşit ısı verilen farklı kütleli sularda büyük kütlenin sıcaklığı daha çok artar.",
+     "dogru": false,
+     "aciklama": "Küçük kütlenin sıcaklığı daha çok artar."
+    }
+   ],
+   "eslestirme": [
+    {
+     "sol": "Erime",
+     "sag": "Katıdan sıvıya"
+    },
+    {
+     "sol": "Donma",
+     "sag": "Sıvıdan katıya"
+    },
+    {
+     "sol": "Buharlaşma",
+     "sag": "Sıvıdan gaza"
+    },
+    {
+     "sol": "Yoğuşma",
+     "sag": "Gazdan sıvıya"
+    },
+    {
+     "sol": "Süblimleşme",
+     "sag": "Katıdan gaza"
+    },
+    {
+     "sol": "Kırağılaşma",
+     "sag": "Gazdan katıya"
+    }
+   ],
+   "acikUclu": []
+  },
+  {
+   "slug": "turkiyede-kimya-endustrisi",
+   "title": "Türkiye'de Kimya Endüstrisi",
+   "bosluk": {
+    "kelimeler": [
+     "arıtılmadan",
+     "geri dönüşüm",
+     "rafineri",
+     "kimyagerdir.",
+     "ilaçlardır.",
+     "bor",
+     "gübredir."
+    ],
+    "cumleler": [
+     {
+      "once": "Türkiye dünyadaki en büyük",
+      "sonra": "rezervlerine sahiptir.",
+      "cevap": "bor",
+      "ipucu": "B simgeli element."
+     },
+     {
+      "once": "Ham petrolün işlendiği tesislere",
+      "sonra": "denir.",
+      "cevap": "rafineri",
+      "ipucu": "Benzin burada elde edilir."
+     },
+     {
+      "once": "Tarımda verimi artırmak için kullanılan kimyasal ürün",
+      "sonra": "",
+      "cevap": "gübredir.",
+      "ipucu": "Toprağa verilir."
+     },
+     {
+      "once": "Hastalıkların tedavisinde kullanılan kimya ürünleri",
+      "sonra": "",
+      "cevap": "ilaçlardır.",
+      "ipucu": "Eczanede satılır."
+     },
+     {
+      "once": "Atıkların yeniden hammadde olarak kullanılmasına",
+      "sonra": "denir.",
+      "cevap": "geri dönüşüm",
+      "ipucu": "Atık kutuları."
+     },
+     {
+      "once": "Kimya fabrikalarının atıkları",
+      "sonra": "doğaya bırakılmamalıdır.",
+      "cevap": "arıtılmadan",
+      "ipucu": "Temizleme işlemi yapılmadan."
+     },
+     {
+      "once": "Kimya sektöründe araştırma yapan meslek sahiplerinden biri",
+      "sonra": "",
+      "cevap": "kimyagerdir.",
+      "ipucu": "Laboratuvarda çalışır."
+     }
+    ]
+   },
+   "dogruYanlis": [
+    {
+     "ifade": "Boya, deterjan ve plastik kimya endüstrisi ürünleridir.",
+     "dogru": true,
+     "aciklama": "Kimyasal işlemlerle üretilir."
+    },
+    {
+     "ifade": "Kimya endüstrisinin ülke ekonomisine katkısı yoktur.",
+     "dogru": false,
+     "aciklama": "Üretim ve ihracatla katkı sağlar."
+    },
+    {
+     "ifade": "Bor; cam, seramik ve deterjan üretiminde kullanılır.",
+     "dogru": true,
+     "aciklama": "Stratejik bir madendir."
+    },
+    {
+     "ifade": "Fabrika bacalarına filtre takmak hava kirliliğini artırır.",
+     "dogru": false,
+     "aciklama": "Azaltır."
+    },
+    {
+     "ifade": "Petrokimya tesisleri petrolden hammadde üretir.",
+     "dogru": true,
+     "aciklama": "Plastik gibi ürünlerin kaynağıdır."
+    },
+    {
+     "ifade": "Kimyasal ürünlerin etiketlerini okumaya gerek yoktur.",
+     "dogru": false,
+     "aciklama": "Güvenlik için okunmalıdır."
+    },
+    {
+     "ifade": "Türkiye'de cam ve gübre üretimi yapılır.",
+     "dogru": true,
+     "aciklama": "Kimya sanayisinin alanlarıdır."
+    },
+    {
+     "ifade": "Bütün kimyasal atıklar lavaboya dökülebilir.",
+     "dogru": false,
+     "aciklama": "Uygun şekilde toplanmalıdır."
+    }
+   ],
+   "eslestirme": [
+    {
+     "sol": "Rafineri",
+     "sag": "Petrolün ayrıştırıldığı tesis"
+    },
+    {
+     "sol": "Bor",
+     "sag": "Zengin rezervimiz olan maden"
+    },
+    {
+     "sol": "Gübre",
+     "sag": "Tarımda verim artırıcı"
+    },
+    {
+     "sol": "Deterjan",
+     "sag": "Temizlik ürünü"
+    },
+    {
+     "sol": "Baca filtresi",
+     "sag": "Hava kirliliğini azaltma"
+    },
+    {
+     "sol": "Kimya mühendisi",
+     "sag": "Üretim süreçlerini tasarlayan kişi"
+    }
+   ],
+   "acikUclu": []
+  }
+ ],
+ "basit-makineler": [
+  {
+   "slug": "basit-makineler",
+   "title": "Basit Makineler",
+   "bosluk": {
+    "kelimeler": [
+     "kazanç",
+     "destek",
+     "yönünü",
+     "yoldan",
+     "yarısı",
+     "eğik düzlem",
+     "palanga"
+    ],
+    "cumleler": [
+     {
+      "once": "Basit makinelerde işten ve enerjiden",
+      "sonra": "sağlanmaz.",
+      "cevap": "kazanç",
+      "ipucu": "Fazladan elde etme yoktur."
+     },
+     {
+      "once": "Kuvvetten kazanç sağlanırsa",
+      "sonra": "kayıp olur.",
+      "cevap": "yoldan",
+      "ipucu": "Daha uzun mesafe."
+     },
+     {
+      "once": "Sabit makara yalnızca kuvvetin",
+      "sonra": "değiştirir.",
+      "cevap": "yönünü",
+      "ipucu": "Aşağı çekip yukarı kaldırma."
+     },
+     {
+      "once": "Ağırlıksız bir hareketli makarada kuvvet yükün",
+      "sonra": "kadardır.",
+      "cevap": "yarısı",
+      "ipucu": "İkiye böl."
+     },
+     {
+      "once": "Kaldıracın üzerinde döndüğü noktaya",
+      "sonra": "noktası denir.",
+      "cevap": "destek",
+      "ipucu": "Dayanak."
+     },
+     {
+      "once": "Rampalar",
+      "sonra": "örneğidir.",
+      "cevap": "eğik düzlem",
+      "ipucu": "Yatayla açı yapan yüzey."
+     },
+     {
+      "once": "Sabit ve hareketli makaralardan oluşan sisteme",
+      "sonra": "denir.",
+      "cevap": "palanga",
+      "ipucu": "Ağır yük kaldırır."
+     }
+    ]
+   },
+   "dogruYanlis": [
+    {
+     "ifade": "Tahterevalli bir kaldıraçtır.",
+     "dogru": true,
+     "aciklama": "Destek ortadadır."
+    },
+    {
+     "ifade": "Basit makineler yapılan işi azaltır.",
+     "dogru": false,
+     "aciklama": "İşi kolaylaştırır, azaltmaz."
+    },
+    {
+     "ifade": "Eğik düzlem uzadıkça gereken kuvvet azalır.",
+     "dogru": true,
+     "aciklama": "Aynı yükseklik için."
+    },
+    {
+     "ifade": "Birbirine geçmiş iki dişli aynı yönde döner.",
+     "dogru": false,
+     "aciklama": "Zıt yönde döner."
+    },
+    {
+     "ifade": "Vida, eğik düzlemin bir silindire sarılmış hâlidir.",
+     "dogru": true,
+     "aciklama": "Adım küçüldükçe kuvvet kazancı artar."
+    },
+    {
+     "ifade": "Sabit makara kuvvetten kazanç sağlar.",
+     "dogru": false,
+     "aciklama": "Yalnızca yön değiştirir."
+    },
+    {
+     "ifade": "Küçük dişli, büyük dişliden daha çok tur atar.",
+     "dogru": true,
+     "aciklama": "Diş sayısı azdır."
+    },
+    {
+     "ifade": "Çıkrıkta kol uzadıkça gereken kuvvet artar.",
+     "dogru": false,
+     "aciklama": "Azalır."
+    }
+   ],
+   "eslestirme": [
+    {
+     "sol": "Makas",
+     "sag": "Kaldıraç"
+    },
+    {
+     "sol": "Bayrak direği",
+     "sag": "Sabit makara"
+    },
+    {
+     "sol": "Engelli rampası",
+     "sag": "Eğik düzlem"
+    },
+    {
+     "sol": "Direksiyon",
+     "sag": "Çıkrık"
+    },
+    {
+     "sol": "Kavanoz kapağı",
+     "sag": "Vida"
+    },
+    {
+     "sol": "Balta ağzı",
+     "sag": "Kama"
+    }
+   ],
+   "acikUclu": []
+  }
+ ],
+ "besin-zinciri-ve-enerji-akisi": [
+  {
+   "slug": "besin-zinciri-ve-enerji-akisi",
+   "title": "Besin Zinciri ve Enerji Akışı",
+   "bosluk": {
+    "kelimeler": [
+     "ayrıştırıcı",
+     "Güneş'tir.",
+     "onu",
+     "ağı",
+     "birikim",
+     "tüketici",
+     "üretici"
+    ],
+    "cumleler": [
+     {
+      "once": "Kendi besinini üreten canlılara",
+      "sonra": "denir.",
+      "cevap": "üretici",
+      "ipucu": "Bitkiler."
+     },
+     {
+      "once": "Besinini hazır alan canlılara",
+      "sonra": "denir.",
+      "cevap": "tüketici",
+      "ipucu": "Hayvanlar."
+     },
+     {
+      "once": "Ölü canlıları parçalayan canlılara",
+      "sonra": "denir.",
+      "cevap": "ayrıştırıcı",
+      "ipucu": "Bazı bakteri ve mantarlar."
+     },
+     {
+      "once": "Besin zincirindeki enerjinin temel kaynağı",
+      "sonra": "",
+      "cevap": "Güneş'tir.",
+      "ipucu": "Gökyüzünde."
+     },
+     {
+      "once": "Bir basamaktaki enerjinin yaklaşık yüzde",
+      "sonra": "üst basamağa aktarılır.",
+      "cevap": "onu",
+      "ipucu": "%10."
+     },
+     {
+      "once": "Birçok besin zincirinin birleşmesiyle besin",
+      "sonra": "oluşur.",
+      "cevap": "ağı",
+      "ipucu": "Örümcek de örer."
+     },
+     {
+      "once": "Zararlı maddelerin üst basamaklarda artmasına biyolojik",
+      "sonra": "denir.",
+      "cevap": "birikim",
+      "ipucu": "Toplanma."
+     }
+    ]
+   },
+   "dogruYanlis": [
+    {
+     "ifade": "Besin zinciri üreticiyle başlar.",
+     "dogru": true,
+     "aciklama": "Enerjiyi önce üretici bağlar."
+    },
+    {
+     "ifade": "Enerji piramidinde yukarı çıkıldıkça aktarılan enerji artar.",
+     "dogru": false,
+     "aciklama": "Azalır."
+    },
+    {
+     "ifade": "Otçul canlılar birincil tüketicidir.",
+     "dogru": true,
+     "aciklama": "Üreticiyle beslenir."
+    },
+    {
+     "ifade": "Besin zincirinde ok, yiyenden yenene doğru çizilir.",
+     "dogru": false,
+     "aciklama": "Yenenden yiyene çizilir."
+    },
+    {
+     "ifade": "Üst basamaklara çıkıldıkça genellikle birey sayısı azalır.",
+     "dogru": true,
+     "aciklama": "Enerji azalır."
+    },
+    {
+     "ifade": "Zehirli madde birikimi en çok üreticilerde olur.",
+     "dogru": false,
+     "aciklama": "En üst tüketicide olur."
+    },
+    {
+     "ifade": "Fotosentezde oksijen üretilir.",
+     "dogru": true,
+     "aciklama": "Besin de üretilir."
+    },
+    {
+     "ifade": "Bir türün yok olması besin ağındaki diğer canlıları etkilemez.",
+     "dogru": false,
+     "aciklama": "Denge bozulur."
+    }
+   ],
+   "eslestirme": [
+    {
+     "sol": "Üretici",
+     "sag": "Buğday"
+    },
+    {
+     "sol": "Birincil tüketici",
+     "sag": "Buğday yiyen çekirge"
+    },
+    {
+     "sol": "İkincil tüketici",
+     "sag": "Çekirge yiyen kurbağa"
+    },
+    {
+     "sol": "Üçüncül tüketici",
+     "sag": "Kurbağa yiyen yılan"
+    },
+    {
+     "sol": "Ayrıştırıcı",
+     "sag": "Küf mantarı"
+    },
+    {
+     "sol": "Fotosentez",
+     "sag": "Işık yardımıyla besin üretimi"
+    }
+   ],
+   "acikUclu": []
+  },
+  {
+   "slug": "enerji-donusumleri",
+   "title": "Enerji Dönüşümleri",
+   "bosluk": {
+    "kelimeler": [
+     "mitokondride",
+     "solunum",
+     "fermantasyon",
+     "kimyasal",
+     "kloroplastta",
+     "karbondioksit",
+     "fotosentez"
+    ],
+    "cumleler": [
+     {
+      "once": "Bitkilerin ışık yardımıyla besin üretmesine",
+      "sonra": "denir.",
+      "cevap": "fotosentez",
+      "ipucu": "Yeşil yapraklarda."
+     },
+     {
+      "once": "Besinlerden enerji açığa çıkarılmasına",
+      "sonra": "denir.",
+      "cevap": "solunum",
+      "ipucu": "Hücrede olur."
+     },
+     {
+      "once": "Fotosentezde ışık enerjisi",
+      "sonra": "enerjiye dönüşür.",
+      "cevap": "kimyasal",
+      "ipucu": "Besinde depolanır."
+     },
+     {
+      "once": "Fotosentez bitki hücresinde",
+      "sonra": "gerçekleşir.",
+      "cevap": "kloroplastta",
+      "ipucu": "Klorofil taşıyan yapı."
+     },
+     {
+      "once": "Oksijenli solunum",
+      "sonra": "tamamlanır.",
+      "cevap": "mitokondride",
+      "ipucu": "Enerji santrali."
+     },
+     {
+      "once": "Oksijensiz enerji elde etmeye",
+      "sonra": "denir.",
+      "cevap": "fermantasyon",
+      "ipucu": "Hamurun mayalanması."
+     },
+     {
+      "once": "Fotosentezde havadan",
+      "sonra": "alınır.",
+      "cevap": "karbondioksit",
+      "ipucu": "CO₂."
+     }
+    ]
+   },
+   "dogruYanlis": [
+    {
+     "ifade": "Fotosentez hızını ışık şiddeti etkiler.",
+     "dogru": true,
+     "aciklama": "Belirli bir değere kadar artırır."
+    },
+    {
+     "ifade": "Solunum yalnızca gündüz gerçekleşir.",
+     "dogru": false,
+     "aciklama": "Gece de gündüz de sürer."
+    },
+    {
+     "ifade": "Solunum sonucunda karbondioksit ve su oluşur.",
+     "dogru": true,
+     "aciklama": "Oksijenli solunumda."
+    },
+    {
+     "ifade": "Fotosentez sırasında oksijen tüketilir.",
+     "dogru": false,
+     "aciklama": "Oksijen üretilir."
+    },
+    {
+     "ifade": "Bitkiler de solunum yapar.",
+     "dogru": true,
+     "aciklama": "Tüm canlılar enerjiye ihtiyaç duyar."
+    },
+    {
+     "ifade": "Hayvan hücrelerinde fotosentez gerçekleşir.",
+     "dogru": false,
+     "aciklama": "Kloroplast yoktur."
+    },
+    {
+     "ifade": "Yoğurt yapımında fermantasyondan yararlanılır.",
+     "dogru": true,
+     "aciklama": "Bakteriler görev alır."
+    },
+    {
+     "ifade": "Karbondioksit miktarı sınırsız arttıkça fotosentez hızı hep artar.",
+     "dogru": false,
+     "aciklama": "Bir değerden sonra sabit kalır."
+    }
+   ],
+   "eslestirme": [
+    {
+     "sol": "Fotosentez",
+     "sag": "Besin ve oksijen üretimi"
+    },
+    {
+     "sol": "Oksijenli solunum",
+     "sag": "Besinin oksijenle parçalanması"
+    },
+    {
+     "sol": "Fermantasyon",
+     "sag": "Oksijen kullanmadan enerji eldesi"
+    },
+    {
+     "sol": "Kloroplast",
+     "sag": "Fotosentezin yapıldığı yer"
+    },
+    {
+     "sol": "Mitokondri",
+     "sag": "Enerji üreten organel"
+    },
+    {
+     "sol": "Klorofil",
+     "sag": "Işığı soğuran yeşil madde"
+    }
+   ],
+   "acikUclu": []
+  },
+  {
+   "slug": "madde-donguleri-ve-cevre-sorunlari",
+   "title": "Madde Döngüleri ve Çevre Sorunları",
+   "bosluk": {
+    "kelimeler": [
+     "döngüsü",
+     "karbondioksittir.",
+     "karbon",
+     "ısınma",
+     "ozon",
+     "fotosentez",
+     "azottur."
+    ],
+    "cumleler": [
+     {
+      "once": "Suyun yeryüzü ile atmosfer arasındaki dolaşımına su",
+      "sonra": "denir.",
+      "cevap": "döngüsü",
+      "ipucu": "Tekrar eden süreç."
+     },
+     {
+      "once": "Havada en çok bulunan gaz",
+      "sonra": "",
+      "cevap": "azottur.",
+      "ipucu": "N₂."
+     },
+     {
+      "once": "Atmosferi ağırlıklı olarak ısıtan sera gazlarından biri",
+      "sonra": "",
+      "cevap": "karbondioksittir.",
+      "ipucu": "CO₂."
+     },
+     {
+      "once": "Güneş'in zararlı ışınlarını süzen tabaka",
+      "sonra": "tabakasıdır.",
+      "cevap": "ozon",
+      "ipucu": "O₃."
+     },
+     {
+      "once": "Dünya'nın ortalama sıcaklığının artmasına küresel",
+      "sonra": "denir.",
+      "cevap": "ısınma",
+      "ipucu": "Sıcaklık yükselir."
+     },
+     {
+      "once": "Bir kişinin neden olduğu sera gazı miktarına",
+      "sonra": "ayak izi denir.",
+      "cevap": "karbon",
+      "ipucu": "C elementi."
+     },
+     {
+      "once": "Bitkiler karbondioksiti",
+      "sonra": "ile havadan alır.",
+      "cevap": "fotosentez",
+      "ipucu": "Besin üretimi."
+     }
+    ]
+   },
+   "dogruYanlis": [
+    {
+     "ifade": "Azot bağlayan bakteriler azotu bitkilerin kullanabileceği hâle getirir.",
+     "dogru": true,
+     "aciklama": "Azot döngüsünün parçasıdır."
+    },
+    {
+     "ifade": "Bitkiler havadaki azot gazını yapraklarıyla doğrudan kullanır.",
+     "dogru": false,
+     "aciklama": "Topraktan bileşik hâlinde alır."
+    },
+    {
+     "ifade": "Solunum atmosfere karbondioksit verir.",
+     "dogru": true,
+     "aciklama": "Karbon döngüsüne katılır."
+    },
+    {
+     "ifade": "Ormanların yok edilmesi havadaki karbondioksiti azaltır.",
+     "dogru": false,
+     "aciklama": "Artırır."
+    },
+    {
+     "ifade": "Bitkilerin terlemesi su döngüsüne katkı sağlar.",
+     "dogru": true,
+     "aciklama": "Su buharı havaya karışır."
+    },
+    {
+     "ifade": "Ozon tabakasının incelmesi canlıları zararlı ışınlardan daha iyi korur.",
+     "dogru": false,
+     "aciklama": "Korumayı azaltır."
+    },
+    {
+     "ifade": "Toplu taşıma kullanmak karbon ayak izini küçültür.",
+     "dogru": true,
+     "aciklama": "Kişi başı yakıt azalır."
+    },
+    {
+     "ifade": "Madde döngüleri bozulsa da ekosistem etkilenmez.",
+     "dogru": false,
+     "aciklama": "Denge bozulur."
+    }
+   ],
+   "eslestirme": [
+    {
+     "sol": "Buharlaşma",
+     "sag": "Suyun gaz hâline geçmesi"
+    },
+    {
+     "sol": "Yoğuşma",
+     "sag": "Bulutların oluşması"
+    },
+    {
+     "sol": "Azot bağlayan bakteri",
+     "sag": "Azot döngüsü"
+    },
+    {
+     "sol": "Fosil yakıt yanması",
+     "sag": "Havaya karbondioksit salınması"
+    },
+    {
+     "sol": "Ozon tabakası",
+     "sag": "Morötesi ışınları süzme"
+    },
+    {
+     "sol": "Asit yağmuru",
+     "sag": "Kirletici gazların yağışa karışması"
+    }
+   ],
+   "acikUclu": []
+  },
+  {
+   "slug": "surdurulebilir-kalkinma",
+   "title": "Sürdürülebilir Kalkınma",
+   "bosluk": {
+    "kelimeler": [
+     "yenilenebilir",
+     "izi",
+     "dönüşüm",
+     "fosil",
+     "hidroelektrik",
+     "tasarruf",
+     "sürdürülebilir"
+    ],
+    "cumleler": [
+     {
+      "once": "Gelecek nesilleri düşünerek kaynak kullanmaya",
+      "sonra": "kalkınma denir.",
+      "cevap": "sürdürülebilir",
+      "ipucu": "Devam edebilen."
+     },
+     {
+      "once": "Güneş ve rüzgâr",
+      "sonra": "enerji kaynaklarıdır.",
+      "cevap": "yenilenebilir",
+      "ipucu": "Tükenmez."
+     },
+     {
+      "once": "Kömür ve petrol",
+      "sonra": "yakıtlardır.",
+      "cevap": "fosil",
+      "ipucu": "Milyonlarca yılda oluşur."
+     },
+     {
+      "once": "Atıkların ayrılıp yeniden işlenmesine geri",
+      "sonra": "denir.",
+      "cevap": "dönüşüm",
+      "ipucu": "Mavi kutular."
+     },
+     {
+      "once": "Gereksiz kaynak harcamamaya",
+      "sonra": "denir.",
+      "cevap": "tasarruf",
+      "ipucu": "İsrafın karşıtı."
+     },
+     {
+      "once": "Yaşam tarzımız için gereken doğal alan miktarına ekolojik ayak",
+      "sonra": "denir.",
+      "cevap": "izi",
+      "ipucu": "Yürüyünce kalır."
+     },
+     {
+      "once": "Akarsu gücüyle elektrik üreten tesise",
+      "sonra": "santrali denir.",
+      "cevap": "hidroelektrik",
+      "ipucu": "Hidro: su."
+     }
+    ]
+   },
+   "dogruYanlis": [
+    {
+     "ifade": "Rüzgâr santralleri yenilenebilir enerji kullanır.",
+     "dogru": true,
+     "aciklama": "Rüzgâr tükenmez."
+    },
+    {
+     "ifade": "Doğal gaz yenilenebilir bir kaynaktır.",
+     "dogru": false,
+     "aciklama": "Fosil yakıttır."
+    },
+    {
+     "ifade": "Damlama sulama su tasarrufu sağlar.",
+     "dogru": true,
+     "aciklama": "Su köke verilir."
+    },
+    {
+     "ifade": "Geri dönüşüm doğal kaynak tüketimini artırır.",
+     "dogru": false,
+     "aciklama": "Azaltır."
+    },
+    {
+     "ifade": "Jeotermal enerji yer altı ısısından elde edilir.",
+     "dogru": true,
+     "aciklama": "Yenilenebilirdir."
+    },
+    {
+     "ifade": "Sürdürülebilir kalkınma yalnızca ekonomik büyümeyi önemser.",
+     "dogru": false,
+     "aciklama": "Çevre ve toplumu da gözetir."
+    },
+    {
+     "ifade": "Kullanılmayan ışıkları kapatmak enerji tasarrufudur.",
+     "dogru": true,
+     "aciklama": "Gereksiz tüketim önlenir."
+    },
+    {
+     "ifade": "Tek kullanımlık ürünler atık miktarını azaltır.",
+     "dogru": false,
+     "aciklama": "Artırır."
+    }
+   ],
+   "eslestirme": [
+    {
+     "sol": "Güneş paneli",
+     "sag": "Güneş'ten elektrik üretimi"
+    },
+    {
+     "sol": "Rüzgâr türbini",
+     "sag": "Rüzgârdan elektrik üretimi"
+    },
+    {
+     "sol": "Jeotermal",
+     "sag": "Yer altı ısısı"
+    },
+    {
+     "sol": "Biyokütle",
+     "sag": "Bitkisel ve hayvansal atıklardan enerji"
+    },
+    {
+     "sol": "Kömür",
+     "sag": "Yenilenemeyen kaynak"
+    },
+    {
+     "sol": "Geri dönüşüm",
+     "sag": "Atığı yeniden hammadde yapma"
+    }
+   ],
+   "acikUclu": []
+  }
+ ]
+}
