@@ -83,7 +83,7 @@ export const getQuestion = catchAsync(async (req: Request, res: Response) => {
  * GET /sorular/rastgele?topicId=...|unitId=...|classLevel=...&excludeIds=a,b,c
  */
 export const getRandomQuestion = catchAsync(async (req: Request, res: Response) => {
-  const { topicId, unitId, classLevel, difficulty, excludeIds } = req.query;
+  const { topicId, unitId, classLevel, difficulty, excludeIds, type } = req.query;
   const excluded = excludeIds ? String(excludeIds).split(",").filter(Boolean) : [];
 
   const where: Prisma.QuestionWhereInput = {
@@ -94,6 +94,7 @@ export const getRandomQuestion = catchAsync(async (req: Request, res: Response) 
       ? { topic: { unit: { class: { level: Number(classLevel) } } } }
       : {}),
     ...(difficulty ? { difficulty: String(difficulty) as never } : {}),
+    ...(type ? { type: String(type) as never } : {}),
     ...(excluded.length > 0 ? { id: { notIn: excluded } } : {}),
   };
 
