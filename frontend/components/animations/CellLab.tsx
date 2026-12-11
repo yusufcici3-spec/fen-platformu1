@@ -42,7 +42,7 @@ export default function CellLab(){
      <g className={"cell-part "+(selected==="membrane"?"selected":"")} onClick={()=>setSelected("membrane")} role="button" tabIndex={0}><path className="part-shape" d={kind==="plant"?"M73 100 V88 Q73 63 100 63 H515 Q548 63 548 95":"M310 42 C440 42 552 135 554 222"} fill="none" stroke="#0f766e" strokeWidth="7" strokeLinecap="round"/>{labels&&<text x="310" y="405" textAnchor="middle" fontSize="14" fontWeight="bold" fill="#0f766e">Hücre zarı</text>}</g>
      <g className={"cell-part "+(selected==="cytoplasm"?"selected":"")} onClick={()=>setSelected("cytoplasm")} role="button" tabIndex={0}><ellipse className="part-shape" cx="155" cy="175" rx="12" ry="9" fill="#facc15" stroke="#ca8a04" strokeWidth="3"/>{labels&&<text x="155" y="155" textAnchor="middle" fontSize="13" fontWeight="bold" fill="#854d0e">Sitoplazma</text>}</g>
      <text x="310" y="422" textAnchor="middle" fontSize="11" fill="#64748b">Eğitsel şema · Organellerin boyutları gerçek ölçekte değildir</text>
-    }</div>
+    </svg>}</div>
     <div className="cell-actions"><button className="cell-btn" onClick={()=>setLabels(v=>!v)}>{labels?"İsim etiketlerini gizle":"İsim etiketlerini göster"}</button><button className="cell-btn" onClick={reset}>↺ Baştan başla</button></div>
     <div className="cell-part-list">{available.map(p=><button key={p.id} className={selected===p.id?"active":""} onClick={()=>setSelected(p.id)}>{p.name}</button>)}</div>
    </section>
