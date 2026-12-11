@@ -128,6 +128,14 @@ const STATIC_GAMES = [
     description:
       "Mevsimler ve İklim ile DNA ve Genetik Kod ünitelerinden 21 harflik passaparola. Soruyu oku, cevabı yaz, süre bitmeden harfleri tamamla.",
   },
+  {
+    href: "/animasyonlar/7/yesil-isik",
+    icon: "🚦",
+    label: "7. Sınıf · İki Kişilik",
+    title: "Yeşil Işık · Kırmızı Işık 7",
+    description:
+      "7 üniteden seçim yap, her ünitedeki 20 soruyla yarış. Doğru cevapla 10 saniyelik hareket turu kazan; yeşil ışıkta ilerle, kırmızı ışıkta dur. Bitişe ilk ulaşan kazanır.",
+  },
 ];
 
 export default async function GamesPage() {
