@@ -27,7 +27,7 @@ async function startMusic(){
  $('musicToggle').textContent='🔇 Gerilim Müziğini Kapat';$('musicToggle').setAttribute('aria-pressed','true');
 }
 function stopMusic(){musicOn=false;if(musicTimer)clearInterval(musicTimer);musicTimer=null;musicNodes.forEach(n=>{try{if(n.stop)n.stop();if(n.disconnect)n.disconnect()}catch(e){}});musicNodes=[];$('musicToggle').textContent='🎵 Gerilim Müziğini Aç';$('musicToggle').setAttribute('aria-pressed','false')}
-$('musicToggle').addEventListener('click',()=>musicOn?stopMusic():startMusic().catch(()=>{$('feedback').textContent='Müzik başlatılamadı. Telefonun sesini ve tarayıcı izinlerini kontrol et.'}));
+document.getElementById('musicToggle').addEventListener('click',()=>musicOn?stopMusic():startMusic().catch(()=>{document.getElementById('feedback').textContent='Müzik başlatılamadı. Telefonun sesini ve tarayıcı izinlerini kontrol et.'}));
 
 const names=Object.keys(BANK);const unitChoices=document.getElementById('unitChoices');unitChoices.innerHTML=names.map((n,i)=>'<label class="unitChoice"><input type="checkbox" value="'+i+'" checked><span>'+n+' <small>(30 soru)</small></span></label>').join('');
 const $=id=>document.getElementById(id),canvas=$('scene'),ctx=canvas.getContext('2d');
