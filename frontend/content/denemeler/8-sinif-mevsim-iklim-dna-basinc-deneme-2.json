@@ -1,0 +1,396 @@
+{
+  "id": "mevsim-iklim-dna-basinc-deneme-2",
+  "slug": "mevsim-iklim-dna-basinc-deneme-2",
+  "title": "Mevsimler ve İklim, DNA ve Genetik Kod, Basınç Denemesi 2",
+  "description": "8. sınıf Mevsimler ve İklim (5), DNA ve Genetik Kod (7) ile Basınç (8) konularını kapsayan; görselli, orta ve zor düzeyde, işlem gerektirmeyen 20 yeni nesil soru.",
+  "classLevel": 8,
+  "durationMin": 40,
+  "units": [
+    "Mevsimler ve İklim",
+    "DNA ve Genetik Kod",
+    "Basınç"
+  ],
+  "source": "8. sınıf Fen Bilimleri 1. ünite (Mevsimler ve İklim), 2. ünite (DNA ve Genetik Kod) ve 3. ünite (Basınç) kazanımları.",
+  "questions": [
+    {
+      "no": 1,
+      "unit": "Mevsimler ve İklim",
+      "outcome": "Mevsimlerin oluşumu",
+      "skill": "Model yorumlama",
+      "scenario": "Şekilde Dünya'nın 21 Aralık tarihindeki konumu gösterilmiştir. K, L, M, N ve P noktaları aynı meridyen üzerinde ve sırasıyla 70° kuzey, 40° kuzey, Ekvator, 40° güney ve 70° güney enlemlerindedir. Güneş ışınları birbirine paraleldir; kesikli çizgiler 66,5° paralellerini göstermektedir.",
+      "image": "/denemeler/8-mevsim-iklim-dna-basinc-2/q01.png",
+      "imageAlt": "Soru 1 şekli: Mevsimlerin oluşumu",
+      "stem": "Buna göre aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "K noktasında gündüz süresi 12 saattir.",
+        "L noktasında Güneş ışınları M noktasındakinden daha dik gelir.",
+        "N noktasında gündüz süresi L noktasındakinden uzundur.",
+        "P noktasında Güneş gün boyunca ufkun altında kalır.",
+        "M noktasında Güneş ışınları yere diktir."
+      ],
+      "answer": 2,
+      "explanation": "21 Aralık'ta Güney Yarım Küre'de yaz, Kuzey Yarım Küre'de kış yaşanır. N (40°G) yaz yarım kürededir, gündüzü L'den (40°K) uzundur (C doğru). K, 70°K'de kutup gecesi yaşar; gündüz 0 saattir (A yanlış). Işınlar 23,5°G'ye dik gelir: M'ye 23,5°, L'ye ise yaklaşık 63° sapmayla gelir; L'de ışınlar daha eğiktir (B ve E yanlış). P (70°G) kutup gündüzü bölgesindedir; Güneş batmaz (D yanlış)."
+    },
+    {
+      "no": 2,
+      "unit": "Mevsimler ve İklim",
+      "outcome": "Yağış türleri ve yer şekilleri",
+      "skill": "Model yorumlama",
+      "scenario": "Şekilde denize yakın bir dağın iki yamacındaki K ve M şehirleri ile zirvedeki L şehri gösterilmiştir. Bölgede hâkim rüzgâr denizden karaya doğru esmektedir. Şehirlerle ilgili ölçümler tabloda verilmiştir.\nBuna göre,\nI. M şehrinin K şehrine göre az yağış alması, nemli havanın dağı aşarken yağış bırakmasıyla ilgilidir.\nII. K ve M şehirleri arasındaki yağış farkı, yükseltilerinin farklı olmasından kaynaklanır.\nIII. L şehrinde sıcaklığın düşük olması, yükseltisinin fazla olmasıyla ilgilidir.",
+      "image": "/denemeler/8-mevsim-iklim-dna-basinc-2/q02.png",
+      "imageAlt": "Soru 2 şekli: Yağış türleri ve yer şekilleri",
+      "stem": "yargılarından hangileri doğrudur?",
+      "options": [
+        "Yalnız II",
+        "Yalnız III",
+        "I ve II",
+        "I ve III",
+        "II ve III"
+      ],
+      "answer": 3,
+      "explanation": "Nemli hava dağ yamacında yükselip soğuyarak yağış bırakır; rüzgâraltında kalan M kuru kalır (I doğru). K ve M'nin yükseltisi aynıdır (300 m); yağış farkı yükseltiden değil yer şeklinden kaynaklanır (II yanlış). L'de yükselti fazla olduğu için sıcaklık düşüktür (III doğru)."
+    },
+    {
+      "no": 3,
+      "unit": "Mevsimler ve İklim",
+      "outcome": "Sera etkisi",
+      "skill": "Deney yorumlama",
+      "scenario": "Bir öğrenci üç özdeş kavanozu aynı lambanın altına koyuyor. K kavanozunun kapağı açıktır. L kavanozu kapakla kapatılmıştır. M kavanozu ise içine karbondioksit (CO₂) gazı ilave edildikten sonra kapatılmıştır. 30 dakika sonra termometreler grafikteki değerleri göstermiştir.\nBu deney sonuçlarına göre,\nI. K ile L arasındaki sıcaklık farkı, kapalı kavanozda ısının dışarı kaçışının azalmasıyla açıklanabilir.\nII. M'nin L'den daha sıcak olması, ilave edilen CO₂'nin ısının tutulmasına katkı yaptığını düşündürür.\nIII. Deney, atmosferde hiç sera gazı olmasaydı Dünya'nın daha sıcak olacağını kanıtlar.",
+      "image": "/denemeler/8-mevsim-iklim-dna-basinc-2/q03.png",
+      "imageAlt": "Soru 3 şekli: Sera etkisi",
+      "stem": "yargılarından hangileri söylenebilir?",
+      "options": [
+        "Yalnız I",
+        "I ve II",
+        "I ve III",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "answer": 1,
+      "explanation": "Kapağın kapatılması ısı kaybını azaltır (I doğru). Aynı koşullarda yalnızca CO₂ eklenen M'nin daha sıcak olması CO₂'nin etkisini düşündürür (II doğru). Sera gazları Dünya'yı ısıtan değil, ısıyı tutan gazlardır; sera gazı olmasa Dünya daha soğuk olurdu. Deney bunu kanıtlamaz (III yanlış)."
+    },
+    {
+      "no": 4,
+      "unit": "Mevsimler ve İklim",
+      "outcome": "Yükselti ve sıcaklık",
+      "skill": "Grafik yorumlama",
+      "scenario": "Bir şehirde 2013-2022 yılları arasında Temmuz ayı ortalama sıcaklıkları grafikteki gibi ölçülmüştür.\nBuna göre,\nI. Şehrin Temmuz ayı iklimi hakkında karar vermek için 2022 yılı verisi yeterlidir.\nII. Grafikteki genel artış eğilimi, iklim değişikliğinin bir göstergesi olabilir.\nIII. 2018 yılında sıcaklığın bir önceki yıla göre düşmesi, uzun vadeli artış eğilimini tek başına geçersiz kılmaz.",
+      "image": "/denemeler/8-mevsim-iklim-dna-basinc-2/q04.png",
+      "imageAlt": "Soru 4 şekli: Yükselti ve sıcaklık",
+      "stem": "yargılarından hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "II ve III"
+      ],
+      "answer": 4,
+      "explanation": "İklim, uzun yıllara ait verilerin genel görünümüdür; tek yıl yeterli değildir (I yanlış). Verilerdeki artış eğilimi iklim değişikliğine işaret edebilir (II doğru). Tek bir yıldaki düşüş, genel eğilimi geçersiz kılmaz (III doğru)."
+    },
+    {
+      "no": 5,
+      "unit": "Mevsimler ve İklim",
+      "outcome": "Eksen eğikliği ve mevsimler",
+      "skill": "Hipotez değerlendirme",
+      "scenario": "Bir öğrenci Dünya'nın eksen eğikliğinin olmadığını (ekseninin yörünge düzlemine dik olduğunu) varsayarak şekildeki modeli çiziyor. Dünya bu eksen eğikliği olmadan Güneş etrafında dolanmaktadır.\nBuna göre bu modelde,\nI. Mevsimler yine oluşurdu.\nII. Yıl boyunca her yerde gece ve gündüz süreleri birbirine eşit olurdu.\nIII. Kutup bölgelerinde yıl boyunca gündüz yaşanırdı.",
+      "image": "/denemeler/8-mevsim-iklim-dna-basinc-2/q05.png",
+      "imageAlt": "Soru 5 şekli: Eksen eğikliği ve mevsimler",
+      "stem": "yargılarından hangileri doğru olur?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "II ve III"
+      ],
+      "answer": 1,
+      "explanation": "Mevsimler eksen eğikliği ve bu eğikliğin yıl boyunca aynı yönde kalması sayesinde oluşur. Eğiklik olmasaydı Güneş ışınlarının geliş açısı ve gündüz süresi yıl boyunca değişmezdi; mevsim oluşmaz (I yanlış). Aydınlanma çemberi kutuplardan geçeceği için her yerde gece ve gündüz eşit olurdu (II doğru). Kutuplarda sürekli gündüz yaşanmazdı (III yanlış)."
+    },
+    {
+      "no": 6,
+      "unit": "DNA ve Genetik Kod",
+      "outcome": "DNA'nın yapısı",
+      "skill": "Model yorumlama",
+      "scenario": "Şekilde bir DNA parçasının 1. zincirindeki organik bazların dizilimi verilmiştir. 2. zincir, 1. zincire tamamlayıcıdır.\nBuna göre,\nI. 2. zincirin 3. bazı guanindir (G).\nII. 2. zincirin 1. bazı adenindir (A).\nIII. 2. zincirin 5. bazı timindir (T).",
+      "image": "/denemeler/8-mevsim-iklim-dna-basinc-2/q06.png",
+      "imageAlt": "Soru 6 şekli: DNA'nın yapısı",
+      "stem": "yargılarından hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "II ve III"
+      ],
+      "answer": 3,
+      "explanation": "Adenin timinle, guanin sitozinle eşleşir. 1. zincirin 1. bazı A olduğundan 2. zincirin 1. bazı T'dir (II yanlış). 3. baz C'dir; karşısı G olur (I doğru). 5. baz A'dır; karşısı T olur (III doğru)."
+    },
+    {
+      "no": 7,
+      "unit": "DNA ve Genetik Kod",
+      "outcome": "Çaprazlama",
+      "skill": "Model yorumlama",
+      "scenario": "Kahverengi göz rengi (K), mavi göz rengine (k) baskındır. İkisi de kahverengi gözlü ve melez (Kk) olan bir çiftin gametlerine ait çaprazlama tablosu şekilde verilmiştir.\nBuna göre,\nI. Çiftin tüm çocukları kahverengi gözlü olur.\nII. Kahverengi gözlü bir çocuk melez olabilir.\nIII. Mavi gözlü bir çocuğun doğması için her iki ebeveynin de k geni taşıması gerekir.",
+      "image": "/denemeler/8-mevsim-iklim-dna-basinc-2/q07.png",
+      "imageAlt": "Soru 7 şekli: Çaprazlama",
+      "stem": "yargılarından hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "II ve III"
+      ],
+      "answer": 4,
+      "explanation": "Kk × Kk çaprazlamasında KK, Kk, Kk ve kk genotipli çocuklar oluşabilir; mavi gözlü (kk) çocuk da doğabilir (I yanlış). Kahverengi gözlü çocuk KK veya Kk olabilir (II doğru). kk çocuk için her ebeveynden bir k alması gerekir (III doğru)."
+    },
+    {
+      "no": 8,
+      "unit": "DNA ve Genetik Kod",
+      "outcome": "Mitoz ve DNA miktarı",
+      "skill": "Grafik yorumlama",
+      "scenario": "Grafikte bir vücut hücresinde (2n) mitoz bölünme öncesinde ve sonrasında hücredeki DNA miktarı gösterilmiştir. K, L, M, N ve P zaman aralıkları ardışıktır.\nBuna göre,\nI. L aralığında DNA kendini eşler.\nII. P aralığındaki her hücrenin DNA miktarı, K aralığındaki hücrenin DNA miktarına eşittir.\nIII. Aynı hücre mayoz bölünme geçirseydi P aralığındaki hücrelerin DNA miktarı yine 2 birim olurdu.",
+      "image": "/denemeler/8-mevsim-iklim-dna-basinc-2/q08.png",
+      "imageAlt": "Soru 8 şekli: Mitoz ve DNA miktarı",
+      "stem": "yargılarından hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "II ve III"
+      ],
+      "answer": 2,
+      "explanation": "Bölünmeden önce DNA eşlenir ve miktar 2 birimden 4 birime çıkar (I doğru). Mitozda yavru hücreler ana hücreyle aynı DNA miktarına (2 birim) sahiptir (II doğru). Mayozda iki ardışık bölünme olur; oluşan hücrelerin DNA miktarı 1 birime iner (III yanlış)."
+    },
+    {
+      "no": 9,
+      "unit": "DNA ve Genetik Kod",
+      "outcome": "Adaptasyon ve doğal seçilim",
+      "skill": "Senaryo yorumlama",
+      "scenario": "Bir bölgede yaşayan kelebek popülasyonunda koyu ve açık renkli bireylerin oranı 1850-1940 yılları arasında grafikteki gibi değişmiştir. Bu dönemde bölgede kurulan fabrikaların isi nedeniyle ağaç gövdeleri koyulaşmıştır. Kelebekleri avlayan kuşlar, onları ağaç gövdesi üzerinde gözle bulmaktadır.\nBuna göre,\nI. Koyu renkli kelebeklerin popülasyonda ilk kez ortaya çıkması mutasyonla açıklanabilir.\nII. Gövde koyulaşınca koyu renkli bireylerin kuşlar tarafından fark edilme olasılığı azalmış, yaşama şansı artmıştır.\nIII. Açık renkli kelebekler gövde koyulaşınca renklerini koyulaştırarak ortama uyum sağlamıştır.",
+      "image": "/denemeler/8-mevsim-iklim-dna-basinc-2/q09.png",
+      "imageAlt": "Soru 9 şekli: Adaptasyon ve doğal seçilim",
+      "stem": "yargılarından hangileri doğrudur?",
+      "options": [
+        "Yalnız II",
+        "Yalnız III",
+        "I ve III",
+        "I ve II",
+        "I, II ve III"
+      ],
+      "answer": 3,
+      "explanation": "Yeni özellikler (koyu renk) DNA'daki değişimle, yani mutasyonla ortaya çıkabilir (I doğru). Ortama uygun özellik taşıyanların yaşama ve çoğalma şansı artar (II doğru). Renk değişimi bireyin ömrü içinde olmaz; kalıtsal özellikler bireylerin yaşamı boyunca değişmez, oranlar nesiller boyunca değişir (III yanlış)."
+    },
+    {
+      "no": 10,
+      "unit": "DNA ve Genetik Kod",
+      "outcome": "Biyoteknoloji ve klonlama",
+      "skill": "Model yorumlama",
+      "scenario": "Şekilde bir koyunun klonlanması basamakları gösterilmiştir. A koyununun vücut hücresinden çekirdek alınmış, B koyununun yumurta hücresinin çekirdeği çıkarılmış ve A'nın çekirdeği bu hücreye yerleştirilmiştir. Oluşan hücre C koyununa yerleştirilmiş ve kuzu doğmuştur. Yüz rengi çekirdekteki genlerle belirlenmektedir.",
+      "image": "/denemeler/8-mevsim-iklim-dna-basinc-2/q10.png",
+      "imageAlt": "Soru 10 şekli: Biyoteknoloji ve klonlama",
+      "stem": "Buna göre doğan kuzu ile ilgili aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "Kuzu siyah yüzlü olur; çünkü çekirdekteki DNA A koyunundan gelmiştir.",
+        "Kuzu beyaz yüzlü olur; çünkü yumurta hücresi ve taşıyıcı anne beyaz yüzlüdür.",
+        "Kuzu B koyununa benzer; çünkü yumurta hücresi B'den alınmıştır.",
+        "Kuzunun yüz rengi A, B ve C koyunlarının genlerinin karışımıyla belirlenir.",
+        "Kuzu C koyununa benzer; çünkü gelişimini C'nin vücudunda tamamlamıştır."
+      ],
+      "answer": 0,
+      "explanation": "Klonlamada yavrunun kalıtsal özelliklerini çekirdekteki DNA belirler. Çekirdek A'dan alındığı için kuzu, A ile aynı genetik yapıya sahiptir. Döllenme olmadığı için gen karışımı yoktur."
+    },
+    {
+      "no": 11,
+      "unit": "DNA ve Genetik Kod",
+      "outcome": "Test çaprazlaması",
+      "skill": "Model yorumlama",
+      "scenario": "Siyah tüy rengi (B), beyaz tüy rengine (b) baskındır. Siyah tüylü bir ebeveyn ile beyaz tüylü bir ebeveynin çaprazlanmasından doğan 8 yavrunun 4'ü siyah, 4'ü beyaz tüylü olmuştur.\nBuna göre,\nI. Siyah tüylü ebeveyn melezdir (Bb).\nII. Siyah tüylü yavruların hepsi homozigottur (BB).\nIII. Beyaz tüylü yavruların genotipi, beyaz tüylü ebeveynin genotipi ile aynıdır.",
+      "image": "/denemeler/8-mevsim-iklim-dna-basinc-2/q11.png",
+      "imageAlt": "Soru 11 şekli: Test çaprazlaması",
+      "stem": "yargılarından hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "I ve II",
+        "I ve III",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "answer": 2,
+      "explanation": "Beyaz yavrular bb olduğu için her ebeveyn b vermiştir; siyah ebeveyn B ve b taşır: Bb (I doğru). Bb × bb → Bb (siyah) ve bb (beyaz); siyah yavrular melezdir (II yanlış). Beyaz yavrular ve beyaz ebeveyn bb'dir (III doğru)."
+    },
+    {
+      "no": 12,
+      "unit": "DNA ve Genetik Kod",
+      "outcome": "Kromozom sayıları",
+      "skill": "Tablo yorumlama",
+      "scenario": "Tabloda bazı canlıların vücut hücrelerindeki kromozom sayıları verilmiştir.\nBuna göre,\nI. Aynı türe ait bireylerin vücut hücrelerindeki kromozom sayısı aynıdır.\nII. Kromozom sayısı fazla olan canlı daha gelişmiş bir canlıdır.\nIII. Bir canlının eşey hücrelerindeki kromozom sayısı, aynı canlının vücut hücrelerindeki kromozom sayısından azdır.",
+      "image": "/denemeler/8-mevsim-iklim-dna-basinc-2/q12.png",
+      "imageAlt": "Soru 12 şekli: Kromozom sayıları",
+      "stem": "yargılarından hangileri doğrudur?",
+      "options": [
+        "Yalnız II",
+        "Yalnız III",
+        "I ve II",
+        "I ve III",
+        "II ve III"
+      ],
+      "answer": 3,
+      "explanation": "Kromozom sayısı türe özgüdür ve aynı türde bireylerde aynıdır (I doğru). Kromozom sayısı gelişmişlik ölçüsü değildir (II yanlış). Mayozla oluşan eşey hücrelerinde kromozom sayısı yarıya iner (III doğru)."
+    },
+    {
+      "no": 13,
+      "unit": "Basınç",
+      "outcome": "Katılarda basınç",
+      "skill": "Model yorumlama",
+      "scenario": "Özdeş tuğlalar, şekildeki gibi aynı cins kum zemin üzerine konulduğunda tuğlaların kumda oluşturduğu çöküntü derinlikleri K, L ve M düzeneklerinde farklı olmaktadır.\nBuna göre,\nI. L düzeneğinde çöküntü derinliği K düzeneğindekinden fazladır.\nII. M düzeneğinde çöküntü derinliği K düzeneğindekinden azdır.\nIII. K ve L düzeneklerinde çöküntü derinlikleri eşittir.",
+      "image": "/denemeler/8-mevsim-iklim-dna-basinc-2/q13.png",
+      "imageAlt": "Soru 13 şekli: Katılarda basınç",
+      "stem": "yargılarından hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "II ve III"
+      ],
+      "answer": 0,
+      "explanation": "K ve L'de ağırlık aynıdır ancak L'de tuğla dik durduğundan yüzey alanı küçüktür; basınç büyük, çöküntü fazladır (I doğru, III yanlış). M'de ağırlık iki katıdır, alan K ile aynıdır; basınç büyüktür, çöküntü K'dan fazladır (II yanlış)."
+    },
+    {
+      "no": 14,
+      "unit": "Basınç",
+      "outcome": "Katılarda basınç",
+      "skill": "Model yorumlama",
+      "scenario": "Bir çiviye çekiçle kuvvet uygulanıyor. Çiviye uygulanan kuvvet, çivi boyunca aynen iletilmektedir. Çivinin başının yüzey alanı geniş, ucunun yüzey alanı çok küçüktür.\nBuna göre,\nI. Çivinin ucunun tahtaya uyguladığı basınç, çekicin çivi başına uyguladığı basınçtan büyüktür.\nII. Çivinin başı daha geniş yapılırsa çivinin ucunun tahtaya uyguladığı basınç azalır.\nIII. Çivinin ucu körleştirilirse (yüzey alanı büyütülürse) ucun tahtaya uyguladığı basınç artar.",
+      "image": "/denemeler/8-mevsim-iklim-dna-basinc-2/q14.png",
+      "imageAlt": "Soru 14 şekli: Katılarda basınç",
+      "stem": "yargılarından hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "II ve III"
+      ],
+      "answer": 0,
+      "explanation": "Basınç, kuvvetin yüzey alanına oranıdır. Kuvvet aynı olduğundan küçük yüzeyli uçta basınç büyük olur (I doğru). Başın alanı uca iletilen kuvveti değiştirmez, ucun basıncı değişmez (II yanlış). Ucun alanı büyürse basınç azalır (III yanlış)."
+    },
+    {
+      "no": 15,
+      "unit": "Basınç",
+      "outcome": "Katılarda basınç",
+      "skill": "Karşılaştırma",
+      "scenario": "Aynı maddeden yapılmış, homojen K, L ve M dik silindirleri yatay zemin üzerindedir. K ile L'nin yükseklikleri eşittir; L ile M'nin taban alanları eşittir. Silindirlerin zemine uyguladığı basınçlar P_K, P_L ve P_M'dir.\nBuna göre,\nI. P_L, P_K'dan büyüktür.\nII. P_K, P_M'den büyüktür.\nIII. P_L, P_M'den küçüktür.",
+      "image": "/denemeler/8-mevsim-iklim-dna-basinc-2/q15.png",
+      "imageAlt": "Soru 15 şekli: Katılarda basınç",
+      "stem": "yargılarından hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "II ve III"
+      ],
+      "answer": 1,
+      "explanation": "Homojen dik silindirin zemine yaptığı basınç yalnızca özkütle ve yüksekliğe bağlıdır (P = d·h·g); taban alanından bağımsızdır. K ve L aynı yükseklikte ve aynı maddeden olduğu için P_K = P_L (I yanlış). K, M'den uzun olduğu için P_K > P_M (II doğru). L de M'den uzundur; P_L > P_M (III yanlış)."
+    },
+    {
+      "no": 16,
+      "unit": "Basınç",
+      "outcome": "Sıvılarda basınç",
+      "skill": "Deney yorumlama",
+      "scenario": "A kabında su, B kabında tuzlu su (özkütlesi sudan büyük) bulunmaktadır. İki kabın duvarlarındaki delikler aynı derinliklerdedir; B kabının taban alanı daha geniştir. Delikler açıldığında sıvıların fışkırma uzaklıkları şekildeki gibi olmuştur.\nBuna göre,\nI. Aynı sıvıda derinlik arttıkça sıvı basıncı artar.\nII. Aynı derinlikte tuzlu su, suya göre daha büyük basınç uygular.\nIII. B kabının tabanı geniş olduğu için B'deki sıvı basıncı daha fazladır.",
+      "image": "/denemeler/8-mevsim-iklim-dna-basinc-2/q16.png",
+      "imageAlt": "Soru 16 şekli: Sıvılarda basınç",
+      "stem": "yargılarından hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "I ve II",
+        "I ve III",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "answer": 1,
+      "explanation": "Alttaki delikten sıvı daha uzağa fışkırır: derinlikle basınç artar (I doğru). Aynı derinlikte B'nin jeti daha uzağa gider: özkütle fazla sıvı daha büyük basınç yapar (II doğru). Sıvı basıncı kabın şekline veya taban genişliğine bağlı değildir (III yanlış)."
+    },
+    {
+      "no": 17,
+      "unit": "Basınç",
+      "outcome": "Sıvılarda basınç",
+      "skill": "Model yorumlama",
+      "scenario": "U biçimli bir boruya önce su konulmuş, sonra sağ kola suyla karışmayan bir yağ eklenmiştir. Denge durumunda ayrım düzeyinden itibaren yağ sütunu su sütunundan daha uzundur.\nBuna göre,\nI. Yağın özkütlesi suyun özkütlesinden küçüktür.\nII. Ayrım düzeyinde iki koldaki sıvı sütunlarının yaptığı basınçlar eşittir.\nIII. Sağ kola biraz daha yağ eklenirse sol koldaki su seviyesi düşer.",
+      "image": "/denemeler/8-mevsim-iklim-dna-basinc-2/q17.png",
+      "imageAlt": "Soru 17 şekli: Sıvılarda basınç",
+      "stem": "yargılarından hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "II ve III"
+      ],
+      "answer": 2,
+      "explanation": "Denge için ayrım düzeyindeki basınçlar eşittir (II doğru). Uzun yağ sütunu kısa su sütunuyla aynı basıncı yapıyorsa yağın özkütlesi daha küçüktür (I doğru). Yağ eklenirse sağ koldan gelen basınç artar ve suyu sol kolda yukarı iter; su seviyesi yükselir (III yanlış)."
+    },
+    {
+      "no": 18,
+      "unit": "Basınç",
+      "outcome": "Sıvı basıncı ve derinlik",
+      "skill": "Grafik yorumlama",
+      "scenario": "Grafikte X, Y ve Z sıvılarında sıvı basıncının derinliğe bağlı değişimi gösterilmiştir.\nBuna göre,\nI. Z sıvısının özkütlesi X sıvısının özkütlesinden büyüktür.\nII. Aynı basınca en az derinlikte Y sıvısında ulaşılır.\nIII. Üç sıvı arasında özkütlesi en küçük olan Z sıvısıdır.",
+      "image": "/denemeler/8-mevsim-iklim-dna-basinc-2/q18.png",
+      "imageAlt": "Soru 18 şekli: Sıvı basıncı ve derinlik",
+      "stem": "yargılarından hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "II ve III"
+      ],
+      "answer": 4,
+      "explanation": "Sıvı basıncı P = d·h·g olduğundan doğrunun eğimi özkütleyle orantılıdır. Eğimler Y > X > Z'dir; özkütle sıralaması da öyledir (I yanlış, III doğru). Eğimi en büyük sıvıda (Y) aynı basınca en az derinlikte ulaşılır (II doğru)."
+    },
+    {
+      "no": 19,
+      "unit": "Basınç",
+      "outcome": "Gaz basıncı",
+      "skill": "Deney yorumlama",
+      "scenario": "Deniz seviyesinde cıvalı bir Torricelli düzeneği hazırlanıyor. Tüpün kapalı ucunda vakum yerine bir miktar gaz kalmıştır ve cıva sütununun yüksekliği h'dir.\nBuna göre,\nI. Üst kısımdaki gaz miktarı artarsa cıva sütununun yüksekliği artar.\nII. Düzenek yüksek bir dağa taşınırsa cıva sütununun yüksekliği azalır.\nIII. Cıva yerine su kullanılsaydı sütunun yüksekliği daha fazla olurdu.",
+      "image": "/denemeler/8-mevsim-iklim-dna-basinc-2/q19.png",
+      "imageAlt": "Soru 19 şekli: Gaz basıncı",
+      "stem": "yargılarından hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "II ve III"
+      ],
+      "answer": 4,
+      "explanation": "Cıva sütununun basıncı ile üstteki gazın basıncının toplamı açık hava basıncına eşittir. Gaz miktarı artarsa gaz basıncı artar, cıva sütunu kısalır (I yanlış). Dağda açık hava basıncı azalır, sütun kısalır (II doğru). Su, cıvadan daha az yoğun olduğu için aynı basıncı dengelemek için daha uzun sütun gerekir (III doğru)."
+    },
+    {
+      "no": 20,
+      "unit": "Basınç",
+      "outcome": "Açık hava basıncı",
+      "skill": "Model yorumlama",
+      "scenario": "İçindeki havası boşaltılmış iki yarım küre birbirine yapıştırılmıştır. Küreleri birbirinden ayırmak için çekme kuvveti uygulanıyor.\nBuna göre,\nI. Küreleri ayırmak için gereken kuvvet, kürelerin kesit alanı büyüdükçe artar.\nII. Kürelerin içine hava girdikçe ayırmak için gereken kuvvet artar.\nIII. Aynı deney yüksek bir dağın zirvesinde yapılırsa küreleri ayırmak için gereken kuvvet artar.",
+      "image": "/denemeler/8-mevsim-iklim-dna-basinc-2/q20.png",
+      "imageAlt": "Soru 20 şekli: Açık hava basıncı",
+      "stem": "yargılarından hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "II ve III"
+      ],
+      "answer": 0,
+      "explanation": "Ayırma kuvveti F = P_açık hava · A kadardır; alan büyüdükçe artar (I doğru). İçeri hava girerse iç basınç artar, dış–iç basınç farkı azalır ve gereken kuvvet azalır (II yanlış). Zirvede açık hava basıncı azaldığı için gereken kuvvet azalır (III yanlış)."
+    }
+  ]
+}
