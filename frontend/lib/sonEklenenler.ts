@@ -11,6 +11,7 @@ export type SonEklenen = {
 };
 
 export const SON_EKLENENLER: SonEklenen[] = [
+  { id: "deneme-8-mevsim-dna-basinc", title: "8. Sınıf Mevsimler ve İklim, DNA ve Genetik Kod, Basınç Denemesi (20 görselli soru)", type: "Deneme", label: "Deneme", createdAt: "2026-12-12", href: "/denemeler/yeni-nesil/mevsim-iklim-dna-basinc-deneme", classLevel: 8 },
   { id: "fas-6-canlilarda-sistemler", title: "6. Sınıf 3. Ünite: Canlılarda Sistemler Fasikülü", type: "PDF", label: "Fasikül", createdAt: "2026-12-06", href: "/fasikuller?sinif=6", classLevel: 6 },
   { id: "fas-5-kutle-agirlik", title: "5. Sınıf 2. Ünite: Kütle ve Ağırlık Fasikülü", type: "PDF", label: "Fasikül", createdAt: "2026-12-05", href: "/fasikuller?sinif=5", classLevel: 5 },
   { id: "oyun-5-kemik", title: "Kemiği Bil Oyunu", type: "Oyun", label: "Oyun", createdAt: "2026-12-04", href: "/animasyonlar/5/iskelet-oyunu", classLevel: 5 },

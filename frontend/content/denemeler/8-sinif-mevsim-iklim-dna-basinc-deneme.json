@@ -1,0 +1,396 @@
+{
+  "id": "mevsim-iklim-dna-basinc-deneme",
+  "slug": "mevsim-iklim-dna-basinc-deneme",
+  "title": "Mevsimler ve İklim, DNA ve Genetik Kod, Basınç Denemesi",
+  "description": "8. sınıf Mevsimler ve İklim, DNA ve Genetik Kod ile Basınç konularını kapsayan; görselli, orta ve zor düzeyde 20 yeni nesil soru.",
+  "classLevel": 8,
+  "durationMin": 40,
+  "units": [
+    "Mevsimler ve İklim",
+    "DNA ve Genetik Kod",
+    "Basınç"
+  ],
+  "source": "8. sınıf Fen Bilimleri 1. ünite (Mevsimler ve İklim), 2. ünite (DNA ve Genetik Kod) ve 3. ünite (Basınç) kazanımları.",
+  "questions": [
+    {
+      "no": 1,
+      "unit": "Mevsimler ve İklim",
+      "outcome": "Mevsimlerin oluşumu",
+      "skill": "Model yorumlama",
+      "scenario": "Şekilde Dünya'nın Güneş etrafındaki dolanma hareketinin dört farklı konumu gösterilmiştir. Dünya'nın eksen eğikliği her konumda aynıdır.",
+      "image": "/denemeler/8-mevsim-iklim-dna-basinc/q01.png",
+      "imageAlt": "Soru 1 şekli: Mevsimlerin oluşumu",
+      "stem": "Buna göre aşağıdakilerden hangisi yanlıştır?",
+      "options": [
+        "I konumunda Güney Yarım Küre'de kış mevsimi yaşanır.",
+        "II konumunda Ekvator'da öğle vakti Güneş ışınları dik gelir.",
+        "III konumunda Kuzey Yarım Küre'de gündüzler geceden kısadır.",
+        "Dünya III konumundan IV konumuna giderken Kuzey Yarım Küre'de gündüz süreleri kısalır.",
+        "IV konumunda Kuzey Yarım Küre'de ilkbahar mevsimi başlar."
+      ],
+      "answer": 3,
+      "explanation": "Dolanma yönü I→II→III→IV→I şeklindedir. I: 21 Haziran, II: 23 Eylül, III: 21 Aralık, IV: 21 Mart. III'ten IV'e (21 Aralık→21 Mart) Kuzey Yarım Küre'de gündüzler uzar; bu yüzden D yanlıştır. Diğerleri doğrudur."
+    },
+    {
+      "no": 2,
+      "unit": "Mevsimler ve İklim",
+      "outcome": "Enlem ve gündüz süresi",
+      "skill": "Grafik yorumlama",
+      "scenario": "Aşağıdaki grafikte dört şehirde yıl boyunca ayın 21'inde ölçülen gündüz süreleri gösterilmiştir. K, L, M ve N şehirlerinden biri Ekvator üzerindedir. Diğer üçünün bulunduğu enlemler birbirinden farklıdır.",
+      "image": "/denemeler/8-mevsim-iklim-dna-basinc/q02.png",
+      "imageAlt": "Soru 2 şekli: Enlem ve gündüz süresi",
+      "stem": "Buna göre aşağıdaki yargılardan hangisi doğrudur?",
+      "options": [
+        "K şehri Ekvator'a M şehrinden daha uzaktır.",
+        "M şehri, L şehrine göre Kuzey Kutbu'na daha yakındır.",
+        "L ve N şehirleri aynı yarım kürede yer alır.",
+        "Haziran ayında L şehrinde Güneş ışınlarının geliş açısı M şehrine göre daha küçüktür.",
+        "Aralık ayında N şehrinde yaşanan mevsim ile L şehrinde yaşanan mevsim aynıdır."
+      ],
+      "answer": 1,
+      "explanation": "Yıl boyunca 12 saat olan K Ekvator'dadır. L ve M Haziran'da en uzun gündüze sahiptir, yani Kuzey Yarım Küre'dedir; N ise Aralık'ta en uzun gündüze sahiptir, Güney Yarım Küre'dedir. M'nin gündüz süresi daha çok değiştiği için Ekvator'dan daha uzaktır, Kuzey Kutbu'na daha yakındır (B doğru). Geliş açısı Ekvator'a yaklaştıkça büyür; L, M'den Ekvator'a yakın olduğundan D yanlıştır."
+    },
+    {
+      "no": 3,
+      "unit": "Mevsimler ve İklim",
+      "outcome": "İklimi etkileyen faktörler",
+      "skill": "Grafik yorumlama",
+      "scenario": "Aynı enlem üzerinde bulunan X ve Y şehirlerinin iklim grafikleri aşağıda verilmiştir.\nBu grafiklere göre,\nI. Y şehrinin deniz seviyesinden yüksekliği X şehrinden fazladır.\nII. Y şehri denizlere X şehrinden daha uzaktır.\nIII. Y şehrinde yıllık sıcaklık farkı X şehrindekinden azdır.",
+      "image": "/denemeler/8-mevsim-iklim-dna-basinc/q03.png",
+      "imageAlt": "Soru 3 şekli: İklimi etkileyen faktörler",
+      "stem": "yargılarından hangileri söylenebilir?",
+      "options": [
+        "Yalnız I",
+        "Yalnız III",
+        "I ve II",
+        "I ve III",
+        "II ve III"
+      ],
+      "answer": 2,
+      "explanation": "Y'nin tüm aylarda daha soğuk olması (aynı enlemde) yüksekliğin fazla olmasına işaret eder (I doğru). Y'de yıllık sıcaklık farkı yaklaşık 23 °C, X'te yaklaşık 19,5 °C'dir. Farkın fazla olması denizden uzaklığı gösterir (II doğru, III yanlış)."
+    },
+    {
+      "no": 4,
+      "unit": "Mevsimler ve İklim",
+      "outcome": "Yükselti ve sıcaklık",
+      "skill": "Hesaplama ve yorumlama",
+      "scenario": "Şekildeki dağın eteğindeki K noktasında (deniz seviyesi) hava sıcaklığı 28 °C ölçülmüştür. Aynı anda yükseltisi arttıkça sıcaklık her 100 m'de ortalama 0,6 °C azalmaktadır. L noktası 800 m, M noktası 2000 m yüksekliktedir.\nBuna göre,\nI. L noktasında sıcaklık 23,2 °C'dir.\nII. M noktasında sıcaklık 17 °C'dir.\nIII. L ile M noktaları arasındaki sıcaklık farkı 7,2 °C'dir.",
+      "image": "/denemeler/8-mevsim-iklim-dna-basinc/q04.png",
+      "imageAlt": "Soru 4 şekli: Yükselti ve sıcaklık",
+      "stem": "yargılarından hangileri doğrudur?",
+      "options": [
+        "I ve III",
+        "Yalnız I",
+        "I ve II",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "answer": 0,
+      "explanation": "L: 800 m → 8 × 0,6 = 4,8 °C düşer → 23,2 °C (I doğru). M: 2000 m → 20 × 0,6 = 12 °C düşer → 16 °C (II yanlış). Fark: 1200 m → 12 × 0,6 = 7,2 °C (III doğru)."
+    },
+    {
+      "no": 5,
+      "unit": "Mevsimler ve İklim",
+      "outcome": "Basınç farkı ve rüzgâr",
+      "skill": "Veri yorumlama",
+      "scenario": "Yaz mevsiminde kıyıdaki bir kasabada, deniz (K) ve kara (L) üzerindeki hava sıcaklıkları saat 14.00 ve 02.00'de ölçülmüştür. Rüzgârlar, aynı yükseklikteki iki bölge arasındaki hava basıncı farkından oluşur.\nBuna göre,\nI. Saat 14.00'te L üzerindeki hava basıncı K üzerindekinden düşüktür.\nII. Saat 02.00'de rüzgâr K'dan L'ye doğru eser.\nIII. Saat 14.00'te rüzgâr L'den K'ya doğru eser.",
+      "image": "/denemeler/8-mevsim-iklim-dna-basinc/q05.png",
+      "imageAlt": "Soru 5 şekli: Basınç farkı ve rüzgâr",
+      "stem": "yargılarından hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "II ve III"
+      ],
+      "answer": 0,
+      "explanation": "14.00'te kara daha sıcaktır; sıcak hava yükselir, L üzerinde alçak basınç oluşur (I doğru). Rüzgâr yüksek basınçtan alçak basınca eser: gündüz K'dan L'ye (III yanlış). 02.00'de kara daha soğuktur, L üzerinde yüksek basınç oluşur; rüzgâr L'den K'ya eser, yani II yanlıştır. Yalnız I doğrudur."
+    },
+    {
+      "no": 6,
+      "unit": "Mevsimler ve İklim",
+      "outcome": "Küresel iklim değişikliği",
+      "skill": "Grafik yorumlama",
+      "scenario": "Aşağıdaki grafiklerde 1960-2020 yılları arasında atmosferdeki CO₂ derişimi ve küresel ortalama sıcaklığın 1960 yılına göre farkı gösterilmiştir.\nBu verilere göre,\nI. Küresel sıcaklık artışının tek nedeni atmosferdeki CO₂ artışıdır.\nII. 1980-2000 arasında CO₂ derişimindeki artış, 1960-1980 arasındakinden fazladır.\nIII. 2000-2020 arasında küresel ortalama sıcaklık 0,6 °C artmıştır.",
+      "image": "/denemeler/8-mevsim-iklim-dna-basinc/q06.png",
+      "imageAlt": "Soru 6 şekli: Küresel iklim değişikliği",
+      "stem": "yargılarından hangilerine ulaşılabilir?",
+      "options": [
+        "Yalnız II",
+        "Yalnız III",
+        "I ve II",
+        "I ve III",
+        "II ve III"
+      ],
+      "answer": 4,
+      "explanation": "I: Grafik birlikte artışı gösterir; tek neden olduğu söylenemez. II: 1960-80 arası 22 ppm, 1980-2000 arası 30 ppm. III: 1,0 - 0,4 = 0,6 °C. Doğru yanıt II ve III."
+    },
+    {
+      "no": 7,
+      "unit": "Mevsimler ve İklim",
+      "outcome": "Mevsimlerin oluşumu",
+      "skill": "Model yorumlama",
+      "scenario": "Sidney'de (Güney Yarım Küre) bir öğrenci aynı çubuğun gölge boyunu 21 Haziran, 23 Eylül ve 21 Aralık tarihlerinde öğle vakti ölçüp I, II ve III şekillerini çiziyor. Tarihler karışık sırayla verilmiştir.",
+      "image": "/denemeler/8-mevsim-iklim-dna-basinc/q07.png",
+      "imageAlt": "Soru 7 şekli: Mevsimlerin oluşumu",
+      "stem": "Buna göre I, II ve III şekilleri hangi tarihlerde çizilmiştir?",
+      "options": [
+        "I: 21 Haziran, II: 23 Eylül, III: 21 Aralık",
+        "I: 21 Aralık, II: 23 Eylül, III: 21 Haziran",
+        "I: 23 Eylül, II: 21 Haziran, III: 21 Aralık",
+        "I: 21 Haziran, II: 21 Aralık, III: 23 Eylül",
+        "I: 21 Aralık, II: 21 Haziran, III: 23 Eylül"
+      ],
+      "answer": 1,
+      "explanation": "Güney Yarım Küre'de 21 Aralık yaz başlangıcıdır; Güneş ışınları en dik gelir, gölge en kısadır (I). 23 Eylül'de ışınlar orta eğimdedir (II). 21 Haziran kış başlangıcıdır; ışınlar en eğik, gölge en uzundur (III)."
+    },
+    {
+      "no": 8,
+      "unit": "DNA ve Genetik Kod",
+      "outcome": "DNA'nın yapısı",
+      "skill": "Veri yorumlama",
+      "scenario": "Bir öğrenci dört farklı nükleik asit örneğindeki organik bazların yüzde oranlarını ölçmüş ve aşağıdaki grafiği çizmiştir.",
+      "image": "/denemeler/8-mevsim-iklim-dna-basinc/q08.png",
+      "imageAlt": "Soru 8 şekli: DNA'nın yapısı",
+      "stem": "Buna göre hangi örnekler çift zincirli DNA molekülüne ait olabilir?",
+      "options": [
+        "K ve M",
+        "K ve N",
+        "L ve M",
+        "L ve N",
+        "M ve N"
+      ],
+      "answer": 1,
+      "explanation": "Çift zincirli DNA'da A=T ve G=C olmalıdır; urasil RNA'da bulunur. K (28/28, 22/22) ve N (18/18, 32/32) uygundur. L'de A≠T, M'de urasil vardır (RNA)."
+    },
+    {
+      "no": 9,
+      "unit": "DNA ve Genetik Kod",
+      "outcome": "Hücre bölünmesi ve kromozom sayısı",
+      "skill": "Model yorumlama",
+      "scenario": "Şekilde bir canlıda eşeyli üreme sırasındaki hücre bölünmeleri ve döllenme gösterilmiştir. Erkek gamet olan L hücresinde 7 kromozom bulunmaktadır.",
+      "image": "/denemeler/8-mevsim-iklim-dna-basinc/q09.png",
+      "imageAlt": "Soru 9 şekli: Hücre bölünmesi ve kromozom sayısı",
+      "stem": "Buna göre K, L, M ve N hücrelerinin her birindeki kromozom sayıları toplamı kaçtır? (Bir tane N hücresi alınız.)",
+      "options": [
+        "35",
+        "42",
+        "49",
+        "56",
+        "63"
+      ],
+      "answer": 2,
+      "explanation": "Gamet n = 7 ise eşey ana hücresi 2n = 14 (K). Zigot, iki gametin birleşmesiyle 14 olur (M). Mitoz kromozom sayısını korur; N = 14. Toplam: 14 + 7 + 14 + 14 = 49."
+    },
+    {
+      "no": 10,
+      "unit": "DNA ve Genetik Kod",
+      "outcome": "Kalıtım ve soy ağacı",
+      "skill": "Olasılık hesaplama",
+      "scenario": "Aşağıdaki soy ağacında çekinik bir özelliğin kalıtımı gösterilmektedir. Bu özellik tek bir gen çifti ile belirlenmektedir ve P bireyi bu özellik bakımından kendisi ile ilgisi olmayan bir kişidir.",
+      "image": "/denemeler/8-mevsim-iklim-dna-basinc/q10.png",
+      "imageAlt": "Soru 10 şekli: Kalıtım ve soy ağacı",
+      "stem": "N ile P'nin ilk çocuğunun çekinik özelliği göstermesi olasılığı kaçtır?",
+      "options": [
+        "1/6",
+        "1/4",
+        "1/3",
+        "1/2",
+        "2/3"
+      ],
+      "answer": 2,
+      "explanation": "K ve L özelliği göstermediği hâlde çocukları M özelliği gösterdiği için K ve L melezdir (Aa). N özelliği göstermiyor: AA olma ihtimali 1/3, Aa olma ihtimali 2/3. P çekiniktir (aa). Çocuğun aa olması için N'nin Aa olması (2/3) ve a geninin aktarılması (1/2) gerekir: 2/3 × 1/2 = 1/3."
+    },
+    {
+      "no": 11,
+      "unit": "DNA ve Genetik Kod",
+      "outcome": "Modifikasyon ve mutasyon",
+      "skill": "Çıkarım yapma",
+      "scenario": "Aynı bitkinin kök çeliklerinden çoğaltılan K ve L bitkilerinden biri güneşli, diğeri gölgeli ortamda yetiştirilmiş ve K'nin boyunun 80 cm, L'nin boyunun 50 cm olduğu görülmüştür.\nBuna göre,\nI. K ile L arasındaki boy farkı mutasyondan kaynaklanmıştır.\nII. K ile L'nin gen yapıları aynıdır.\nIII. L'den çelikle çoğaltılan bir bitki güneşli ortamda yetiştirilirse boyu uzayabilir.",
+      "image": "/denemeler/8-mevsim-iklim-dna-basinc/q11.png",
+      "imageAlt": "Soru 11 şekli: Modifikasyon ve mutasyon",
+      "stem": "yargılarından hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I ve III",
+        "II ve III"
+      ],
+      "answer": 4,
+      "explanation": "Çelikle üreme eşeysiz üremedir; K ve L aynı gen yapısına sahiptir (II doğru). Boy farkı ortam kaynaklı bir modifikasyondur, DNA değişimi (mutasyon) değildir (I yanlış). Modifikasyon kalıtsal değildir; L'den elde edilen bitki güneşte yetişirse boyu uzayabilir (III doğru)."
+    },
+    {
+      "no": 12,
+      "unit": "DNA ve Genetik Kod",
+      "outcome": "Biyoteknoloji uygulamaları",
+      "skill": "Süreç yorumlama",
+      "scenario": "Şekilde, insanda şeker hastalığının tedavisinde kullanılan insülin hormonunun bakterilere ürettirilmesinin basamakları gösterilmiştir.",
+      "image": "/denemeler/8-mevsim-iklim-dna-basinc/q12.png",
+      "imageAlt": "Soru 12 şekli: Biyoteknoloji uygulamaları",
+      "stem": "Bu işlemle ilgili aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "Aktarılan gen, bakterinin DNA'sını tamamen değiştirerek yeni bir tür oluşturur.",
+        "İnsülin geni taşıyan bakteri bölündüğünde oluşan yeni bakteriler de bu geni taşır ve insülin üretebilir.",
+        "Kesilen insülin geni bakterinin çekirdeğine yerleştirilir.",
+        "İnsülin üretilebilmesi için insan hücresinin tamamının bakteriye aktarılması gerekir.",
+        "Bakterinin insülin üretmesi modifikasyona örnektir."
+      ],
+      "answer": 1,
+      "explanation": "Gen aktarılan bakterinin DNA'sı kopyalanarak yavru bakterilere geçer (B doğru). Bakteride çekirdek yoktur ve gen plazmite yerleştirilir (C yanlış). Yalnızca ilgili gen aktarılır (D yanlış). Gen aktarımı kalıtsal bir değişimdir, modifikasyon değildir (E yanlış)."
+    },
+    {
+      "no": 13,
+      "unit": "DNA ve Genetik Kod",
+      "outcome": "DNA profili",
+      "skill": "Veri yorumlama",
+      "scenario": "DNA profili, kişiye özgü DNA parçalarının jel üzerinde bant şeklinde görüntülenmesidir. Bir çocuğun bantlarının her biri anne veya babadan gelir. Aşağıda annenin, çocuğun ve dört baba adayının (K, L, M, N) DNA profilleri verilmiştir.",
+      "image": "/denemeler/8-mevsim-iklim-dna-basinc/q13.png",
+      "imageAlt": "Soru 13 şekli: DNA profili",
+      "stem": "Buna göre çocuğun babası olabilecek kişiler hangileridir?",
+      "options": [
+        "Yalnız L",
+        "K ve M",
+        "K, L ve N",
+        "L ve N",
+        "M ve N"
+      ],
+      "answer": 3,
+      "explanation": "Çocuğun 4 ve 6 numaralı bantları annede yoktur; bu bantlar babadan gelmelidir. 4 ve 6'yı birlikte taşıyanlar L ve N'dir. K'da 6, M'de 4 yoktur."
+    },
+    {
+      "no": 14,
+      "unit": "Basınç",
+      "outcome": "Katı basıncı",
+      "skill": "Karşılaştırma ve hesaplama",
+      "scenario": "Boyutları 5 cm × 10 cm × 20 cm ve ağırlığı 20 N olan özdeş tuğlalar, şekildeki gibi yatay zemine yerleştirilmiştir. IV numaralı tuğlanın üstüne ayrıca 20 N'lık bir kuvvet uygulanmaktadır.",
+      "image": "/denemeler/8-mevsim-iklim-dna-basinc/q14.png",
+      "imageAlt": "Soru 14 şekli: Katı basıncı",
+      "stem": "Tuğlaların zemine uyguladığı basınçlar P_I, P_II, P_III ve P_IV arasındaki ilişki nasıldır?",
+      "options": [
+        "P_IV > P_II = P_III > P_I",
+        "P_IV > P_III > P_II > P_I",
+        "P_IV = P_III > P_II > P_I",
+        "P_II > P_IV > P_III > P_I",
+        "P_II = P_III > P_IV > P_I"
+      ],
+      "answer": 0,
+      "explanation": "I: 20 N / 200 cm² = 0,1 N/cm². II: 20/100 = 0,2. III: 40/200 = 0,2. IV: (20+20)/50 = 0,8. Sıralama: P_IV > P_II = P_III > P_I."
+    },
+    {
+      "no": 15,
+      "unit": "Basınç",
+      "outcome": "Katı basıncı",
+      "skill": "Grafik yorumlama",
+      "scenario": "K ve L cisimlerinin zemine uyguladıkları basıncın, zemine değen yüzeylerinin alanına göre değişimi grafikte verilmiştir. K cismi 10 cm²'lik yüzeyi yere değecek şekilde konulmuş, L cismi de K'nin üzerine yerleştirilmiştir.",
+      "image": "/denemeler/8-mevsim-iklim-dna-basinc/q15.png",
+      "imageAlt": "Soru 15 şekli: Katı basıncı",
+      "stem": "Buna göre K cisminin zemine uyguladığı basınç kaç N/cm² olur? (Cisimler dengededir ve K'nin alt yüzeyi 10 cm²'dir.)",
+      "options": [
+        "2",
+        "4",
+        "5",
+        "8",
+        "10"
+      ],
+      "answer": 4,
+      "explanation": "Grafikte K için 10 cm²'de 4 N/cm² → ağırlığı 40 N. L için 20 cm²'de 3 N/cm² → ağırlığı 60 N. Toplam 100 N, taban alanı 10 cm²: P = 100/10 = 10 N/cm²."
+    },
+    {
+      "no": 16,
+      "unit": "Basınç",
+      "outcome": "Sıvı basıncı",
+      "skill": "Hesaplama",
+      "scenario": "Taban alanı 100 cm² olan dik silindir biçimli bir kapta, birbirine karışmayan iki sıvı şekildeki gibi dengededir. (g = 10 N/kg, sıvıların yüzey basıncı ihmal edilecek.)",
+      "image": "/denemeler/8-mevsim-iklim-dna-basinc/q16.png",
+      "imageAlt": "Soru 16 şekli: Sıvı basıncı",
+      "stem": "Buna göre sıvıların kabın tabanına uyguladığı toplam basınç kuvveti kaç N'dur?",
+      "options": [
+        "8",
+        "18",
+        "26",
+        "30",
+        "36"
+      ],
+      "answer": 2,
+      "explanation": "Basınç: P = (800·10·0,10) + (1200·10·0,15) = 800 + 1800 = 2600 Pa. F = P·A = 2600 × 0,01 m² = 26 N."
+    },
+    {
+      "no": 17,
+      "unit": "Basınç",
+      "outcome": "Gaz ve açık hava basıncı",
+      "skill": "Hesaplama ve yorumlama",
+      "scenario": "Şekildeki düzenekte gaz basıncı, U borulu cıvalı manometre ile ölçülmektedir. Deniz seviyesinde (açık hava basıncı 76 cmHg) cıva seviyeleri arasındaki fark 14 cm'dir. Düzenek, açık hava basıncının 70 cmHg olduğu yüksek bir yere taşınıyor ve gazın basıncının değişmediği kabul ediliyor.",
+      "image": "/denemeler/8-mevsim-iklim-dna-basinc/q17.png",
+      "imageAlt": "Soru 17 şekli: Gaz ve açık hava basıncı",
+      "stem": "Buna göre yeni durumda iki koldaki cıva seviyeleri arasındaki fark h kaç cm olur?",
+      "options": [
+        "6",
+        "14",
+        "16",
+        "20",
+        "24"
+      ],
+      "answer": 3,
+      "explanation": "Gaz basıncı = 76 + 14 = 90 cmHg. Yeni yerde 90 = 70 + h ise h = 20 cm."
+    },
+    {
+      "no": 18,
+      "unit": "Basınç",
+      "outcome": "Açık hava basıncı",
+      "skill": "Deney yorumlama",
+      "scenario": "Deniz seviyesinde Torricelli deneyi dört farklı düzenekle yapılıyor. Her düzenekte tüp cıva ile tamamen doldurulup cıva dolu kaba ters çevrilmiştir. IV numaralı tüpte doldurma sırasında üst kısma hava kabarcığı kalmıştır.",
+      "image": "/denemeler/8-mevsim-iklim-dna-basinc/q18.png",
+      "imageAlt": "Soru 18 şekli: Açık hava basıncı",
+      "stem": "Buna göre hangi düzeneklerde cıva sütununun dikey yüksekliği 76 cm olur?",
+      "options": [
+        "Yalnız I",
+        "I ve II",
+        "I ve III",
+        "I, II ve III",
+        "I, II, III ve IV"
+      ],
+      "answer": 3,
+      "explanation": "Dikey yükseklik tüpün kalınlığına ve eğimine bağlı değildir; yalnızca açık hava basıncına bağlıdır (I, II, III: 76 cm). Hava kabarcığı kalan tüpte kabarcık da basınç yaptığı için yükseklik 76 cm'den az olur (IV)."
+    },
+    {
+      "no": 19,
+      "unit": "Basınç",
+      "outcome": "Açık hava basıncı",
+      "skill": "Veri yorumlama",
+      "scenario": "Bir dağın üç farklı noktasında açık hava basıncı ve suyun kaynama sıcaklığı ölçülerek şekildeki değerler elde edilmiştir.\nBuna göre,\nI. Yükseltisi arttıkça suyun kaynama sıcaklığı azalır; bu nedenle M noktasında yemek K noktasına göre geç pişer.\nII. Açık hava basıncı en fazla M noktasında ölçülür.\nIII. M noktasında düdüklü tencere kullanılırsa tencere içindeki su 90 °C'nin üzerinde bir sıcaklıkta kaynayabilir.",
+      "image": "/denemeler/8-mevsim-iklim-dna-basinc/q19.png",
+      "imageAlt": "Soru 19 şekli: Açık hava basıncı",
+      "stem": "yargılarından hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "Yalnız III",
+        "I ve II",
+        "I ve III",
+        "II ve III"
+      ],
+      "answer": 3,
+      "explanation": "Yükseldikçe açık hava basıncı azalır, kaynama sıcaklığı düşer, yemek geç pişer (I doğru, II yanlış). Düdüklü tencerede iç basınç artar; kaynama sıcaklığı yükselir (III doğru)."
+    },
+    {
+      "no": 20,
+      "unit": "Basınç",
+      "outcome": "Sıvı ve katı basıncı",
+      "skill": "Model yorumlama",
+      "scenario": "Kütleleri ihmal edilebilen K, L ve M kaplarına şekildeki gibi aynı yüksekliğe kadar su konmuştur. Üç kabın taban alanları eşittir ve kaplar yatay zemindedir.",
+      "image": "/denemeler/8-mevsim-iklim-dna-basinc/q20.png",
+      "imageAlt": "Soru 20 şekli: Sıvı ve katı basıncı",
+      "stem": "Kapların zemine uyguladığı basınçlar P_K, P_L ve P_M arasındaki ilişki nasıldır?",
+      "options": [
+        "P_K = P_L = P_M",
+        "P_K > P_L > P_M",
+        "P_M > P_K > P_L",
+        "P_K > P_M > P_L",
+        "P_L > P_K > P_M"
+      ],
+      "answer": 4,
+      "explanation": "Zemine uygulanan basınç, kap + suyun ağırlığının taban alanına bölünmesidir. Taban alanları eşittir. Üstü geniş olan L'de su hacmi en fazla, M'de en azdır: W_L > W_K > W_M. (Tabandaki sıvı basıncı üçünde eşittir; ama kapların zemine uyguladığı basınç farklıdır.)"
+    }
+  ]
+}
