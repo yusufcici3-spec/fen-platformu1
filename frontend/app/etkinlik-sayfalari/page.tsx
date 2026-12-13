@@ -25,6 +25,7 @@ function WorksheetViewer({ activity, onClose }: { activity: Activity; onClose: (
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const drawingRef = useRef(false);
   const [mode, setMode] = useState<DrawMode>("pen");
+  const [penColor, setPenColor] = useState("#e11d48");
   const [hasMarks, setHasMarks] = useState(false);
 
   useEffect(() => {
@@ -85,7 +86,8 @@ function WorksheetViewer({ activity, onClose }: { activity: Activity; onClose: (
     context.moveTo(point.x, point.y);
     context.lineCap = "round";
     context.lineJoin = "round";
-    context.strokeStyle = mode === "eraser" ? "#ffffff" : "#e11d48";
+    context.strokeStyle = penColor;
+    context.globalCompositeOperation = mode === "eraser" ? "destination-out" : "source-over";
     const rect = canvas.getBoundingClientRect();
     context.lineWidth = Math.max(3, (canvas.width / rect.width) * (mode === "eraser" ? 22 : 3.5));
     drawingRef.current = true;
@@ -140,27 +142,30 @@ function WorksheetViewer({ activity, onClose }: { activity: Activity; onClose: (
       aria-label={activity.title}
       onClick={(event) => { if (event.target === event.currentTarget) onClose(); }}
     >
-      <div className="flex shrink-0 flex-wrap items-center justify-between gap-2 border-b border-white/15 bg-slate-950 px-3 py-3 text-white sm:px-5">
+      <div className="absolute inset-x-0 top-0 z-10 flex shrink-0 flex-wrap items-center justify-between gap-2 border-b border-white/15 bg-slate-950/90 px-2 py-2 text-white backdrop-blur sm:px-4">
         <div className="min-w-0">
           <h2 className="truncate text-sm font-bold sm:text-base">{activity.title}</h2>
-          <p className="text-xs text-slate-300">Yakınlaştırılmış çalışma kâğıdı · Parmağınla veya fareyle işaretle</p>
+          <p className="text-xs text-slate-300">Tam ekran çalışma kâğıdı · Parmağınla veya fareyle işaretle</p>
         </div>
         <div className="flex flex-wrap items-center gap-2">
           <button type="button" onClick={() => setMode("pen")} aria-pressed={mode === "pen"} className={`rounded-lg px-3 py-2 text-sm font-bold ${mode === "pen" ? "bg-rose-600 text-white" : "bg-slate-700 text-white"}`}>✎ Kalem</button>
+          <label className={`flex items-center gap-1 rounded-lg px-2 py-1.5 text-xs font-bold ${mode === "pen" ? "bg-slate-700" : "bg-slate-800 opacity-70"}`}>
+            Renk <input aria-label="Kalem rengi seç" type="color" value={penColor} onChange={(event) => { setPenColor(event.target.value); setMode("pen"); }} className="h-7 w-8 cursor-pointer rounded border-0 bg-transparent p-0" />
+          </label>
           <button type="button" onClick={() => setMode("eraser")} aria-pressed={mode === "eraser"} className={`rounded-lg px-3 py-2 text-sm font-bold ${mode === "eraser" ? "bg-rose-600 text-white" : "bg-slate-700 text-white"}`}>Silgi</button>
           <button type="button" onClick={clearMarks} className="rounded-lg bg-slate-700 px-3 py-2 text-sm font-bold text-white">Temizle</button>
           <button type="button" onClick={downloadMarked} className="rounded-lg bg-teal-600 px-3 py-2 text-sm font-bold text-white">Kaydet</button>
           <button type="button" onClick={onClose} aria-label="Kapat" className="rounded-lg bg-white/15 px-3 py-2 text-lg font-bold text-white">✕</button>
         </div>
       </div>
-      <div className="flex min-h-0 flex-1 items-center justify-center overflow-auto p-2 sm:p-4">
-        <div className="relative inline-block max-h-full max-w-full">
+      <div className="flex h-full min-h-0 flex-1 items-center justify-center overflow-hidden px-0 pb-0 pt-14 sm:pt-16">
+        <div className="relative flex h-full w-full items-center justify-center">
           <img
             ref={imageRef}
             src={activity.image}
             alt={activity.title}
             draggable={false}
-            className="block max-h-[calc(100dvh-112px)] max-w-[calc(100vw-16px)] w-auto select-none object-contain sm:max-h-[calc(100dvh-100px)] sm:max-w-[calc(100vw-32px)]"
+            className="block h-full max-h-full w-auto max-w-full select-none object-contain"
             onLoad={() => {
               const image = imageRef.current;
               const canvas = canvasRef.current;
@@ -182,7 +187,7 @@ function WorksheetViewer({ activity, onClose }: { activity: Activity; onClose: (
           />
         </div>
       </div>
-      <div className="shrink-0 px-3 pb-3 text-center text-xs text-slate-300">
+      <div className="absolute bottom-0 inset-x-0 z-10 bg-slate-950/80 px-3 py-1.5 text-center text-xs text-slate-300 backdrop-blur">
         {mode === "pen" ? "Kalem açık: görselin üzerine çizim yapabilirsin." : "Silgi açık: kaldırmak istediğin çizgilerin üzerinden geç."}
         {hasMarks ? " İşaretlerini Kaydet düğmesiyle indirebilirsin." : ""}
       </div>
