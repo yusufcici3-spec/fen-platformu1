@@ -13,9 +13,6 @@ export function Hero() {
             5, 6, 7, 8 ve 9. sınıf fen bilimleri ve fizik konu anlatımları, animasyonlar, sorular, oyunlar ve LGS hazırlık içerikleriyle tek platformda!
           </p>
           <div className="mt-6 flex flex-wrap gap-3">
-            <Link href="/konular" className="rounded-full bg-gradient-to-b from-yellow-300 to-amber-400 px-6 py-3 text-sm font-extrabold text-blue-950 shadow-lg shadow-amber-400/40 transition hover:-translate-y-0.5">
-              Hemen Keşfet →
-            </Link>
             <Link href="/denemeler" className="rounded-full border-2 border-blue-900 bg-white px-6 py-3 text-sm font-extrabold text-blue-950 shadow-md transition hover:-translate-y-0.5">
               🏆 Denemeler
             </Link>
@@ -27,6 +24,9 @@ export function Hero() {
             </Link>
             <Link href="/oyunlar" className="rounded-full bg-violet-600 px-6 py-3 text-sm font-extrabold text-white shadow-lg shadow-violet-600/30 transition hover:-translate-y-0.5">
               🎮 Oyunlara Git
+            </Link>
+            <Link href="/etkinlik-sayfalari" className="rounded-full bg-fuchsia-600 px-6 py-3 text-sm font-extrabold text-white shadow-lg shadow-fuchsia-600/30 transition hover:-translate-y-0.5">
+              📋 Etkinlik Sayfaları
             </Link>
           </div>
         </div>
