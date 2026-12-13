@@ -1,0 +1,376 @@
+{
+  "id": "7-sinif-unite-1-3-deneme",
+  "slug": "7-sinif-unite-1-3-deneme",
+  "title": "7. Sınıf 1-3. Ünite Denemesi",
+  "description": "7. sınıf Uzay Çağı (6), Kuvvet ve Enerji (6) ile Vücudumuzdaki Sistemler (8) ünitelerini kapsayan; görselli, orta ve zor düzeyde 20 yeni nesil soru.",
+  "classLevel": 7,
+  "durationMin": 40,
+  "units": [
+    "Uzay Çağı",
+    "Kuvvet ve Enerji",
+    "Vücudumuzdaki Sistemler"
+  ],
+  "source": "7. sınıf Fen Bilimleri 1., 2. ve 3. ünite öğrenme çıktıları (Türkiye Yüzyılı Maarif Modeli).",
+  "questions": [
+    {
+      "no": 1,
+      "unit": "Uzay Çağı",
+      "outcome": "FB.7.1.1",
+      "skill": "Bilgi karşılaştırma",
+      "scenario": "Uzay araştırmaları için geliştirilen üç teknolojinin bazı özellikleri şemada verilmiştir.",
+      "image": "/denemeler/7-sinif-unite-1-3-deneme/q01.png",
+      "imageAlt": "Soru 1 görseli",
+      "stem": "Buna göre aşağıdaki ifadelerden hangileri doğrudur?\nI. K ile Türksat uydularının kullanım amacı benzerdir.\nII. L'nin aldığı görüntüler atmosferden, yeryüzündeki teleskoplara göre daha az etkilenir.\nIII. M, astronotların uzun süre yaşadığı bir uzay istasyonudur.\nIV. L ve M, gök cisimleri hakkında bilgi toplamak için kullanılır.",
+      "options": [
+        "I ve II",
+        "I, II ve IV",
+        "II ve III",
+        "I, III ve IV"
+      ],
+      "answer": 1,
+      "explanation": "K iletişim uydusu, L uzay teleskobu, M uzay sondasıdır. M insansız bir araçtır; III yanlıştır."
+    },
+    {
+      "no": 2,
+      "unit": "Uzay Çağı",
+      "outcome": "FB.7.1.2",
+      "skill": "Veriye dayalı model güncelleme",
+      "scenario": "Ece, “uzay gözlem araçları” modeline yalnızca şehir merkezindeki küçük bir teleskop koymuştur. Daha sonra aynı gök cismine ait aşağıdaki verilere ulaşmış ve modelini yenilemek istemiştir.",
+      "image": "/denemeler/7-sinif-unite-1-3-deneme/q02.png",
+      "imageAlt": "Soru 2 görseli",
+      "stem": "Ece'nin modelinde yapacağı aşağıdaki değişikliklerden hangisi VERİLERLE DESTEKLENMEZ?",
+      "options": [
+        "Teleskop, yerleşim yerlerinden uzak ve yüksek bir bölgeye taşınmalıdır.",
+        "Modele atmosferin dışında görev yapan bir teleskop eklenmelidir.",
+        "Modelde atmosferin görüntü netliğini etkilediği gösterilmelidir.",
+        "Şehirdeki teleskop büyütülerek uzaydakinden daha net görüntü alınacağı gösterilmelidir."
+      ],
+      "answer": 3,
+      "explanation": "Veriler teleskop büyüklüğü hakkında hiçbir bilgi içermez; netlik konum ve atmosferle ilişkilendirilmiştir."
+    },
+    {
+      "no": 3,
+      "unit": "Uzay Çağı",
+      "outcome": "FB.7.1.3",
+      "skill": "Problem çözme",
+      "scenario": "Yörüngedeki görevi biten uydular ve parçalanan araçlar, çalışan uydular için çarpışma riski oluşturur. Bir grup öğrenci üç çözüm önerisi hazırlamıştır.",
+      "image": "/denemeler/7-sinif-unite-1-3-deneme/q03.png",
+      "imageAlt": "Soru 3 görseli",
+      "stem": "Aşağıdakilerin hangisinde “yörüngede ZATEN BULUNAN çöpü azaltan” ve “görevi bitecek uyduların YENİ ÇÖPE DÖNÜŞMESİNİ ÖNLEYEN” öneriler sırasıyla doğru verilmiştir?",
+      "options": [
+        "Z — X",
+        "Y — X",
+        "X — Y",
+        "Z — Y"
+      ],
+      "answer": 0,
+      "explanation": "Z mevcut parçaları toplar; X yeni birikimi önler. Y yalnızca izleme sağlar, çöp miktarını azaltmaz."
+    },
+    {
+      "no": 4,
+      "unit": "Uzay Çağı",
+      "outcome": "FB.7.1.4",
+      "skill": "Şema tamamlama",
+      "scenario": "Kütleleri farklı yıldızların yaşam süreci şemada gösterilmiştir.",
+      "image": "/denemeler/7-sinif-unite-1-3-deneme/q04.png",
+      "imageAlt": "Soru 4 görseli",
+      "stem": "X, Y ve Z yerine yazılması gerekenler hangisinde doğru verilmiştir?",
+      "options": [
+        "X: Süpernova, Y: Beyaz cüce, Z: Kara delik",
+        "X: Kırmızı dev, Y: Kara delik, Z: Beyaz cüce",
+        "X: Kırmızı dev, Y: Beyaz cüce, Z: Nötron yıldızı veya kara delik",
+        "X: Beyaz cüce, Y: Kırmızı dev, Z: Süpernova"
+      ],
+      "answer": 2,
+      "explanation": "Güneş kütlesindeki yıldız: kırmızı dev → gezegenimsi bulutsu + beyaz cüce. Büyük kütleli: süpernova → nötron yıldızı veya kara delik."
+    },
+    {
+      "no": 5,
+      "unit": "Uzay Çağı",
+      "outcome": "FB.7.1.4",
+      "skill": "Bilimsel çıkarım",
+      "scenario": "K yıldızının kütlesi Güneş'in kütlesine eşittir. L yıldızının kütlesi ise Güneş'in kütlesinin yaklaşık 20 katıdır.",
+      "image": "/denemeler/7-sinif-unite-1-3-deneme/q05.png",
+      "imageAlt": "Soru 5 görseli",
+      "stem": "Bu yıldızlarla ilgili;\nI. İkisi de bulutsu içinde oluşmuştur.\nII. L'nin yaşam süresi K'ninkinden uzundur.\nIII. L'nin yaşamının sonunda süpernova patlaması beklenir.\nIV. K, yaşamının sonunda kara deliğe dönüşür.\nifadelerinden hangileri doğrudur?",
+      "options": [
+        "I ve II",
+        "I ve III",
+        "II ve IV",
+        "I, III ve IV"
+      ],
+      "answer": 1,
+      "explanation": "Büyük kütleli yıldız yakıtını daha hızlı tüketir, ömrü kısadır. Güneş kütlesindeki yıldız beyaz cüce olur."
+    },
+    {
+      "no": 6,
+      "unit": "Uzay Çağı",
+      "outcome": "FB.7.1.5",
+      "skill": "Kavram ilişkilendirme",
+      "scenario": "Aşağıdaki şemada dıştaki yapı içtekini kapsamaktadır. M, kendi ışığını yayan bir gök cismidir. L ise çok sayıda yıldız, gaz ve toz bulutundan oluşur.",
+      "image": "/denemeler/7-sinif-unite-1-3-deneme/q06.png",
+      "imageAlt": "Soru 6 görseli",
+      "stem": "Buna göre aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "K evrendir; evrende L gibi başka yapılar da bulunur.",
+        "L'den görülen bir takımyıldızdaki bütün yıldızlar L'ye eşit uzaklıktadır.",
+        "M Güneş ise K Samanyolu, L evrendir.",
+        "Takımyıldız, K'den daha büyük bir yapıdır."
+      ],
+      "answer": 0,
+      "explanation": "K evren, L galaksi, M yıldızdır. Takımyıldızdaki yıldızların uzaklıkları farklıdır."
+    },
+    {
+      "no": 7,
+      "unit": "Kuvvet ve Enerji",
+      "outcome": "FB.7.2.1",
+      "skill": "Durum analizi",
+      "scenario": "Öğrenciler günlük hayattan dört durumu inceliyor. Oklar uygulanan kuvveti ve hareket yönünü göstermektedir.",
+      "image": "/denemeler/7-sinif-unite-1-3-deneme/q07.png",
+      "imageAlt": "Soru 7 görseli",
+      "stem": "Belirtilen kişilerin uyguladığı kuvvet, hangi durumlarda fiziksel anlamda iş yapar? (L'de elin çantaya uyguladığı yukarı yönlü kuvveti dikkate alınız.)",
+      "options": [
+        "K ve L",
+        "L ve M",
+        "L, M ve N",
+        "M ve N"
+      ],
+      "answer": 3,
+      "explanation": "İş için kuvvet doğrultusunda yer değiştirme gerekir. L'de kuvvet harekete diktir, K'de yer değiştirme yoktur."
+    },
+    {
+      "no": 8,
+      "unit": "Kuvvet ve Enerji",
+      "outcome": "FB.7.2.1",
+      "skill": "Değişken kontrolü",
+      "scenario": "Deniz, “Uygulanan kuvvet aynıyken yapılan iş yer değiştirmeye bağlıdır.” düşüncesini test etmek istiyor. Kuvvetler hareket yönünde uygulanmıştır.",
+      "image": "/denemeler/7-sinif-unite-1-3-deneme/q08.png",
+      "imageAlt": "Soru 8 görseli",
+      "stem": "Deniz hangi iki deneyi karşılaştırmalıdır?",
+      "options": [
+        "1 ve 2",
+        "2 ve 3",
+        "2 ve 4",
+        "1 ve 4"
+      ],
+      "answer": 2,
+      "explanation": "2 ve 4'te kuvvet sabit (20 N), yalnızca yer değiştirme farklıdır."
+    },
+    {
+      "no": 9,
+      "unit": "Kuvvet ve Enerji",
+      "outcome": "FB.7.2.2",
+      "skill": "Karşılaştırma",
+      "scenario": "Kütleleri ve yerden yükseklikleri verilen K, L ve M cisimleri raflarda durmaktadır.",
+      "image": "/denemeler/7-sinif-unite-1-3-deneme/q09.png",
+      "imageAlt": "Soru 9 görseli",
+      "stem": "Çekim potansiyel enerjisinin YÜKSEKLİĞE bağlı olduğunu göstermek için yapılacak karşılaştırma ve ulaşılacak sonuç hangisidir?",
+      "options": [
+        "K ile M karşılaştırılır; M'nin potansiyel enerjisi daha büyüktür.",
+        "K ile L karşılaştırılır; L'nin potansiyel enerjisi daha büyüktür.",
+        "L ile M karşılaştırılır; M'nin potansiyel enerjisi daha küçüktür.",
+        "K ile M karşılaştırılır; potansiyel enerjileri eşittir."
+      ],
+      "answer": 0,
+      "explanation": "K ile M'nin kütleleri aynı, yükseklikleri farklıdır."
+    },
+    {
+      "no": 10,
+      "unit": "Kuvvet ve Enerji",
+      "outcome": "FB.7.2.2",
+      "skill": "Veri yorumlama",
+      "scenario": "Özdeş yaylar farklı miktarlarda sıkıştırılıp önlerine oyuncak arabalar konuluyor. Yaylar serbest bırakıldığında arabaların kazandığı süratler ölçülüyor. Sürtünmeler önemsizdir.",
+      "image": "/denemeler/7-sinif-unite-1-3-deneme/q10.png",
+      "imageAlt": "Soru 10 görseli",
+      "stem": "Verilere göre aşağıdakilerden hangisi söylenebilir?",
+      "options": [
+        "Arabanın kinetik enerjisi yalnızca kütlesine bağlıdır.",
+        "Daha çok sıkıştırılan yayda daha fazla esneklik potansiyel enerjisi depolanır.",
+        "Aynı miktarda sıkıştırılan yay, kütlesi büyük arabaya daha büyük sürat kazandırır.",
+        "Yayın sıkışma miktarı arttıkça depolanan enerji azalır."
+      ],
+      "answer": 1,
+      "explanation": "1 ve 2'de yalnız sıkışma değişmiş, aynı araba daha süratli olmuştur."
+    },
+    {
+      "no": 11,
+      "unit": "Kuvvet ve Enerji",
+      "outcome": "FB.7.2.3",
+      "skill": "Grafik ve model yorumlama",
+      "scenario": "Sürtünmesi önemsiz rayda K noktasından süratsiz bırakılan bir araç, L ve M noktalarından geçmektedir. M noktası K'den alçak, L'den yüksektir.",
+      "image": "/denemeler/7-sinif-unite-1-3-deneme/q11.png",
+      "imageAlt": "Soru 11 görseli",
+      "stem": "Buna göre aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "Aracın çekim potansiyel enerjisi en fazla L'dedir.",
+        "Aracın M noktasındaki kinetik enerjisi sıfırdır.",
+        "Aracın toplam mekanik enerjisi K'de, L'dekinden büyüktür.",
+        "Aracın M'deki kinetik enerjisi L'dekinden küçüktür."
+      ],
+      "answer": 3,
+      "explanation": "M, L'den yüksekte olduğu için M'de potansiyel enerji daha fazla, kinetik enerji daha azdır. Toplam mekanik enerji değişmez."
+    },
+    {
+      "no": 12,
+      "unit": "Kuvvet ve Enerji",
+      "outcome": "FB.7.2.3",
+      "skill": "Enerji korunumu",
+      "scenario": "Bir kaydıraktan süratsiz kaymaya başlayan cismin iki konumdaki enerjileri “birim” cinsinden verilmiştir. Kaydırakta sürtünme vardır ve sistemden başka enerji girişi yoktur.",
+      "image": "/denemeler/7-sinif-unite-1-3-deneme/q12.png",
+      "imageAlt": "Soru 12 görseli",
+      "stem": "X değeri ve ulaşılacak sonuç hangisinde doğru verilmiştir?",
+      "options": [
+        "X = 0; potansiyel enerjinin bir kısmı yok olmuştur.",
+        "X = 20; sürtünme nedeniyle toplam enerji azalmıştır.",
+        "X = 20; toplam enerji korunmuş, enerjinin bir kısmı ısıya dönüşmüştür.",
+        "X = 40; kinetik enerjinin tamamı ısıya dönüşmüştür."
+      ],
+      "answer": 2,
+      "explanation": "20 + 60 + X = 100 olduğundan X = 20'dir."
+    },
+    {
+      "no": 13,
+      "unit": "Vücudumuzdaki Sistemler",
+      "outcome": "FB.7.3.1",
+      "skill": "Model yorumlama",
+      "scenario": "Sindirim sistemi modelinde bazı yapı ve organlar harflerle gösterilmiştir.",
+      "image": "/denemeler/7-sinif-unite-1-3-deneme/q13.png",
+      "imageAlt": "Soru 13 görseli",
+      "stem": "Modelle ilgili aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "Besinler K'nin içinden geçer ve burada kana emilir.",
+        "K ve M'nin içinden besin geçmez, ancak salgıları ince bağırsaktaki sindirime yardımcı olur.",
+        "L'de yalnızca fiziksel sindirim gerçekleşir.",
+        "Besinlerin kimyasal sindirimi P'de tamamlanır."
+      ],
+      "answer": 1,
+      "explanation": "K karaciğer, L mide, M pankreas, N ince bağırsak, P kalın bağırsaktır."
+    },
+    {
+      "no": 14,
+      "unit": "Vücudumuzdaki Sistemler",
+      "outcome": "FB.7.3.1",
+      "skill": "Tablo yorumlama",
+      "scenario": "Tabloda X, Y ve Z besin içeriklerinin kimyasal sindiriminin başladığı organlar verilmiştir.",
+      "image": "/denemeler/7-sinif-unite-1-3-deneme/q14.png",
+      "imageAlt": "Soru 14 görseli",
+      "stem": "Buna göre;\nI. X karbonhidrat olabilir.\nII. Safra, Z'yi küçük damlacıklara ayırarak sindirimini kolaylaştırır.\nIII. Y'nin kimyasal sindirimi ince bağırsakta tamamlanır.\nIV. X, Y ve Z'nin sindirim ürünleri midede kana geçer.\nifadelerinden hangileri doğrudur?",
+      "options": [
+        "I, II ve III",
+        "I ve IV",
+        "II ve IV",
+        "I, III ve IV"
+      ],
+      "answer": 0,
+      "explanation": "X karbonhidrat, Y protein, Z yağdır. Besinlerin kana emilimi başlıca ince bağırsakta olur."
+    },
+    {
+      "no": 15,
+      "unit": "Vücudumuzdaki Sistemler",
+      "outcome": "FB.7.3.3",
+      "skill": "Model yorumlama",
+      "scenario": "Kan dolaşımını gösteren sade modelde oklar kanın akış yönünü, X, Y, Z ve T ise kanın geçtiği yolları göstermektedir.",
+      "image": "/denemeler/7-sinif-unite-1-3-deneme/q15.png",
+      "imageAlt": "Soru 15 görseli",
+      "stem": "Hangi yollardan geçen kan oksijen bakımından zengindir?",
+      "options": [
+        "X ve Y",
+        "X ve T",
+        "Y ve Z",
+        "Z ve T"
+      ],
+      "answer": 2,
+      "explanation": "Akciğerden kalbe dönen (Y) ve kalpten vücuda giden (Z) kan oksijence zengindir."
+    },
+    {
+      "no": 16,
+      "unit": "Vücudumuzdaki Sistemler",
+      "outcome": "FB.7.3.4",
+      "skill": "Mantıksal akıl yürütme",
+      "scenario": "Kan bağışı konusunu tartışan dört öğrencinin sözleri aşağıdadır.",
+      "image": "/denemeler/7-sinif-unite-1-3-deneme/q16.png",
+      "imageAlt": "Soru 16 görseli",
+      "stem": "Hangi öğrencinin sözünde MANTIKSAL BİR ÇELİŞKİ vardır?",
+      "options": [
+        "Ada",
+        "Berk",
+        "Can",
+        "Deniz"
+      ],
+      "answer": 3,
+      "explanation": "Toplumsal dayanışma yalnızca yakınlarla sınırlı değildir; gerekçe ile sonuç çelişir."
+    },
+    {
+      "no": 17,
+      "unit": "Vücudumuzdaki Sistemler",
+      "outcome": "FB.7.3.6",
+      "skill": "Model yorumlama",
+      "scenario": "Şişe, iki balon, cam boru ve esnek zar kullanılarak bir solunum sistemi modeli yapılmıştır. Zar aşağı çekildiğinde balonlar şişmektedir.",
+      "image": "/denemeler/7-sinif-unite-1-3-deneme/q17.png",
+      "imageAlt": "Soru 17 görseli",
+      "stem": "Bu gözlemle ilgili doğru açıklama hangisidir?",
+      "options": [
+        "Diyaframın kasılıp düzleşmesi modellenir; göğüs boşluğu genişler ve akciğerlere hava dolar.",
+        "Diyaframın gevşemesi modellenir; akciğerlerdeki hava dışarı atılır.",
+        "Balonlar soluk borusunu temsil eder; hava zardan geçerek balonlara girer.",
+        "Soluk verme modellenir; göğüs boşluğunun hacmi küçülür."
+      ],
+      "answer": 0,
+      "explanation": "Zarın aşağı inmesi soluk alırken diyaframın kasılıp düzleşmesine karşılık gelir."
+    },
+    {
+      "no": 18,
+      "unit": "Vücudumuzdaki Sistemler",
+      "outcome": "FB.7.3.2 / 3.5 / 3.7 / 3.9",
+      "skill": "Bilgi doğrulama",
+      "scenario": "Sistemlerimizin sağlığını araştıran Elif, bulduğu bilgileri kaydetmeden önce kaynağına ve bilimselliğine bakarak doğrulamak istiyor.",
+      "image": "/denemeler/7-sinif-unite-1-3-deneme/q18.png",
+      "imageAlt": "Soru 18 görseli",
+      "stem": "Elif hangi bilgileri güvenilir kabul edip kaydetmelidir?",
+      "options": [
+        "K ve L",
+        "L ve M",
+        "K ve N",
+        "M ve N"
+      ],
+      "answer": 2,
+      "explanation": "K ve N yetkili ve uzman kaynaklıdır, bilimsel bilgiyle uyumludur."
+    },
+    {
+      "no": 19,
+      "unit": "Vücudumuzdaki Sistemler",
+      "outcome": "FB.7.3.8",
+      "skill": "Neden-sonuç",
+      "scenario": "Boşaltım sistemi modelinde L ile gösterilen borulardan yalnızca birinin bir taşla tamamen tıkandığı düşünülüyor.",
+      "image": "/denemeler/7-sinif-unite-1-3-deneme/q19.png",
+      "imageAlt": "Soru 19 görseli",
+      "stem": "Bu durumda aşağıdakilerden hangisinin gerçekleşmesi beklenir?",
+      "options": [
+        "Kanın süzülme işi M'ye geçer.",
+        "İki böbrekte oluşan idrar da M'ye ulaşamaz.",
+        "M'de biriken idrar N'den dışarı atılamaz.",
+        "Tıkalı taraftaki K'de oluşan idrar M'ye ulaşamaz."
+      ],
+      "answer": 3,
+      "explanation": "K böbrek, L idrar borusu (üreter), M idrar kesesi, N idrar kanalıdır. Diğer taraf çalışmaya devam eder."
+    },
+    {
+      "no": 20,
+      "unit": "Vücudumuzdaki Sistemler",
+      "outcome": "FB.7.3 (bütüncül)",
+      "skill": "Sistemleri ilişkilendirme",
+      "scenario": "Koşu yapan bir sporcunun kas hücreleriyle ilişkili dört sistem şemada numaralanmıştır.",
+      "image": "/denemeler/7-sinif-unite-1-3-deneme/q20.png",
+      "imageAlt": "Soru 20 görseli",
+      "stem": "Buna göre aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "Besinler 2. sistemde kana geçer.",
+        "Kas hücresinde oluşan karbondioksit, 3. sistemle 2. sisteme taşınarak vücuttan uzaklaştırılır.",
+        "4. sistem, sindirilmeyen besin posasını idrarla atar.",
+        "3. sistem yalnızca besinleri taşır."
+      ],
+      "answer": 1,
+      "explanation": "Kan karbondioksiti akciğerlere taşır, soluk vermeyle atılır."
+    }
+  ]
+}
