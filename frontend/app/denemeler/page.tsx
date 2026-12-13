@@ -39,18 +39,14 @@ function getExamList(value: unknown): Exam[] {
   return [];
 }
 
-function EmptyExamsState() {
-  return (
-    <div className="rounded-card border border-dashed border-lab-paperLine bg-white p-8 text-center dark:border-white/10 dark:bg-lab-inkSoft">
-      <h2 className="font-display text-lg font-semibold">
-        Henüz yayınlanmış deneme yok
-      </h2>
-      <p className="mt-2 text-sm text-lab-inkMuted dark:text-lab-paper/60">
-        Denemeler yönetim panelinden eklendikçe burada listelenecek.
-      </p>
-    </div>
-  );
-}
+// 8. sınıf (LGS) en üstte, diğer sınıflar altında.
+const CLASS_GROUPS = [
+  { level: 8, label: "8. Sınıf (LGS)" },
+  { level: 7, label: "7. Sınıf" },
+  { level: 6, label: "6. Sınıf" },
+  { level: 5, label: "5. Sınıf" },
+  { level: 9, label: "9. Sınıf" },
+];
 
 export default async function ExamsPage() {
   let exams: Exam[] = [];
@@ -71,13 +67,32 @@ export default async function ExamsPage() {
         description="Konu, ünite, genel veya LGS tarzı denemelerle bilgini ölç."
       />
 
-      <section className="mx-auto max-w-5xl px-4 pt-14 sm:px-6 lg:px-8">
-        <h2 className="font-display text-xl font-bold">Yeni Nesil Denemeler</h2>
-        <p className="mt-1 text-sm text-lab-inkMuted dark:text-lab-paper/60">
-          Uzun senaryolu, şemalı sorulardan oluşan hazır denemeler. Giriş yapmadan çözebilirsin.
-        </p>
-        <div className="mt-4 grid gap-4 sm:grid-cols-2">
-          {DENEME_EXAMS.map((exam) => (
+      <div className="mx-auto max-w-5xl space-y-4 px-4 py-10 sm:px-6 lg:px-8">
+        {CLASS_GROUPS.map(({ level, label }) => {
+          const ready = DENEME_EXAMS.filter((exam) => exam.classLevel === level);
+          const published = exams.filter((exam) => exam.classLevel === level);
+          const count = ready.length + published.length;
+
+          return (
+            <details
+              key={level}
+              className="group rounded-card border border-lab-paperLine bg-white dark:border-white/10 dark:bg-lab-inkSoft"
+            >
+              <summary className="flex cursor-pointer list-none items-center justify-between gap-3 p-5 [&::-webkit-details-marker]:hidden">
+                <h2 className="font-display text-xl font-bold">{label}</h2>
+                <span className="flex items-center gap-3 text-sm font-semibold text-beaker">
+                  {count > 0 ? `${count} deneme` : "Yakında"}
+                  <span aria-hidden className="transition-transform group-open:rotate-180">▾</span>
+                </span>
+              </summary>
+
+              {count === 0 ? (
+                <p className="px-5 pb-5 text-sm text-lab-inkMuted dark:text-lab-paper/60">
+                  Bu sınıf için henüz deneme eklenmedi.
+                </p>
+              ) : (
+                <div className="grid gap-4 px-5 pb-5 sm:grid-cols-2">
+                  {ready.map((exam) => (
             <Link
               key={exam.id}
               href={`/denemeler/yeni-nesil/${exam.slug}`}
@@ -93,16 +108,8 @@ export default async function ExamsPage() {
               <p className="mt-2 text-sm text-lab-inkMuted dark:text-lab-paper/60">{exam.description}</p>
               <span className="mt-3 inline-block text-sm font-semibold text-beaker">{exam.questions.length} soru →</span>
             </Link>
-          ))}
-        </div>
-      </section>
-
-      <section className="mx-auto max-w-5xl px-4 py-14 sm:px-6 lg:px-8">
-        {exams.length === 0 ? (
-          <EmptyExamsState />
-        ) : (
-          <div className="grid gap-4 sm:grid-cols-2">
-            {exams.map((exam) => (
+                  ))}
+                  {published.map((exam) => (
               <Link
                 key={exam.id}
                 href={`/denemeler/${exam.id}`}
@@ -131,10 +138,13 @@ export default async function ExamsPage() {
                   {exam._count?.examQuestions ?? 0} soru →
                 </span>
               </Link>
-            ))}
-          </div>
-        )}
-      </section>
+                  ))}
+                </div>
+              )}
+            </details>
+          );
+        })}
+      </div>
     </>
   );
 }

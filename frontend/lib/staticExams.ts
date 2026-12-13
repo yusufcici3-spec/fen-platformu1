@@ -41,7 +41,7 @@ export interface StaticExam {
   questions: StaticExamQuestion[];
 }
 
-// Yayındaki denemeler ve konu tarama testleri. Denemeler Deneme 1, Deneme 2... diye numaralanır;
+// Yayındaki denemeler ve konu tarama testleri. Denemeler her sınıfta ayrı ayrı Deneme 1, Deneme 2... diye numaralanır;
 // konu tarama testleri kendi başlığını korur.
 const ACTIVE_EXAMS: StaticExam[] = [
   examFenBilimKulubu3 as unknown as StaticExam,
@@ -61,7 +61,10 @@ const ACTIVE_EXAMS: StaticExam[] = [
 export const KONU_TARAMA_EXAMS: StaticExam[] = ACTIVE_EXAMS.filter((e) => e.category === "konu-tarama");
 
 export const DENEME_EXAMS: StaticExam[] = ACTIVE_EXAMS.filter((e) => e.category !== "konu-tarama").map(
-  (exam, index) => ({ ...exam, title: `Deneme ${index + 1}` })
+  (exam, _index, all) => ({
+    ...exam,
+    title: `Deneme ${all.filter((e) => e.classLevel === exam.classLevel).indexOf(exam) + 1}`,
+  })
 );
 
 export const STATIC_EXAMS: StaticExam[] = [...DENEME_EXAMS, ...KONU_TARAMA_EXAMS];

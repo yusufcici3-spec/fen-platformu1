@@ -17,7 +17,7 @@ export function Hero() {
               Hemen Keşfet →
             </Link>
             <Link href="/denemeler" className="rounded-full border-2 border-blue-900 bg-white px-6 py-3 text-sm font-extrabold text-blue-950 shadow-md transition hover:-translate-y-0.5">
-              🏆 LGS Denemesi
+              🏆 Denemeler
             </Link>
             <Link href="/fasikuller" className="rounded-full bg-blue-600 px-6 py-3 text-sm font-extrabold text-white shadow-lg shadow-blue-600/30 transition hover:-translate-y-0.5">
               📚 Fasiküllere Git
