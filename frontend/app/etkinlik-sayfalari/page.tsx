@@ -5,12 +5,37 @@ import Link from "next/link";
 
 const classes = [5, 6, 7, 8] as const;
 
+const fifthGradeActivities = [
+  { title: "Hayvan Hücresi ve Organelleri", image: "/etkinlik-sayfalari/5/hayvan-hucresi.png" },
+  { title: "Bitki Hücresi ve Organelleri", image: "/etkinlik-sayfalari/5/bitki-hucresi.png" },
+];
+
 const seventhGradeActivities = [
   { title: "Solunum Sistemi", image: "/etkinlik-sayfalari/7/solunum-sistemi.png" },
   { title: "Dolaşım Sistemi", image: "/etkinlik-sayfalari/7/dolasim-sistemi.png" },
   { title: "Boşaltım Sistemi", image: "/etkinlik-sayfalari/7/bosaltim-sistemi.png" },
   { title: "Sindirim Sistemi", image: "/etkinlik-sayfalari/7/sindirim-sistemi.png" },
 ];
+
+function ActivityGrid({ activities }: { activities: { title: string; image: string }[] }) {
+  return (
+    <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
+      {activities.map((activity) => (
+        <article key={activity.image} className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-md dark:border-slate-700 dark:bg-slate-800">
+          <a href={activity.image} target="_blank" rel="noreferrer" className="block bg-white">
+            <img src={activity.image} alt={activity.title + " çalışma kâğıdı"} loading="lazy" className="aspect-[9/16] w-full object-contain" />
+          </a>
+          <div className="p-4">
+            <h3 className="font-bold text-slate-900 dark:text-white">{activity.title}</h3>
+            <a href={activity.image} target="_blank" rel="noreferrer" className="mt-2 inline-flex text-sm font-bold text-teal-700 hover:underline dark:text-teal-300">
+              Görseli aç / yazdır →
+            </a>
+          </div>
+        </article>
+      ))}
+    </div>
+  );
+}
 
 export default function EtkinlikSayfalariPage() {
   const [selectedClass, setSelectedClass] = useState<number>(7);
@@ -35,30 +60,21 @@ export default function EtkinlikSayfalariPage() {
             >
               <span className="block text-2xl font-black">{grade}. Sınıf</span>
               <span className={`mt-1 block text-sm ${selectedClass === grade ? "text-teal-50" : "text-slate-500 dark:text-slate-300"}`}>
-                {grade === 7 ? "4 etkinlik sayfası" : "Etkinlikler"}
+                {grade === 5 ? "2 etkinlik sayfası" : grade === 7 ? "4 etkinlik sayfası" : "Etkinlikler"}
               </span>
             </button>
           ))}
         </div>
 
-        {selectedClass === 7 ? (
+        {selectedClass === 5 ? (
+          <section className="mt-8" aria-labelledby="grade-five-title">
+            <h2 id="grade-five-title" className="mb-4 text-2xl font-extrabold text-slate-900 dark:text-white">5. Sınıf Etkinlikleri</h2>
+            <ActivityGrid activities={fifthGradeActivities} />
+          </section>
+        ) : selectedClass === 7 ? (
           <section className="mt-8" aria-labelledby="grade-seven-title">
             <h2 id="grade-seven-title" className="mb-4 text-2xl font-extrabold text-slate-900 dark:text-white">7. Sınıf Etkinlikleri</h2>
-            <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
-              {seventhGradeActivities.map((activity) => (
-                <article key={activity.image} className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-md dark:border-slate-700 dark:bg-slate-800">
-                  <a href={activity.image} target="_blank" rel="noreferrer" className="block bg-white">
-                    <img src={activity.image} alt={activity.title + " çalışma kâğıdı"} loading="lazy" className="aspect-[9/16] w-full object-contain" />
-                  </a>
-                  <div className="p-4">
-                    <h3 className="font-bold text-slate-900 dark:text-white">{activity.title}</h3>
-                    <a href={activity.image} target="_blank" rel="noreferrer" className="mt-2 inline-flex text-sm font-bold text-teal-700 hover:underline dark:text-teal-300">
-                      Görseli aç / yazdır →
-                    </a>
-                  </div>
-                </article>
-              ))}
-            </div>
+            <ActivityGrid activities={seventhGradeActivities} />
           </section>
         ) : (
           <div className="mt-8 rounded-2xl border border-dashed border-slate-300 bg-white/80 p-8 text-center dark:border-slate-700 dark:bg-slate-800/70">
