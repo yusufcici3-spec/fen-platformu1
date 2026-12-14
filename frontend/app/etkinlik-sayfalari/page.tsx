@@ -6,13 +6,13 @@ import Link from "next/link";
 const classes = [5, 6, 7, 8] as const;
 
 const fifthGradeActivities = [
-  { title: "Hayvan Hücresi ve Organelleri", image: "/etkinlik-sayfalari/5/hayvan-hucresi.png" },
-  { title: "İskelet Sistemi", image: "/etkinlik-sayfalari/5/iskelet-sistemi.png" },
-  { title: "Bitki Hücresi ve Organelleri", image: "/etkinlik-sayfalari/5/bitki-hucresi.png" },
+  { title: "Hayvan Hücresi ve Organelleri", image: "/etkinlik-sayfalari/5/hayvan-hucresi.png?v=20261214" },
+  { title: "İskelet Sistemi", image: "/etkinlik-sayfalari/5/iskelet-sistemi.png?v=20261214" },
+  { title: "Bitki Hücresi ve Organelleri", image: "/etkinlik-sayfalari/5/bitki-hucresi.png?v=20261214" },
 ];
 
 const sixthGradeActivities = [
-  { title: "Çiçeğin Kısımları", image: "/etkinlik-sayfalari/6/cicegin-kisimlari.svg" },
+  { title: "Çiçeğin Kısımları", image: "/etkinlik-sayfalari/6/cicegin-kisimlari.png?v=20261214" },
 ];
 
 const eighthGradeActivities = [
@@ -27,6 +27,13 @@ const seventhGradeActivities = [
 ];
 
 type Activity = { title: string; image: string };
+
+const activitiesByGrade: Record<number, Activity[]> = {
+  5: fifthGradeActivities,
+  6: sixthGradeActivities,
+  7: seventhGradeActivities,
+  8: eighthGradeActivities,
+};
 type DrawMode = "pen" | "eraser";
 
 function WorksheetViewer({ activity, onClose }: { activity: Activity; onClose: () => void }) {
@@ -257,38 +264,22 @@ export default function EtkinlikSayfalariPage() {
             >
               <span className="block text-2xl font-black">{grade}. Sınıf</span>
               <span className={`mt-1 block text-sm ${selectedClass === grade ? "text-teal-50" : "text-slate-500 dark:text-slate-300"}`}>
-                {grade === 5 ? "3 etkinlik sayfası" : grade === 6 ? "1 etkinlik sayfası" : grade === 7 ? "4 etkinlik sayfası" : grade === 8 ? "1 etkinlik sayfası" : "Etkinlikler"}
+                {`${activitiesByGrade[grade]?.length ?? 0} etkinlik sayfası` }
               </span>
             </button>
           ))}
         </div>
 
-        {selectedClass === 5 ? (
-          <section className="mt-8" aria-labelledby="grade-five-title">
-            <h2 id="grade-five-title" className="mb-4 text-2xl font-extrabold text-slate-900 dark:text-white">5. Sınıf Etkinlikleri</h2>
-            <ActivityGrid activities={fifthGradeActivities} />
-          </section>
-        ) : selectedClass === 6 ? (
-          <section className="mt-8" aria-labelledby="grade-six-title">
-            <h2 id="grade-six-title" className="mb-4 text-2xl font-extrabold text-slate-900 dark:text-white">6. Sınıf Etkinlikleri</h2>
-            <ActivityGrid activities={sixthGradeActivities} />
-          </section>
-        ) : selectedClass === 7 ? (
-          <section className="mt-8" aria-labelledby="grade-seven-title">
-            <h2 id="grade-seven-title" className="mb-4 text-2xl font-extrabold text-slate-900 dark:text-white">7. Sınıf Etkinlikleri</h2>
-            <ActivityGrid activities={seventhGradeActivities} />
-          </section>
-        ) : selectedClass === 8 ? (
-          <section className="mt-8" aria-labelledby="grade-eight-title">
-            <h2 id="grade-eight-title" className="mb-4 text-2xl font-extrabold text-slate-900 dark:text-white">8. Sınıf Etkinlikleri</h2>
-            <ActivityGrid activities={eighthGradeActivities} />
-          </section>
-        ) : (
-          <div className="mt-8 rounded-2xl border border-dashed border-slate-300 bg-white/80 p-8 text-center dark:border-slate-700 dark:bg-slate-800/70">
-            <h2 className="text-xl font-bold text-slate-800 dark:text-white">{selectedClass}. Sınıf</h2>
-            <p className="mt-2 text-slate-600 dark:text-slate-300">Bu sınıfın etkinlik sayfaları yakında eklenecek.</p>
-          </div>
-        )}
+        <section className="mt-8" aria-labelledby={`grade-${selectedClass}-title`} key={selectedClass}>
+          <h2 id={`grade-${selectedClass}-title`} className="mb-4 text-2xl font-extrabold text-slate-900 dark:text-white">{selectedClass}. Sınıf Etkinlikleri</h2>
+          {activitiesByGrade[selectedClass]?.length ? (
+            <ActivityGrid activities={activitiesByGrade[selectedClass]} />
+          ) : (
+            <div className="rounded-2xl border border-dashed border-slate-300 bg-white/80 p-8 text-center dark:border-slate-700 dark:bg-slate-800/70">
+              <p className="text-slate-600 dark:text-slate-300">Bu sınıfın etkinlik sayfaları yakında eklenecek.</p>
+            </div>
+          )}
+        </section>
 
         <div className="mt-8">
           <Link href="/" className="font-semibold text-teal-700 hover:underline dark:text-teal-300">← Ana sayfaya dön</Link>
