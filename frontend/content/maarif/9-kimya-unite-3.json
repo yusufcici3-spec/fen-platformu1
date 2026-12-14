@@ -1,0 +1,591 @@
+{
+ "classLevel": 9,
+ "subject": "Kimya",
+ "code": "9.3",
+ "title": "Sürdürülebilirlik",
+ "slug": "surdurulebilirlik",
+ "description": "Metal nanoparçacıklar, evsel atıklardan yeşil sentez ve metallerin ekosisteme etkilerini görsellerle öğren.",
+ "source": "T.C. Millî Eğitim Bakanlığı, Türkiye Yüzyılı Maarif Modeli 9. sınıf Kimya Dersi Öğretim Programı, 3. tema: Sürdürülebilirlik",
+ "topics": [
+  {
+   "slug": "metal-nanoparcaciklar",
+   "title": "Metal Nanoparçacıklar",
+   "summary": "Nano boyut nedir, küçülen metal neden farklı davranır?",
+   "outcome": {
+    "code": "KİM.9.3.1",
+    "description": "Evsel atıklardan metal nanoparçacık elde etmek üzere deney yapabilme",
+    "details": [
+     "Evsel atıkları kullanarak gümüş ve bakır nanoparçacık elde etmek üzere deneyler planlar.",
+     "Farklı evsel atıklardan gümüş ve bakır nanoparçacık eldesine ilişkin deney verilerini analiz eder."
+    ]
+   },
+   "skills": [
+    "Deney yapma"
+   ],
+   "sections": [
+    {
+     "type": "DAILY_LIFE",
+     "title": "🧴 Günlük hayatta nano",
+     "bodyHtml": "<p>Güneş kremlerinde, bazı antibakteriyel tekstillerde, su arıtma filtrelerinde ve iletken mürekkeplerde nanoparçacıklardan yararlanılır. Bu kadar küçük parçacıklar neden bu kadar işe yarıyor?</p>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "📏 Ne kadar küçük?",
+     "bodyHtml": "<p><strong>Nanoparçacık</strong>, boyutu yaklaşık <strong>1–100 nanometre</strong> olan parçacıktır. 1 nm = 10⁻⁹ m, yani metrenin milyarda biridir.</p><figure style='margin:18px auto;max-width:540px;background:#f8fafc;border:1px solid #cbd5e1;border-radius:16px;padding:10px'><svg viewBox='0 0 340 192' width='100%' role='img' aria-label='Boyut karşılaştırması' xmlns='http://www.w3.org/2000/svg' font-family='system-ui,sans-serif'><rect x='12' y='8' width='316' height='38' rx='10' fill='#fff' stroke='#0891b2' stroke-width='2'/><text x='36' y='34' text-anchor='middle' font-size='18' font-weight='400' fill='#0f172a'>💇</text><text x='118' y='32' text-anchor='middle' font-size='13' font-weight='700' fill='#0e7490'>Saç teli</text><text x='250' y='32' text-anchor='middle' font-size='11' font-weight='400' fill='#475569'>≈ 80 000–100 000 nm</text><rect x='12' y='54' width='316' height='38' rx='10' fill='#fff' stroke='#0891b2' stroke-width='2'/><text x='36' y='80' text-anchor='middle' font-size='18' font-weight='400' fill='#0f172a'>🔴</text><text x='118' y='78' text-anchor='middle' font-size='13' font-weight='700' fill='#0e7490'>Alyuvar</text><text x='250' y='78' text-anchor='middle' font-size='11' font-weight='400' fill='#475569'>≈ 7 000 nm</text><rect x='12' y='100' width='316' height='38' rx='10' fill='#fff' stroke='#0891b2' stroke-width='2'/><text x='36' y='126' text-anchor='middle' font-size='18' font-weight='400' fill='#0f172a'>✨</text><text x='118' y='124' text-anchor='middle' font-size='13' font-weight='700' fill='#0e7490'>Nanoparçacık</text><text x='250' y='124' text-anchor='middle' font-size='11' font-weight='400' fill='#475569'>≈ 1–100 nm</text><rect x='12' y='146' width='316' height='38' rx='10' fill='#fff' stroke='#0891b2' stroke-width='2'/><text x='36' y='172' text-anchor='middle' font-size='18' font-weight='400' fill='#0f172a'>⚛️</text><text x='118' y='170' text-anchor='middle' font-size='13' font-weight='700' fill='#0e7490'>Atom</text><text x='250' y='170' text-anchor='middle' font-size='11' font-weight='400' fill='#475569'>≈ 0,1–0,5 nm</text></svg></figure>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "🧊 Yüzey alanı büyür",
+     "bodyHtml": "<figure style='margin:18px auto;max-width:540px;background:#f8fafc;border:1px solid #cbd5e1;border-radius:16px;padding:10px'><svg viewBox='0 0 340 172' width='100%' role='img' aria-label='Aynı madde küçük parçalara bölününce yüzey alanı artar' xmlns='http://www.w3.org/2000/svg' font-family='system-ui,sans-serif'><rect x='30' y='30' width='90' height='90' rx='10' fill='#fde68a' stroke='#b45309' stroke-width='2'/><text x='75' y='144' text-anchor='middle' font-size='12' font-weight='700' fill='#0f172a'>1 büyük küp</text><text x='75' y='162' text-anchor='middle' font-size='11' font-weight='400' fill='#475569'>az yüzey</text><text x='170' y='80' text-anchor='middle' font-size='26' font-weight='400' fill='#64748b'>➜</text><rect x='218' y='30' width='13' height='13' rx='10' fill='#fde68a' stroke='#b45309' stroke-width='2'/><rect x='237' y='30' width='13' height='13' rx='10' fill='#fde68a' stroke='#b45309' stroke-width='2'/><rect x='256' y='30' width='13' height='13' rx='10' fill='#fde68a' stroke='#b45309' stroke-width='2'/><rect x='275' y='30' width='13' height='13' rx='10' fill='#fde68a' stroke='#b45309' stroke-width='2'/><rect x='294' y='30' width='13' height='13' rx='10' fill='#fde68a' stroke='#b45309' stroke-width='2'/><rect x='218' y='49' width='13' height='13' rx='10' fill='#fde68a' stroke='#b45309' stroke-width='2'/><rect x='237' y='49' width='13' height='13' rx='10' fill='#fde68a' stroke='#b45309' stroke-width='2'/><rect x='256' y='49' width='13' height='13' rx='10' fill='#fde68a' stroke='#b45309' stroke-width='2'/><rect x='275' y='49' width='13' height='13' rx='10' fill='#fde68a' stroke='#b45309' stroke-width='2'/><rect x='294' y='49' width='13' height='13' rx='10' fill='#fde68a' stroke='#b45309' stroke-width='2'/><rect x='218' y='68' width='13' height='13' rx='10' fill='#fde68a' stroke='#b45309' stroke-width='2'/><rect x='237' y='68' width='13' height='13' rx='10' fill='#fde68a' stroke='#b45309' stroke-width='2'/><rect x='256' y='68' width='13' height='13' rx='10' fill='#fde68a' stroke='#b45309' stroke-width='2'/><rect x='275' y='68' width='13' height='13' rx='10' fill='#fde68a' stroke='#b45309' stroke-width='2'/><rect x='294' y='68' width='13' height='13' rx='10' fill='#fde68a' stroke='#b45309' stroke-width='2'/><rect x='218' y='87' width='13' height='13' rx='10' fill='#fde68a' stroke='#b45309' stroke-width='2'/><rect x='237' y='87' width='13' height='13' rx='10' fill='#fde68a' stroke='#b45309' stroke-width='2'/><rect x='256' y='87' width='13' height='13' rx='10' fill='#fde68a' stroke='#b45309' stroke-width='2'/><rect x='275' y='87' width='13' height='13' rx='10' fill='#fde68a' stroke='#b45309' stroke-width='2'/><rect x='294' y='87' width='13' height='13' rx='10' fill='#fde68a' stroke='#b45309' stroke-width='2'/><rect x='218' y='106' width='13' height='13' rx='10' fill='#fde68a' stroke='#b45309' stroke-width='2'/><rect x='237' y='106' width='13' height='13' rx='10' fill='#fde68a' stroke='#b45309' stroke-width='2'/><rect x='256' y='106' width='13' height='13' rx='10' fill='#fde68a' stroke='#b45309' stroke-width='2'/><rect x='275' y='106' width='13' height='13' rx='10' fill='#fde68a' stroke='#b45309' stroke-width='2'/><rect x='294' y='106' width='13' height='13' rx='10' fill='#fde68a' stroke='#b45309' stroke-width='2'/><text x='262' y='144' text-anchor='middle' font-size='12' font-weight='700' fill='#0f172a'>çok sayıda küp</text><text x='262' y='162' text-anchor='middle' font-size='11' font-weight='400' fill='#475569'>çok fazla yüzey</text></svg></figure><p>Aynı miktar madde küçük parçalara bölündüğünde <strong>yüzey alanı / hacim oranı</strong> artar. 1 cm kenarlı bir küp, 1 nm kenarlı küplere bölünseydi toplam yüzey alanı <strong>10 milyon kat</strong> büyürdü. Tepkimeler yüzeyde gerçekleştiği için nanoparçacıklar çoğu zaman yığın metalden farklı davranır.</p>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "🎨 Renk neden değişir?",
+     "bodyHtml": "<figure style='margin:18px auto;max-width:540px;background:#f8fafc;border:1px solid #cbd5e1;border-radius:16px;padding:10px'><svg viewBox='0 0 340 118' width='100%' role='img' aria-label='Gümüş ve bakırın yığın ve nano hâlleri' xmlns='http://www.w3.org/2000/svg' font-family='system-ui,sans-serif'><rect x='8' y='8' width='158' height='100' rx='10' fill='#fff' stroke='#64748b' stroke-width='2'/><circle cx='87' cy='40' r='20' fill='#cbd5e1' stroke='#64748b' stroke-width='2'/><text x='87' y='80' text-anchor='middle' font-size='11' font-weight='400' fill='#0f172a'>Yığın gümüş: gri parlak</text><text x='87' y='97' text-anchor='middle' font-size='11' font-weight='400' fill='#0f172a'>Yığın bakır: kızıl parlak</text><rect x='174' y='8' width='158' height='100' rx='10' fill='#fff' stroke='#ca8a04' stroke-width='2'/><circle cx='232' cy='40' r='20' fill='#fde047' stroke='#ca8a04' stroke-width='2'/><circle cx='276' cy='40' r='20' fill='#c2410c' stroke='#7c2d12' stroke-width='2'/><text x='253' y='80' text-anchor='middle' font-size='11' font-weight='400' fill='#0f172a'>Nano gümüş: çoğu kez sarı</text><text x='253' y='97' text-anchor='middle' font-size='11' font-weight='400' fill='#0f172a'>Nano bakır: kızıl kahve</text></svg></figure><p>Parçacığın <strong>boyutu ve şekli</strong>, hangi renkteki ışığı soğuracağını etkiler. Küçük ve iyi dağılmış gümüş nanoparçacıklar sarı görünür; parçacıklar büyür veya kümeleşirse renk koyulaşır ya da grileşir.</p>"
+    },
+    {
+     "type": "IMPORTANT_INFO",
+     "title": "🔤 Kavramlar",
+     "bodyHtml": "<div style='overflow-x:auto'><table><thead><tr><th>Kavram</th><th>Anlamı</th></tr></thead><tbody><tr><td><strong>Nanoparçacık</strong></td><td>Boyutu yaklaşık 1–100 nm olan parçacık.</td></tr><tr><td><strong>Nanometre (nm)</strong></td><td>Metrenin milyarda biri.</td></tr><tr><td><strong>Metal nanoparçacık</strong></td><td>Metal atomlarından oluşan nano boyutlu parçacık.</td></tr><tr><td><strong>Kümeleşme</strong></td><td>Küçük parçacıkların birbirine yapışıp büyümesi.</td></tr></tbody></table></div>"
+    }
+   ],
+   "glossary": [
+    {
+     "term": "Nanoparçacık",
+     "definition": "Boyutu yaklaşık 1–100 nm olan parçacık."
+    },
+    {
+     "term": "Nanometre (nm)",
+     "definition": "Metrenin milyarda biri."
+    },
+    {
+     "term": "Metal nanoparçacık",
+     "definition": "Metal atomlarından oluşan nano boyutlu parçacık."
+    },
+    {
+     "term": "Kümeleşme",
+     "definition": "Küçük parçacıkların birbirine yapışıp büyümesi."
+    }
+   ],
+   "activity": {
+    "title": "Yüzey alanını keşfet",
+    "materials": "8 adet küp şeker, cetvel, kâğıt",
+    "steps": "8 küpü önce tek büyük küp olarak diz ve dış yüzeydeki kare sayısını say. Sonra küpleri ayırıp toplam kare sayısını tekrar say. İki sonucu karşılaştır.",
+    "safetyNotes": "Deney malzemesi olarak kullanılan şekeri yeme."
+   },
+   "quiz": [
+    {
+     "body": "Nanoparçacıkların boyut aralığı yaklaşık olarak hangisidir?",
+     "options": [
+      "1–100 nm",
+      "1–100 mm",
+      "1–100 µm",
+      "1–100 m"
+     ],
+     "answer": 0,
+     "explanation": "Nanoparçacıklar yaklaşık 1–100 nm boyutundadır.",
+     "difficulty": "EASY"
+    },
+    {
+     "body": "Bir madde çok küçük parçalara bölünürse hangisi artar?",
+     "options": [
+      "Toplam kütle",
+      "Yüzey alanı / hacim oranı",
+      "Atom numarası",
+      "Toplam hacim"
+     ],
+     "answer": 1,
+     "explanation": "Kütle ve toplam hacim değişmez; açığa çıkan yüzey artar.",
+     "difficulty": "EASY"
+    },
+    {
+     "body": "1 nm kaç metredir?",
+     "options": [
+      "10⁻³",
+      "10⁻⁶",
+      "10⁻⁹",
+      "10⁻¹²"
+     ],
+     "answer": 2,
+     "explanation": "Nano öneki 10⁻⁹ anlamına gelir.",
+     "difficulty": "EASY"
+    },
+    {
+     "body": "Gümüş nanoparçacık karışımı bekledikçe sarıdan griye dönüyorsa en olası açıklama hangisidir?",
+     "options": [
+      "Gümüş başka bir elemente dönüşmüştür",
+      "Parçacıklar tamamen yok olmuştur",
+      "Su buhar olup gitmiştir",
+      "Parçacıklar kümeleşip büyümüştür"
+     ],
+     "answer": 3,
+     "explanation": "Kümeleşme soğurulan ışığı, dolayısıyla rengi değiştirir.",
+     "difficulty": "MEDIUM"
+    },
+    {
+     "body": "Aynı kütledeki nanoparçacık gümüşün yığın gümüşten daha hızlı tepkime vermesinin temel nedeni nedir?",
+     "options": [
+      "Proton sayısının artması",
+      "Yüzeydeki atom oranının büyük olması",
+      "Kütlesinin daha büyük olması",
+      "Elektronlarının olmaması"
+     ],
+     "answer": 1,
+     "explanation": "Tepkime yüzeyde olur; nanoparçacıkta yüzeydeki atom oranı yüksektir.",
+     "difficulty": "MEDIUM"
+    }
+   ],
+   "links": []
+  },
+  {
+   "slug": "yesil-sentez-deneyi",
+   "title": "Evsel Atıklardan Nanoparçacık Deneyi",
+   "summary": "Kabuk ve posalarla gümüş ve bakır nanoparçacık elde etmeyi planlayıp verileri yorumlayalım.",
+   "outcome": {
+    "code": "KİM.9.3.1",
+    "description": "Evsel atıklardan metal nanoparçacık elde etmek üzere deney yapabilme",
+    "details": [
+     "Evsel atıkları kullanarak gümüş ve bakır nanoparçacık elde etmek üzere deneyler planlar.",
+     "Farklı evsel atıklardan gümüş ve bakır nanoparçacık eldesine ilişkin deney verilerini analiz eder."
+    ]
+   },
+   "skills": [
+    "Deney yapma",
+    "Veri analizi"
+   ],
+   "sections": [
+    {
+     "type": "DAILY_LIFE",
+     "title": "🧅 Çöpe giden hammadde",
+     "bodyHtml": "<p>Soğan, portakal, limon ve nar kabukları gibi mutfak atıkları, metal iyonlarını indirgeyebilen bitkisel bileşikler içerir. Bu yolla parçacık üretmeye <strong>yeşil sentez</strong> denir.</p>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "⚗️ Yeşil sentez nasıl işler?",
+     "bodyHtml": "<figure style='margin:18px auto;max-width:540px;background:#f8fafc;border:1px solid #cbd5e1;border-radius:16px;padding:10px'><svg viewBox='0 0 340 260' width='100%' role='img' aria-label='Yeşil sentez basamakları' xmlns='http://www.w3.org/2000/svg' font-family='system-ui,sans-serif'><rect x='20' y='8' width='300' height='50' rx='10' fill='#fff' stroke='#c2410c' stroke-width='2'/><text x='48' y='41' text-anchor='middle' font-size='22' font-weight='400' fill='#0f172a'>🍊</text><text x='188' y='30' text-anchor='middle' font-size='13' font-weight='700' fill='#c2410c'>Atıktan özüt</text><text x='188' y='47' text-anchor='middle' font-size='11' font-weight='400' fill='#475569'>yıka, kurut, suda ısıt, süz</text><text x='170' y='71' text-anchor='middle' font-size='11' font-weight='400' fill='#64748b'>▼</text><rect x='20' y='74' width='300' height='50' rx='10' fill='#fff' stroke='#1d4ed8' stroke-width='2'/><text x='48' y='107' text-anchor='middle' font-size='22' font-weight='400' fill='#0f172a'>💧</text><text x='188' y='96' text-anchor='middle' font-size='13' font-weight='700' fill='#1d4ed8'>Metal tuzu ekle</text><text x='188' y='113' text-anchor='middle' font-size='11' font-weight='400' fill='#475569'>Ag⁺ veya Cu²⁺ iyonları</text><text x='170' y='137' text-anchor='middle' font-size='11' font-weight='400' fill='#64748b'>▼</text><rect x='20' y='140' width='300' height='50' rx='10' fill='#fff' stroke='#7e22ce' stroke-width='2'/><text x='48' y='173' text-anchor='middle' font-size='22' font-weight='400' fill='#0f172a'>🔋</text><text x='188' y='162' text-anchor='middle' font-size='13' font-weight='700' fill='#7e22ce'>İndirgenme</text><text x='188' y='179' text-anchor='middle' font-size='11' font-weight='400' fill='#475569'>iyonlar elektron alır</text><text x='170' y='203' text-anchor='middle' font-size='11' font-weight='400' fill='#64748b'>▼</text><rect x='20' y='206' width='300' height='50' rx='10' fill='#fff' stroke='#15803d' stroke-width='2'/><text x='48' y='239' text-anchor='middle' font-size='22' font-weight='400' fill='#0f172a'>✨</text><text x='188' y='228' text-anchor='middle' font-size='13' font-weight='700' fill='#15803d'>Parçacık oluşumu</text><text x='188' y='245' text-anchor='middle' font-size='11' font-weight='400' fill='#475569'>atomlar kümelenip büyür</text></svg></figure><p><strong>Ag⁺ + e⁻ → Ag</strong><br/><strong>Cu²⁺ + 2e⁻ → Cu</strong></p><p>Özütteki bileşikler hem elektron verir hem de parçacıkların yüzeyini kaplayarak kümeleşmeyi azaltır.</p>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "🧪 Gümüş deneyi (öğretmen gözetiminde)",
+     "bodyHtml": "<ul><li>Öğretmen yaklaşık <strong>1 mmol/L</strong> gümüş nitrat çözeltisini hazırlar (1 L saf suda 0,17 g AgNO₃).</li><li>20 g yıkanmış ve kurutulmuş atık 50 mL saf suda ısıtılır, süzülür ve soğutulur.</li><li>Küçük bir tüpe az miktarda gümüş nitrat çözeltisi ve özüt konur; tüp <strong>su banyosunda</strong> ısıtılır.</li><li>Belirli aralıklarla renk not edilir. Sarı-kahverengi tonlar parçacık oluşumuyla uyumludur.</li><li>En az <strong>üç farklı atık</strong> aynı koşullarda denenip karşılaştırılır.</li></ul>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "🟤 Bakır deneyi",
+     "bodyHtml": "<p>Bakır nanoparçacıklar havada kolayca yükseltgenir, bu yüzden elde edilmeleri daha zordur. Ders kitabındaki derişik bakır(II) klorür ve askorbik asit (C vitamini) çalışması <strong>öğretmen gösteri deneyi</strong> olarak yapılmalıdır. Atık özütüyle yapılacak denemede seyreltik bakır tuzu çözeltisi kullanılmalı ve öğretmen deneyi önceden denemelidir.</p><p><strong>Dikkat:</strong> Kahverengi bir çökelek tek başına bakır nanoparçacık olduğunu kanıtlamaz; bakır oksit de oluşmuş olabilir.</p>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "🎛️ Değişkenler ve kontroller",
+     "bodyHtml": "<div style='overflow-x:auto'><table><thead><tr><th>Değişken</th><th>Örnek</th></tr></thead><tbody><tr><td>Bağımsız (her seferinde yalnız biri)</td><td>Atık türü</td></tr><tr><td>Bağımlı</td><td>Renk koyuluğu, oluşma süresi</td></tr><tr><td>Sabit</td><td>Tuz derişimi, hacimler, sıcaklık, süre, ışık</td></tr><tr><td>Kontrol tüpleri</td><td>Metal tuzu + saf su; özüt + saf su</td></tr></tbody></table></div><p>Musluk suyundaki klorür iyonları gümüşle bulanıklık yapabileceği için <strong>saf su</strong> kullanılır.</p>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "🔦 Tyndall etkisi",
+     "bodyHtml": "<figure style='margin:18px auto;max-width:540px;background:#f8fafc;border:1px solid #cbd5e1;border-radius:16px;padding:10px'><svg viewBox='0 0 340 110' width='100%' role='img' aria-label='Lazer ışığı çözeltide görünmez, kolloit karışımda görünür' xmlns='http://www.w3.org/2000/svg' font-family='system-ui,sans-serif'><rect x='70' y='20' width='70' height='70' rx='10' fill='#e0f2fe' stroke='#64748b' stroke-width='2'/><rect x='230' y='20' width='70' height='70' rx='10' fill='#fef9c3' stroke='#64748b' stroke-width='2'/><line x1='20' y1='55' x2='160' y2='55' stroke='#dc2626' stroke-width='1' stroke-dasharray='3 6'/><line x1='180' y1='55' x2='320' y2='55' stroke='#dc2626' stroke-width='5'/><text x='105' y='105' text-anchor='middle' font-size='11' font-weight='400' fill='#0f172a'>Çözelti: iz görünmez</text><text x='265' y='105' text-anchor='middle' font-size='11' font-weight='400' fill='#0f172a'>Kolloit: iz görünür</text></svg></figure><p>Işık yolunun görünmesi karışımda dağılmış küçük parçacıklar olduğunu gösterir. Ancak parçacığın ne olduğunu veya boyutunu söylemez; özüt de tek başına ışığı saçabilir.</p>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "📊 Veriyi yorumla",
+     "bodyHtml": "<p>Aşağıdaki veriler alıştırma amaçlı <strong>kurgusaldır</strong> (renk koyuluğu 0–5).</p><div style='overflow-x:auto'><table><thead><tr><th>Tüp</th><th>5. dk</th><th>15. dk</th><th>30. dk</th></tr></thead><tbody><tr><td>Soğan kabuğu + AgNO₃</td><td>2</td><td>4</td><td>5</td></tr><tr><td>Portakal kabuğu + AgNO₃</td><td>1</td><td>3</td><td>4</td></tr><tr><td>Limon kabuğu + AgNO₃</td><td>1</td><td>2</td><td>3</td></tr><tr><td>Saf su + AgNO₃</td><td>0</td><td>0</td><td>0</td></tr></tbody></table></div><ul><li>En hızlı renk değişimi soğan kabuğu tüpündedir.</li><li>Kontrol tüpünün değişmemesi, rengin özütle ilişkili olduğunu destekler.</li><li>Sonuç cümlesi: \"Gözlemlerimiz nanoparçacık oluşumuyla <strong>uyumludur</strong>.\" Kesin kanıt için ileri ölçüm gerekir.</li></ul>"
+    },
+    {
+     "type": "IMPORTANT_INFO",
+     "title": "🦺 Güvenlik",
+     "bodyHtml": "<ul><li>Katı gümüş nitrat ve bakır tuzlarını yalnız <strong>öğretmen</strong> tartar.</li><li>Gözlük, eldiven ve önlük kullanılır; gümüş nitrat cildi lekeler ve göze ciddi zarar verir.</li><li>Atıklar, çalkalama suları ve süzgeç kâğıtları etiketli kaplarda toplanır; <strong>lavaboya dökülmez</strong>.</li><li>Elde edilen karışımlar tadılmaz, koklanmaz, cilde sürülmez.</li></ul>"
+    },
+    {
+     "type": "IMPORTANT_INFO",
+     "title": "🌱 Yeşil kimya bağlantısı",
+     "bodyHtml": "<ul><li><strong>Atık önleme:</strong> Atığı sonradan temizlemek yerine hiç oluşturmamak; küçük hacimle çalışmak.</li><li><strong>Yenilenebilir ham madde:</strong> Kabuk ve posa gibi bitkisel atıkları değerlendirmek.</li><li><strong>Sürdürülebilir Kalkınma Amacı 12:</strong> Sorumlu üretim ve tüketim.</li></ul><p>Yeşil sentez tamamen zararsız demek değildir: metal tuzları yine tehlikelidir.</p>"
+    },
+    {
+     "type": "IMPORTANT_INFO",
+     "title": "🔤 Kavramlar",
+     "bodyHtml": "<div style='overflow-x:auto'><table><thead><tr><th>Kavram</th><th>Anlamı</th></tr></thead><tbody><tr><td><strong>Yeşil sentez</strong></td><td>Bitki özütü gibi doğal kaynaklarla madde üretme.</td></tr><tr><td><strong>İndirgenme</strong></td><td>Bir taneciğin elektron alması.</td></tr><tr><td><strong>Özüt</strong></td><td>Bir maddedeki bileşiklerin çözücüye geçirilmiş hâli.</td></tr><tr><td><strong>Kontrol deneyi</strong></td><td>Karşılaştırma için etkisi incelenen maddenin kullanılmadığı deney.</td></tr><tr><td><strong>Tyndall etkisi</strong></td><td>Kolloit parçacıkların ışığı saçmasıyla ışık yolunun görünmesi.</td></tr></tbody></table></div>"
+    }
+   ],
+   "glossary": [
+    {
+     "term": "Yeşil sentez",
+     "definition": "Bitki özütü gibi doğal kaynaklarla madde üretme."
+    },
+    {
+     "term": "İndirgenme",
+     "definition": "Bir taneciğin elektron alması."
+    },
+    {
+     "term": "Özüt",
+     "definition": "Bir maddedeki bileşiklerin çözücüye geçirilmiş hâli."
+    },
+    {
+     "term": "Kontrol deneyi",
+     "definition": "Karşılaştırma için etkisi incelenen maddenin kullanılmadığı deney."
+    },
+    {
+     "term": "Tyndall etkisi",
+     "definition": "Kolloit parçacıkların ışığı saçmasıyla ışık yolunun görünmesi."
+    }
+   ],
+   "activity": {
+    "title": "Deneyini planla",
+    "materials": "Not defteri, atık örnekleri listesi, veri tablosu şablonu",
+    "steps": "Bir araştırma sorusu yaz. Bağımsız, bağımlı ve sabit değişkenleri belirle. Kontrol tüplerini ve veri tablonu hazırla. Planı öğretmenine onaylat.",
+    "safetyNotes": "Kimyasallarla çalışma yalnız laboratuvarda ve öğretmen gözetiminde yapılır."
+   },
+   "quiz": [
+    {
+     "body": "Yeşil sentezde bitki özütünün temel görevi nedir?",
+     "options": [
+      "Metal iyonlarını indirgemek",
+      "Metali yeni bir elemente dönüştürmek",
+      "Suyu buharlaştırmak",
+      "Cam tüpü temizlemek"
+     ],
+     "answer": 0,
+     "explanation": "Özütteki bileşikler elektron verir ve parçacıkları kaplar.",
+     "difficulty": "EASY"
+    },
+    {
+     "body": "Atık türünün etkisi araştırılıyorsa hangisi sabit tutulmamalıdır?",
+     "options": [
+      "Sıcaklık",
+      "Tuz derişimi",
+      "Atık türü",
+      "Bekleme süresi"
+     ],
+     "answer": 2,
+     "explanation": "Atık türü bağımsız değişkendir.",
+     "difficulty": "EASY"
+    },
+    {
+     "body": "\"Metal tuzu + saf su\" tüpü ne işe yarar?",
+     "options": [
+      "Ürünü artırır",
+      "Özüt olmadan değişim olup olmadığını gösterir",
+      "Deneyi hızlandırır",
+      "Atığı yok eder"
+     ],
+     "answer": 1,
+     "explanation": "Bu tüp kontroldür.",
+     "difficulty": "MEDIUM"
+    },
+    {
+     "body": "Deney sonunda gümüş içeren sıvı ne yapılmalıdır?",
+     "options": [
+      "Lavaboya dökülmeli",
+      "Bitki sulamada kullanılmalı",
+      "Çöp kovasına boşaltılmalı",
+      "Etiketli atık kabında toplanmalı"
+     ],
+     "answer": 3,
+     "explanation": "Gümüş sucul canlılar için çok zararlıdır.",
+     "difficulty": "EASY"
+    },
+    {
+     "body": "Bir öğrenci kahverengi çökelek görüp \"kesinlikle bakır nanoparçacık oluştu\" diyor. En doğru değerlendirme hangisidir?",
+     "options": [
+      "Doğrudur, renk yeterlidir",
+      "Çökelek bakır oksit de olabilir; ek kanıt gerekir",
+      "Bakır hiçbir koşulda indirgenmez",
+      "Kahverengi her zaman gümüştür"
+     ],
+     "answer": 1,
+     "explanation": "Renk ipucudur, tek başına kanıt değildir.",
+     "difficulty": "HARD"
+    }
+   ],
+   "links": []
+  },
+  {
+   "slug": "ekosisteme-etkiler",
+   "title": "Metaller, Alaşımlar ve Nanoparçacıkların Ekosisteme Etkileri",
+   "summary": "Metaller suya ve toprağa nasıl karışır, canlılarda nasıl birikir?",
+   "outcome": {
+    "code": "KİM.9.3.2",
+    "description": "Metal, alaşım ve metal nanoparçacıkların ekosistemdeki etkilerine ilişkin problem çözebilme",
+    "details": [
+     "Ekosistemdeki etkilere ilişkin problemleri belirler.",
+     "Belirlediği problemlerin ekosistem üzerindeki etkilerini özetler.",
+     "Problemlerin çözümüne yönelik veriye dayalı önermelerde bulunur.",
+     "Problemin çözümüne yönelik önermelere ilişkin akıl yürütür.",
+     "Problemin çözümüne ilişkin değerlendirmelerde bulunur."
+    ]
+   },
+   "skills": [
+    "Problem çözme"
+   ],
+   "sections": [
+    {
+     "type": "DAILY_LIFE",
+     "title": "📱 Eski telefon nereye gider?",
+     "bodyHtml": "<p>2022'de dünyada <strong>62 milyon ton</strong> elektronik atık oluştu; yalnızca <strong>%22,3</strong>'ünün toplanıp geri dönüştürüldüğü belgelendi. Uygun yönetilmeyen atıklardaki metaller toprağa ve suya karışabilir.</p>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "🏭 Kaynaklar",
+     "bodyHtml": "<div style='overflow-x:auto'><table><thead><tr><th>Kaynak</th><th>Örnek</th></tr></thead><tbody><tr><td>Doğal</td><td>Kayaçların aşınması, volkanlar, jeotermal sular</td></tr><tr><td>Madencilik</td><td>Kükürtlü kayaçların oluşturduğu asidik sular metalleri çözüp taşır</td></tr><tr><td>Sanayi ve tarım</td><td>Atık sular, bazı gübre ve ilaçlar</td></tr><tr><td>Metal eşyalar ve alaşımlar</td><td>Boru korozyonu, lehim, elektronik atık</td></tr></tbody></table></div><p><strong>Alaşım</strong>, bir metalin başka element(ler)le karışımıdır (çelik, pirinç, tunç). Korozyona uğradığında bileşimindeki metaller çevreye geçebilir.</p><p><em>Not:</em> \"Ağır metal\" yaygın kullanılır ama kesin bir bilimsel tanımı yoktur. Sık birlikte anılan arsenik aslında bir yarı metaldir.</p>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "🐟 Biyobirikim ve biyobüyütme",
+     "bodyHtml": "<figure style='margin:18px auto;max-width:540px;background:#f8fafc;border:1px solid #cbd5e1;border-radius:16px;padding:10px'><svg viewBox='0 0 340 232' width='100%' role='img' aria-label='Besin zincirinde üst basamaklara doğru derişim artar' xmlns='http://www.w3.org/2000/svg' font-family='system-ui,sans-serif'><rect x='105.0' y='6' width='130' height='48' rx='10' fill='#fff' stroke='#b91c1c' stroke-width='2'/><text x='170' y='27' text-anchor='middle' font-size='13' font-weight='700' fill='#b91c1c'>🦅 Balık yiyen canlı</text><text x='170' y='44' text-anchor='middle' font-size='11' font-weight='400' fill='#475569'>en yüksek derişim</text><rect x='80.0' y='62' width='180' height='48' rx='10' fill='#fff' stroke='#c2410c' stroke-width='2'/><text x='170' y='83' text-anchor='middle' font-size='13' font-weight='700' fill='#c2410c'>🐟 Büyük balık</text><text x='170' y='100' text-anchor='middle' font-size='11' font-weight='400' fill='#475569'>yüksek</text><rect x='50.0' y='118' width='240' height='48' rx='10' fill='#fff' stroke='#a16207' stroke-width='2'/><text x='170' y='139' text-anchor='middle' font-size='13' font-weight='700' fill='#a16207'>🐠 Küçük balık</text><text x='170' y='156' text-anchor='middle' font-size='11' font-weight='400' fill='#475569'>artıyor</text><rect x='15.0' y='174' width='310' height='48' rx='10' fill='#fff' stroke='#15803d' stroke-width='2'/><text x='170' y='195' text-anchor='middle' font-size='13' font-weight='700' fill='#15803d'>🌿 Plankton</text><text x='170' y='212' text-anchor='middle' font-size='11' font-weight='400' fill='#475569'>düşük</text></svg></figure><ul><li><strong>Biyobirikim:</strong> Maddenin bir canlının vücudunda zamanla birikmesi.</li><li><strong>Biyobüyütme:</strong> Derişimin besin zincirinde üst basamaklara çıktıkça artması.</li></ul>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "⚠️ Etkiler",
+     "bodyHtml": "<ul><li><strong>Toprak:</strong> Yararlı mikroorganizmaların etkinliği azalabilir.</li><li><strong>Bitki:</strong> Klorofil, kök gelişimi ve verim düşebilir.</li><li><strong>İnsan:</strong> Kurşun özellikle çocukların sinir sistemine zarar verir; kadmiyum böbrekte birikir.</li><li><strong>Bakır:</strong> Canlılara az miktarda gereklidir, fazlası zararlıdır.</li></ul>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "✨ Metal nanoparçacıklar çevrede",
+     "bodyHtml": "<figure style='margin:18px auto;max-width:540px;background:#f8fafc;border:1px solid #cbd5e1;border-radius:16px;padding:10px'><svg viewBox='0 0 340 194' width='100%' role='img' aria-label='Gümüş nanoparçacığın çevredeki yolu' xmlns='http://www.w3.org/2000/svg' font-family='system-ui,sans-serif'><rect x='20' y='8' width='300' height='50' rx='10' fill='#fff' stroke='#1d4ed8' stroke-width='2'/><text x='48' y='41' text-anchor='middle' font-size='22' font-weight='400' fill='#0f172a'>🧦</text><text x='188' y='30' text-anchor='middle' font-size='13' font-weight='700' fill='#1d4ed8'>Üründen suya</text><text x='188' y='47' text-anchor='middle' font-size='11' font-weight='400' fill='#475569'>yıkama, atık su</text><text x='170' y='71' text-anchor='middle' font-size='11' font-weight='400' fill='#64748b'>▼</text><rect x='20' y='74' width='300' height='50' rx='10' fill='#fff' stroke='#7e22ce' stroke-width='2'/><text x='48' y='107' text-anchor='middle' font-size='22' font-weight='400' fill='#0f172a'>🏭</text><text x='188' y='96' text-anchor='middle' font-size='13' font-weight='700' fill='#7e22ce'>Arıtma tesisi</text><text x='188' y='113' text-anchor='middle' font-size='11' font-weight='400' fill='#475569'>büyük kısmı çamurda tutulur</text><text x='170' y='137' text-anchor='middle' font-size='11' font-weight='400' fill='#64748b'>▼</text><rect x='20' y='140' width='300' height='50' rx='10' fill='#fff' stroke='#a16207' stroke-width='2'/><text x='48' y='173' text-anchor='middle' font-size='22' font-weight='400' fill='#0f172a'>🌾</text><text x='188' y='162' text-anchor='middle' font-size='13' font-weight='700' fill='#a16207'>Çamur toprağa giderse</text><text x='188' y='179' text-anchor='middle' font-size='11' font-weight='400' fill='#475569'>gümüş çevreye taşınabilir</text></svg></figure><p>Gümüş nanoparçacıklar çevrede iyon salabilir veya daha az zehirli gümüş sülfüre dönüşebilir. Sucul canlılar ve toprak mikroorganizmaları üzerinde olumsuz etkiler gözlenmiştir.</p><p>Sudan tamamen uzaklaştırılmaları <strong>zordur</strong>, ama imkânsız değildir: Almanya'daki dokuz arıtma tesisinin incelendiği bir çalışmada nano gümüşün yaklaşık %95'i giderilmiştir. Tutulan gümüş yok olmaz, çamura geçer.</p>"
+    },
+    {
+     "type": "IMPORTANT_INFO",
+     "title": "🔤 Kavramlar",
+     "bodyHtml": "<div style='overflow-x:auto'><table><thead><tr><th>Kavram</th><th>Anlamı</th></tr></thead><tbody><tr><td><strong>Alaşım</strong></td><td>Bir metalin başka elementlerle oluşturduğu karışım.</td></tr><tr><td><strong>Biyobirikim</strong></td><td>Maddenin canlı vücudunda birikmesi.</td></tr><tr><td><strong>Biyobüyütme</strong></td><td>Derişimin besin zincirinde yukarı doğru artması.</td></tr><tr><td><strong>Korozyon</strong></td><td>Metalin çevresiyle tepkimeye girerek aşınması.</td></tr><tr><td><strong>Ağır metal</strong></td><td>Çoğunlukla zehirli olabilen yoğun metaller için kullanılan, kesin tanımı olmayan terim.</td></tr></tbody></table></div>"
+    }
+   ],
+   "glossary": [
+    {
+     "term": "Alaşım",
+     "definition": "Bir metalin başka elementlerle oluşturduğu karışım."
+    },
+    {
+     "term": "Biyobirikim",
+     "definition": "Maddenin canlı vücudunda birikmesi."
+    },
+    {
+     "term": "Biyobüyütme",
+     "definition": "Derişimin besin zincirinde yukarı doğru artması."
+    },
+    {
+     "term": "Korozyon",
+     "definition": "Metalin çevresiyle tepkimeye girerek aşınması."
+    },
+    {
+     "term": "Ağır metal",
+     "definition": "Çoğunlukla zehirli olabilen yoğun metaller için kullanılan, kesin tanımı olmayan terim."
+    }
+   ],
+   "activity": {
+    "title": "Atık metal avı",
+    "materials": "Kâğıt, kalem, ev ve okul gözlemi",
+    "steps": "Metal içeren atıkları (pil, eski kablo, elektronik eşya, konserve kutusu) listele. Her birinin nasıl toplanıp geri dönüştürülebileceğini araştırıp tabloya yaz.",
+    "safetyNotes": "Pil ve elektronik parçaları açma, kırma veya yakma."
+   },
+   "quiz": [
+    {
+     "body": "Bir maddenin derişiminin besin zincirinde üst basamaklara doğru artmasına ne denir?",
+     "options": [
+      "Biyobüyütme",
+      "Fotosentez",
+      "Süblimleşme",
+      "Nötralleşme"
+     ],
+     "answer": 0,
+     "explanation": "Bu olay biyobüyütmedir.",
+     "difficulty": "EASY"
+    },
+    {
+     "body": "Hangisi metallerin çevreye karışmasının doğal kaynaklarındandır?",
+     "options": [
+      "Elektronik atık",
+      "Kayaçların aşınması",
+      "Fabrika atık suyu",
+      "Eski su borusu"
+     ],
+     "answer": 1,
+     "explanation": "Aşınma doğal bir süreçtir.",
+     "difficulty": "EASY"
+    },
+    {
+     "body": "Kirli bir gölde hangi canlıda cıva derişiminin en yüksek olması beklenir?",
+     "options": [
+      "Plankton",
+      "Küçük balık",
+      "Balıkla beslenen kuş",
+      "Su yosunu"
+     ],
+     "answer": 2,
+     "explanation": "Zincirin en üst basamağındadır.",
+     "difficulty": "MEDIUM"
+    },
+    {
+     "body": "Arıtma tesisinde sudan ayrılan nano gümüş için hangisi doğrudur?",
+     "options": [
+      "Tamamen yok olur",
+      "Oksijene dönüşür",
+      "Her zaman havaya karışır",
+      "Büyük kısmı çamurda kalabilir ve yönetilmelidir"
+     ],
+     "answer": 3,
+     "explanation": "Ayırmak yok etmek değildir.",
+     "difficulty": "MEDIUM"
+    },
+    {
+     "body": "Bakır hakkında hangisi doğrudur?",
+     "options": [
+      "Hiçbir canlıya gerekmez",
+      "Az miktarda gerekli, fazlası zararlıdır",
+      "Ne kadar çok olursa o kadar iyidir",
+      "Suda hiç bulunmaz"
+     ],
+     "answer": 1,
+     "explanation": "Doz önemlidir.",
+     "difficulty": "MEDIUM"
+    }
+   ],
+   "links": []
+  },
+  {
+   "slug": "problem-cozme-ve-surdurulebilirlik",
+   "title": "Ekolojik Sürdürülebilirlik ve Problem Çözme",
+   "summary": "Gerçek verilerle problemi belirle, çözüm öner ve değerlendir.",
+   "outcome": {
+    "code": "KİM.9.3.2",
+    "description": "Metal, alaşım ve metal nanoparçacıkların ekosistemdeki etkilerine ilişkin problem çözebilme",
+    "details": [
+     "Ekosistemdeki etkilere ilişkin problemleri belirler.",
+     "Belirlediği problemlerin ekosistem üzerindeki etkilerini özetler.",
+     "Problemlerin çözümüne yönelik veriye dayalı önermelerde bulunur.",
+     "Problemin çözümüne yönelik önermelere ilişkin akıl yürütür.",
+     "Problemin çözümüne ilişkin değerlendirmelerde bulunur."
+    ]
+   },
+   "skills": [
+    "Problem çözme",
+    "Eleştirel bakma"
+   ],
+   "sections": [
+    {
+     "type": "EXPLANATION",
+     "title": "🧭 Beş adımda problem çözme",
+     "bodyHtml": "<figure style='margin:18px auto;max-width:540px;background:#f8fafc;border:1px solid #cbd5e1;border-radius:16px;padding:10px'><svg viewBox='0 0 340 326' width='100%' role='img' aria-label='Problem çözme adımları' xmlns='http://www.w3.org/2000/svg' font-family='system-ui,sans-serif'><rect x='20' y='8' width='300' height='50' rx='10' fill='#fff' stroke='#1d4ed8' stroke-width='2'/><text x='48' y='41' text-anchor='middle' font-size='22' font-weight='400' fill='#0f172a'>🔎</text><text x='188' y='30' text-anchor='middle' font-size='13' font-weight='700' fill='#1d4ed8'>1. Problemi belirle</text><text x='188' y='47' text-anchor='middle' font-size='11' font-weight='400' fill='#475569'>ne, nerede, kimi etkiliyor?</text><text x='170' y='71' text-anchor='middle' font-size='11' font-weight='400' fill='#64748b'>▼</text><rect x='20' y='74' width='300' height='50' rx='10' fill='#fff' stroke='#7e22ce' stroke-width='2'/><text x='48' y='107' text-anchor='middle' font-size='22' font-weight='400' fill='#0f172a'>📝</text><text x='188' y='96' text-anchor='middle' font-size='13' font-weight='700' fill='#7e22ce'>2. Etkileri özetle</text><text x='188' y='113' text-anchor='middle' font-size='11' font-weight='400' fill='#475569'>canlı, su, toprak</text><text x='170' y='137' text-anchor='middle' font-size='11' font-weight='400' fill='#64748b'>▼</text><rect x='20' y='140' width='300' height='50' rx='10' fill='#fff' stroke='#c2410c' stroke-width='2'/><text x='48' y='173' text-anchor='middle' font-size='22' font-weight='400' fill='#0f172a'>📊</text><text x='188' y='162' text-anchor='middle' font-size='13' font-weight='700' fill='#c2410c'>3. Veriye dayalı öner</text><text x='188' y='179' text-anchor='middle' font-size='11' font-weight='400' fill='#475569'>ölçüm ve kaynak</text><text x='170' y='203' text-anchor='middle' font-size='11' font-weight='400' fill='#64748b'>▼</text><rect x='20' y='206' width='300' height='50' rx='10' fill='#fff' stroke='#a16207' stroke-width='2'/><text x='48' y='239' text-anchor='middle' font-size='22' font-weight='400' fill='#0f172a'>🤔</text><text x='188' y='228' text-anchor='middle' font-size='13' font-weight='700' fill='#a16207'>4. Akıl yürüt</text><text x='188' y='245' text-anchor='middle' font-size='11' font-weight='400' fill='#475569'>neden işe yarar?</text><text x='170' y='269' text-anchor='middle' font-size='11' font-weight='400' fill='#64748b'>▼</text><rect x='20' y='272' width='300' height='50' rx='10' fill='#fff' stroke='#15803d' stroke-width='2'/><text x='48' y='305' text-anchor='middle' font-size='22' font-weight='400' fill='#0f172a'>✅</text><text x='188' y='294' text-anchor='middle' font-size='13' font-weight='700' fill='#15803d'>5. Değerlendir</text><text x='188' y='311' text-anchor='middle' font-size='11' font-weight='400' fill='#475569'>etki, maliyet, yan etki</text></svg></figure>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "🗂️ Kanıt kartları",
+     "bodyHtml": "<div style='overflow-x:auto'><table><thead><tr><th>Vaka</th><th>Veri</th><th>Ne öğretir?</th></tr></thead><tbody><tr><td>Minamata, Japonya</td><td>Kimya tesisinden bırakılan metil cıva balıklarla insana geçti; Mart 2001 itibarıyla 2955 onaylı hasta</td><td>Besin zinciriyle taşınma</td></tr><tr><td>Simav Ovası, Kütahya (2010'da yayımlanan çalışma)</td><td>27 sığ kuyuda ortalama arsenik 99,1 µg/L, en yüksek 561,5 µg/L; doğal mineraller, eski maden atıkları ve jeotermal su</td><td>Kirlilik yalnız sanayiden gelmez</td></tr></tbody></table></div><p>Bu veriler geçmiş çalışmalara aittir; bölgenin bugünkü musluk suyunu göstermez.</p>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "💧 İçme suyu kılavuz değerleri",
+     "bodyHtml": "<div style='overflow-x:auto'><table><thead><tr><th>Madde</th><th>Dünya Sağlık Örgütü değeri</th></tr></thead><tbody><tr><td>Arsenik</td><td>10 µg/L</td></tr><tr><td>Kurşun</td><td>10 µg/L</td></tr><tr><td>Kadmiyum</td><td>3 µg/L</td></tr><tr><td>İnorganik cıva</td><td>6 µg/L</td></tr><tr><td>Bakır</td><td>2000 µg/L (2 mg/L)</td></tr></tbody></table></div><p><strong>Örnek:</strong> Simav'daki ortalama arsenik, kılavuz değerin 99,1 ÷ 10 ≈ <strong>10 katıdır</strong>.</p>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "🛠️ Çözümleri karşılaştır",
+     "bodyHtml": "<div style='overflow-x:auto'><table><thead><tr><th>Yöntem</th><th>Güçlü yanı</th><th>Sınırlılığı</th></tr></thead><tbody><tr><td>Adsorpsiyon (yüzeyde tutma)</td><td>Ucuz olabilir</td><td>Zaman alır, dolan madde atık olur</td></tr><tr><td>Membran (süzme)</td><td>Etkilidir</td><td>Pahalıdır, tıkanabilir</td></tr><tr><td>Kimyasal çöktürme</td><td>Basittir</td><td>Çok çamur oluşturur</td></tr><tr><td>Bitkiyle arıtım</td><td>Düşük maliyetli</td><td>Yavaştır; metalli bitki yönetilmeli</td></tr><tr><td>Sensörle izleme</td><td>Kirliliği hızlı fark eder</td><td>Tek başına temizlemez</td></tr><tr><td>Kaynakta azaltma ve geri dönüşüm</td><td>Kirlilik oluşmadan önler</td><td>Toplama sistemi ve katılım gerekir</td></tr></tbody></table></div><p>Geri kazanılan alüminyum, cevherden üretime göre yaklaşık <strong>%95 daha az enerji</strong> ister.</p>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "⏱️ Gerçek zamanlı analiz",
+     "bodyHtml": "<p>Yeşil kimyanın bu ilkesi, üretim <strong>sırasında</strong> ölçüm yaparak zararlı madde oluşmadan müdahale etmeyi amaçlar. Nehirdeki sensörler de kirliliği erken fark etmeye yardım eder, fakat oluşmuş kirliliği gidermez.</p>"
+    },
+    {
+     "type": "IMPORTANT_INFO",
+     "title": "🌍 Ayak izi ve küresel amaçlar",
+     "bodyHtml": "<ul><li><strong>Ekolojik ayak izi:</strong> Tükettiklerimizi üretmek ve atıklarımızı soğurmak için gereken verimli kara ve su alanı.</li><li><strong>Kimyasal ayak izi:</strong> Bir ürünün yaşam döngüsündeki kimyasal kullanım ve salımların çevre ve sağlık üzerindeki yükü.</li><li><strong>Amaç 14:</strong> Sudaki yaşam.</li><li><strong>Amaç 15:</strong> Karasal yaşam.</li></ul>"
+    },
+    {
+     "type": "IMPORTANT_INFO",
+     "title": "🔤 Kavramlar",
+     "bodyHtml": "<div style='overflow-x:auto'><table><thead><tr><th>Kavram</th><th>Anlamı</th></tr></thead><tbody><tr><td><strong>Ekolojik ayak izi</strong></td><td>Tüketim ve atık için gereken verimli alan.</td></tr><tr><td><strong>Kimyasal ayak izi</strong></td><td>Kimyasal kullanım ve salımların toplam yükü.</td></tr><tr><td><strong>Adsorpsiyon</strong></td><td>Taneciklerin bir yüzeyde tutunması.</td></tr><tr><td><strong>Gerçek zamanlı analiz</strong></td><td>Süreç sürerken ölçüm yapıp kirliliği önleme.</td></tr><tr><td><strong>Atık önleme</strong></td><td>Atığı hiç oluşturmamayı hedefleme.</td></tr></tbody></table></div>"
+    }
+   ],
+   "glossary": [
+    {
+     "term": "Ekolojik ayak izi",
+     "definition": "Tüketim ve atık için gereken verimli alan."
+    },
+    {
+     "term": "Kimyasal ayak izi",
+     "definition": "Kimyasal kullanım ve salımların toplam yükü."
+    },
+    {
+     "term": "Adsorpsiyon",
+     "definition": "Taneciklerin bir yüzeyde tutunması."
+    },
+    {
+     "term": "Gerçek zamanlı analiz",
+     "definition": "Süreç sürerken ölçüm yapıp kirliliği önleme."
+    },
+    {
+     "term": "Atık önleme",
+     "definition": "Atığı hiç oluşturmamayı hedefleme."
+    }
+   ],
+   "activity": {
+    "title": "Köyün kuyusu (kurgusal vaka)",
+    "materials": "Veri kartı: Kuyu A arsenik 4 µg/L, Kuyu B 35 µg/L, Kuyu C 12 µg/L",
+    "steps": "Kuyuları kılavuz değerle karşılaştır. Beş adımı uygula, iki çözüm önerisini maliyet, etkililik ve oluşan atık bakımından değerlendir ve seçimini gerekçelendir.",
+    "safetyNotes": "Bu bir masa başı çalışmasıdır; bilinmeyen kaynaklardan su örneği içilmez."
+   },
+   "quiz": [
+    {
+     "body": "Bir kuyuda arsenik 35 µg/L ölçülüyor. Kılavuz değer 10 µg/L ise sonuç nedir?",
+     "options": [
+      "Kılavuz değerin 3,5 katı",
+      "Kılavuz değerin altında",
+      "Kılavuz değerle aynı",
+      "Kılavuz değerin 35 katı"
+     ],
+     "answer": 0,
+     "explanation": "35 ÷ 10 = 3,5.",
+     "difficulty": "MEDIUM"
+    },
+    {
+     "body": "Hangisi kirliliği oluşmadan önlemeye yöneliktir?",
+     "options": [
+      "Kirli gölü yıllar sonra taramak",
+      "Atık pilleri ayrı toplayıp geri dönüştürmek",
+      "Kirliliği yalnız kaydetmek",
+      "Atık suyu seyreltip bırakmak"
+     ],
+     "answer": 1,
+     "explanation": "Kaynakta yönetim metallerin çevreye karışmasını önler.",
+     "difficulty": "EASY"
+    },
+    {
+     "body": "Sensör kullanımı için hangisi doğrudur?",
+     "options": [
+      "Metali yok eder",
+      "Arıtmaya gerek bırakmaz",
+      "Kirliliği fark ettirir ama tek başına gidermez",
+      "Yalnız havada çalışır"
+     ],
+     "answer": 2,
+     "explanation": "İzleme ile temizleme farklı işlerdir.",
+     "difficulty": "MEDIUM"
+    },
+    {
+     "body": "Bitkiyle arıtımda hasat edilen bitkiler için hangisi doğrudur?",
+     "options": [
+      "Hayvan yemi yapılmalı",
+      "Göle atılmalı",
+      "Sebze olarak tüketilmeli",
+      "Metal içerdiği için kontrollü yönetilmeli"
+     ],
+     "answer": 3,
+     "explanation": "Metal yok olmaz, bitkide birikir.",
+     "difficulty": "MEDIUM"
+    },
+    {
+     "body": "Çözüm önerisi değerlendirilirken en eksiksiz yaklaşım hangisidir?",
+     "options": [
+      "Yalnız fiyata bakmak",
+      "Etkililik, maliyet, enerji ve oluşan atığı birlikte değerlendirmek",
+      "En yeni yöntemi seçmek",
+      "Veriye bakmadan oylama yapmak"
+     ],
+     "answer": 1,
+     "explanation": "Her yöntemin ödünleşimi vardır.",
+     "difficulty": "HARD"
+    }
+   ],
+   "links": []
+  }
+ ]
+}

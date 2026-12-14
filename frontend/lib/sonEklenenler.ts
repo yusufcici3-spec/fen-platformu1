@@ -11,6 +11,7 @@ export type SonEklenen = {
 };
 
 export const SON_EKLENENLER: SonEklenen[] = [
+  { id: "konu-9-kimya-3", title: "9. Sınıf Kimya 3. Ünite: Sürdürülebilirlik", type: "Konu", label: "Konu Anlatımı", createdAt: "2026-12-14", href: "/sinif/9/surdurulebilirlik", classLevel: 9 },
   { id: "deneme-7-unite-1-3", title: "7. Sınıf 1-3. Ünite Denemesi (20 görselli soru)", type: "Deneme", label: "Deneme", createdAt: "2026-12-13", href: "/denemeler/yeni-nesil/7-sinif-unite-1-3-deneme", classLevel: 7 },
   { id: "deneme-8-mevsim-dna-basinc-2", title: "8. Sınıf Mevsimler ve İklim, DNA ve Genetik Kod, Basınç Denemesi 2 (20 görselli soru)", type: "Deneme", label: "Deneme", createdAt: "2026-12-13", href: "/denemeler/yeni-nesil/mevsim-iklim-dna-basinc-deneme-2", classLevel: 8 },
   { id: "deneme-8-mevsim-dna-basinc", title: "8. Sınıf Mevsimler ve İklim, DNA ve Genetik Kod, Basınç Denemesi (20 görselli soru)", type: "Deneme", label: "Deneme", createdAt: "2026-12-12", href: "/denemeler/yeni-nesil/mevsim-iklim-dna-basinc-deneme", classLevel: 8 },
