@@ -10,6 +10,10 @@ const fifthGradeActivities = [
   { title: "Bitki Hücresi ve Organelleri", image: "/etkinlik-sayfalari/5/bitki-hucresi.png" },
 ];
 
+const eighthGradeActivities = [
+  { title: "Periyodik Cetvel", image: "/etkinlik-sayfalari/8/periyodik-cetvel.png" },
+];
+
 const seventhGradeActivities = [
   { title: "Solunum Sistemi", image: "/etkinlik-sayfalari/7/solunum-sistemi.png" },
   { title: "Dolaşım Sistemi", image: "/etkinlik-sayfalari/7/dolasim-sistemi.png" },
@@ -248,7 +252,7 @@ export default function EtkinlikSayfalariPage() {
             >
               <span className="block text-2xl font-black">{grade}. Sınıf</span>
               <span className={`mt-1 block text-sm ${selectedClass === grade ? "text-teal-50" : "text-slate-500 dark:text-slate-300"}`}>
-                {grade === 5 ? "2 etkinlik sayfası" : grade === 7 ? "4 etkinlik sayfası" : "Etkinlikler"}
+                {grade === 5 ? "2 etkinlik sayfası" : grade === 7 ? "4 etkinlik sayfası" : grade === 8 ? "1 etkinlik sayfası" : "Etkinlikler"}
               </span>
             </button>
           ))}
@@ -263,6 +267,11 @@ export default function EtkinlikSayfalariPage() {
           <section className="mt-8" aria-labelledby="grade-seven-title">
             <h2 id="grade-seven-title" className="mb-4 text-2xl font-extrabold text-slate-900 dark:text-white">7. Sınıf Etkinlikleri</h2>
             <ActivityGrid activities={seventhGradeActivities} />
+          </section>
+        ) : selectedClass === 8 ? (
+          <section className="mt-8" aria-labelledby="grade-eight-title">
+            <h2 id="grade-eight-title" className="mb-4 text-2xl font-extrabold text-slate-900 dark:text-white">8. Sınıf Etkinlikleri</h2>
+            <ActivityGrid activities={eighthGradeActivities} />
           </section>
         ) : (
           <div className="mt-8 rounded-2xl border border-dashed border-slate-300 bg-white/80 p-8 text-center dark:border-slate-700 dark:bg-slate-800/70">
