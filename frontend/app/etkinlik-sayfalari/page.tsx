@@ -12,7 +12,7 @@ const fifthGradeActivities = [
 ];
 
 const sixthGradeActivities = [
-  { title: "Çiçeğin Kısımları", image: "/etkinlik-sayfalari/6/cicegin-kisimlari.png?v=20261214" },
+  { title: "Çiçeğin Kısımları", image: "/etkinlik-sayfalari/6/cicegin-kisimlari.svg?v=20261214" },
 ];
 
 const eighthGradeActivities = [
