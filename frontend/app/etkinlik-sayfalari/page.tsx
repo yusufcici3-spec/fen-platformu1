@@ -7,6 +7,7 @@ const classes = [5, 6, 7, 8] as const;
 
 const fifthGradeActivities = [
   { title: "Hayvan Hücresi ve Organelleri", image: "/etkinlik-sayfalari/5/hayvan-hucresi.png" },
+  { title: "İskelet Sistemi", image: "/etkinlik-sayfalari/5/iskelet-sistemi.png" },
   { title: "Bitki Hücresi ve Organelleri", image: "/etkinlik-sayfalari/5/bitki-hucresi.png" },
 ];
 
@@ -256,7 +257,7 @@ export default function EtkinlikSayfalariPage() {
             >
               <span className="block text-2xl font-black">{grade}. Sınıf</span>
               <span className={`mt-1 block text-sm ${selectedClass === grade ? "text-teal-50" : "text-slate-500 dark:text-slate-300"}`}>
-                {grade === 5 ? "2 etkinlik sayfası" : grade === 6 ? "1 etkinlik sayfası" : grade === 7 ? "4 etkinlik sayfası" : grade === 8 ? "1 etkinlik sayfası" : "Etkinlikler"}
+                {grade === 5 ? "3 etkinlik sayfası" : grade === 6 ? "1 etkinlik sayfası" : grade === 7 ? "4 etkinlik sayfası" : grade === 8 ? "1 etkinlik sayfası" : "Etkinlikler"}
               </span>
             </button>
           ))}
