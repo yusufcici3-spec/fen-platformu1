@@ -7,12 +7,12 @@ const classes = [5, 6, 7, 8] as const;
 
 const fifthGradeActivities = [
   { title: "Hayvan Hücresi ve Organelleri", image: "/etkinlik-sayfalari/5/hayvan-hucresi.png?v=20261214" },
-  { title: "İskelet Sistemi", image: "/etkinlik-sayfalari/5/iskelet-sistemi.png?v=20261214" },
+  { title: "İskelet Sistemi", image: "/etkinlik-sayfalari/5/iskelet-sistemi.png?v=2" },
   { title: "Bitki Hücresi ve Organelleri", image: "/etkinlik-sayfalari/5/bitki-hucresi.png?v=20261214" },
 ];
 
 const sixthGradeActivities = [
-  { title: "Çiçeğin Kısımları", image: "/etkinlik-sayfalari/6/cicegin-kisimlari.svg?v=20261214" },
+  { title: "Çiçeğin Kısımları", image: "/etkinlik-sayfalari/6/cicegin-kisimlari.png?v=2" },
 ];
 
 const eighthGradeActivities = [
