@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="941" height="1672" viewBox="0 0 941 1672">
+<rect width="941" height="1672" fill="#fff"/>
+<rect x="12" y="12" width="917" height="1648" rx="34" fill="none" stroke="#111" stroke-width="6"/>
+<rect x="120" y="25" width="700" height="112" rx="54" fill="#fff" stroke="#111" stroke-width="8"/>
+<text x="470" y="103" font-family="Arial,sans-serif" font-size="68" font-weight="900" text-anchor="middle" fill="#111">Çiçeğin Kısımları</text>
+<!-- flower stem and leaves -->
+<path d="M465 1120 C460 980 468 830 470 690" fill="none" stroke="#111" stroke-width="18" stroke-linecap="round"/>
+<path d="M464 1000 C355 895 225 905 145 985 C230 1080 365 1085 464 1000Z" fill="#fff" stroke="#111" stroke-width="9"/>
+<path d="M475 930 C590 830 725 850 800 930 C720 1035 590 1045 475 930Z" fill="#fff" stroke="#111" stroke-width="9"/>
+<path d="M160 986 Q300 970 455 1000 M790 930 Q635 920 485 930" fill="none" stroke="#111" stroke-width="5"/>
+<!-- sepals -->
+<path d="M465 745 Q330 675 260 760 Q360 800 465 780 Q580 800 680 760 Q610 675 475 745Z" fill="#fff" stroke="#111" stroke-width="9"/>
+<!-- petals -->
+<g fill="#fff" stroke="#111" stroke-width="10">
+<ellipse cx="470" cy="410" rx="112" ry="170"/>
+<ellipse cx="325" cy="485" rx="110" ry="170" transform="rotate(-48 325 485)"/>
+<ellipse cx="615" cy="485" rx="110" ry="170" transform="rotate(48 615 485)"/>
+<ellipse cx="340" cy="625" rx="105" ry="150" transform="rotate(-78 340 625)"/>
+<ellipse cx="600" cy="625" rx="105" ry="150" transform="rotate(78 600 625)"/>
+</g>
+<g fill="none" stroke="#111" stroke-width="4">
+<path d="M470 280 Q455 420 470 650 M240 420 Q355 500 450 690 M700 420 Q585 500 490 690 M220 620 Q350 620 450 720 M720 620 Q590 620 490 720"/>
+</g>
+<!-- pistil -->
+<path d="M470 710 C465 590 470 450 470 340" fill="none" stroke="#111" stroke-width="15" stroke-linecap="round"/>
+<path d="M430 345 Q470 300 510 345 Q505 375 470 380 Q435 375 430 345Z" fill="#fff" stroke="#111" stroke-width="8"/>
+<path d="M430 710 Q470 680 510 710 L535 820 Q470 875 405 820Z" fill="#fff" stroke="#111" stroke-width="9"/>
+<path d="M470 710 L470 842" stroke="#111" stroke-width="6"/>
+<g fill="#fff" stroke="#111" stroke-width="5"><ellipse cx="440" cy="760" rx="17" ry="27"/><ellipse cx="500" cy="760" rx="17" ry="27"/><ellipse cx="440" cy="810" rx="17" ry="27"/><ellipse cx="500" cy="810" rx="17" ry="27"/></g>
+<!-- stamens -->
+<g stroke="#111" stroke-width="9" fill="#fff" stroke-linecap="round">
+<path d="M370 730 Q330 590 300 470"/><path d="M405 725 Q390 590 365 485"/><path d="M535 725 Q550 590 575 485"/><path d="M570 730 Q610 590 640 470"/>
+<ellipse cx="300" cy="460" rx="23" ry="40" transform="rotate(18 300 460)"/><ellipse cx="365" cy="475" rx="23" ry="40" transform="rotate(18 365 475)"/><ellipse cx="575" cy="475" rx="23" ry="40" transform="rotate(-18 575 475)"/><ellipse cx="640" cy="460" rx="23" ry="40" transform="rotate(-18 640 460)"/>
+</g>
+<!-- callout boxes and arrows -->
+<g fill="#fff" stroke="#111" stroke-width="6">
+<rect x="25" y="190" width="265" height="74" rx="25"/><rect x="650" y="190" width="265" height="74" rx="25"/>
+<rect x="25" y="350" width="265" height="74" rx="25"/><rect x="650" y="350" width="265" height="74" rx="25"/>
+<rect x="25" y="535" width="265" height="74" rx="25"/><rect x="650" y="535" width="265" height="74" rx="25"/>
+<rect x="25" y="715" width="265" height="74" rx="25"/><rect x="650" y="715" width="265" height="74" rx="25"/>
+<rect x="25" y="930" width="265" height="74" rx="25"/><rect x="650" y="930" width="265" height="74" rx="25"/>
+</g>
+<g fill="none" stroke="#111" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M290 230 L365 360 l-5 -26 m5 26 18 -20"/><path d="M650 230 L520 350 l8 -25 m-8 25 26 -4"/>
+<path d="M290 388 L300 460 l-18 -16 m18 16 10 -22"/><path d="M650 388 L590 590 l-4 -27 m4 27 19 -20"/>
+<path d="M290 572 L330 680 l-22 -16 m22 16 4 -27"/><path d="M650 572 L500 790 l5 -28 m-5 28 26 -12"/>
+<path d="M290 750 L410 790 l-25 -2 m25 2 -16 20"/><path d="M650 750 L530 770 l20 -17 m-20 17 25 10"/>
+<path d="M290 967 L350 980 l-25 -10 m25 10 -22 14"/><path d="M650 967 L700 930 l-25 2 m25 -2 -11 23"/>
+</g>
+<rect x="225" y="1140" width="490" height="100" rx="35" fill="#fff" stroke="#111" stroke-width="8"/>
+<text x="470" y="1210" font-family="Arial,sans-serif" font-size="66" font-weight="900" text-anchor="middle" fill="#111">Görevleri</text>
+<g fill="#fff" stroke="#111" stroke-width="6">
+<rect x="25" y="1270" width="130" height="110" rx="25"/><rect x="170" y="1270" width="745" height="110" rx="25"/>
+<rect x="25" y="1390" width="130" height="110" rx="25"/><rect x="170" y="1390" width="745" height="110" rx="25"/>
+<rect x="25" y="1510" width="130" height="110" rx="25"/><rect x="170" y="1510" width="745" height="110" rx="25"/>
+</g>
+<g fill="none" stroke="#111" stroke-width="6" stroke-linecap="round">
+<path d="M55 1325 Q90 1278 125 1325 Q90 1370 55 1325Z M90 1295 V1355 M65 1325 H115"/>
+<circle cx="90" cy="1445" r="27"/><path d="M90 1472 v22 m-12 -12 h24"/>
+<path d="M65 1560 Q90 1535 115 1560 Q90 1595 65 1560Z M90 1542 V1580"/>
+</g>
+<g fill="#111" font-family="Arial,sans-serif" font-size="28" font-weight="700"><text x="470" y="1340" text-anchor="middle">............................................................</text><text x="470" y="1460" text-anchor="middle">............................................................</text><text x="470" y="1580" text-anchor="middle">............................................................</text></g>
+</svg>
