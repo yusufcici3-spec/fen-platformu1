@@ -2,6 +2,8 @@ import { notFound } from "next/navigation";
 import Link from "next/link";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { StaticUnitTopics } from "@/components/topic/StaticUnitTopics";
+import { TopicVideoCard } from "@/components/topic/TopicVideoCard";
+import { getTopicVideo } from "@/content/topic-videos";
 import { apiFetch } from "@/lib/api";
 import { getStaticUnit } from "@/lib/maarifContent";
 import { UnitSummary, TopicSummary } from "@/types/curriculum";
@@ -31,6 +33,7 @@ export async function StaticUnitView({ level: LEVEL, unitSlug: UNIT_SLUG }: { le
         description={unit.description}
       />
       <section className="mx-auto max-w-5xl px-4 py-14 sm:px-6 lg:px-8">
+        {(()=>{const v=getTopicVideo(LEVEL,UNIT_SLUG);return v?<div className="mb-8"><TopicVideoCard videoId={v.videoId} note={v.note}/></div>:null;})()}
         <div className="flex flex-wrap items-center justify-between gap-3">
           <Link href={`/sinif/${LEVEL}`} className="text-sm font-semibold text-beaker hover:underline">
             ← Tüm Ünitelere Dön

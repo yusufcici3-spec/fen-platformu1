@@ -5,6 +5,8 @@ import { getStaticUnit } from "@/lib/maarifContent";
 import { TopicDetail } from "@/types/curriculum";
 import { MarkCompleteButton } from "@/components/topic/MarkCompleteButton";
 import { LocalCompleteButton } from "@/components/topic/LocalCompleteButton";
+import { TopicVideoCard } from "@/components/topic/TopicVideoCard";
+import { getTopicVideo } from "@/content/topic-videos";
 import { StaticQuiz } from "@/components/topic/StaticQuiz";
 
 const TYPE_TONE = {
@@ -73,6 +75,7 @@ export async function StaticTopicView({ level: LEVEL, unitSlug: UNIT_SLUG, topic
       </div>
 
       <section className="mx-auto max-w-4xl space-y-8 px-4 py-10 sm:px-6 lg:px-8">
+        {(()=>{const v=getTopicVideo(LEVEL,UNIT_SLUG,topic.slug);return v?<TopicVideoCard videoId={v.videoId} note={v.note}/>:null;})()}
         <div className="rounded-card border border-lab-paperLine bg-white p-6 dark:border-white/10 dark:bg-lab-inkSoft">
           <h2 className="flex items-center gap-2 font-display text-lg font-semibold"><span>🎯</span> Bu konuda neler öğreneceksin?</h2>
           <p className="mt-3 text-sm text-lab-inkMuted dark:text-lab-paper/70">
