@@ -13,6 +13,7 @@ const fifthGradeActivities = [
 
 const sixthGradeActivities = [
   { title: "Çiçeğin Kısımları", image: "/etkinlik-sayfalari/6/cicegin-kisimlari.png?v=2" },
+  { title: "Sinir Sistemi", image: "/etkinlik-sayfalari/6/sinir-sistemi.svg?v=1" },
 ];
 
 const eighthGradeActivities = [
