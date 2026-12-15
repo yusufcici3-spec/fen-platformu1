@@ -2,6 +2,7 @@
 // Anahtar: "sınıf/ünite-slug" ya da "sınıf/ünite-slug/konu-slug". Değer: content/videos.ts içindeki video id'si.
 export const TOPIC_VIDEOS: Record<string, { videoId: string; note?: string }> = {
   "5/kuvveti-taniyalim/kutle-ve-agirlik": { videoId: "yercekimi", note: "Yerçekimi olmasaydı ağırlığa ve cisimlere ne olurdu?" },
+  "5/canlilarin-yapisina-yolculuk": { videoId: "5-sinif-3-unite" },
   "6/gunes-sistemi-ve-tutulmalar": { videoId: "6-sinif-1-unite" },
   "6/kuvvetin-etkisinde-hareket": { videoId: "6-sinif-2-unite" },
   "6/canlilarda-sistemler": { videoId: "6-sinif-3-unite" },

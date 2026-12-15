@@ -142,4 +142,13 @@ export const videos = [
     poster: "/videolar/8-sinif-7-unite-elektrik.jpg",
     link: { href: "/sinif/8/elektrik-yukleri-ve-elektrik-enerjisi", label: "Konu anlatımını aç" },
   },
+  {
+    id: "5-sinif-3-unite",
+    grade: "5. SINIF · 3. ÜNİTE",
+    title: "Canlıların Yapısına Yolculuk",
+    description: "5. sınıf 3. ünite (FB.5.3.1–2): bitki ve hayvan hücreleri, hücreden organizmaya basamaklar, destek ve hareket sistemi, sağlığını koruma yolları ve kısa soru turları.",
+    src: "/videolar/5-sinif-3-unite-canlilarin-yapisi.mp4",
+    poster: "/videolar/5-sinif-3-unite-canlilarin-yapisi.jpg",
+    link: { href: "/sinif/5/canlilarin-yapisina-yolculuk", label: "Konu anlatımını aç" },
+  },
 ];
