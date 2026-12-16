@@ -10,6 +10,7 @@ const items = [
   { title: "Sıvıların Kaldırma Kuvveti", href: "/animasyonlar/9/kaldirma-kuvveti", icon: "🛟", category: "FİZİK", description: "Yoğunlukları değiştirerek batma, yüzme ve askıda kalma durumlarını; ağırlık ve kaldırma kuvveti ilişkisini keşfet." },
   { title: "Hâl Değişimi Laboratuvarı", href: "/animasyonlar/9/hal-degisimi", icon: "🧊", category: "KİMYA", description: "Maddeye ısı ver veya maddeden ısı al; erime, donma, kaynama ve yoğuşma süreçlerini tanecik modeliyle gözlemle." },
   { title: "Rutherford’un Altın Levha Deneyi", href: "/animasyonlar/9/altin-levha", icon: "⚛️", category: "KİMYA", description: "Alfa taneciklerinin altın levhaya gönderilmesini izle; sapma ve geri saçılmalardan atomun çekirdekli yapısını keşfet." },
+  { title: "Geçmişten Günümüze Atom Modelleri", href: "/animasyonlar/9/atom-modelleri", icon: "⚛️", category: "KİMYA", description: "Dalton’dan modern atom teorisine uzanan modelleri animasyonla incele; elektronların ve çekirdeğin nasıl açıklandığını karşılaştır." },
 ];
 
 export default function NinthGradeAnimationsPage() {
