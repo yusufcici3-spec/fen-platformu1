@@ -6,6 +6,25 @@ const nextConfig = {
       { protocol: "http", hostname: "localhost" },
     ],
   },
+  async redirects() {
+    return [
+      {
+        source: "/sinif/8/konu/basit-makineler",
+        destination: "/sinif/8/basit-makineler",
+        permanent: true,
+      },
+      {
+        source: "/sinif/8/konu/madde-donguleri-ve-cevre-sorunlari",
+        destination: "/sinif/8/besin-zinciri-ve-enerji-akisi",
+        permanent: true,
+      },
+      {
+        source: "/sinif/6/canlilarda-sistemler/bitki-ve-hayvanlarda-ureme-buyume-gelisme",
+        destination: "/sinif/6/canlilarda-sistemler",
+        permanent: true,
+      },
+    ];
+  },
   async rewrites() {
     return [
       {
