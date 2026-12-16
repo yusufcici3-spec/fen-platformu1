@@ -29,7 +29,7 @@ export default function BuoyancyLab() {
       panel: "border-emerald-200 bg-emerald-50 dark:border-emerald-900 dark:bg-emerald-950/40",
       explanation: "Cismin yoğunluğu sıvının yoğunluğundan küçüktür. Cisim sıvı yüzeyinde kısmen batmış hâlde dengede kalır.",
       relation: "G = Fₖ",
-      top: "17%",
+      top: "-3%",
     },
     suspended: {
       title: "ASKIDA KALIR",
@@ -65,7 +65,7 @@ export default function BuoyancyLab() {
                 <div className="mb-1 flex flex-col items-center gap-0.5 text-[11px] font-black text-rose-700 dark:text-rose-300">
                   <span>↑ Fₖ</span><span className="h-8 w-1 rounded-full bg-rose-500" />
                 </div>
-                <div className="h-20 w-24 rounded-xl border-4 border-amber-700 bg-gradient-to-br from-amber-300 via-orange-400 to-amber-600 shadow-xl" />
+                <div className="h-20 w-24 rounded-xl border-4 border-amber-700 shadow-xl" style={{ background: state === "floats" ? "linear-gradient(to bottom, #fbbf24 0%, #fb923c 49%, rgba(30, 100, 160, .78) 50%, rgba(30, 100, 160, .78) 100%)" : "linear-gradient(135deg, #fcd34d, #fb923c 55%, #d97706)" }} />
                 <div className="mt-1 flex flex-col items-center gap-0.5 text-[11px] font-black text-slate-800 dark:text-white">
                   <span className="h-8 w-1 rounded-full bg-slate-700 dark:bg-white" /><span>↓ G</span>
                 </div>
