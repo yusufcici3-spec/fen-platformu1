@@ -11,6 +11,7 @@ export type SonEklenen = {
 };
 
 export const SON_EKLENENLER: SonEklenen[] = [
+  { id: "fas-8-madde-endustri", title: "8. Sınıf 4. Ünite: Madde ve Endüstri Fasikülü", type: "PDF", label: "Fasikül", createdAt: "2026-12-16", href: "/fasikuller?sinif=8", classLevel: 8 },
   { id: "fas-8-periyodik-sistem", title: "8. Sınıf 4. Ünite: Periyodik Sistem Fasikülü", type: "PDF", label: "Fasikül", createdAt: "2026-12-16", href: "/fasikuller?sinif=8", classLevel: 8 },
   { id: "konu-9-kimya-3", title: "9. Sınıf Kimya 3. Ünite: Sürdürülebilirlik", type: "Konu", label: "Konu Anlatımı", createdAt: "2026-12-14", href: "/sinif/9/surdurulebilirlik", classLevel: 9 },
   { id: "deneme-7-unite-1-3", title: "7. Sınıf 1-3. Ünite Denemesi (20 görselli soru)", type: "Deneme", label: "Deneme", createdAt: "2026-12-13", href: "/denemeler/yeni-nesil/7-sinif-unite-1-3-deneme", classLevel: 7 },
