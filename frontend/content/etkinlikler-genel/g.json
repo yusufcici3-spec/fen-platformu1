@@ -1,0 +1,812 @@
+{
+ "9/hucrenin-yapisi": {
+  "bosluk": {
+   "kelimeler": [
+    "lizozomda",
+    "prokaryot",
+    "mitokondride",
+    "kloroplastta",
+    "ribozomda",
+    "çekirdekte",
+    "cisimciğinin"
+   ],
+   "cumleler": [
+    {
+     "once": "Protein sentezi",
+     "sonra": "gerçekleşir.",
+     "cevap": "ribozomda",
+     "ipucu": "Zarsız küçük yapı."
+    },
+    {
+     "once": "Oksijenli solunumla ATP",
+     "sonra": "üretilir.",
+     "cevap": "mitokondride",
+     "ipucu": "Enerji santrali."
+    },
+    {
+     "once": "Maddelerin paketlenmesi Golgi",
+     "sonra": "görevidir.",
+     "cevap": "cisimciğinin",
+     "ipucu": "Kargo merkezi."
+    },
+    {
+     "once": "Hücre içi sindirim",
+     "sonra": "görev alır.",
+     "cevap": "lizozomda",
+     "ipucu": "Geri dönüşüm birimi."
+    },
+    {
+     "once": "Fotosentez",
+     "sonra": "gerçekleşir.",
+     "cevap": "kloroplastta",
+     "ipucu": "Yeşil organel."
+    },
+    {
+     "once": "Ökaryot hücrede DNA'nın büyük kısmı",
+     "sonra": "bulunur.",
+     "cevap": "çekirdekte",
+     "ipucu": "Yönetim merkezi."
+    },
+    {
+     "once": "Zarlı çekirdeği olmayan hücreye",
+     "sonra": "hücre denir.",
+     "cevap": "prokaryot",
+     "ipucu": "Bakteri gibi."
+    }
+   ]
+  },
+  "dogruYanlis": [
+   {
+    "ifade": "Ribozom hem prokaryot hem ökaryot hücrede bulunur.",
+    "dogru": true,
+    "aciklama": "Tüm hücrelerde protein sentezlenir."
+   },
+   {
+    "ifade": "Prokaryot hücrede mitokondri bulunur.",
+    "dogru": false,
+    "aciklama": "Zarlı organelleri yoktur."
+   },
+   {
+    "ifade": "Hücre zarı seçici geçirgendir.",
+    "dogru": true,
+    "aciklama": "Giriş çıkışı denetler."
+   },
+   {
+    "ifade": "Hayvan hücresinde selüloz hücre duvarı vardır.",
+    "dogru": false,
+    "aciklama": "Hayvan hücresinde duvar yoktur."
+   },
+   {
+    "ifade": "Golgi cisimciği salgı maddelerinin paketlenmesinde görevlidir.",
+    "dogru": true,
+    "aciklama": "Paketler ve salgılar."
+   },
+   {
+    "ifade": "Bitki hücresinde koful genellikle büyüktür.",
+    "dogru": true,
+    "aciklama": "Depolama yapar."
+   },
+   {
+    "ifade": "Lizozomun görevi fotosentezdir.",
+    "dogru": false,
+    "aciklama": "Hücre içi sindirim yapar."
+   },
+   {
+    "ifade": "Akıcı mozaik model hücre zarını açıklar.",
+    "dogru": true,
+    "aciklama": "Zarın yapısını anlatır."
+   }
+  ],
+  "eslestirme": [
+   {
+    "sol": "Ribozom",
+    "sag": "Protein sentezi"
+   },
+   {
+    "sol": "Mitokondri",
+    "sag": "ATP üretimi"
+   },
+   {
+    "sol": "Golgi",
+    "sag": "Paketleme ve salgılama"
+   },
+   {
+    "sol": "Lizozom",
+    "sag": "Hücre içi sindirim"
+   },
+   {
+    "sol": "Kloroplast",
+    "sag": "Fotosentez"
+   },
+   {
+    "sol": "Koful",
+    "sag": "Depolama"
+   }
+  ],
+  "acikUclu": [
+   {
+    "soru": "Kas hücrelerinde mitokondri sayısının fazla olmasının nedeni ne olabilir?",
+    "ornek": "Kas hücreleri kasılırken çok enerji harcar; bu yüzden ATP üreten mitokondrilere daha çok ihtiyaç duyar."
+   },
+   {
+    "soru": "Bir salgı proteininin üretiminden hücre dışına çıkışına kadar görev alan yapıları sırayla yaz.",
+    "ornek": "Çekirdek (bilgi) → ribozom → granüllü endoplazmik retikulum → Golgi cisimciği → salgı kofulu → hücre zarı."
+   }
+  ]
+ },
+ "9/madde-gecisleri": {
+  "bosluk": {
+   "kelimeler": [
+    "fagositoz",
+    "hemoliz",
+    "ozmoz",
+    "pinositoz",
+    "difüzyon",
+    "ekzositoz",
+    "aktif"
+   ],
+   "cumleler": [
+    {
+     "once": "Maddenin çok yoğundan az yoğuna yayılmasına",
+     "sonra": "denir.",
+     "cevap": "difüzyon",
+     "ipucu": "Koku yayılması."
+    },
+    {
+     "once": "Suyun seçici geçirgen zardan geçişine",
+     "sonra": "denir.",
+     "cevap": "ozmoz",
+     "ipucu": "Suya özel."
+    },
+    {
+     "once": "ATP harcanarak az yoğundan çok yoğuna yapılan geçiş",
+     "sonra": "taşımadır.",
+     "cevap": "aktif",
+     "ipucu": "Enerji ister."
+    },
+    {
+     "once": "Büyük katı parçaların kesecikle içeri alınmasına",
+     "sonra": "denir.",
+     "cevap": "fagositoz",
+     "ipucu": "Hücre yemesi."
+    },
+    {
+     "once": "Sıvıların kesecikle içeri alınmasına",
+     "sonra": "denir.",
+     "cevap": "pinositoz",
+     "ipucu": "Hücre içmesi."
+    },
+    {
+     "once": "Maddelerin kesecikle dışarı atılmasına",
+     "sonra": "denir.",
+     "cevap": "ekzositoz",
+     "ipucu": "Salgılama."
+    },
+    {
+     "once": "Alyuvarın saf suda patlamasına",
+     "sonra": "denir.",
+     "cevap": "hemoliz",
+     "ipucu": "Kan hücresine özgü."
+    }
+   ]
+  },
+  "dogruYanlis": [
+   {
+    "ifade": "Basit difüzyonda ATP harcanmaz.",
+    "dogru": true,
+    "aciklama": "Pasif taşımadır."
+   },
+   {
+    "ifade": "Kolaylaştırılmış difüzyonda taşıyıcı ya da kanal proteinleri görev alır.",
+    "dogru": true,
+    "aciklama": "Protein yardımı gerekir."
+   },
+   {
+    "ifade": "Aktif taşıma ölü hücrelerde de gerçekleşir.",
+    "dogru": false,
+    "aciklama": "ATP üreten canlı hücre gerekir."
+   },
+   {
+    "ifade": "Ozmozda net su geçişi çözünen derişimi yüksek tarafa doğrudur.",
+    "dogru": true,
+    "aciklama": "Su, çözünenin çok olduğu tarafa geçer."
+   },
+   {
+    "ifade": "Hipertonik ortamdaki hayvan hücresi şişer.",
+    "dogru": false,
+    "aciklama": "Su kaybedip büzülür."
+   },
+   {
+    "ifade": "Ekzositozla maddeler hücre içine alınır.",
+    "dogru": false,
+    "aciklama": "Dışarı atılır."
+   },
+   {
+    "ifade": "Plazmoliz bitki hücrelerinde su kaybıyla görülür.",
+    "dogru": true,
+    "aciklama": "Zar duvardan ayrılır."
+   },
+   {
+    "ifade": "Endositozda enerji harcanır.",
+    "dogru": true,
+    "aciklama": "Kesecik oluşumu ATP ister."
+   }
+  ],
+  "eslestirme": [
+   {
+    "sol": "Basit difüzyon",
+    "sag": "O₂ ve CO₂ geçişi"
+   },
+   {
+    "sol": "Kolaylaştırılmış difüzyon",
+    "sag": "Proteinle pasif geçiş"
+   },
+   {
+    "sol": "Ozmoz",
+    "sag": "Suyun geçişi"
+   },
+   {
+    "sol": "Aktif taşıma",
+    "sag": "Sodyum-potasyum pompası"
+   },
+   {
+    "sol": "Fagositoz",
+    "sag": "Akyuvarın bakteri alması"
+   },
+   {
+    "sol": "Ekzositoz",
+    "sag": "Enzim salgılanması"
+   }
+  ],
+  "acikUclu": [
+   {
+    "soru": "Pasif taşıma ile aktif taşımayı iki yönden karşılaştır.",
+    "ornek": "Pasif taşımada ATP harcanmaz ve maddeler çok yoğundan aza geçer. Aktif taşımada ATP harcanır ve maddeler az yoğundan çoğa taşınır."
+   },
+   {
+    "soru": "Bitki hücresi saf suda neden patlamaz?",
+    "ornek": "Sağlam ve dayanıklı hücre duvarı, hücrenin fazla şişmesini engeller; hücre gerginleşir."
+   }
+  ]
+ },
+ "9/difuzyon-ve-ozmoz-deneyi": {
+  "bosluk": {
+   "kelimeler": [
+    "artış",
+    "tekrar",
+    "hipotonik",
+    "azalma",
+    "hipertonik",
+    "bağımsız",
+    "izotonik"
+   ],
+   "cumleler": [
+    {
+     "once": "Çözünen derişimi daha yüksek ortama",
+     "sonra": "ortam denir.",
+     "cevap": "hipertonik",
+     "ipucu": "Çok tuzlu su."
+    },
+    {
+     "once": "Çözünen derişimi daha düşük ortama",
+     "sonra": "ortam denir.",
+     "cevap": "hipotonik",
+     "ipucu": "Saf su gibi."
+    },
+    {
+     "once": "Derişimi eşit ortama",
+     "sonra": "ortam denir.",
+     "cevap": "izotonik",
+     "ipucu": "Serum gibi."
+    },
+    {
+     "once": "Sıcaklık arttıkça difüzyon hızı genellikle",
+     "sonra": "gösterir.",
+     "cevap": "artış",
+     "ipucu": "Tanecikler hızlanır."
+    },
+    {
+     "once": "Tuzlu sudaki patatesin kütlesi",
+     "sonra": "gösterir.",
+     "cevap": "azalma",
+     "ipucu": "Su kaybeder."
+    },
+    {
+     "once": "Araştırmacının değiştirdiği etkene",
+     "sonra": "değişken denir.",
+     "cevap": "bağımsız",
+     "ipucu": "Tuz yoğunluğu."
+    },
+    {
+     "once": "Güvenilir sonuç için deney",
+     "sonra": "edilmelidir.",
+     "cevap": "tekrar",
+     "ipucu": "Bir kez yetmez."
+    }
+   ]
+  },
+  "dogruYanlis": [
+   {
+    "ifade": "Difüzyon için hücre zarı zorunludur.",
+    "dogru": false,
+    "aciklama": "Suda ve havada da olur."
+   },
+   {
+    "ifade": "Sıcak suda mürekkep daha hızlı yayılır.",
+    "dogru": true,
+    "aciklama": "Tanecik hareketi artar."
+   },
+   {
+    "ifade": "Saf suya konan patates su kaybeder.",
+    "dogru": false,
+    "aciklama": "Su alır."
+   },
+   {
+    "ifade": "Patates parçaları eşit boyutta olmalıdır.",
+    "dogru": true,
+    "aciklama": "Kontrol edilen değişkendir."
+   },
+   {
+    "ifade": "Turşuda sebzeler su kaybeder.",
+    "dogru": true,
+    "aciklama": "Ortam hipertoniktir."
+   },
+   {
+    "ifade": "Damardan verilen serum kan hücreleriyle izotonik olmalıdır.",
+    "dogru": true,
+    "aciklama": "Hücreler zarar görmez."
+   },
+   {
+    "ifade": "Kütle değişimi ölçülmeden ozmoz hakkında veri toplanmış olur.",
+    "dogru": false,
+    "aciklama": "Ölçüm gerekir."
+   },
+   {
+    "ifade": "Aşırı gübreleme bitkinin su almasını zorlaştırabilir.",
+    "dogru": true,
+    "aciklama": "Toprak derişimi artar."
+   }
+  ],
+  "eslestirme": [
+   {
+    "sol": "Hipotonik",
+    "sag": "Hücre su alır"
+   },
+   {
+    "sol": "Hipertonik",
+    "sag": "Hücre su kaybeder"
+   },
+   {
+    "sol": "İzotonik",
+    "sag": "Net su geçişi olmaz"
+   },
+   {
+    "sol": "Bağımsız değişken",
+    "sag": "Tuz yoğunluğu"
+   },
+   {
+    "sol": "Bağımlı değişken",
+    "sag": "Kütle değişimi"
+   },
+   {
+    "sol": "Kontrol edilen",
+    "sag": "Parça boyutu"
+   }
+  ],
+  "acikUclu": [
+   {
+    "soru": "Ozmozun günlük hayattan bir örneğini yaz ve açıkla.",
+    "ornek": "Salatalığın tuzlanınca su bırakması: dışarıda çözünen derişimi yüksek olduğu için hücrelerdeki su dışarı geçer."
+   },
+   {
+    "soru": "Patates deneyinin sonucu daha güvenilir nasıl yapılır?",
+    "ornek": "Parçalar eşit kesilir ve aynı şekilde kurulanır, süre ve sıcaklık sabit tutulur, deney birkaç kez yapılıp ortalama alınır."
+   }
+  ]
+ },
+ "9/canlilarin-siniflandirilmasi": {
+  "bosluk": {
+   "kelimeler": [
+    "Linne",
+    "Latince",
+    "türden",
+    "doğal",
+    "cins",
+    "memeliler",
+    "domain"
+   ],
+   "cumleler": [
+    {
+     "once": "İkili adlandırmada ilk sözcük",
+     "sonra": "adıdır.",
+     "cevap": "cins",
+     "ipucu": "Büyük harfle başlar."
+    },
+    {
+     "once": "Verimli döl verebilen bireyler aynı",
+     "sonra": "sayılır.",
+     "cevap": "türden",
+     "ipucu": "En küçük basamak."
+    },
+    {
+     "once": "Sınıflandırmanın en geniş basamağı",
+     "sonra": "olarak bilinir.",
+     "cevap": "domain",
+     "ipucu": "En üst basamak."
+    },
+    {
+     "once": "İkili adlandırmayı yaygınlaştıran bilim insanı",
+     "sonra": "olarak tanınır.",
+     "cevap": "Linne",
+     "ipucu": "Carl ..."
+    },
+    {
+     "once": "Akrabalığa dayanan sınıflandırmaya",
+     "sonra": "sınıflandırma denir.",
+     "cevap": "doğal",
+     "ipucu": "Modern yaklaşım."
+    },
+    {
+     "once": "Yarasa uçsa da",
+     "sonra": "sınıfındandır.",
+     "cevap": "memeliler",
+     "ipucu": "Sütle beslenir."
+    },
+    {
+     "once": "Bilimsel adlar",
+     "sonra": "kökenlidir.",
+     "cevap": "Latince",
+     "ipucu": "Ortak bilim dili."
+    }
+   ]
+  },
+  "dogruYanlis": [
+   {
+    "ifade": "Cins adı küçük harfle başlar.",
+    "dogru": false,
+    "aciklama": "Büyük harfle başlar."
+   },
+   {
+    "ifade": "Aynı türdeki bireyler verimli döl verebilir.",
+    "dogru": true,
+    "aciklama": "Tür tanımının temelidir."
+   },
+   {
+    "ifade": "Domainden türe gidildikçe ortak özellik artar.",
+    "dogru": true,
+    "aciklama": "Grup daralır."
+   },
+   {
+    "ifade": "Modern sınıflandırma yalnız dış görünüşe bakar.",
+    "dogru": false,
+    "aciklama": "Akrabalık ve genetik benzerlik esas alınır."
+   },
+   {
+    "ifade": "Katır verimli bir türdür.",
+    "dogru": false,
+    "aciklama": "Katır genellikle kısırdır."
+   },
+   {
+    "ifade": "Aynı ailedeki canlılar aynı takımdadır.",
+    "dogru": true,
+    "aciklama": "Aile, takımın içindedir."
+   },
+   {
+    "ifade": "Canis lupus ile Canis aureus aynı cinstendir.",
+    "dogru": true,
+    "aciklama": "Cins adları aynıdır."
+   },
+   {
+    "ifade": "Aynı sınıftaki canlıların hepsi aynı türdür.",
+    "dogru": false,
+    "aciklama": "Sınıf çok sayıda tür içerir."
+   }
+  ],
+  "eslestirme": [
+   {
+    "sol": "Cins",
+    "sag": "Bilimsel adın ilk sözcüğü"
+   },
+   {
+    "sol": "Tür",
+    "sag": "Verimli döl verebilen topluluk"
+   },
+   {
+    "sol": "Domain",
+    "sag": "En üst basamak"
+   },
+   {
+    "sol": "Aile",
+    "sag": "Yakın cinslerin grubu"
+   },
+   {
+    "sol": "Linne",
+    "sag": "İkili adlandırma"
+   },
+   {
+    "sol": "Doğal sınıflandırma",
+    "sag": "Akrabalığa dayanır"
+   }
+  ],
+  "acikUclu": [
+   {
+    "soru": "Bilimsel adlandırma neden gereklidir?",
+    "ornek": "Aynı canlıya farklı dil ve bölgelerde farklı adlar verilir. Ortak bilimsel ad karışıklığı önler."
+   },
+   {
+    "soru": "Yarasa ve serçe uçtuğu hâlde neden aynı sınıfta değildir?",
+    "ornek": "Uçmak tek başına akrabalık göstermez. Yarasa yavrusunu sütle besleyen bir memeli, serçe ise tüylü bir kuştur."
+   }
+  ]
+ },
+ "9/uc-domain-sistemi": {
+  "bosluk": {
+   "kelimeler": [
+    "selüloz",
+    "omurgasızlar",
+    "Archaea",
+    "tohumlular",
+    "Eukarya",
+    "protist",
+    "kitin"
+   ],
+   "cumleler": [
+    {
+     "once": "Zarlı çekirdekli canlıların domaini",
+     "sonra": "olarak adlandırılır.",
+     "cevap": "Eukarya",
+     "ipucu": "Ökaryotlar."
+    },
+    {
+     "once": "Aşırı koşullarda yaşayabilen birçok prokaryot",
+     "sonra": "domainindendir.",
+     "cevap": "Archaea",
+     "ipucu": "Arkeler."
+    },
+    {
+     "once": "Mantar hücre duvarında",
+     "sonra": "bulunur.",
+     "cevap": "kitin",
+     "ipucu": "Bir polisakkarit."
+    },
+    {
+     "once": "Bitki hücre duvarında",
+     "sonra": "bulunur.",
+     "cevap": "selüloz",
+     "ipucu": "Yapısal polisakkarit."
+    },
+    {
+     "once": "Tohumu kozalakta açıkta olan bitkiler açık",
+     "sonra": "olarak adlandırılır.",
+     "cevap": "tohumlular",
+     "ipucu": "Çam gibi."
+    },
+    {
+     "once": "Amip ve paramesyum",
+     "sonra": "grubundandır.",
+     "cevap": "protist",
+     "ipucu": "Çoğu tek hücreli."
+    },
+    {
+     "once": "Omurgası olmayan hayvanlara",
+     "sonra": "denir.",
+     "cevap": "omurgasızlar",
+     "ipucu": "Böcekler gibi."
+    }
+   ]
+  },
+  "dogruYanlis": [
+   {
+    "ifade": "Arkeler prokaryottur.",
+    "dogru": true,
+    "aciklama": "Zarlı çekirdekleri yoktur."
+   },
+   {
+    "ifade": "Bakterilerde zarlı organel bulunur.",
+    "dogru": false,
+    "aciklama": "Prokaryotlarda yoktur."
+   },
+   {
+    "ifade": "Mantarlar fotosentez yapar.",
+    "dogru": false,
+    "aciklama": "Heterotrofturlar."
+   },
+   {
+    "ifade": "Eğreltiler tohumla çoğalmaz.",
+    "dogru": true,
+    "aciklama": "Damarlı tohumsuz bitkilerdir."
+   },
+   {
+    "ifade": "Protistlerin tamamı hayvandır.",
+    "dogru": false,
+    "aciklama": "Ayrı bir gruptur."
+   },
+   {
+    "ifade": "Hayvan hücrelerinde hücre duvarı yoktur.",
+    "dogru": true,
+    "aciklama": "Zarla çevrilidir."
+   },
+   {
+    "ifade": "Üç domain: Bacteria, Archaea, Eukarya.",
+    "dogru": true,
+    "aciklama": "Sistemin temelidir."
+   },
+   {
+    "ifade": "Kurbağa sürüngendir.",
+    "dogru": false,
+    "aciklama": "İki yaşamlıdır."
+   }
+  ],
+  "eslestirme": [
+   {
+    "sol": "Bacteria",
+    "sag": "Peptidoglikanlı prokaryot"
+   },
+   {
+    "sol": "Archaea",
+    "sag": "Peptidoglikansız prokaryot"
+   },
+   {
+    "sol": "Protist",
+    "sag": "Amip, öglena"
+   },
+   {
+    "sol": "Mantar",
+    "sag": "Kitin duvarlı heterotrof"
+   },
+   {
+    "sol": "Bitki",
+    "sag": "Selüloz duvarlı ototrof"
+   },
+   {
+    "sol": "Hayvan",
+    "sag": "Duvarsız, çok hücreli heterotrof"
+   }
+  ],
+  "acikUclu": [
+   {
+    "soru": "Mantarlar neden bitkilerden ayrı bir grupta incelenir?",
+    "ornek": "Fotosentez yapmaz, besinini dışarıdan alır; hücre duvarında kitin bulunur ve glikojen depolar."
+   },
+   {
+    "soru": "Bakteri ve arke ikisi de prokaryot olduğu hâlde neden ayrı domaindedir?",
+    "ornek": "RNA ve moleküler yapıları belirgin biçimde farklıdır. Örneğin arkelerin duvarında peptidoglikan yoktur."
+   }
+  ]
+ },
+ "9/biyocesitlilik": {
+  "bosluk": {
+   "kelimeler": [
+    "istilacı",
+    "biyoçeşitlilik",
+    "genetik",
+    "Van",
+    "endemik",
+    "tohum",
+    "ekosistem"
+   ],
+   "cumleler": [
+    {
+     "once": "Yalnız belirli bir bölgede yaşayan türe",
+     "sonra": "tür denir.",
+     "cevap": "endemik",
+     "ipucu": "O yere özgü."
+    },
+    {
+     "once": "Aynı tür bireyleri arasındaki farklılık",
+     "sonra": "çeşitlilik olarak adlandırılır.",
+     "cevap": "genetik",
+     "ipucu": "Kalıtsal."
+    },
+    {
+     "once": "Orman, göl ve deniz farklı",
+     "sonra": "örnekleridir.",
+     "cevap": "ekosistem",
+     "ipucu": "Yaşam ortamı."
+    },
+    {
+     "once": "Yeni ortamda yerli türlere zarar veren türe",
+     "sonra": "tür denir.",
+     "cevap": "istilacı",
+     "ipucu": "Hızla yayılır."
+    },
+    {
+     "once": "İnci kefali",
+     "sonra": "Gölü havzasında yaşar.",
+     "cevap": "Van",
+     "ipucu": "Doğu Anadolu."
+    },
+    {
+     "once": "Tohumlar",
+     "sonra": "bankalarında saklanır.",
+     "cevap": "tohum",
+     "ipucu": "Gelecek için."
+    },
+    {
+     "once": "Canlı çeşitliliğinin tümüne",
+     "sonra": "denir.",
+     "cevap": "biyoçeşitlilik",
+     "ipucu": "Konunun adı."
+    }
+   ]
+  },
+  "dogruYanlis": [
+   {
+    "ifade": "Türkiye biyoçeşitlilik bakımından zengindir.",
+    "dogru": true,
+    "aciklama": "İklim ve yer şekilleri çeşitlidir."
+   },
+   {
+    "ifade": "Endemik türler dünyanın her yerinde yaşar.",
+    "dogru": false,
+    "aciklama": "Belirli bölgeye özgüdür."
+   },
+   {
+    "ifade": "Sulak alanları kurutmak biyoçeşitliliği artırır.",
+    "dogru": false,
+    "aciklama": "Yaşam alanı yok olur."
+   },
+   {
+    "ifade": "Genetik çeşitlilik türün değişen koşullara uyum şansını artırır.",
+    "dogru": true,
+    "aciklama": "Farklı özellikler avantaj sağlar."
+   },
+   {
+    "ifade": "Bir türün yok olması diğerlerini etkileyebilir.",
+    "dogru": true,
+    "aciklama": "Canlılar birbirine bağlıdır."
+   },
+   {
+    "ifade": "Aşırı avlanma bir tehdittir.",
+    "dogru": true,
+    "aciklama": "Tür sayısı azalır."
+   },
+   {
+    "ifade": "Akvaryum canlılarını göle bırakmak yararlıdır.",
+    "dogru": false,
+    "aciklama": "İstilacı olabilir."
+   },
+   {
+    "ifade": "Araştırmada verinin kaynağı belirtilmelidir.",
+    "dogru": true,
+    "aciklama": "Bilim etiği gereğidir."
+   }
+  ],
+  "eslestirme": [
+   {
+    "sol": "Genetik çeşitlilik",
+    "sag": "Tür içi farklılık"
+   },
+   {
+    "sol": "Tür çeşitliliği",
+    "sag": "Farklı türlerin zenginliği"
+   },
+   {
+    "sol": "Ekosistem çeşitliliği",
+    "sag": "Farklı yaşam ortamları"
+   },
+   {
+    "sol": "Endemik",
+    "sag": "Bir bölgeye özgü"
+   },
+   {
+    "sol": "İstilacı",
+    "sag": "Yerli türlere zarar veren yabancı"
+   },
+   {
+    "sol": "Gen bankası",
+    "sag": "Kalıtsal materyali saklar"
+   }
+  ],
+  "acikUclu": [
+   {
+    "soru": "Biyoçeşitlilik insanlar için neden önemlidir? İki örnek ver.",
+    "ornek": "Besin ve ilaç kaynağıdır; ayrıca tozlaşma, temiz su ve hava gibi ekosistem hizmetlerini destekler."
+   },
+   {
+    "soru": "Yaşadığın çevrede biyoçeşitliliği korumak için ne yapabilirsin?",
+    "ornek": "Çöp atmam, doğadan bitki ve hayvan toplamam, su ve enerji tasarrufu yaparım, çevremdekileri bilgilendiririm."
+   }
+  ]
+ }
+}

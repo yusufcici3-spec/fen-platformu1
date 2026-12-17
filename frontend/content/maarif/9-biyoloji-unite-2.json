@@ -1,0 +1,945 @@
+{
+ "classLevel": 9,
+ "subject": "Biyoloji",
+ "code": "9.2",
+ "title": "Organizasyon",
+ "slug": "organizasyon",
+ "description": "Hücrenin yapısı ve madde geçişleri, difüzyon-ozmoz deneyi, canlıların sınıflandırılması, üç domain sistemi ve biyoçeşitlilik.",
+ "source": "T.C. Millî Eğitim Bakanlığı, Türkiye Yüzyılı Maarif Modeli 9. sınıf Biyoloji Dersi Öğretim Programı, 2. tema: Organizasyon",
+ "topics": [
+  {
+   "slug": "hucrenin-yapisi",
+   "title": "Hücrenin Yapısı ve Organeller",
+   "summary": "Zar, sitoplazma, çekirdek ve organeller bir ekip gibi nasıl çalışır?",
+   "outcome": {
+    "code": "BİY.9.2.1",
+    "description": "Hücre alt birimlerini ve bu birimlerin işlevleri arasındaki ilişkileri çözümleyebilme",
+    "details": [
+     "Hücre alt birimlerini ve görevlerini belirler.",
+     "Alt birimler arasındaki bütüncül ilişkileri belirler."
+    ]
+   },
+   "skills": [
+    "Çözümleme"
+   ],
+   "sections": [
+    {
+     "type": "DAILY_LIFE",
+     "title": "🏭 Küçük bir fabrika",
+     "bodyHtml": "<p>Bir fabrikada yönetim, enerji santrali, üretim bandı, paketleme ve geri dönüşüm birimleri vardır. Hücre de böyle iş bölümü yapan bir sistemdir.</p>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "🔬 Prokaryot ve ökaryot",
+     "bodyHtml": "<div style='overflow-x:auto'><table style='width:100%;border-collapse:collapse;font-size:13px'><thead><tr><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>Özellik</th><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>Prokaryot</th><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>Ökaryot</th></tr></thead><tbody><tr><td style='border:1px solid #cbd5e1;padding:6px'>Zarlı çekirdek</td><td style='border:1px solid #cbd5e1;padding:6px'>Yok</td><td style='border:1px solid #cbd5e1;padding:6px'>Var</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Zarlı organel</td><td style='border:1px solid #cbd5e1;padding:6px'>Yok</td><td style='border:1px solid #cbd5e1;padding:6px'>Var</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Ribozom</td><td style='border:1px solid #cbd5e1;padding:6px'>Var</td><td style='border:1px solid #cbd5e1;padding:6px'>Var</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Hücre zarı ve DNA</td><td style='border:1px solid #cbd5e1;padding:6px'>Var</td><td style='border:1px solid #cbd5e1;padding:6px'>Var</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Örnek</td><td style='border:1px solid #cbd5e1;padding:6px'>Bakteri, arke</td><td style='border:1px solid #cbd5e1;padding:6px'>Protist, mantar, bitki, hayvan</td></tr></tbody></table></div>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "🧫 Hücrenin bölümleri",
+     "bodyHtml": "<figure style='margin:18px auto;max-width:540px;background:#f8fafc;border:1px solid #cbd5e1;border-radius:16px;padding:10px'><svg viewBox='0 0 340 222' width='100%' role='img' aria-label='Hayvan hücresi ve organelleri' xmlns='http://www.w3.org/2000/svg' font-family='system-ui,sans-serif'><ellipse cx='170' cy='115' rx='158' ry='102' fill='#ecfdf5' stroke='#15803d' stroke-width='4'/><circle cx='140' cy='110' r='38' fill='#c4b5fd' stroke='#6d28d9' stroke-width='2'/><circle cx='150' cy='100' r='9' fill='#7c3aed'/><text x='140' y='128' text-anchor='middle' font-size='10' font-weight='700' fill='#0f172a'>Çekirdek</text><ellipse cx='245' cy='78' rx='30' ry='15' fill='#fdba74' stroke='#c2410c' stroke-width='2'/><path d='M222 78l8-7 8 12 8-12 8 12 8-7' fill='none' stroke='#c2410c'/><text x='245' y='106' text-anchor='middle' font-size='10' font-weight='700' fill='#0f172a'>Mitokondri</text><path d='M200 130q30-14 60 0M205 140q28-13 52 0M210 150q22-11 42 0' fill='none' stroke='#0284c7' stroke-width='5'/><text x='232' y='170' text-anchor='middle' font-size='10' font-weight='700' fill='#0f172a'>Golgi</text><path d='M85 80q-20 30 0 62M70 76q-24 35 0 70' fill='none' stroke='#be185d' stroke-width='4'/><text x='62' y='164' text-anchor='middle' font-size='9' font-weight='700' fill='#0f172a'>Endoplazmik retikulum</text><circle cx='105' cy='50' r='11' fill='#fca5a5' stroke='#b91c1c'/><text x='105' y='36' text-anchor='middle' font-size='9' font-weight='700' fill='#0f172a'>Lizozom</text><circle cx='170' cy='185' r='15' fill='#bae6fd' stroke='#0369a1'/><text x='170' y='210' text-anchor='middle' font-size='9' font-weight='700' fill='#0f172a'>Koful</text><circle cx='190' cy='55' r='3' fill='#334155'/><circle cx='200' cy='62' r='3' fill='#334155'/><circle cx='182' cy='66' r='3' fill='#334155'/><circle cx='112' cy='172' r='3' fill='#334155'/><circle cx='122' cy='180' r='3' fill='#334155'/><text x='194' y='45' text-anchor='middle' font-size='9' font-weight='700' fill='#0f172a'>Ribozom</text></svg></figure><p>Üç temel bölüm: <strong>hücre zarı</strong>, <strong>sitoplazma</strong> ve <strong>çekirdek</strong>.</p>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "🚪 Hücre zarı",
+     "bodyHtml": "<p>Fosfolipit çift tabakası, proteinler ve karbonhidratlardan oluşur. Canlı, esnek ve <strong>seçici geçirgendir</strong>. Bu yapı <strong>akıcı mozaik zar modeli</strong> ile açıklanır. Bir gümrük kapısı gibi giriş çıkışı denetler.</p>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "⚙️ Organeller ve sitoplazmik yapılar",
+     "bodyHtml": "<div style='overflow-x:auto'><table style='width:100%;border-collapse:collapse;font-size:13px'><thead><tr><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>Yapı</th><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>Görevi</th><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>Benzetme</th></tr></thead><tbody><tr><td style='border:1px solid #cbd5e1;padding:6px'>Ribozom (zarsız)</td><td style='border:1px solid #cbd5e1;padding:6px'>Protein sentezi</td><td style='border:1px solid #cbd5e1;padding:6px'>Üretim tezgâhı</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Endoplazmik retikulum</td><td style='border:1px solid #cbd5e1;padding:6px'>Madde taşıma; granüllüde protein, granülsüzde lipit sentezi</td><td style='border:1px solid #cbd5e1;padding:6px'>Taşıma bandı</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Golgi cisimciği</td><td style='border:1px solid #cbd5e1;padding:6px'>Maddeleri düzenler, paketler, salgılar</td><td style='border:1px solid #cbd5e1;padding:6px'>Kargo merkezi</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Lizozom</td><td style='border:1px solid #cbd5e1;padding:6px'>Hücre içi sindirim</td><td style='border:1px solid #cbd5e1;padding:6px'>Geri dönüşüm</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Mitokondri</td><td style='border:1px solid #cbd5e1;padding:6px'>Oksijenli solunumla ATP üretimi</td><td style='border:1px solid #cbd5e1;padding:6px'>Elektrik santrali</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Kloroplast</td><td style='border:1px solid #cbd5e1;padding:6px'>Fotosentez</td><td style='border:1px solid #cbd5e1;padding:6px'>Güneş paneli</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Koful</td><td style='border:1px solid #cbd5e1;padding:6px'>Depolama</td><td style='border:1px solid #cbd5e1;padding:6px'>Depo</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Peroksizom</td><td style='border:1px solid #cbd5e1;padding:6px'>Zararlı hidrojen peroksiti parçalama</td><td style='border:1px solid #cbd5e1;padding:6px'>Arıtma</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Sentrozom (zarsız)</td><td style='border:1px solid #cbd5e1;padding:6px'>Hayvan hücresi bölünmesinde görev</td><td style='border:1px solid #cbd5e1;padding:6px'>Organizatör</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Hücre iskeleti (mikrotübül)</td><td style='border:1px solid #cbd5e1;padding:6px'>Şekil, destek ve hareket</td><td style='border:1px solid #cbd5e1;padding:6px'>Çelik iskelet</td></tr></tbody></table></div>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "🧬 Çekirdek",
+     "bodyHtml": "<p>Çekirdek zarı, çekirdek sıvısı, çekirdekçik ve kromatinden oluşur. DNA'yı taşır, yönetim ve kalıtımda görevlidir.</p>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "🤝 Birlikte çalışma: bir salgı proteini",
+     "bodyHtml": "<figure style='margin:18px auto;max-width:540px;background:#f8fafc;border:1px solid #cbd5e1;border-radius:16px;padding:10px'><svg viewBox='0 0 340 260' width='100%' role='img' aria-label='Protein üretim ve salgılama yolu' xmlns='http://www.w3.org/2000/svg' font-family='system-ui,sans-serif'><rect x='50' y='8' width='240' height='34' rx='17' fill='#ecfdf5' stroke='#059669' stroke-width='2'/><text x='170' y='30' text-anchor='middle' font-size='12' font-weight='700' fill='#0f172a'>🧬  Çekirdek: bilgi</text><text x='170' y='57' text-anchor='middle' font-size='11' font-weight='700' fill='#059669'>▼</text><rect x='50' y='60' width='240' height='34' rx='17' fill='#ecfdf5' stroke='#059669' stroke-width='2'/><text x='170' y='82' text-anchor='middle' font-size='12' font-weight='700' fill='#0f172a'>🔩  Ribozom: sentez</text><text x='170' y='109' text-anchor='middle' font-size='11' font-weight='700' fill='#059669'>▼</text><rect x='50' y='112' width='240' height='34' rx='17' fill='#ecfdf5' stroke='#059669' stroke-width='2'/><text x='170' y='134' text-anchor='middle' font-size='12' font-weight='700' fill='#0f172a'>🚚  Granüllü ER: taşıma</text><text x='170' y='161' text-anchor='middle' font-size='11' font-weight='700' fill='#059669'>▼</text><rect x='50' y='164' width='240' height='34' rx='17' fill='#ecfdf5' stroke='#059669' stroke-width='2'/><text x='170' y='186' text-anchor='middle' font-size='12' font-weight='700' fill='#0f172a'>📦  Golgi: paketleme</text><text x='170' y='213' text-anchor='middle' font-size='11' font-weight='700' fill='#059669'>▼</text><rect x='50' y='216' width='240' height='34' rx='17' fill='#ecfdf5' stroke='#059669' stroke-width='2'/><text x='170' y='238' text-anchor='middle' font-size='12' font-weight='700' fill='#0f172a'>📤  Koful ile hücre dışına</text></svg></figure><p>Bu süreçte gereken enerjiyi mitokondri sağlar.</p>"
+    },
+    {
+     "type": "IMPORTANT_INFO",
+     "title": "🌿 Bitki ve hayvan hücresi",
+     "bodyHtml": "<div style='overflow-x:auto'><table style='width:100%;border-collapse:collapse;font-size:13px'><thead><tr><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'></th><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>Bitki</th><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>Hayvan</th></tr></thead><tbody><tr><td style='border:1px solid #cbd5e1;padding:6px'>Hücre duvarı</td><td style='border:1px solid #cbd5e1;padding:6px'>Var (selüloz)</td><td style='border:1px solid #cbd5e1;padding:6px'>Yok</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Kloroplast</td><td style='border:1px solid #cbd5e1;padding:6px'>Var (yeşil kısımlarda)</td><td style='border:1px solid #cbd5e1;padding:6px'>Yok</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Koful</td><td style='border:1px solid #cbd5e1;padding:6px'>Büyük, az sayıda</td><td style='border:1px solid #cbd5e1;padding:6px'>Küçük</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Sentrozom</td><td style='border:1px solid #cbd5e1;padding:6px'>Gelişmiş bitkilerde yok</td><td style='border:1px solid #cbd5e1;padding:6px'>Var</td></tr></tbody></table></div>"
+    }
+   ],
+   "glossary": [
+    {
+     "term": "Organel",
+     "definition": "Hücrede belirli görevi olan yapı."
+    },
+    {
+     "term": "Seçici geçirgen",
+     "definition": "Bazı maddeleri geçirip bazılarını geçirmeyen."
+    },
+    {
+     "term": "Sitoplazma",
+     "definition": "Zar ile çekirdek arasını dolduran kısım."
+    },
+    {
+     "term": "Kromatin",
+     "definition": "DNA ve proteinlerden oluşan yapı."
+    }
+   ],
+   "activity": {
+    "title": "Hücre modeli",
+    "materials": "Karton, oyun hamuru, etiketler",
+    "steps": "Bir hücre modeli yap. Her organelin yanına görevini ve benzetmesini yaz; bir proteinin yolculuğunu oklarla göster.",
+    "safetyNotes": "Kesici araçları dikkatli kullan."
+   },
+   "quiz": [
+    {
+     "body": "Protein sentezi hangi yapıda gerçekleşir?",
+     "options": [
+      "Lizozom",
+      "Ribozom",
+      "Golgi cisimciği",
+      "Koful"
+     ],
+     "answer": 1,
+     "explanation": "Ribozom protein sentezler.",
+     "difficulty": "EASY"
+    },
+    {
+     "body": "Oksijenli solunumla ATP üreten organel hangisidir?",
+     "options": [
+      "Mitokondri",
+      "Kloroplast",
+      "Ribozom",
+      "Sentrozom"
+     ],
+     "answer": 0,
+     "explanation": "Mitokondri enerji santralidir.",
+     "difficulty": "EASY"
+    },
+    {
+     "body": "Maddeleri paketleyip salgılayan organel hangisidir?",
+     "options": [
+      "Lizozom",
+      "Peroksizom",
+      "Ribozom",
+      "Golgi cisimciği"
+     ],
+     "answer": 3,
+     "explanation": "Golgi paketleme ve salgılamada görevlidir.",
+     "difficulty": "EASY"
+    },
+    {
+     "body": "Hem prokaryot hem ökaryot hücrede bulunan yapı hangisidir?",
+     "options": [
+      "Mitokondri",
+      "Zarlı çekirdek",
+      "Ribozom",
+      "Golgi"
+     ],
+     "answer": 2,
+     "explanation": "Ribozom zarsızdır ve tüm hücrelerde bulunur.",
+     "difficulty": "MEDIUM"
+    },
+    {
+     "body": "Salgı yapan bir hücrede hangi organelin çok gelişmiş olması beklenir?",
+     "options": [
+      "Sentrozom",
+      "Golgi cisimciği",
+      "Kloroplast",
+      "Hücre duvarı"
+     ],
+     "answer": 1,
+     "explanation": "Salgı maddeleri Golgi'de paketlenir.",
+     "difficulty": "MEDIUM"
+    },
+    {
+     "body": "Lizozom enzimleri görev yapamazsa hücrede ne olması beklenir?",
+     "options": [
+      "Protein sentezinin artması",
+      "Fotosentezin durması",
+      "DNA'nın yok olması",
+      "Sindirilemeyen atıkların birikmesi"
+     ],
+     "answer": 3,
+     "explanation": "Lizozom hücre içi sindirim yapar.",
+     "difficulty": "HARD"
+    }
+   ],
+   "links": []
+  },
+  {
+   "slug": "madde-gecisleri",
+   "title": "Hücre Zarından Madde Geçişleri",
+   "summary": "Pasif taşıma, aktif taşıma, endositoz ve ekzositoz.",
+   "outcome": {
+    "code": "BİY.9.2.2",
+    "description": "Hücre zarından madde geçişlerini sınıflandırabilme",
+    "details": [
+     "Madde geçişlerine ilişkin nitelikleri belirler.",
+     "Niteliklerine göre ayrıştırır.",
+     "Gruplandırır.",
+     "Yöntemleri adlandırır."
+    ]
+   },
+   "skills": [
+    "Sınıflandırma"
+   ],
+   "sections": [
+    {
+     "type": "DAILY_LIFE",
+     "title": "🌸 Kokunun yolculuğu",
+     "bodyHtml": "<p>Odanın bir köşesine sıkılan parfümün kokusu neden her yere yayılır? Tanecikler sürekli hareket eder.</p>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "🧱 Zarın yapısı",
+     "bodyHtml": "<figure style='margin:18px auto;max-width:540px;background:#f8fafc;border:1px solid #cbd5e1;border-radius:16px;padding:10px'><svg viewBox='0 0 340 162' width='100%' role='img' aria-label='Hücre zarı modeli' xmlns='http://www.w3.org/2000/svg' font-family='system-ui,sans-serif'><circle cx='20' cy='52' r='7' fill='#f59e0b'/><path d='M17 58v20M23 58v20' stroke='#b45309' stroke-width='1.5' fill='none'/><circle cx='20' cy='118' r='7' fill='#f59e0b'/><path d='M17 112v-20M23 112v-20' stroke='#b45309' stroke-width='1.5' fill='none'/><circle cx='37' cy='52' r='7' fill='#f59e0b'/><path d='M34 58v20M40 58v20' stroke='#b45309' stroke-width='1.5' fill='none'/><circle cx='37' cy='118' r='7' fill='#f59e0b'/><path d='M34 112v-20M40 112v-20' stroke='#b45309' stroke-width='1.5' fill='none'/><circle cx='54' cy='52' r='7' fill='#f59e0b'/><path d='M51 58v20M57 58v20' stroke='#b45309' stroke-width='1.5' fill='none'/><circle cx='54' cy='118' r='7' fill='#f59e0b'/><path d='M51 112v-20M57 112v-20' stroke='#b45309' stroke-width='1.5' fill='none'/><circle cx='71' cy='52' r='7' fill='#f59e0b'/><path d='M68 58v20M74 58v20' stroke='#b45309' stroke-width='1.5' fill='none'/><circle cx='71' cy='118' r='7' fill='#f59e0b'/><path d='M68 112v-20M74 112v-20' stroke='#b45309' stroke-width='1.5' fill='none'/><circle cx='88' cy='52' r='7' fill='#f59e0b'/><path d='M85 58v20M91 58v20' stroke='#b45309' stroke-width='1.5' fill='none'/><circle cx='88' cy='118' r='7' fill='#f59e0b'/><path d='M85 112v-20M91 112v-20' stroke='#b45309' stroke-width='1.5' fill='none'/><circle cx='105' cy='52' r='7' fill='#f59e0b'/><path d='M102 58v20M108 58v20' stroke='#b45309' stroke-width='1.5' fill='none'/><circle cx='105' cy='118' r='7' fill='#f59e0b'/><path d='M102 112v-20M108 112v-20' stroke='#b45309' stroke-width='1.5' fill='none'/><circle cx='122' cy='52' r='7' fill='#f59e0b'/><path d='M119 58v20M125 58v20' stroke='#b45309' stroke-width='1.5' fill='none'/><circle cx='122' cy='118' r='7' fill='#f59e0b'/><path d='M119 112v-20M125 112v-20' stroke='#b45309' stroke-width='1.5' fill='none'/><circle cx='207' cy='52' r='7' fill='#f59e0b'/><path d='M204 58v20M210 58v20' stroke='#b45309' stroke-width='1.5' fill='none'/><circle cx='207' cy='118' r='7' fill='#f59e0b'/><path d='M204 112v-20M210 112v-20' stroke='#b45309' stroke-width='1.5' fill='none'/><circle cx='224' cy='52' r='7' fill='#f59e0b'/><path d='M221 58v20M227 58v20' stroke='#b45309' stroke-width='1.5' fill='none'/><circle cx='224' cy='118' r='7' fill='#f59e0b'/><path d='M221 112v-20M227 112v-20' stroke='#b45309' stroke-width='1.5' fill='none'/><circle cx='241' cy='52' r='7' fill='#f59e0b'/><path d='M238 58v20M244 58v20' stroke='#b45309' stroke-width='1.5' fill='none'/><circle cx='241' cy='118' r='7' fill='#f59e0b'/><path d='M238 112v-20M244 112v-20' stroke='#b45309' stroke-width='1.5' fill='none'/><circle cx='258' cy='52' r='7' fill='#f59e0b'/><path d='M255 58v20M261 58v20' stroke='#b45309' stroke-width='1.5' fill='none'/><circle cx='258' cy='118' r='7' fill='#f59e0b'/><path d='M255 112v-20M261 112v-20' stroke='#b45309' stroke-width='1.5' fill='none'/><circle cx='275' cy='52' r='7' fill='#f59e0b'/><path d='M272 58v20M278 58v20' stroke='#b45309' stroke-width='1.5' fill='none'/><circle cx='275' cy='118' r='7' fill='#f59e0b'/><path d='M272 112v-20M278 112v-20' stroke='#b45309' stroke-width='1.5' fill='none'/><circle cx='292' cy='52' r='7' fill='#f59e0b'/><path d='M289 58v20M295 58v20' stroke='#b45309' stroke-width='1.5' fill='none'/><circle cx='292' cy='118' r='7' fill='#f59e0b'/><path d='M289 112v-20M295 112v-20' stroke='#b45309' stroke-width='1.5' fill='none'/><circle cx='309' cy='52' r='7' fill='#f59e0b'/><path d='M306 58v20M312 58v20' stroke='#b45309' stroke-width='1.5' fill='none'/><circle cx='309' cy='118' r='7' fill='#f59e0b'/><path d='M306 112v-20M312 112v-20' stroke='#b45309' stroke-width='1.5' fill='none'/><circle cx='326' cy='52' r='7' fill='#f59e0b'/><path d='M323 58v20M329 58v20' stroke='#b45309' stroke-width='1.5' fill='none'/><circle cx='326' cy='118' r='7' fill='#f59e0b'/><path d='M323 112v-20M329 112v-20' stroke='#b45309' stroke-width='1.5' fill='none'/><rect x='140' y='42' width='55' height='86' rx='18' fill='#a78bfa' stroke='#6d28d9' stroke-width='2'/><rect x='162' y='48' width='11' height='74' rx='5' fill='#f8fafc'/><text x='168' y='148' text-anchor='middle' font-size='10' font-weight='700' fill='#0f172a'>Protein</text><text x='170' y='24' text-anchor='middle' font-size='10' font-weight='700' fill='#0f172a'>Hücre dışı</text><text x='70' y='148' text-anchor='middle' font-size='10' font-weight='700' fill='#0f172a'>Fosfolipit tabakası</text><text x='285' y='148' text-anchor='middle' font-size='10' font-weight='700' fill='#0f172a'>Hücre içi</text></svg></figure><p>Küçük ve yüksüz moleküller ile yağda çözünenler fosfolipit tabakadan daha kolay geçer. İyonlar ve bazı moleküller proteinlere ihtiyaç duyar.</p>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "🗂️ Geçiş çeşitleri",
+     "bodyHtml": "<figure style='margin:18px auto;max-width:540px;background:#f8fafc;border:1px solid #cbd5e1;border-radius:16px;padding:10px'><svg viewBox='0 0 340 156' width='100%' role='img' aria-label='Madde geçişlerinin sınıflandırılması' xmlns='http://www.w3.org/2000/svg' font-family='system-ui,sans-serif'><rect x='50' y='8' width='240' height='34' rx='17' fill='#ecfdf5' stroke='#059669' stroke-width='2'/><text x='170' y='30' text-anchor='middle' font-size='12' font-weight='700' fill='#0f172a'>⬇️  Pasif taşıma: ATP harcanmaz</text><text x='170' y='57' text-anchor='middle' font-size='11' font-weight='700' fill='#059669'>▼</text><rect x='50' y='60' width='240' height='34' rx='17' fill='#ecfdf5' stroke='#059669' stroke-width='2'/><text x='170' y='82' text-anchor='middle' font-size='12' font-weight='700' fill='#0f172a'>⬆️  Aktif taşıma: ATP harcanır</text><text x='170' y='109' text-anchor='middle' font-size='11' font-weight='700' fill='#059669'>▼</text><rect x='50' y='112' width='240' height='34' rx='17' fill='#ecfdf5' stroke='#059669' stroke-width='2'/><text x='170' y='134' text-anchor='middle' font-size='12' font-weight='700' fill='#0f172a'>🫧  Endo/ekzositoz: ATP harcanır</text></svg></figure>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "🌊 Pasif taşıma",
+     "bodyHtml": "<div style='overflow-x:auto'><table style='width:100%;border-collapse:collapse;font-size:13px'><thead><tr><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>Çeşit</th><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>Ne geçer?</th><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>Protein</th></tr></thead><tbody><tr><td style='border:1px solid #cbd5e1;padding:6px'>Basit difüzyon</td><td style='border:1px solid #cbd5e1;padding:6px'>O₂, CO₂, yağda çözünenler</td><td style='border:1px solid #cbd5e1;padding:6px'>Gerekmez</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Kolaylaştırılmış difüzyon</td><td style='border:1px solid #cbd5e1;padding:6px'>Glikoz, amino asit, iyonlar</td><td style='border:1px solid #cbd5e1;padding:6px'>Gerekir</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Ozmoz</td><td style='border:1px solid #cbd5e1;padding:6px'>Su</td><td style='border:1px solid #cbd5e1;padding:6px'>Kanal proteinleri (akuaporin) kolaylaştırabilir</td></tr></tbody></table></div><p>Difüzyon, maddenin <strong>çok yoğun ortamdan az yoğun ortama</strong> yayılmasıdır.</p>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "💧 Ozmoz ve ortamlar",
+     "bodyHtml": "<div style='overflow-x:auto'><table style='width:100%;border-collapse:collapse;font-size:13px'><thead><tr><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>Ortam</th><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>Hayvan hücresi</th><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>Bitki hücresi</th></tr></thead><tbody><tr><td style='border:1px solid #cbd5e1;padding:6px'>Hipotonik (az çözünen)</td><td style='border:1px solid #cbd5e1;padding:6px'>Su alır, şişer, patlayabilir (hemoliz)</td><td style='border:1px solid #cbd5e1;padding:6px'>Su alır, gerginleşir (turgor)</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>İzotonik</td><td style='border:1px solid #cbd5e1;padding:6px'>Net değişim olmaz</td><td style='border:1px solid #cbd5e1;padding:6px'>Net değişim olmaz</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Hipertonik (çok çözünen)</td><td style='border:1px solid #cbd5e1;padding:6px'>Su kaybeder, büzülür</td><td style='border:1px solid #cbd5e1;padding:6px'>Su kaybeder, zar duvardan ayrılır (plazmoliz)</td></tr></tbody></table></div>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "💪 Aktif taşıma",
+     "bodyHtml": "<p>Maddeler <strong>az yoğundan çok yoğuna</strong>, taşıyıcı proteinler ve ATP ile taşınır. Yalnız canlı hücrede görülür. Örnek: sodyum-potasyum pompası.</p>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "📦 Büyük maddeler",
+     "bodyHtml": "<div style='overflow-x:auto'><table style='width:100%;border-collapse:collapse;font-size:13px'><thead><tr><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>Olay</th><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>Yön</th><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>Örnek</th></tr></thead><tbody><tr><td style='border:1px solid #cbd5e1;padding:6px'>Fagositoz (endositoz)</td><td style='border:1px solid #cbd5e1;padding:6px'>İçeri, katı madde</td><td style='border:1px solid #cbd5e1;padding:6px'>Akyuvarın bakteriyi alması</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Pinositoz (endositoz)</td><td style='border:1px solid #cbd5e1;padding:6px'>İçeri, sıvı</td><td style='border:1px solid #cbd5e1;padding:6px'>Sıvı damlacıklarının alınması</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Ekzositoz</td><td style='border:1px solid #cbd5e1;padding:6px'>Dışarı</td><td style='border:1px solid #cbd5e1;padding:6px'>Hormon ve enzim salgılanması</td></tr></tbody></table></div>"
+    },
+    {
+     "type": "IMPORTANT_INFO",
+     "title": "⚠️ Unutma",
+     "bodyHtml": "<p>Endositoz ve ekzositozda maddeler zardan doğrudan geçmez; zar <strong>kesecik</strong> oluşturur ya da kesecikle birleşir.</p>"
+    }
+   ],
+   "glossary": [
+    {
+     "term": "Difüzyon",
+     "definition": "Maddenin çok yoğundan az yoğuna yayılması."
+    },
+    {
+     "term": "Ozmoz",
+     "definition": "Suyun seçici geçirgen zardan geçişi."
+    },
+    {
+     "term": "Aktif taşıma",
+     "definition": "ATP harcayarak az yoğundan çoğa taşıma."
+    },
+    {
+     "term": "Endositoz",
+     "definition": "Büyük maddelerin kesecikle içeri alınması."
+    },
+    {
+     "term": "Ekzositoz",
+     "definition": "Maddelerin kesecikle dışarı atılması."
+    }
+   ],
+   "activity": {
+    "title": "Geçiş kartları",
+    "materials": "Kartonlar, kalem",
+    "steps": "Her kartın bir yüzüne bir örnek olay, diğer yüzüne geçiş çeşidini yaz. Kartları ATP harcanıp harcanmadığına göre iki gruba ayır.",
+    "safetyNotes": "Kart kenarlarını dikkatli kes."
+   },
+   "quiz": [
+    {
+     "body": "Aşağıdakilerden hangisinde ATP harcanır?",
+     "options": [
+      "Basit difüzyon",
+      "Aktif taşıma",
+      "Ozmoz",
+      "Kolaylaştırılmış difüzyon"
+     ],
+     "answer": 1,
+     "explanation": "Aktif taşıma enerji gerektirir.",
+     "difficulty": "EASY"
+    },
+    {
+     "body": "Akciğerde oksijenin kana geçişi hangi olaydır?",
+     "options": [
+      "Aktif taşıma",
+      "Ekzositoz",
+      "Basit difüzyon",
+      "Fagositoz"
+     ],
+     "answer": 2,
+     "explanation": "O₂ yoğunluk farkıyla geçer.",
+     "difficulty": "EASY"
+    },
+    {
+     "body": "Akyuvarın bir bakteriyi içine alması nedir?",
+     "options": [
+      "Fagositoz",
+      "Ozmoz",
+      "Ekzositoz",
+      "Difüzyon"
+     ],
+     "answer": 0,
+     "explanation": "Katı büyük parçacığın alınmasıdır.",
+     "difficulty": "EASY"
+    },
+    {
+     "body": "Tuzlu suya konan salatalık dilimi neden yumuşar?",
+     "options": [
+      "Hücreleri su alır",
+      "Tuz ATP üretir",
+      "Hücre duvarı erir",
+      "Hücreleri su kaybeder"
+     ],
+     "answer": 3,
+     "explanation": "Dış ortam hipertoniktir.",
+     "difficulty": "MEDIUM"
+    },
+    {
+     "body": "Saf suya konan alyuvar için hangisi beklenir?",
+     "options": [
+      "Büzülür",
+      "Plazmoliz olur",
+      "Hiç değişmez",
+      "Su alıp patlayabilir"
+     ],
+     "answer": 3,
+     "explanation": "Alyuvarın hücre duvarı yoktur.",
+     "difficulty": "MEDIUM"
+    },
+    {
+     "body": "Kök hücreleri, topraktan daha yoğun olmasına rağmen mineral alıyorsa hangi yol kullanılır?",
+     "options": [
+      "Basit difüzyon",
+      "Aktif taşıma",
+      "Ozmoz",
+      "Pinositoz"
+     ],
+     "answer": 1,
+     "explanation": "Az yoğundan çoğa iyon taşımak enerji ister.",
+     "difficulty": "HARD"
+    }
+   ],
+   "links": []
+  },
+  {
+   "slug": "difuzyon-ve-ozmoz-deneyi",
+   "title": "Deney: Difüzyon ve Ozmoz",
+   "summary": "Patatesle ozmozu ölç, mürekkeple difüzyonu izle.",
+   "outcome": {
+    "code": "BİY.9.2.3",
+    "description": "Küçük moleküllerin hücre zarından pasif geçişi ile ilgili deney yapabilme",
+    "details": [
+     "Difüzyon ve ozmoz olaylarına ilişkin deney tasarlar.",
+     "Ölçme ve veri analizi yaparak günlük hayattaki etkilerini açıklar."
+    ]
+   },
+   "skills": [
+    "Deney yapma"
+   ],
+   "sections": [
+    {
+     "type": "DAILY_LIFE",
+     "title": "🫖 Demlenen çay",
+     "bodyHtml": "<p>Poşet çayı sıcak suya koyunca renk yavaş yavaş yayılır. Bu, difüzyonun gözle görülen hâlidir.</p>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "🧪 Deney 1: Difüzyon ve sıcaklık",
+     "bodyHtml": "<p>Biri soğuk, biri sıcak su dolu iki bardağa birer damla mürekkep damlat. Karıştırmadan, rengin tamamen yayılma süresini ölç.</p><div style='overflow-x:auto'><table style='width:100%;border-collapse:collapse;font-size:13px'><thead><tr><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>Bardak</th><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>Beklenen sonuç</th></tr></thead><tbody><tr><td style='border:1px solid #cbd5e1;padding:6px'>Soğuk su</td><td style='border:1px solid #cbd5e1;padding:6px'>Yavaş yayılır</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Sıcak su</td><td style='border:1px solid #cbd5e1;padding:6px'>Hızlı yayılır</td></tr></tbody></table></div>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "🥔 Deney 2: Patateste ozmoz",
+     "bodyHtml": "<figure style='margin:18px auto;max-width:540px;background:#f8fafc;border:1px solid #cbd5e1;border-radius:16px;padding:10px'><svg viewBox='0 0 340 152' width='100%' role='img' aria-label='Patates parçalarının farklı çözeltilerdeki durumu' xmlns='http://www.w3.org/2000/svg' font-family='system-ui,sans-serif'><rect x='20' y='45' width='84' height='65' fill='#bae6fd'/><path d='M20 20v90h84V20' fill='none' stroke='#334155' stroke-width='2'/><ellipse cx='62' cy='82' rx='16' ry='24' fill='#fde68a' stroke='#a16207' stroke-width='2'/><text x='62' y='128' text-anchor='middle' font-size='10' font-weight='700' fill='#0f172a'>Saf su</text><text x='62' y='143' text-anchor='middle' font-size='9' font-weight='400' fill='#475569'>kütle artar</text><rect x='128' y='45' width='84' height='65' fill='#bae6fd'/><path d='M128 20v90h84V20' fill='none' stroke='#334155' stroke-width='2'/><ellipse cx='170' cy='82' rx='16' ry='24' fill='#fde68a' stroke='#a16207' stroke-width='2'/><text x='170' y='128' text-anchor='middle' font-size='10' font-weight='700' fill='#0f172a'>Az tuzlu su</text><text x='170' y='143' text-anchor='middle' font-size='9' font-weight='400' fill='#475569'>az değişir</text><rect x='236' y='45' width='84' height='65' fill='#bae6fd'/><path d='M236 20v90h84V20' fill='none' stroke='#334155' stroke-width='2'/><ellipse cx='278' cy='82' rx='16' ry='24' fill='#fde68a' stroke='#a16207' stroke-width='2'/><text x='278' y='128' text-anchor='middle' font-size='10' font-weight='700' fill='#0f172a'>Çok tuzlu su</text><text x='278' y='143' text-anchor='middle' font-size='9' font-weight='400' fill='#475569'>kütle azalır</text></svg></figure><p>Eşit boyutta üç patates parçasını tart, 30 dakika beklet, kurulayıp yeniden tart.</p>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "📊 Veri tablosu",
+     "bodyHtml": "<div style='overflow-x:auto'><table style='width:100%;border-collapse:collapse;font-size:13px'><thead><tr><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>Kap</th><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>İlk kütle</th><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>Son kütle (örnek)</th><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>Yorum</th></tr></thead><tbody><tr><td style='border:1px solid #cbd5e1;padding:6px'>Saf su</td><td style='border:1px solid #cbd5e1;padding:6px'>10,0 g</td><td style='border:1px solid #cbd5e1;padding:6px'>10,8 g</td><td style='border:1px solid #cbd5e1;padding:6px'>Su almış</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Az tuzlu su</td><td style='border:1px solid #cbd5e1;padding:6px'>10,0 g</td><td style='border:1px solid #cbd5e1;padding:6px'>9,9 g</td><td style='border:1px solid #cbd5e1;padding:6px'>Dengeye yakın</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Çok tuzlu su</td><td style='border:1px solid #cbd5e1;padding:6px'>10,0 g</td><td style='border:1px solid #cbd5e1;padding:6px'>8,7 g</td><td style='border:1px solid #cbd5e1;padding:6px'>Su kaybetmiş</td></tr></tbody></table></div><p>Kütle değişimi (%) = (son − ilk) ÷ ilk × 100</p>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "🎛️ Değişkenler",
+     "bodyHtml": "<div style='overflow-x:auto'><table style='width:100%;border-collapse:collapse;font-size:13px'><thead><tr><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>Değişken</th><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>Ozmoz deneyinde</th></tr></thead><tbody><tr><td style='border:1px solid #cbd5e1;padding:6px'>Bağımsız</td><td style='border:1px solid #cbd5e1;padding:6px'>Tuz yoğunluğu</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Bağımlı</td><td style='border:1px solid #cbd5e1;padding:6px'>Patatesin kütle değişimi</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Kontrol edilen</td><td style='border:1px solid #cbd5e1;padding:6px'>Parça boyutu, süre, sıcaklık, sıvı miktarı</td></tr></tbody></table></div>"
+    },
+    {
+     "type": "DAILY_LIFE",
+     "title": "🏠 Günlük hayatta",
+     "bodyHtml": "<ul><li>Turşu ve salamurada besinler su kaybeder, mikroorganizmalar zor çoğalır.</li><li>Solmuş marul suda bekleyince dirileşir.</li><li>Çok gübrelenen toprakta bitki su kaybedebilir.</li><li>Damardan verilen serum, kan hücreleriyle izotonik olmalıdır.</li></ul>"
+    },
+    {
+     "type": "IMPORTANT_INFO",
+     "title": "🦺 Güvenlik ve güvenilirlik",
+     "bodyHtml": "<ul><li>Bıçağı yetişkin gözetiminde kullan.</li><li>Sıcak suya dikkat et.</li><li>Parçaları tartmadan önce aynı şekilde kurula.</li><li>Deneyi tekrarlayıp ortalama al.</li></ul>"
+    }
+   ],
+   "glossary": [
+    {
+     "term": "Hipotonik",
+     "definition": "Çözünen derişimi daha düşük ortam."
+    },
+    {
+     "term": "Hipertonik",
+     "definition": "Çözünen derişimi daha yüksek ortam."
+    },
+    {
+     "term": "İzotonik",
+     "definition": "Derişimi eşit ortam."
+    },
+    {
+     "term": "Plazmoliz",
+     "definition": "Bitki hücresinin su kaybedip zarın duvardan ayrılması."
+    }
+   ],
+   "activity": {
+    "title": "Ozmoz ölçümü",
+    "materials": "Patates, tuz, su, üç bardak, hassas terazi, peçete",
+    "steps": "Üç farklı tuzlulukta çözelti hazırla. Eşit parçaları 30 dakika beklet, kütle değişimini hesapla ve sütun grafiği çiz.",
+    "safetyNotes": "Kesme işlemini yetişkin yapsın; deney malzemesini yeme."
+   },
+   "quiz": [
+    {
+     "body": "Sıcak suda mürekkebin hızlı yayılmasının nedeni nedir?",
+     "options": [
+      "ATP harcanması",
+      "Taneciklerin daha hızlı hareket etmesi",
+      "Mürekkebin canlı olması",
+      "Suyun yoğunlaşması"
+     ],
+     "answer": 1,
+     "explanation": "Sıcaklık tanecik hızını artırır.",
+     "difficulty": "EASY"
+    },
+    {
+     "body": "Patatesin kütlesi saf suda neden artar?",
+     "options": [
+      "Tuz ürettiği için",
+      "Aktif taşımayla nişasta aldığı için",
+      "Hücre sayısı arttığı için",
+      "Ozmozla su aldığı için"
+     ],
+     "answer": 3,
+     "explanation": "Su patates hücrelerine girer.",
+     "difficulty": "MEDIUM"
+    },
+    {
+     "body": "Patates deneyinde bağımsız değişken hangisidir?",
+     "options": [
+      "Kütle değişimi",
+      "Bekleme süresi",
+      "Parça boyutu",
+      "Çözeltinin tuz yoğunluğu"
+     ],
+     "answer": 3,
+     "explanation": "Araştırmacı tuz yoğunluğunu değiştirir.",
+     "difficulty": "EASY"
+    },
+    {
+     "body": "10 g olan parça 9 g olmuşsa kütle değişimi nedir?",
+     "options": [
+      "% 10 azalma",
+      "% 9 azalma",
+      "% 1 azalma",
+      "% 10 artış"
+     ],
+     "answer": 0,
+     "explanation": "(9−10)÷10×100 = −10.",
+     "difficulty": "MEDIUM"
+    },
+    {
+     "body": "Solmuş marulun suda dirileşmesi hangi olayla açıklanır?",
+     "options": [
+      "Ekzositoz",
+      "Fagositoz",
+      "Ozmoz",
+      "Aktif taşıma"
+     ],
+     "answer": 2,
+     "explanation": "Hücreler su alıp gerginleşir.",
+     "difficulty": "EASY"
+    },
+    {
+     "body": "Parça kütlesi hiç değişmiyorsa en uygun yorum hangisidir?",
+     "options": [
+      "Hücreler suya geçirgen değildir",
+      "Çözelti hücre sıvısıyla izotoniktir",
+      "Çözelti saf sudur",
+      "Deney ortamında difüzyon yoktur"
+     ],
+     "answer": 1,
+     "explanation": "Net su geçişi olmaz.",
+     "difficulty": "HARD"
+    }
+   ],
+   "links": []
+  },
+  {
+   "slug": "canlilarin-siniflandirilmasi",
+   "title": "Canlıların Sınıflandırılması",
+   "summary": "Linne, ikili adlandırma ve sınıflandırma basamakları.",
+   "outcome": {
+    "code": "BİY.9.2.4",
+    "description": "Canlıları sınıflandırabilme",
+    "details": [
+     "Sınıflandırmada kullanacağı nitelikleri belirler.",
+     "Canlıları ayrıştırır.",
+     "Gruplandırır.",
+     "Adlandırmaları bilimsel karşılığıyla etiketler."
+    ]
+   },
+   "skills": [
+    "Sınıflandırma"
+   ],
+   "sections": [
+    {
+     "type": "DAILY_LIFE",
+     "title": "📚 Kütüphane gibi",
+     "bodyHtml": "<p>Binlerce kitap rafa rastgele dizilseydi aradığını bulmak çok zor olurdu. Canlıları sınıflandırmak da incelemeyi kolaylaştırır.</p>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "🧭 Temel yaklaşımlar",
+     "bodyHtml": "<div style='overflow-x:auto'><table style='width:100%;border-collapse:collapse;font-size:13px'><thead><tr><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'></th><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>Eski (yapay) sınıflandırma</th><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>Modern (doğal) sınıflandırma</th></tr></thead><tbody><tr><td style='border:1px solid #cbd5e1;padding:6px'>Ölçüt</td><td style='border:1px solid #cbd5e1;padding:6px'>Dış görünüş, yaşadığı yer</td><td style='border:1px solid #cbd5e1;padding:6px'>Akrabalık, hücre yapısı, DNA/RNA benzerliği</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Örnek</td><td style='border:1px solid #cbd5e1;padding:6px'>Uçanlar, yüzenler</td><td style='border:1px solid #cbd5e1;padding:6px'>Kuşlar, memeliler</td></tr></tbody></table></div><p>Yarasa uçar ama kuş değil, <strong>memelidir</strong>.</p>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "✍️ Linne ve ikili adlandırma",
+     "bodyHtml": "<p>Carl Linne'nin yönteminde her tür iki sözcükle adlandırılır: <strong>cins adı + tür tanımlayıcısı</strong>.</p><figure style='margin:18px auto;max-width:540px;background:#f8fafc;border:1px solid #cbd5e1;border-radius:16px;padding:10px'><svg viewBox='0 0 340 208' width='100%' role='img' aria-label='İkili adlandırma kuralları' xmlns='http://www.w3.org/2000/svg' font-family='system-ui,sans-serif'><rect x='10' y='8' width='320' height='42' rx='11' fill='#fff' stroke='#2563eb' stroke-width='2'/><text x='34' y='36' text-anchor='middle' font-size='19' font-weight='400' fill='#0f172a'>🔠</text><text x='60' y='26' text-anchor='start' font-size='12.5' font-weight='700' fill='#0f172a'>Cins adı</text><text x='60' y='42' text-anchor='start' font-size='10.5' font-weight='400' fill='#475569'>Büyük harfle başlar: Canis</text><rect x='10' y='58' width='320' height='42' rx='11' fill='#fff' stroke='#2563eb' stroke-width='2'/><text x='34' y='86' text-anchor='middle' font-size='19' font-weight='400' fill='#0f172a'>🔡</text><text x='60' y='76' text-anchor='start' font-size='12.5' font-weight='700' fill='#0f172a'>Tanımlayıcı ad</text><text x='60' y='92' text-anchor='start' font-size='10.5' font-weight='400' fill='#475569'>Küçük harfle yazılır: lupus</text><rect x='10' y='108' width='320' height='42' rx='11' fill='#fff' stroke='#2563eb' stroke-width='2'/><text x='34' y='136' text-anchor='middle' font-size='19' font-weight='400' fill='#0f172a'>🖋️</text><text x='60' y='126' text-anchor='start' font-size='12.5' font-weight='700' fill='#0f172a'>Yazım</text><text x='60' y='142' text-anchor='start' font-size='10.5' font-weight='400' fill='#475569'>İtalik ya da altı çizili: Canis lupus</text><rect x='10' y='158' width='320' height='42' rx='11' fill='#fff' stroke='#2563eb' stroke-width='2'/><text x='34' y='186' text-anchor='middle' font-size='19' font-weight='400' fill='#0f172a'>🌍</text><text x='60' y='176' text-anchor='start' font-size='12.5' font-weight='700' fill='#0f172a'>Ortak dil</text><text x='60' y='192' text-anchor='start' font-size='10.5' font-weight='400' fill='#475569'>Latince adlar her ülkede aynıdır.</text></svg></figure>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "🪜 Sınıflandırma basamakları",
+     "bodyHtml": "<div style='overflow-x:auto'><table style='width:100%;border-collapse:collapse;font-size:13px'><thead><tr><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>Basamak</th><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>Kedi</th><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>İnsan</th></tr></thead><tbody><tr><td style='border:1px solid #cbd5e1;padding:6px'>Domain</td><td style='border:1px solid #cbd5e1;padding:6px'>Eukarya</td><td style='border:1px solid #cbd5e1;padding:6px'>Eukarya</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Âlem</td><td style='border:1px solid #cbd5e1;padding:6px'>Animalia</td><td style='border:1px solid #cbd5e1;padding:6px'>Animalia</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Şube</td><td style='border:1px solid #cbd5e1;padding:6px'>Chordata</td><td style='border:1px solid #cbd5e1;padding:6px'>Chordata</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Sınıf</td><td style='border:1px solid #cbd5e1;padding:6px'>Mammalia</td><td style='border:1px solid #cbd5e1;padding:6px'>Mammalia</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Takım</td><td style='border:1px solid #cbd5e1;padding:6px'>Carnivora</td><td style='border:1px solid #cbd5e1;padding:6px'>Primates</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Aile</td><td style='border:1px solid #cbd5e1;padding:6px'>Felidae</td><td style='border:1px solid #cbd5e1;padding:6px'>Hominidae</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Cins</td><td style='border:1px solid #cbd5e1;padding:6px'>Felis</td><td style='border:1px solid #cbd5e1;padding:6px'>Homo</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Tür</td><td style='border:1px solid #cbd5e1;padding:6px'>Felis catus</td><td style='border:1px solid #cbd5e1;padding:6px'>Homo sapiens</td></tr></tbody></table></div><p>Domainden türe doğru <strong>birey sayısı ve çeşitlilik azalır, ortak özellik artar</strong>.</p>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "🐅 Tür",
+     "bodyHtml": "<p>Ortak atadan gelen, doğal ortamda çiftleşip <strong>verimli döl</strong> verebilen bireyler topluluğudur. Katır kısır olduğu için at ile eşek ayrı türdür.</p>"
+    },
+    {
+     "type": "IMPORTANT_INFO",
+     "title": "⚠️ Unutma",
+     "bodyHtml": "<p>Aynı cins adını taşıyan canlılar akrabadır; yalnız tanımlayıcı adın aynı olması akrabalık göstermez.</p>"
+    }
+   ],
+   "glossary": [
+    {
+     "term": "Sınıflandırma",
+     "definition": "Canlıları benzerlik ve akrabalıklarına göre gruplama."
+    },
+    {
+     "term": "Tür",
+     "definition": "Verimli döl verebilen bireyler topluluğu."
+    },
+    {
+     "term": "Cins",
+     "definition": "Yakın akraba türlerin oluşturduğu grup."
+    },
+    {
+     "term": "İkili adlandırma",
+     "definition": "Türün iki sözcükle adlandırılması."
+    }
+   ],
+   "activity": {
+    "title": "Kendi anahtarın",
+    "materials": "Sekiz canlı resmi, karton, kalem",
+    "steps": "Canlıları seçtiğin ölçütlere göre ikiye ayırarak dallanmış bir ağaç oluştur. Sonra bilimsel adlarını araştırıp etiketle.",
+    "safetyNotes": "Canlılara zarar vermeden görsellerle çalış."
+   },
+   "quiz": [
+    {
+     "body": "İkili adlandırmayı yaygınlaştıran bilim insanı kimdir?",
+     "options": [
+      "Louis Pasteur",
+      "Robert Hooke",
+      "Alexander Fleming",
+      "Carl Linne"
+     ],
+     "answer": 3,
+     "explanation": "Linne ikili adlandırmayı kullandı.",
+     "difficulty": "EASY"
+    },
+    {
+     "body": "Canis lupus adında 'Canis' neyi belirtir?",
+     "options": [
+      "Cins",
+      "Tür tanımlayıcısı",
+      "Aile",
+      "Şube"
+     ],
+     "answer": 0,
+     "explanation": "İlk sözcük cins adıdır.",
+     "difficulty": "EASY"
+    },
+    {
+     "body": "En çok ortak özellik hangi basamaktaki bireyler arasındadır?",
+     "options": [
+      "Âlem",
+      "Şube",
+      "Tür",
+      "Domain"
+     ],
+     "answer": 2,
+     "explanation": "Aşağı indikçe ortak özellik artar.",
+     "difficulty": "EASY"
+    },
+    {
+     "body": "Hangisi modern sınıflandırmada kullanılan bir ölçüttür?",
+     "options": [
+      "Yalnız renk",
+      "DNA benzerliği",
+      "Yalnız yaşadığı yer",
+      "Yararlı olup olmaması"
+     ],
+     "answer": 1,
+     "explanation": "Akrabalık genetik benzerlikle araştırılır.",
+     "difficulty": "MEDIUM"
+    },
+    {
+     "body": "Felis catus, Felis silvestris ve Panthera leo için hangisi doğrudur?",
+     "options": [
+      "Üçü aynı türdür",
+      "İlk ikisi aynı cinstendir",
+      "Son ikisi aynı cinstendir",
+      "Hiçbiri akraba değildir"
+     ],
+     "answer": 1,
+     "explanation": "Cins adı ilk sözcüktür.",
+     "difficulty": "MEDIUM"
+    },
+    {
+     "body": "Âlemden cinse doğru gidildikçe ne olur?",
+     "options": [
+      "Birey sayısı artar",
+      "Ortak özellik azalır",
+      "Tür sayısı artar",
+      "Birey sayısı azalır, benzerlik artar"
+     ],
+     "answer": 3,
+     "explanation": "Alt basamaklar daha dardır.",
+     "difficulty": "HARD"
+    }
+   ],
+   "links": []
+  },
+  {
+   "slug": "uc-domain-sistemi",
+   "title": "Üç Üst Âlem (Domain) Sistemi",
+   "summary": "Bakteriler, arkeler ve ökaryotlar: protist, bitki, mantar, hayvan.",
+   "outcome": {
+    "code": "BİY.9.2.5",
+    "description": "Üç üst âlem (domain) sisteminde yer alan canlıların özellikleri ile ilgili çıkarım yapabilme",
+    "details": [
+     "Özelliklerle ilgili varsayımda bulunur.",
+     "Örüntüleri listeler.",
+     "Karşılaştırma yapar.",
+     "Önerme sunar.",
+     "Değerlendirme yapar."
+    ]
+   },
+   "skills": [
+    "Bilimsel çıkarım"
+   ],
+   "sections": [
+    {
+     "type": "DAILY_LIFE",
+     "title": "🌋 Kaynar suda yaşam",
+     "bodyHtml": "<p>Bazı canlılar kaynar sıcaklığa yakın su kaynaklarında, bazıları çok tuzlu göllerde yaşayabilir. Bunların çoğu <strong>arkelerdir</strong>.</p>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "🌳 Üç domain",
+     "bodyHtml": "<figure style='margin:18px auto;max-width:540px;background:#f8fafc;border:1px solid #cbd5e1;border-radius:16px;padding:10px'><svg viewBox='0 0 340 228' width='100%' role='img' aria-label='Üç domain sistemi' xmlns='http://www.w3.org/2000/svg' font-family='system-ui,sans-serif'><path d='M170 190V140M170 140H55V70M170 140V70M170 140H285V70' stroke='#475569' stroke-width='3' fill='none'/><rect x='3' y='28' width='104' height='44' rx='10' fill='#fde68a' stroke='#334155'/><text x='55' y='48' text-anchor='middle' font-size='12' font-weight='700' fill='#0f172a'>Bacteria</text><text x='55' y='63' text-anchor='middle' font-size='9.5' font-weight='400' fill='#334155'>prokaryot</text><rect x='118' y='28' width='104' height='44' rx='10' fill='#fecaca' stroke='#334155'/><text x='170' y='48' text-anchor='middle' font-size='12' font-weight='700' fill='#0f172a'>Archaea</text><text x='170' y='63' text-anchor='middle' font-size='9.5' font-weight='400' fill='#334155'>prokaryot</text><rect x='233' y='28' width='104' height='44' rx='10' fill='#bbf7d0' stroke='#334155'/><text x='285' y='48' text-anchor='middle' font-size='12' font-weight='700' fill='#0f172a'>Eukarya</text><text x='285' y='63' text-anchor='middle' font-size='9.5' font-weight='400' fill='#334155'>ökaryot</text><circle cx='170' cy='190' r='10' fill='#334155'/><text x='170' y='218' text-anchor='middle' font-size='11' font-weight='700' fill='#0f172a'>Ortak ata</text></svg></figure><p>Sınıflandırmada özellikle ribozomal RNA benzerlikleri kullanılmıştır.</p>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "🦠 Bakteri ve arke",
+     "bodyHtml": "<div style='overflow-x:auto'><table style='width:100%;border-collapse:collapse;font-size:13px'><thead><tr><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>Özellik</th><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>Bakteri</th><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>Arke</th></tr></thead><tbody><tr><td style='border:1px solid #cbd5e1;padding:6px'>Hücre</td><td style='border:1px solid #cbd5e1;padding:6px'>Prokaryot</td><td style='border:1px solid #cbd5e1;padding:6px'>Prokaryot</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Zarlı çekirdek</td><td style='border:1px solid #cbd5e1;padding:6px'>Yok</td><td style='border:1px solid #cbd5e1;padding:6px'>Yok</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Hücre duvarında peptidoglikan</td><td style='border:1px solid #cbd5e1;padding:6px'>Var</td><td style='border:1px solid #cbd5e1;padding:6px'>Yok</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>DNA ile histon</td><td style='border:1px solid #cbd5e1;padding:6px'>Yok</td><td style='border:1px solid #cbd5e1;padding:6px'>Bazılarında var</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Yaşam alanı</td><td style='border:1px solid #cbd5e1;padding:6px'>Hemen her yer</td><td style='border:1px solid #cbd5e1;padding:6px'>Aşırı koşullar dahil her yer</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Örnek</td><td style='border:1px solid #cbd5e1;padding:6px'>Yoğurt bakterisi</td><td style='border:1px solid #cbd5e1;padding:6px'>Metan üreten arkeler</td></tr></tbody></table></div>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "🔵 Protistler",
+     "bodyHtml": "<p>Çoğu tek hücreli ökaryotlardır; ototrof, heterotrof veya ikisi birden olabilirler. Örnek: amip, paramesyum, öglena, algler.</p>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "🍄 Mantarlar",
+     "bodyHtml": "<p>Ökaryot ve heterotrofturlar; besinlerini dışarıda sindirip emerler. Hücre duvarlarında <strong>kitin</strong> bulunur, glikojen depolarlar. Örnek: maya, küf, şapkalı mantar.</p>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "🌿 Bitkiler",
+     "bodyHtml": "<p>Çok hücreli, ökaryot ve fotosentez yapan canlılardır. Hücre duvarları selülozdur, nişasta depolarlar.</p><div style='overflow-x:auto'><table style='width:100%;border-collapse:collapse;font-size:13px'><thead><tr><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>Grup</th><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>Özellik</th><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>Örnek</th></tr></thead><tbody><tr><td style='border:1px solid #cbd5e1;padding:6px'>Damarsız tohumsuz</td><td style='border:1px solid #cbd5e1;padding:6px'>İletim demeti yok</td><td style='border:1px solid #cbd5e1;padding:6px'>Kara yosunu</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Damarlı tohumsuz</td><td style='border:1px solid #cbd5e1;padding:6px'>İletim demeti var, tohum yok</td><td style='border:1px solid #cbd5e1;padding:6px'>Eğrelti</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Açık tohumlu</td><td style='border:1px solid #cbd5e1;padding:6px'>Tohum açıkta, kozalak</td><td style='border:1px solid #cbd5e1;padding:6px'>Çam</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Kapalı tohumlu</td><td style='border:1px solid #cbd5e1;padding:6px'>Çiçek ve meyve</td><td style='border:1px solid #cbd5e1;padding:6px'>Elma</td></tr></tbody></table></div>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "🐾 Hayvanlar",
+     "bodyHtml": "<p>Çok hücreli, ökaryot, heterotrof canlılardır; hücre duvarları yoktur.</p><div style='overflow-x:auto'><table style='width:100%;border-collapse:collapse;font-size:13px'><thead><tr><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>Omurgasızlar</th><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>Omurgalılar</th></tr></thead><tbody><tr><td style='border:1px solid #cbd5e1;padding:6px'>Sünger, sölenter, solucanlar</td><td style='border:1px solid #cbd5e1;padding:6px'>Balıklar</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Yumuşakçalar</td><td style='border:1px solid #cbd5e1;padding:6px'>İki yaşamlılar (kurbağa)</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Eklem bacaklılar</td><td style='border:1px solid #cbd5e1;padding:6px'>Sürüngenler</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Derisi dikenliler</td><td style='border:1px solid #cbd5e1;padding:6px'>Kuşlar ve memeliler</td></tr></tbody></table></div>"
+    },
+    {
+     "type": "IMPORTANT_INFO",
+     "title": "⚠️ Unutma",
+     "bodyHtml": "<p>Arkeler bakterilere benzese de ayrı bir domaindir; bazı moleküler özellikleri ökaryotlara daha yakındır.</p>"
+    }
+   ],
+   "glossary": [
+    {
+     "term": "Domain",
+     "definition": "Sınıflandırmanın en üst basamağı."
+    },
+    {
+     "term": "Arke",
+     "definition": "Ayrı bir domain oluşturan prokaryot canlı."
+    },
+    {
+     "term": "Protist",
+     "definition": "Bitki, hayvan ve mantar dışında kalan, çoğu tek hücreli ökaryot."
+    },
+    {
+     "term": "Kitin",
+     "definition": "Mantar hücre duvarında bulunan polisakkarit."
+    }
+   ],
+   "activity": {
+    "title": "Domain bilgi görseli",
+    "materials": "Karton, görseller, kalem",
+    "steps": "Üç domain için bir poster hazırla. Her birine özellikler ve örnekler yaz; ortak ve farklı yönleri renklerle göster.",
+    "safetyNotes": "Bilmediğin mantarlara dokunma ve tatma."
+   },
+   "quiz": [
+    {
+     "body": "Aşağıdakilerden hangisi üç domainden biri değildir?",
+     "options": [
+      "Bacteria",
+      "Fungi",
+      "Archaea",
+      "Eukarya"
+     ],
+     "answer": 1,
+     "explanation": "Fungi, Eukarya içinde bir âlemdir.",
+     "difficulty": "EASY"
+    },
+    {
+     "body": "Hangi iki domain prokaryottur?",
+     "options": [
+      "Bacteria ve Archaea",
+      "Bacteria ve Eukarya",
+      "Archaea ve Eukarya",
+      "Yalnız Eukarya"
+     ],
+     "answer": 0,
+     "explanation": "İkisinde de zarlı çekirdek yoktur.",
+     "difficulty": "EASY"
+    },
+    {
+     "body": "Hücre duvarında kitin bulunan canlı grubu hangisidir?",
+     "options": [
+      "Bitkiler",
+      "Hayvanlar",
+      "Mantarlar",
+      "Arkeler"
+     ],
+     "answer": 2,
+     "explanation": "Mantar duvarı kitin içerir.",
+     "difficulty": "EASY"
+    },
+    {
+     "body": "Çiçek ve meyve oluşturan bitki grubu hangisidir?",
+     "options": [
+      "Açık tohumlular",
+      "Kapalı tohumlular",
+      "Eğreltiler",
+      "Kara yosunları"
+     ],
+     "answer": 1,
+     "explanation": "Tohum meyve içindedir.",
+     "difficulty": "MEDIUM"
+    },
+    {
+     "body": "Çok hücreli, hücre duvarsız ve heterotrof canlı hangi gruptadır?",
+     "options": [
+      "Bitkiler",
+      "Mantarlar",
+      "Bakteriler",
+      "Hayvanlar"
+     ],
+     "answer": 3,
+     "explanation": "Hayvan hücrelerinde duvar yoktur.",
+     "difficulty": "MEDIUM"
+    },
+    {
+     "body": "Çekirdeği olmayan ve hücre duvarında peptidoglikan bulunmayan canlı hangisi olabilir?",
+     "options": [
+      "Bakteri",
+      "Maya",
+      "Amip",
+      "Arke"
+     ],
+     "answer": 3,
+     "explanation": "Arkeler prokaryottur, peptidoglikan taşımaz.",
+     "difficulty": "HARD"
+    }
+   ],
+   "links": []
+  },
+  {
+   "slug": "biyocesitlilik",
+   "title": "Biyoçeşitlilik",
+   "summary": "Genetik, tür ve ekosistem çeşitliliği; Türkiye'nin zenginliği.",
+   "outcome": {
+    "code": "BİY.9.2.6",
+    "description": "Biyoçeşitliliği oluşturan unsurlarla ilgili bilimsel çıkarım yapabilme",
+    "details": [
+     "Unsurların niteliklerini tanımlar.",
+     "Türkiye'nin biyolojik çeşitliliğiyle ilgili veri toplar ve kaydeder.",
+     "Verileri yorumlar ve değerlendirir."
+    ]
+   },
+   "skills": [
+    "Bilimsel çıkarım"
+   ],
+   "sections": [
+    {
+     "type": "DAILY_LIFE",
+     "title": "🗺️ Kısa yolda büyük fark",
+     "bodyHtml": "<p>Anadolu'da dağdan kıyıya kısa mesafede bambaşka canlılarla karşılaşırsın. Bu zenginliğin adı <strong>biyoçeşitliliktir</strong>.</p>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "🧩 Üç unsur",
+     "bodyHtml": "<figure style='margin:18px auto;max-width:540px;background:#f8fafc;border:1px solid #cbd5e1;border-radius:16px;padding:10px'><svg viewBox='0 0 340 158' width='100%' role='img' aria-label='Biyoçeşitliliğin unsurları' xmlns='http://www.w3.org/2000/svg' font-family='system-ui,sans-serif'><rect x='10' y='8' width='320' height='42' rx='11' fill='#fff' stroke='#059669' stroke-width='2'/><text x='34' y='36' text-anchor='middle' font-size='19' font-weight='400' fill='#0f172a'>🧬</text><text x='60' y='26' text-anchor='start' font-size='12.5' font-weight='700' fill='#0f172a'>Genetik çeşitlilik</text><text x='60' y='42' text-anchor='start' font-size='10.5' font-weight='400' fill='#475569'>Aynı türün bireyleri arasındaki farklar</text><rect x='10' y='58' width='320' height='42' rx='11' fill='#fff' stroke='#059669' stroke-width='2'/><text x='34' y='86' text-anchor='middle' font-size='19' font-weight='400' fill='#0f172a'>🦋</text><text x='60' y='76' text-anchor='start' font-size='12.5' font-weight='700' fill='#0f172a'>Tür çeşitliliği</text><text x='60' y='92' text-anchor='start' font-size='10.5' font-weight='400' fill='#475569'>Bir bölgedeki farklı türlerin zenginliği</text><rect x='10' y='108' width='320' height='42' rx='11' fill='#fff' stroke='#059669' stroke-width='2'/><text x='34' y='136' text-anchor='middle' font-size='19' font-weight='400' fill='#0f172a'>🏞️</text><text x='60' y='126' text-anchor='start' font-size='12.5' font-weight='700' fill='#0f172a'>Ekosistem çeşitliliği</text><text x='60' y='142' text-anchor='start' font-size='10.5' font-weight='400' fill='#475569'>Orman, göl, bozkır, deniz gibi ortamlar</text></svg></figure>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "🇹🇷 Türkiye neden zengin?",
+     "bodyHtml": "<ul><li>Farklı iklim tiplerinin görülmesi</li><li>Yükseltinin ve yer şekillerinin çeşitliliği</li><li>Üç tarafının denizlerle çevrili olması</li><li>Avrupa-Sibirya, Akdeniz ve İran-Turan bitki coğrafyalarının buluşması</li><li>Kuş göç yolları üzerinde bulunması</li></ul><p>Bitki türlerinin yaklaşık <strong>üçte biri endemiktir</strong>.</p>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "📍 Endemik örnekler",
+     "bodyHtml": "<div style='overflow-x:auto'><table style='width:100%;border-collapse:collapse;font-size:13px'><thead><tr><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>Tür</th><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>Bilinen yeri</th></tr></thead><tbody><tr><td style='border:1px solid #cbd5e1;padding:6px'>Kasnak meşesi</td><td style='border:1px solid #cbd5e1;padding:6px'>Isparta çevresi</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Kazdağı göknarı</td><td style='border:1px solid #cbd5e1;padding:6px'>Kazdağları</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>İnci kefali</td><td style='border:1px solid #cbd5e1;padding:6px'>Van Gölü havzası</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Sevgi çiçeği</td><td style='border:1px solid #cbd5e1;padding:6px'>Ankara, Gölbaşı</td></tr></tbody></table></div>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "⚠️ Tehditler ve korumak",
+     "bodyHtml": "<div style='overflow-x:auto'><table style='width:100%;border-collapse:collapse;font-size:13px'><thead><tr><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>Tehdit</th><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>Çözüm</th></tr></thead><tbody><tr><td style='border:1px solid #cbd5e1;padding:6px'>Yaşam alanı kaybı</td><td style='border:1px solid #cbd5e1;padding:6px'>Koruma alanları, planlı yapılaşma</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Kirlilik</td><td style='border:1px solid #cbd5e1;padding:6px'>Atık yönetimi ve arıtma</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Aşırı avlanma</td><td style='border:1px solid #cbd5e1;padding:6px'>Av yasaklarına uyma</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>İstilacı türler</td><td style='border:1px solid #cbd5e1;padding:6px'>Bilinçsiz canlı bırakmama</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>İklim değişikliği</td><td style='border:1px solid #cbd5e1;padding:6px'>Enerji tasarrufu, temiz enerji</td></tr></tbody></table></div>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "🗂️ Veri nereden toplanır?",
+     "bodyHtml": "<p>Nuh'un Gemisi Ulusal Biyolojik Çeşitlilik Veritabanı, Tarım ve Orman Bakanlığı yayınları ve üniversite araştırmaları kullanılabilir. Verinin kaynağını mutlaka yaz.</p>"
+    },
+    {
+     "type": "IMPORTANT_INFO",
+     "title": "🌱 Unutma",
+     "bodyHtml": "<p>Bir türün yok olması, besin zinciri yoluyla başka türleri de etkiler. Gen bankaları ve tohum bankaları çeşitliliği korumaya yardım eder.</p>"
+    }
+   ],
+   "glossary": [
+    {
+     "term": "Biyoçeşitlilik",
+     "definition": "Genetik, tür ve ekosistem çeşitliliğinin tümü."
+    },
+    {
+     "term": "Endemik tür",
+     "definition": "Yalnızca belirli bir bölgede yaşayan tür."
+    },
+    {
+     "term": "İstilacı tür",
+     "definition": "Yeni ortamda hızla yayılıp yerli türlere zarar veren tür."
+    },
+    {
+     "term": "Gen bankası",
+     "definition": "Canlılara ait kalıtsal materyalin saklandığı yer."
+    }
+   ],
+   "activity": {
+    "title": "İlimin canlıları",
+    "materials": "Güvenilir kaynaklar, karton, kalem",
+    "steps": "Yaşadığın ilden üç tür seç. Yerini, tehditlerini ve koruma önerisini tabloya kaydet, kaynaklarınla birlikte bilgi görseli hazırla.",
+    "safetyNotes": "Doğadan bitki koparma, hayvan alma."
+   },
+   "quiz": [
+    {
+     "body": "Yalnızca belirli bir bölgede yaşayan türe ne denir?",
+     "options": [
+      "İstilacı tür",
+      "Evcil tür",
+      "Endemik tür",
+      "Göçmen tür"
+     ],
+     "answer": 2,
+     "explanation": "Dar yayılışlı türler endemiktir.",
+     "difficulty": "EASY"
+    },
+    {
+     "body": "Aynı türdeki lalelerin farklı renklerde olması hangi çeşitliliğe örnektir?",
+     "options": [
+      "Ekosistem çeşitliliği",
+      "Genetik çeşitlilik",
+      "Tür çeşitliliği",
+      "İklim çeşitliliği"
+     ],
+     "answer": 1,
+     "explanation": "Aynı tür içindeki farklılıktır.",
+     "difficulty": "MEDIUM"
+    },
+    {
+     "body": "Göl, orman ve bozkırın bir arada bulunması neyi gösterir?",
+     "options": [
+      "Genetik çeşitliliği",
+      "İkili adlandırmayı",
+      "Endemizmin yokluğunu",
+      "Ekosistem çeşitliliğini"
+     ],
+     "answer": 3,
+     "explanation": "Farklı yaşam ortamlarıdır.",
+     "difficulty": "EASY"
+    },
+    {
+     "body": "Aşağıdakilerden hangisi biyoçeşitliliği azaltır?",
+     "options": [
+      "Tohum bankası kurmak",
+      "Sulak alanların kurutulması",
+      "Koruma alanı oluşturmak",
+      "Av yasaklarına uymak"
+     ],
+     "answer": 1,
+     "explanation": "Yaşam alanı kaybı türleri tehdit eder.",
+     "difficulty": "EASY"
+    },
+    {
+     "body": "Akvaryum balığını göle bırakmak neden sakıncalıdır?",
+     "options": [
+      "İstilacı olup yerli türlere zarar verebilir",
+      "Genetik çeşitliliği kesin artırır",
+      "Suyu tatlılaştırır",
+      "Endemik tür sayısını artırır"
+     ],
+     "answer": 0,
+     "explanation": "Yabancı türler dengeyi bozabilir.",
+     "difficulty": "MEDIUM"
+    },
+    {
+     "body": "Türkiye'de endemizmin yüksek olmasında hangisi etkilidir?",
+     "options": [
+      "Tek tip iklim",
+      "Düz yer şekilleri",
+      "Kuş göçünün olmaması",
+      "İklim ve yer şekillerinin çeşitliliği"
+     ],
+     "answer": 3,
+     "explanation": "Farklı ortamlar farklı türlerin oluşmasını destekler.",
+     "difficulty": "HARD"
+    }
+   ],
+   "links": []
+  }
+ ]
+}
