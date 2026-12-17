@@ -5,7 +5,7 @@ const data: Record<number, Fasikul[]> = {
     { title: "2. Ünite: Kütle ve Ağırlık Fasikülü", file: "Kütle ve Ağırlık Fasikülü.pdf" }],
   6: [{ title: "Güneş Sistemi Çalışma Kâğıdı", file: "Güneş Sistemi Çalışma Kâğıdı.pdf" },
     { title: "3. Ünite: Canlılarda Sistemler Fasikülü", file: "Canlılarda Sistemler Fasikülü.pdf" }],
-  7: [{ title: "Uzay Araştırmaları ve Teknolojiler Çalışma Kâğıdı", file: "Uzay Araştırmaları ve Teknolojiler Çalışma Kâğıdı.pdf" },
+  7: [{ title: "Uzay Araştırmaları ve Kuvvet Enerji Çalışma Kâğıdı", file: "Uzay Araştırmaları ve Teknolojiler Çalışma Kâğıdı.pdf" },
     { title: "Vücut Sistemleri Fasikülü", file: "Vücut Sistemleri Fasikülü.pdf" }],
   8: [{ title: "Mevsimler ve İklim Fasikülü", file: "Mevsimler ve İklim Fasikülü.pdf" },
     { title: "DNA - Gen - Kromozom - Nükleotid Fasikülü", file: "DNA - Gen - Kromozom - Nükleotid Fasikülü.pdf" },
