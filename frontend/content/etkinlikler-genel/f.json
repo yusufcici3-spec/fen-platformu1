@@ -123,7 +123,16 @@
     "sag": "DNA yapısının anlaşılmasını sağlayan görüntüler elde etti"
    }
   ],
-  "acikUclu": []
+  "acikUclu": [
+   {
+    "soru": "Sence biyolojideki hangi dönüm noktası insan hayatını en çok değiştirmiştir? Gerekçeni açıkla.",
+    "ornek": "Örneğin aşı: salgın hastalıkların önlenmesini sağlamış, birçok insanın hayatını kurtarmıştır. Antibiyotik veya DNA'nın yapısı gibi başka bir keşif de gerekçesiyle savunulabilir."
+   },
+   {
+    "soru": "İnternette okuduğun bir sağlık bilgisinin doğru olup olmadığını nasıl anlarsın?",
+    "ornek": "Yazarına, tarihine ve kaynağına bakarım; bilimsel dergi, üniversite veya resmî kurum gibi güvenilir kaynaklardan doğrularım ve gerekirse uzmana danışırım."
+   }
+  ]
  },
  "9/bilimin-dogasi": {
   "bosluk": {
@@ -249,7 +258,16 @@
     "sag": "Doğadaki düzenli ilişkinin ifadesi"
    }
   ],
-  "acikUclu": []
+  "acikUclu": [
+   {
+    "soru": "\"Işık alan fasulye daha hızlı büyür\" hipotezini sınayan bir deney tasarla. Değişkenleri de yaz.",
+    "ornek": "Aynı tür tohumlar aynı saksı, toprak, su ve sıcaklıkta yetiştirilir; biri ışıkta, biri loş yerde tutulur. Bağımsız değişken ışık miktarı, bağımlı değişken bitki boyu, kontrol edilenler diğer koşullardır."
+   },
+   {
+    "soru": "Bilimsel bilginin değişebilmesi bilime güvenmememiz gerektiği anlamına gelir mi? Açıkla.",
+    "ornek": "Hayır. Bilgi kanıta dayanır ve yeni kanıtlar geldikçe güncellenir. Kendini sınayıp düzeltebilmesi bilimin güçlü yanıdır."
+   }
+  ]
  },
  "9/bilim-etigi": {
   "bosluk": {
@@ -375,7 +393,16 @@
     "sag": "Olmayan veriyi üretmek"
    }
   ],
-  "acikUclu": []
+  "acikUclu": [
+   {
+    "soru": "Deney sonucu beklediği gibi çıkmayan bir öğrenci ne yapmalıdır? Neden?",
+    "ornek": "Verileri değiştirmeden raporlamalı, olası nedenleri tartışmalı ve gerekirse deneyi tekrarlamalıdır. Veri değiştirmek dürüstlük ilkesine aykırıdır ve yanlış bilgi yayılmasına yol açar."
+   },
+   {
+    "soru": "İnsanlarla anket yapan bir araştırmacı hangi etik kurallara uymalıdır?",
+    "ornek": "Katılımcıları bilgilendirip onamlarını almalı, katılımı gönüllü tutmalı, kişisel bilgileri gizlemeli ve sonuçları dürüstçe raporlamalıdır."
+   }
+  ]
  },
  "9/canlilarin-ortak-ozellikleri": {
   "bosluk": {
@@ -501,7 +528,16 @@
     "sag": "Kaktüsün su depolayan gövdesi"
    }
   ],
-  "acikUclu": []
+  "acikUclu": [
+   {
+    "soru": "Virüsler neden canlı ya da cansız olarak kesin biçimde sınıflandırılamaz?",
+    "ornek": "Hücresel yapıları ve kendi metabolizmaları yoktur; bu yönleriyle cansızlara benzerler. Kalıtım maddesi taşır, konak hücrede çoğalır ve mutasyon geçirirler; bu yönleriyle canlılara benzerler."
+   },
+   {
+    "soru": "Sıcak bir günde koşan birinin vücudunda homeostazi nasıl korunur?",
+    "ornek": "Terleme artar ve deri damarları genişler; böylece ısı uzaklaştırılır. Susama hissiyle su alınarak sıvı dengesi korunur."
+   }
+  ]
  },
  "9/inorganik-molekuller": {
   "bosluk": {
@@ -627,7 +663,16 @@
     "sag": "Diş sağlığı"
    }
   ],
-  "acikUclu": []
+  "acikUclu": [
+   {
+    "soru": "Suyun yüksek öz ısısı canlılar için neden önemlidir?",
+    "ornek": "Su geç ısınıp geç soğuduğu için vücut sıcaklığının ve su ortamlarındaki sıcaklığın ani değişmesi önlenir."
+   },
+   {
+    "soru": "Yeterince demir almayan bir kişide hangi sorun görülebilir? Neden?",
+    "ornek": "Kansızlık görülebilir. Demir hemoglobinin yapısına katılır; eksikliğinde dokulara oksijen taşınması azalır ve halsizlik oluşur."
+   }
+  ]
  },
  "9/organik-molekuller": {
   "bosluk": {
@@ -753,7 +798,16 @@
     "sag": "Kanın pıhtılaşmasında görevli"
    }
   ],
-  "acikUclu": []
+  "acikUclu": [
+   {
+    "soru": "DNA ile RNA arasındaki farklardan üçünü yaz.",
+    "ornek": "DNA'da deoksiriboz, RNA'da riboz bulunur. DNA'da timin, RNA'da urasil vardır. DNA çift, RNA tek zincirlidir."
+   },
+   {
+    "soru": "Yüksek ateş vücuttaki proteinler için neden tehlikeli olabilir?",
+    "ornek": "Yüksek sıcaklık proteinlerin üç boyutlu yapısını bozabilir (denatürasyon). Enzim gibi proteinler görevini yapamaz hâle gelebilir."
+   }
+  ]
  },
  "9/besinlerde-ayrac-deneyi": {
   "bosluk": {
@@ -879,7 +933,16 @@
     "sag": "Nişasta bakımından zengin örnek"
    }
   ],
-  "acikUclu": []
+  "acikUclu": [
+   {
+    "soru": "Bir besinde protein olup olmadığını belirlemek için nasıl bir deney yaparsın?",
+    "ornek": "Besin örneğini bir tüpe, saf suyu kontrol tüpüne koyarım. İkisine eşit miktarda biüret çözeltisi damlatırım. Örnekte mor renk oluşursa protein vardır."
+   },
+   {
+    "soru": "Ayraç deneylerinde kontrol tüpü kullanmak neden gereklidir?",
+    "ornek": "Ayracın protein, şeker gibi maddeler yokken hangi renkte kaldığını gösterir. Böylece renk değişiminin besinden kaynaklandığı anlaşılır."
+   }
+  ]
  },
  "9/enzim-aktivitesi-deneyi": {
   "bosluk": {
@@ -1005,6 +1068,15 @@
     "sag": "Bazik ortamda etkin"
    }
   ],
-  "acikUclu": []
+  "acikUclu": [
+   {
+    "soru": "Besinleri buzdolabında saklamak neden daha geç bozulmalarını sağlar?",
+    "ornek": "Düşük sıcaklıkta besindeki ve mikroorganizmalardaki enzimler yavaş çalışır; bozulma tepkimeleri yavaşlar."
+   },
+   {
+    "soru": "Haşlanmış patates oksijenli suyu neden köpürtmez?",
+    "ornek": "Haşlama sırasında katalaz enzimi denatüre olur. Hidrojen peroksit hızlı parçalanamaz ve belirgin oksijen kabarcığı oluşmaz."
+   }
+  ]
  }
 }
