@@ -15,7 +15,7 @@ interface ClassDetail {
   units: (UnitSummary & { topics: TopicSummary[] })[];
 }
 
-const dersAdi = (ders?: string) => (ders === "kimya" ? "Kimya" : "Fizik");
+const dersAdi = (ders?: string) => (ders === "kimya" ? "Kimya" : ders === "biyoloji" ? "Biyoloji" : "Fizik");
 
 export async function generateMetadata({ params, searchParams }: { params: { level: string }; searchParams: { ders?: string } }) {
   return { title: params.level === "9" ? `9. Sınıf ${dersAdi(searchParams.ders)} Üniteleri` : `${params.level}. Sınıf Üniteleri` };
@@ -55,13 +55,13 @@ export default async function ClassLevelPage({ params, searchParams }: { params:
       />
       <section className="mx-auto max-w-6xl px-4 py-14 sm:px-6 lg:px-8">
         {level === 9 && (
-          <nav aria-label="Ders seçimi" className="mb-8 grid grid-cols-2 gap-3 sm:max-w-md">
-            {[{ ad: "Fizik", ikon: "⚛️", href: "/sinif/9" }, { ad: "Kimya", ikon: "🧪", href: "/sinif/9?ders=kimya" }].map((d) => (
+          <nav aria-label="Ders seçimi" className="mb-8 grid grid-cols-3 gap-2 sm:max-w-xl sm:gap-3">
+            {[{ ad: "Fizik", ikon: "⚛️", href: "/sinif/9" }, { ad: "Kimya", ikon: "🧪", href: "/sinif/9?ders=kimya" }, { ad: "Biyoloji", ikon: "🧬", href: "/sinif/9?ders=biyoloji" }].map((d) => (
               <Link
                 key={d.ad}
                 href={d.href}
                 aria-current={ders === d.ad ? "page" : undefined}
-                className={`rounded-2xl border-2 px-4 py-4 text-center text-lg font-extrabold transition ${ders === d.ad ? "border-beaker bg-beaker text-white shadow-lg" : "border-beaker/30 bg-white text-beaker hover:border-beaker dark:bg-lab-inkSoft"}`}
+                className={`rounded-2xl border-2 px-2 py-4 text-center text-base sm:px-4 sm:text-lg font-extrabold transition ${ders === d.ad ? "border-beaker bg-beaker text-white shadow-lg" : "border-beaker/30 bg-white text-beaker hover:border-beaker dark:bg-lab-inkSoft"}`}
               >
                 <span aria-hidden="true">{d.ikon}</span> {d.ad}
               </Link>

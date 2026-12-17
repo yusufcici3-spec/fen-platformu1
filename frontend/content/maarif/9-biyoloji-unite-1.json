@@ -1,0 +1,1216 @@
+{
+ "classLevel": 9,
+ "subject": "Biyoloji",
+ "code": "9.1",
+ "title": "Yaşam",
+ "slug": "yasam",
+ "description": "Biyolojinin dönüm noktaları, bilimin doğası ve etiği, canlıların ortak özellikleri, inorganik ve organik moleküller, ayraç ve enzim deneyleri.",
+ "source": "T.C. Millî Eğitim Bakanlığı, Türkiye Yüzyılı Maarif Modeli 9. sınıf Biyoloji Dersi Öğretim Programı, 1. tema: Yaşam",
+ "topics": [
+  {
+   "slug": "biyolojideki-donum-noktalari",
+   "title": "Biyolojideki Dönüm Noktaları",
+   "summary": "Mikroskoptan DNA'ya: hayatımızı değiştiren biyoloji keşifleri.",
+   "outcome": {
+    "code": "BİY.9.1.1",
+    "description": "Biyolojideki dönüm noktalarının insan hayatına katkılarını sorgulayabilme",
+    "details": [
+     "Dönüm noktalarının insan hayatına katkılarını belirtir.",
+     "Katkılarla ilgili sorular sorar.",
+     "Bilgi toplar.",
+     "Topladığı bilgilerin doğruluğunu değerlendirir.",
+     "Bilgiler üzerinden çıkarım yapar."
+    ]
+   },
+   "skills": [
+    "Sorgulama"
+   ],
+   "sections": [
+    {
+     "type": "DAILY_LIFE",
+     "title": "🌱 Bir düşün",
+     "bodyHtml": "<p>Aşı olmasaydı, antibiyotik bulunmasaydı ya da hücreyi hiç göremeseydik hayatımız nasıl olurdu? <strong>Biyoloji</strong>, canlıları ve yaşamı inceleyen bilim dalıdır. Sağlık, tarım, çevre ve teknolojiye yön verir.</p>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "🕰️ Zaman çizelgesi",
+     "bodyHtml": "<figure style='margin:18px auto;max-width:540px;background:#f8fafc;border:1px solid #cbd5e1;border-radius:16px;padding:10px'><svg viewBox='0 0 340 458' width='100%' role='img' aria-label='Biyolojideki dönüm noktaları zaman çizelgesi' xmlns='http://www.w3.org/2000/svg' font-family='system-ui,sans-serif'><rect x='10' y='8' width='320' height='42' rx='11' fill='#fff' stroke='#059669' stroke-width='2'/><text x='34' y='36' text-anchor='middle' font-size='19' font-weight='400' fill='#0f172a'>🔬</text><text x='60' y='26' text-anchor='start' font-size='12.5' font-weight='700' fill='#0f172a'>1665 · Robert Hooke</text><text x='60' y='42' text-anchor='start' font-size='10.5' font-weight='400' fill='#475569'>Şişe mantarında gördüğü odacıklara 'hücre' adını verdi.</text><rect x='10' y='58' width='320' height='42' rx='11' fill='#fff' stroke='#059669' stroke-width='2'/><text x='34' y='86' text-anchor='middle' font-size='19' font-weight='400' fill='#0f172a'>💉</text><text x='60' y='76' text-anchor='start' font-size='12.5' font-weight='700' fill='#0f172a'>1796 · Edward Jenner</text><text x='60' y='92' text-anchor='start' font-size='10.5' font-weight='400' fill='#475569'>Çiçek hastalığına karşı ilk aşıyı geliştirdi.</text><rect x='10' y='108' width='320' height='42' rx='11' fill='#fff' stroke='#059669' stroke-width='2'/><text x='34' y='136' text-anchor='middle' font-size='19' font-weight='400' fill='#0f172a'>🦠</text><text x='60' y='126' text-anchor='start' font-size='12.5' font-weight='700' fill='#0f172a'>1860'lar · Louis Pasteur</text><text x='60' y='142' text-anchor='start' font-size='10.5' font-weight='400' fill='#475569'>Mikropları inceledi; pastörizasyonu geliştirdi.</text><rect x='10' y='158' width='320' height='42' rx='11' fill='#fff' stroke='#059669' stroke-width='2'/><text x='34' y='186' text-anchor='middle' font-size='19' font-weight='400' fill='#0f172a'>🌱</text><text x='60' y='176' text-anchor='start' font-size='12.5' font-weight='700' fill='#0f172a'>1865 · Gregor Mendel</text><text x='60' y='192' text-anchor='start' font-size='10.5' font-weight='400' fill='#475569'>Bezelyelerle kalıtımın temel ilkelerini ortaya koydu.</text><rect x='10' y='208' width='320' height='42' rx='11' fill='#fff' stroke='#059669' stroke-width='2'/><text x='34' y='236' text-anchor='middle' font-size='19' font-weight='400' fill='#0f172a'>💊</text><text x='60' y='226' text-anchor='start' font-size='12.5' font-weight='700' fill='#0f172a'>1928 · Alexander Fleming</text><text x='60' y='242' text-anchor='start' font-size='10.5' font-weight='400' fill='#475569'>İlk antibiyotik olan penisilini keşfetti.</text><rect x='10' y='258' width='320' height='42' rx='11' fill='#fff' stroke='#059669' stroke-width='2'/><text x='34' y='286' text-anchor='middle' font-size='19' font-weight='400' fill='#0f172a'>🧬</text><text x='60' y='276' text-anchor='start' font-size='12.5' font-weight='700' fill='#0f172a'>1953 · Watson ve Crick</text><text x='60' y='292' text-anchor='start' font-size='10.5' font-weight='400' fill='#475569'>Franklin'in verilerinden de yararlanıp DNA modeli kurdu.</text><rect x='10' y='308' width='320' height='42' rx='11' fill='#fff' stroke='#059669' stroke-width='2'/><text x='34' y='336' text-anchor='middle' font-size='19' font-weight='400' fill='#0f172a'>🐑</text><text x='60' y='326' text-anchor='start' font-size='12.5' font-weight='700' fill='#0f172a'>1996 · Dolly</text><text x='60' y='342' text-anchor='start' font-size='10.5' font-weight='400' fill='#475569'>Vücut hücresinden kopyalanan ilk memeli.</text><rect x='10' y='358' width='320' height='42' rx='11' fill='#fff' stroke='#059669' stroke-width='2'/><text x='34' y='386' text-anchor='middle' font-size='19' font-weight='400' fill='#0f172a'>🗺️</text><text x='60' y='376' text-anchor='start' font-size='12.5' font-weight='700' fill='#0f172a'>2003 · İnsan Genom Projesi</text><text x='60' y='392' text-anchor='start' font-size='10.5' font-weight='400' fill='#475569'>İnsan DNA dizisi büyük ölçüde okundu.</text><rect x='10' y='408' width='320' height='42' rx='11' fill='#fff' stroke='#059669' stroke-width='2'/><text x='34' y='436' text-anchor='middle' font-size='19' font-weight='400' fill='#0f172a'>✂️</text><text x='60' y='426' text-anchor='start' font-size='12.5' font-weight='700' fill='#0f172a'>2012 · CRISPR-Cas9</text><text x='60' y='442' text-anchor='start' font-size='10.5' font-weight='400' fill='#475569'>DNA'yı hedefli düzenleme yöntemi geliştirildi.</text></svg></figure>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "🤝 İnsan hayatına katkıları",
+     "bodyHtml": "<div style='overflow-x:auto'><table style='width:100%;border-collapse:collapse;font-size:13px'><thead><tr><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>Keşif</th><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>Katkısı</th></tr></thead><tbody><tr><td style='border:1px solid #cbd5e1;padding:6px'>Mikroskop ve hücre</td><td style='border:1px solid #cbd5e1;padding:6px'>Hastalıkların hücre düzeyinde tanısı</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Aşı</td><td style='border:1px solid #cbd5e1;padding:6px'>Salgınların önlenmesi</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Antibiyotik</td><td style='border:1px solid #cbd5e1;padding:6px'>Bakteri enfeksiyonlarının tedavisi</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>DNA yapısı</td><td style='border:1px solid #cbd5e1;padding:6px'>Genetik tanı, adli tıp</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Gen teknolojisi</td><td style='border:1px solid #cbd5e1;padding:6px'>İnsülin üretimi, dayanıklı bitkiler</td></tr></tbody></table></div>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "❓ Sorgula ve doğrula",
+     "bodyHtml": "<figure style='margin:18px auto;max-width:540px;background:#f8fafc;border:1px solid #cbd5e1;border-radius:16px;padding:10px'><svg viewBox='0 0 340 208' width='100%' role='img' aria-label='Bilgi sorgulama basamakları' xmlns='http://www.w3.org/2000/svg' font-family='system-ui,sans-serif'><rect x='50' y='8' width='240' height='34' rx='17' fill='#ecfdf5' stroke='#059669' stroke-width='2'/><text x='170' y='30' text-anchor='middle' font-size='12' font-weight='700' fill='#0f172a'>❓  Soru sor</text><text x='170' y='57' text-anchor='middle' font-size='11' font-weight='700' fill='#059669'>▼</text><rect x='50' y='60' width='240' height='34' rx='17' fill='#ecfdf5' stroke='#059669' stroke-width='2'/><text x='170' y='82' text-anchor='middle' font-size='12' font-weight='700' fill='#0f172a'>📚  Güvenilir kaynaktan bilgi topla</text><text x='170' y='109' text-anchor='middle' font-size='11' font-weight='700' fill='#059669'>▼</text><rect x='50' y='112' width='240' height='34' rx='17' fill='#ecfdf5' stroke='#059669' stroke-width='2'/><text x='170' y='134' text-anchor='middle' font-size='12' font-weight='700' fill='#0f172a'>🔎  Başka kaynaklarla doğrula</text><text x='170' y='161' text-anchor='middle' font-size='11' font-weight='700' fill='#059669'>▼</text><rect x='50' y='164' width='240' height='34' rx='17' fill='#ecfdf5' stroke='#059669' stroke-width='2'/><text x='170' y='186' text-anchor='middle' font-size='12' font-weight='700' fill='#0f172a'>💡  Çıkarım yap</text></svg></figure><p>Güvenilir kaynaklar: bilimsel dergiler, üniversite ve resmî kurum siteleri, alan uzmanları. Yazarı, tarihi ve kaynağı belli olmayan paylaşımlar doğrulanmadan kabul edilmemelidir.</p>"
+    },
+    {
+     "type": "IMPORTANT_INFO",
+     "title": "⚠️ Unutma",
+     "bodyHtml": "<p>Antibiyotikler <strong>virüslere etki etmez</strong>; yalnızca hekim önerisiyle kullanılmalıdır. Bilinçsiz kullanım dirençli bakterilere yol açar.</p>"
+    }
+   ],
+   "glossary": [
+    {
+     "term": "Biyoloji",
+     "definition": "Canlıları ve yaşamı inceleyen bilim dalı."
+    },
+    {
+     "term": "Aşı",
+     "definition": "Vücudu hastalığa karşı önceden hazırlayan uygulama."
+    },
+    {
+     "term": "Antibiyotik",
+     "definition": "Bakterilere karşı kullanılan ilaç."
+    },
+    {
+     "term": "Genom",
+     "definition": "Bir canlının genetik bilgisinin tamamı."
+    }
+   ],
+   "activity": {
+    "title": "Kendi zaman çizelgen",
+    "materials": "Karton, kalem, güvenilir kaynaklar",
+    "steps": "Üç dönüm noktası seç. Her biri için bir soru yaz, iki farklı kaynaktan bilgi topla ve insan hayatına katkısını zaman çizelgesinde göster.",
+    "safetyNotes": "Kaynaklarını not et; doğrulayamadığın bilgiyi ekleme."
+   },
+   "quiz": [
+    {
+     "body": "Penisilinin keşfi en çok hangi alanda katkı sağlamıştır?",
+     "options": [
+      "Virüs hastalıklarının tedavisi",
+      "Bitkilerde fotosentez",
+      "Kemik kırıklarının görüntülenmesi",
+      "Bakteri enfeksiyonlarının tedavisi"
+     ],
+     "answer": 3,
+     "explanation": "Penisilin ilk antibiyotiktir ve bakterilere etki eder.",
+     "difficulty": "EASY"
+    },
+    {
+     "body": "'Hücre' adını ilk kullanan bilim insanı kimdir?",
+     "options": [
+      "Robert Hooke",
+      "Gregor Mendel",
+      "Edward Jenner",
+      "Alexander Fleming"
+     ],
+     "answer": 0,
+     "explanation": "Hooke 1665'te mantar kesitindeki odacıklara hücre adını verdi.",
+     "difficulty": "EASY"
+    },
+    {
+     "body": "Kalıtımın temel ilkeleri hangi canlıyla yapılan çalışmalarla ortaya konmuştur?",
+     "options": [
+      "Koyun",
+      "Bezelye",
+      "Küf mantarı",
+      "Meşe"
+     ],
+     "answer": 1,
+     "explanation": "Mendel bezelyelerle çalıştı.",
+     "difficulty": "EASY"
+    },
+    {
+     "body": "Sosyal medyada 'yeni bir bitki her hastalığı iyileştiriyor' yazısını gören biri önce ne yapmalıdır?",
+     "options": [
+      "Hemen paylaşmalı",
+      "Bitkiyi denemeli",
+      "Bilgiyi güvenilir kaynaklardan doğrulamalı",
+      "Beğeni sayısına göre karar vermeli"
+     ],
+     "answer": 2,
+     "explanation": "Bilginin doğruluğu güvenilir kaynaklarla değerlendirilmelidir.",
+     "difficulty": "MEDIUM"
+    },
+    {
+     "body": "Genetiği düzenlenmiş bakterilere insülin ürettirilmesi aşağıdakilerden hangisine örnektir?",
+     "options": [
+      "Canlıların sınıflandırılmaktan vazgeçilmesi",
+      "Biyolojik bilginin sağlık alanında kullanılması",
+      "Antibiyotik direncinin artırılması",
+      "Mikroskobun icat edilmesi"
+     ],
+     "answer": 1,
+     "explanation": "Gen teknolojisi insan sağlığına doğrudan katkı sağlar.",
+     "difficulty": "MEDIUM"
+    },
+    {
+     "body": "Aşının yaygınlaşmasıyla çiçek hastalığının yeryüzünden silinmesinden çıkarılabilecek en uygun sonuç hangisidir?",
+     "options": [
+      "Bütün hastalıkların aşısı vardır",
+      "Aşı yalnızca hasta olunca yapılır",
+      "Antibiyotikler artık gereksizdir",
+      "Aşılar toplum sağlığını korumada etkilidir"
+     ],
+     "answer": 3,
+     "explanation": "Toplu aşılama salgınları önler.",
+     "difficulty": "HARD"
+    }
+   ],
+   "links": []
+  },
+  {
+   "slug": "bilimin-dogasi",
+   "title": "Bilimsel Araştırma ve Bilimin Doğası",
+   "summary": "Bilim nasıl çalışır? Gözlemden teoriye yolculuk.",
+   "outcome": {
+    "code": "BİY.9.1.2",
+    "description": "Bilimsel araştırma süreçlerinde bilimin doğasını yorumlayabilme",
+    "details": [
+     "Bilimin doğasının özelliklerini inceler.",
+     "Bilgileri bağlamdan kopmadan dönüştürür.",
+     "Anlamı değiştirmeden kendi cümleleriyle ifade eder."
+    ]
+   },
+   "skills": [
+    "Bilgiyi yorumlama"
+   ],
+   "sections": [
+    {
+     "type": "DAILY_LIFE",
+     "title": "🪴 Saksıdaki soru",
+     "bodyHtml": "<p>Pencere kenarındaki fasulye neden dışarıya doğru eğiliyor? Merak, gözlem ve soru bilimsel araştırmanın başlangıcıdır.</p>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "🧭 Bilimsel araştırma süreci",
+     "bodyHtml": "<figure style='margin:18px auto;max-width:540px;background:#f8fafc;border:1px solid #cbd5e1;border-radius:16px;padding:10px'><svg viewBox='0 0 340 312' width='100%' role='img' aria-label='Bilimsel araştırma basamakları' xmlns='http://www.w3.org/2000/svg' font-family='system-ui,sans-serif'><rect x='50' y='8' width='240' height='34' rx='17' fill='#ecfdf5' stroke='#059669' stroke-width='2'/><text x='170' y='30' text-anchor='middle' font-size='12' font-weight='700' fill='#0f172a'>👀  Gözlem</text><text x='170' y='57' text-anchor='middle' font-size='11' font-weight='700' fill='#059669'>▼</text><rect x='50' y='60' width='240' height='34' rx='17' fill='#ecfdf5' stroke='#059669' stroke-width='2'/><text x='170' y='82' text-anchor='middle' font-size='12' font-weight='700' fill='#0f172a'>❓  Problem</text><text x='170' y='109' text-anchor='middle' font-size='11' font-weight='700' fill='#059669'>▼</text><rect x='50' y='112' width='240' height='34' rx='17' fill='#ecfdf5' stroke='#059669' stroke-width='2'/><text x='170' y='134' text-anchor='middle' font-size='12' font-weight='700' fill='#0f172a'>💭  Hipotez</text><text x='170' y='161' text-anchor='middle' font-size='11' font-weight='700' fill='#059669'>▼</text><rect x='50' y='164' width='240' height='34' rx='17' fill='#ecfdf5' stroke='#059669' stroke-width='2'/><text x='170' y='186' text-anchor='middle' font-size='12' font-weight='700' fill='#0f172a'>🧪  Kontrollü deney</text><text x='170' y='213' text-anchor='middle' font-size='11' font-weight='700' fill='#059669'>▼</text><rect x='50' y='216' width='240' height='34' rx='17' fill='#ecfdf5' stroke='#059669' stroke-width='2'/><text x='170' y='238' text-anchor='middle' font-size='12' font-weight='700' fill='#0f172a'>📊  Veri analizi</text><text x='170' y='265' text-anchor='middle' font-size='11' font-weight='700' fill='#059669'>▼</text><rect x='50' y='268' width='240' height='34' rx='17' fill='#ecfdf5' stroke='#059669' stroke-width='2'/><text x='170' y='290' text-anchor='middle' font-size='12' font-weight='700' fill='#0f172a'>📝  Sonuç ve paylaşım</text></svg></figure><p>Bu basamaklar her zaman aynı sırayla ilerlemez; araştırmacı geri dönüp hipotezini değiştirebilir.</p>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "🎛️ Değişkenler",
+     "bodyHtml": "<div style='overflow-x:auto'><table style='width:100%;border-collapse:collapse;font-size:13px'><thead><tr><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>Değişken</th><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>Anlamı</th><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>Örnek: ışık ve bitki boyu</th></tr></thead><tbody><tr><td style='border:1px solid #cbd5e1;padding:6px'>Bağımsız</td><td style='border:1px solid #cbd5e1;padding:6px'>Araştırmacının değiştirdiği</td><td style='border:1px solid #cbd5e1;padding:6px'>Işık miktarı</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Bağımlı</td><td style='border:1px solid #cbd5e1;padding:6px'>Değişikliğe bağlı ölçülen</td><td style='border:1px solid #cbd5e1;padding:6px'>Bitki boyu</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Kontrol edilen</td><td style='border:1px solid #cbd5e1;padding:6px'>Sabit tutulan</td><td style='border:1px solid #cbd5e1;padding:6px'>Su, toprak, sıcaklık, tür</td></tr></tbody></table></div>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "🌍 Bilimin doğası",
+     "bodyHtml": "<figure style='margin:18px auto;max-width:540px;background:#f8fafc;border:1px solid #cbd5e1;border-radius:16px;padding:10px'><svg viewBox='0 0 340 308' width='100%' role='img' aria-label='Bilimin doğasının özellikleri' xmlns='http://www.w3.org/2000/svg' font-family='system-ui,sans-serif'><rect x='10' y='8' width='320' height='42' rx='11' fill='#fff' stroke='#059669' stroke-width='2'/><text x='34' y='36' text-anchor='middle' font-size='19' font-weight='400' fill='#0f172a'>🔍</text><text x='60' y='26' text-anchor='start' font-size='12.5' font-weight='700' fill='#0f172a'>Kanıta dayanır</text><text x='60' y='42' text-anchor='start' font-size='10.5' font-weight='400' fill='#475569'>Gözlem ve deney verileriyle desteklenir.</text><rect x='10' y='58' width='320' height='42' rx='11' fill='#fff' stroke='#059669' stroke-width='2'/><text x='34' y='86' text-anchor='middle' font-size='19' font-weight='400' fill='#0f172a'>🔄</text><text x='60' y='76' text-anchor='start' font-size='12.5' font-weight='700' fill='#0f172a'>Değişebilir</text><text x='60' y='92' text-anchor='start' font-size='10.5' font-weight='400' fill='#475569'>Yeni kanıtlarla güncellenebilir.</text><rect x='10' y='108' width='320' height='42' rx='11' fill='#fff' stroke='#059669' stroke-width='2'/><text x='34' y='136' text-anchor='middle' font-size='19' font-weight='400' fill='#0f172a'>🎨</text><text x='60' y='126' text-anchor='start' font-size='12.5' font-weight='700' fill='#0f172a'>Yaratıcılık içerir</text><text x='60' y='142' text-anchor='start' font-size='10.5' font-weight='400' fill='#475569'>Hayal gücü ve farklı bakış açıları önemlidir.</text><rect x='10' y='158' width='320' height='42' rx='11' fill='#fff' stroke='#059669' stroke-width='2'/><text x='34' y='186' text-anchor='middle' font-size='19' font-weight='400' fill='#0f172a'>🧑‍🤝‍🧑</text><text x='60' y='176' text-anchor='start' font-size='12.5' font-weight='700' fill='#0f172a'>Toplumdan etkilenir</text><text x='60' y='192' text-anchor='start' font-size='10.5' font-weight='400' fill='#475569'>Kültür, ihtiyaç ve teknoloji etkiler.</text><rect x='10' y='208' width='320' height='42' rx='11' fill='#fff' stroke='#059669' stroke-width='2'/><text x='34' y='236' text-anchor='middle' font-size='19' font-weight='400' fill='#0f172a'>🔁</text><text x='60' y='226' text-anchor='start' font-size='12.5' font-weight='700' fill='#0f172a'>Tekrar sınanabilir</text><text x='60' y='242' text-anchor='start' font-size='10.5' font-weight='400' fill='#475569'>Başkaları da deneyip kontrol edebilir.</text><rect x='10' y='258' width='320' height='42' rx='11' fill='#fff' stroke='#059669' stroke-width='2'/><text x='34' y='286' text-anchor='middle' font-size='19' font-weight='400' fill='#0f172a'>🚧</text><text x='60' y='276' text-anchor='start' font-size='12.5' font-weight='700' fill='#0f172a'>Sınırları vardır</text><text x='60' y='292' text-anchor='start' font-size='10.5' font-weight='400' fill='#475569'>Her soruya (beğeni, inanç) cevap vermez.</text></svg></figure>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "📌 Gözlem, çıkarım, hipotez, teori, yasa",
+     "bodyHtml": "<div style='overflow-x:auto'><table style='width:100%;border-collapse:collapse;font-size:13px'><thead><tr><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>Kavram</th><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>Açıklama</th></tr></thead><tbody><tr><td style='border:1px solid #cbd5e1;padding:6px'>Gözlem</td><td style='border:1px solid #cbd5e1;padding:6px'>Duyu organları veya araçlarla bilgi toplama</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Çıkarım</td><td style='border:1px solid #cbd5e1;padding:6px'>Gözlemlerin yorumlanması</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Hipotez</td><td style='border:1px solid #cbd5e1;padding:6px'>Sınanabilir geçici açıklama</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Teori</td><td style='border:1px solid #cbd5e1;padding:6px'>Pek çok kanıtla desteklenmiş kapsamlı açıklama</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Yasa</td><td style='border:1px solid #cbd5e1;padding:6px'>Doğadaki düzenli ilişkiyi ifade eder</td></tr></tbody></table></div>"
+    },
+    {
+     "type": "IMPORTANT_INFO",
+     "title": "⚠️ Sık yapılan hata",
+     "bodyHtml": "<p>Teori, kanıtlanınca yasaya <strong>dönüşmez</strong>. Yasa 'ne olur'u, teori 'neden olur'u açıklar.</p>"
+    }
+   ],
+   "glossary": [
+    {
+     "term": "Hipotez",
+     "definition": "Sınanabilir geçici açıklama."
+    },
+    {
+     "term": "Kontrollü deney",
+     "definition": "Tek değişkenin değiştirildiği deney."
+    },
+    {
+     "term": "Teori",
+     "definition": "Güçlü kanıtlarla desteklenen kapsamlı açıklama."
+    },
+    {
+     "term": "Veri",
+     "definition": "Gözlem veya ölçümle elde edilen bilgi."
+    }
+   ],
+   "activity": {
+    "title": "Fasulye araştırması",
+    "materials": "İki saksı, fasulye tohumu, toprak, su, cetvel",
+    "steps": "Bir saksıyı ışıkta, birini loş yerde tut; diğer koşullar aynı olsun. 10 gün boylarını ölç, tablo yap ve sonucu kendi cümlelerinle yaz.",
+    "safetyNotes": "Toprakla çalıştıktan sonra ellerini yıka."
+   },
+   "quiz": [
+    {
+     "body": "Aşağıdakilerden hangisi bir gözlemdir?",
+     "options": [
+      "Bitki mutsuz görünüyor",
+      "Bitkinin boyu 12 cm ölçüldü",
+      "Gübre her bitkiye yararlıdır",
+      "Bu bitki yarın çiçek açacak"
+     ],
+     "answer": 1,
+     "explanation": "Ölçüm doğrudan elde edilen veridir.",
+     "difficulty": "EASY"
+    },
+    {
+     "body": "Gübre miktarının domates verimine etkisi araştırılırken bağımsız değişken hangisidir?",
+     "options": [
+      "Domates verimi",
+      "Saksı büyüklüğü",
+      "Verilen su",
+      "Gübre miktarı"
+     ],
+     "answer": 3,
+     "explanation": "Araştırmacının değiştirdiği değişken gübre miktarıdır.",
+     "difficulty": "EASY"
+    },
+    {
+     "body": "Bilimsel bilginin yeni kanıtlarla değişebilmesi neyi gösterir?",
+     "options": [
+      "Bilimin güvenilmez olduğunu",
+      "Deneyin gereksiz olduğunu",
+      "Her görüşün bilimsel olduğunu",
+      "Bilimin gelişime açık olduğunu"
+     ],
+     "answer": 3,
+     "explanation": "Güncellenebilmek bilimin güçlü yanıdır.",
+     "difficulty": "MEDIUM"
+    },
+    {
+     "body": "Kontrollü deneyde diğer koşullar neden sabit tutulur?",
+     "options": [
+      "Deneyi uzatmak için",
+      "Hipotezi kesin doğru çıkarmak için",
+      "Sonucun hangi değişkenden kaynaklandığını anlamak için",
+      "Veri toplamamak için"
+     ],
+     "answer": 2,
+     "explanation": "Tek değişken değiştirilirse neden-sonuç ilişkisi kurulabilir.",
+     "difficulty": "MEDIUM"
+    },
+    {
+     "body": "Hangisi bilimsel olarak sınanabilir?",
+     "options": [
+      "Tuzlu su fasulyenin çimlenmesini yavaşlatır",
+      "Mavi en güzel renktir",
+      "Kediler köpeklerden sevimlidir",
+      "En iyi mevsim bahardır"
+     ],
+     "answer": 0,
+     "explanation": "Ölçülüp karşılaştırılabilen ifade sınanabilir.",
+     "difficulty": "MEDIUM"
+    },
+    {
+     "body": "Teori ve yasa için doğru olan hangisidir?",
+     "options": [
+      "Teori kanıtlanınca yasa olur",
+      "İkisi farklı işlev görür; teori yasaya dönüşmez",
+      "Yasa tahmindir",
+      "Teorilerin kanıtı yoktur"
+     ],
+     "answer": 1,
+     "explanation": "Yasa ilişkiyi ifade eder, teori açıklar.",
+     "difficulty": "HARD"
+    }
+   ],
+   "links": []
+  },
+  {
+   "slug": "bilim-etigi",
+   "title": "Bilim Etiği",
+   "summary": "Dürüstlük, onam ve canlıya saygı: araştırmanın kuralları.",
+   "outcome": {
+    "code": "BİY.9.1.3",
+    "description": "Bilimsel araştırmaların bilim etiğine uygunluğu ile ilgili bilgi toplayabilme",
+    "details": [
+     "Kullanacağı araçları belirler.",
+     "Bilgilere ulaşır.",
+     "Bilgileri doğrular.",
+     "Bilgileri kaydeder."
+    ]
+   },
+   "skills": [
+    "Bilgi toplama"
+   ],
+   "sections": [
+    {
+     "type": "DAILY_LIFE",
+     "title": "🤔 Bir ikilem",
+     "bodyHtml": "<p>Bir öğrenci deneyinin sonucu beklediği gibi çıkmayınca birkaç sayıyı değiştiriyor. Kimseye zararı yok gibi görünse de bu, <strong>bilim etiğine aykırıdır</strong>.</p>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "⚖️ Etik ilkeler",
+     "bodyHtml": "<figure style='margin:18px auto;max-width:540px;background:#f8fafc;border:1px solid #cbd5e1;border-radius:16px;padding:10px'><svg viewBox='0 0 340 308' width='100%' role='img' aria-label='Bilim etiği ilkeleri' xmlns='http://www.w3.org/2000/svg' font-family='system-ui,sans-serif'><rect x='10' y='8' width='320' height='42' rx='11' fill='#fff' stroke='#7c3aed' stroke-width='2'/><text x='34' y='36' text-anchor='middle' font-size='19' font-weight='400' fill='#0f172a'>🗣️</text><text x='60' y='26' text-anchor='start' font-size='12.5' font-weight='700' fill='#0f172a'>Dürüstlük</text><text x='60' y='42' text-anchor='start' font-size='10.5' font-weight='400' fill='#475569'>Veriler olduğu gibi raporlanır.</text><rect x='10' y='58' width='320' height='42' rx='11' fill='#fff' stroke='#7c3aed' stroke-width='2'/><text x='34' y='86' text-anchor='middle' font-size='19' font-weight='400' fill='#0f172a'>📚</text><text x='60' y='76' text-anchor='start' font-size='12.5' font-weight='700' fill='#0f172a'>Atıf</text><text x='60' y='92' text-anchor='start' font-size='10.5' font-weight='400' fill='#475569'>Yararlanılan kaynak belirtilir.</text><rect x='10' y='108' width='320' height='42' rx='11' fill='#fff' stroke='#7c3aed' stroke-width='2'/><text x='34' y='136' text-anchor='middle' font-size='19' font-weight='400' fill='#0f172a'>✍️</text><text x='60' y='126' text-anchor='start' font-size='12.5' font-weight='700' fill='#0f172a'>Bilgilendirilmiş onam</text><text x='60' y='142' text-anchor='start' font-size='10.5' font-weight='400' fill='#475569'>Katılımcı bilgilendirilip izni alınır.</text><rect x='10' y='158' width='320' height='42' rx='11' fill='#fff' stroke='#7c3aed' stroke-width='2'/><text x='34' y='186' text-anchor='middle' font-size='19' font-weight='400' fill='#0f172a'>🔒</text><text x='60' y='176' text-anchor='start' font-size='12.5' font-weight='700' fill='#0f172a'>Gizlilik</text><text x='60' y='192' text-anchor='start' font-size='10.5' font-weight='400' fill='#475569'>Kişisel bilgiler korunur.</text><rect x='10' y='208' width='320' height='42' rx='11' fill='#fff' stroke='#7c3aed' stroke-width='2'/><text x='34' y='236' text-anchor='middle' font-size='19' font-weight='400' fill='#0f172a'>🐭</text><text x='60' y='226' text-anchor='start' font-size='12.5' font-weight='700' fill='#0f172a'>Canlıya saygı</text><text x='60' y='242' text-anchor='start' font-size='10.5' font-weight='400' fill='#475569'>Hayvanlara gereksiz acı çektirilmez.</text><rect x='10' y='258' width='320' height='42' rx='11' fill='#fff' stroke='#7c3aed' stroke-width='2'/><text x='34' y='286' text-anchor='middle' font-size='19' font-weight='400' fill='#0f172a'>🌿</text><text x='60' y='276' text-anchor='start' font-size='12.5' font-weight='700' fill='#0f172a'>Çevreye duyarlılık</text><text x='60' y='292' text-anchor='start' font-size='10.5' font-weight='400' fill='#475569'>Doğaya zarar verilmez.</text></svg></figure>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "🚫 Etik ihlalleri",
+     "bodyHtml": "<div style='overflow-x:auto'><table style='width:100%;border-collapse:collapse;font-size:13px'><thead><tr><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>İhlal</th><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>Anlamı</th></tr></thead><tbody><tr><td style='border:1px solid #cbd5e1;padding:6px'>Uydurma</td><td style='border:1px solid #cbd5e1;padding:6px'>Yapılmayan deneye veri üretmek</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Çarpıtma</td><td style='border:1px solid #cbd5e1;padding:6px'>Verileri değiştirmek veya seçerek atmak</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>İntihal</td><td style='border:1px solid #cbd5e1;padding:6px'>Başkasının çalışmasını kendisininmiş gibi sunmak</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Haksız yazarlık</td><td style='border:1px solid #cbd5e1;padding:6px'>Katkısı olmayanı yazar göstermek</td></tr></tbody></table></div>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "🧰 Etiğe uygunluk nasıl araştırılır?",
+     "bodyHtml": "<figure style='margin:18px auto;max-width:540px;background:#f8fafc;border:1px solid #cbd5e1;border-radius:16px;padding:10px'><svg viewBox='0 0 340 208' width='100%' role='img' aria-label='Etik araştırması basamakları' xmlns='http://www.w3.org/2000/svg' font-family='system-ui,sans-serif'><rect x='50' y='8' width='240' height='34' rx='17' fill='#ecfdf5' stroke='#7c3aed' stroke-width='2'/><text x='170' y='30' text-anchor='middle' font-size='12' font-weight='700' fill='#0f172a'>🧰  Aracı belirle: makale, etik kurul, uzman</text><text x='170' y='57' text-anchor='middle' font-size='11' font-weight='700' fill='#7c3aed'>▼</text><rect x='50' y='60' width='240' height='34' rx='17' fill='#ecfdf5' stroke='#7c3aed' stroke-width='2'/><text x='170' y='82' text-anchor='middle' font-size='12' font-weight='700' fill='#0f172a'>🔗  Bilgiye ulaş</text><text x='170' y='109' text-anchor='middle' font-size='11' font-weight='700' fill='#7c3aed'>▼</text><rect x='50' y='112' width='240' height='34' rx='17' fill='#ecfdf5' stroke='#7c3aed' stroke-width='2'/><text x='170' y='134' text-anchor='middle' font-size='12' font-weight='700' fill='#0f172a'>✅  Farklı kaynaktan doğrula</text><text x='170' y='161' text-anchor='middle' font-size='11' font-weight='700' fill='#7c3aed'>▼</text><rect x='50' y='164' width='240' height='34' rx='17' fill='#ecfdf5' stroke='#7c3aed' stroke-width='2'/><text x='170' y='186' text-anchor='middle' font-size='12' font-weight='700' fill='#0f172a'>🗂️  Tabloya kaydet</text></svg></figure>"
+    },
+    {
+     "type": "IMPORTANT_INFO",
+     "title": "📋 Kontrol listesi",
+     "bodyHtml": "<ul><li>Katılımcılardan izin alındı mı?</li><li>Etik kurul onayı var mı?</li><li>Veriler değiştirilmeden verildi mi?</li><li>Kaynaklar gösterildi mi?</li><li>Canlılar ve çevre korundu mu?</li></ul>"
+    }
+   ],
+   "glossary": [
+    {
+     "term": "Bilim etiği",
+     "definition": "Araştırmalarda uyulması gereken ahlaki ilkeler."
+    },
+    {
+     "term": "İntihal",
+     "definition": "Başkasının ürününü kendisininmiş gibi sunma."
+    },
+    {
+     "term": "Onam",
+     "definition": "Bilgilendirilmiş, gönüllü izin."
+    },
+    {
+     "term": "Etik kurul",
+     "definition": "Araştırmayı etik açıdan inceleyen kurul."
+    }
+   ],
+   "activity": {
+    "title": "Etik dedektifi",
+    "materials": "Kontrol listesi, kâğıt, kalem",
+    "steps": "Grupça üç kısa araştırma senaryosu yaz. Senaryoları değiştirip kontrol listesiyle incele; ihlali ve çözümünü tabloya kaydet.",
+    "safetyNotes": "Senaryolarda gerçek kişi adı kullanma."
+   },
+   "quiz": [
+    {
+     "body": "Başkasının raporunu kendi adıyla teslim etmek hangi ihlaldir?",
+     "options": [
+      "Onam",
+      "İntihal",
+      "Hipotez",
+      "Gizlilik"
+     ],
+     "answer": 1,
+     "explanation": "Başkasının ürününü sahiplenmek intihaldir.",
+     "difficulty": "EASY"
+    },
+    {
+     "body": "İnsanlarla yapılan bir araştırmaya başlamadan önce ne gerekir?",
+     "options": [
+      "Sonucun önceden yazılması",
+      "Katılımcı adlarının yayımlanması",
+      "Katılımın zorunlu tutulması",
+      "Katılımcıların bilgilendirilmiş izni"
+     ],
+     "answer": 3,
+     "explanation": "Katılım gönüllü ve bilgilendirilmiş olmalıdır.",
+     "difficulty": "EASY"
+    },
+    {
+     "body": "Hipotezine uymayan ölçümleri gizleyen araştırmacı neyi ihlal eder?",
+     "options": [
+      "Sınıflandırma ilkesini",
+      "Adaptasyon ilkesini",
+      "Homeostaziyi",
+      "Dürüstlük ilkesini"
+     ],
+     "answer": 3,
+     "explanation": "Veriler seçilerek atılamaz.",
+     "difficulty": "MEDIUM"
+    },
+    {
+     "body": "Araştırmada katılımcıların adları yerine kod kullanılması ne içindir?",
+     "options": [
+      "Veriyi değiştirmek",
+      "Kaynak göstermemek",
+      "Gizliliği korumak",
+      "Deneyi hızlandırmak"
+     ],
+     "answer": 2,
+     "explanation": "Kişisel bilgiler korunmalıdır.",
+     "difficulty": "EASY"
+    },
+    {
+     "body": "Bir araştırmanın etiğe uygunluğunu incelemek için en güvenilir araç hangisidir?",
+     "options": [
+      "Makalenin yöntem bölümü ve etik kurul onayı bilgisi",
+      "Videonun izlenme sayısı",
+      "Kimliği belirsiz bir yorum",
+      "Reklam broşürü"
+     ],
+     "answer": 0,
+     "explanation": "Onay ve yöntem bilgisi doğrulanabilir kaynaktır.",
+     "difficulty": "MEDIUM"
+    },
+    {
+     "body": "Kurbağaların davranışını inceleyen öğrenci için etik olan hangisidir?",
+     "options": [
+      "Kavanozda günlerce aç tutmak",
+      "Onları doğal ortamında, zarar vermeden gözlemlemek",
+      "Sonucu görmek için sıcak suya koymak",
+      "Hepsini toplayıp eve götürmek"
+     ],
+     "answer": 1,
+     "explanation": "Canlıya saygı temel ilkedir.",
+     "difficulty": "HARD"
+    }
+   ],
+   "links": []
+  },
+  {
+   "slug": "canlilarin-ortak-ozellikleri",
+   "title": "Canlıların Ortak Özellikleri ve Virüsler",
+   "summary": "Hücre, beslenme, enerji, üreme, homeostazi ve virüs bilmecesi.",
+   "outcome": {
+    "code": "BİY.9.1.4",
+    "description": "Çevresindeki canlıların özelliklerini bilimsel olarak gözlemleyebilme",
+    "details": [
+     "Ortak özellikleri gözlemleyerek tanımlar.",
+     "Gözlemlerden veri toplar ve kaydeder.",
+     "Virüslerin canlı veya cansız olarak sınıflandırılmama nedenlerini açıklar."
+    ]
+   },
+   "skills": [
+    "Bilimsel gözlem"
+   ],
+   "sections": [
+    {
+     "type": "DAILY_LIFE",
+     "title": "🌳 Çevrene bak",
+     "bodyHtml": "<p>Kaldırımdaki karınca, duvardaki yosun, yoğurttaki bakteri... Çok farklı görünseler de ortak özellikleri vardır.</p>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "🔬 Hücresel yapı",
+     "bodyHtml": "<p>Bütün canlılar bir veya daha çok <strong>hücreden</strong> oluşur.</p><figure style='margin:18px auto;max-width:540px;background:#f8fafc;border:1px solid #cbd5e1;border-radius:16px;padding:10px'><svg viewBox='0 0 340 172' width='100%' role='img' aria-label='Prokaryot ve ökaryot hücre' xmlns='http://www.w3.org/2000/svg' font-family='system-ui,sans-serif'><ellipse cx='88' cy='70' rx='72' ry='44' fill='#fef9c3' stroke='#a16207' stroke-width='3'/><path d='M62 72q10-22 22 0t24 0' fill='none' stroke='#be123c' stroke-width='3'/><circle cx='45' cy='55' r='2.5' fill='#475569'/><circle cx='60' cy='95' r='2.5' fill='#475569'/><circle cx='100' cy='45' r='2.5' fill='#475569'/><circle cx='125' cy='85' r='2.5' fill='#475569'/><circle cx='130' cy='58' r='2.5' fill='#475569'/><circle cx='80' cy='92' r='2.5' fill='#475569'/><text x='88' y='134' text-anchor='middle' font-size='12' font-weight='700' fill='#0f172a'>Prokaryot</text><text x='88' y='150' text-anchor='middle' font-size='10.5' font-weight='400' fill='#475569'>çekirdek yok</text><ellipse cx='252' cy='70' rx='76' ry='56' fill='#dcfce7' stroke='#15803d' stroke-width='3'/><circle cx='240' cy='68' r='24' fill='#c4b5fd' stroke='#6d28d9' stroke-width='2'/><ellipse cx='292' cy='62' rx='15' ry='8' fill='#fdba74' stroke='#c2410c'/><ellipse cx='268' cy='104' rx='15' ry='8' fill='#fdba74' stroke='#c2410c'/><text x='240' y='72' text-anchor='middle' font-size='9' font-weight='700' fill='#0f172a'>çekirdek</text><text x='252' y='144' text-anchor='middle' font-size='12' font-weight='700' fill='#0f172a'>Ökaryot</text><text x='252' y='160' text-anchor='middle' font-size='10.5' font-weight='400' fill='#475569'>zarlı çekirdek ve organel</text></svg></figure>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "🍽️ Beslenme çeşitleri",
+     "bodyHtml": "<div style='overflow-x:auto'><table style='width:100%;border-collapse:collapse;font-size:13px'><thead><tr><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>Beslenme</th><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>Açıklama</th><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>Örnek</th></tr></thead><tbody><tr><td style='border:1px solid #cbd5e1;padding:6px'>Ototrof</td><td style='border:1px solid #cbd5e1;padding:6px'>Besinini inorganik maddelerden kendi üretir</td><td style='border:1px solid #cbd5e1;padding:6px'>Bitki, siyanobakteri</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Heterotrof</td><td style='border:1px solid #cbd5e1;padding:6px'>Besinini hazır alır</td><td style='border:1px solid #cbd5e1;padding:6px'>İnsan, mantar</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Hem ototrof hem heterotrof</td><td style='border:1px solid #cbd5e1;padding:6px'>İki yolu da kullanır</td><td style='border:1px solid #cbd5e1;padding:6px'>Öglena, böcekçil bitki</td></tr></tbody></table></div>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "⚡ Diğer ortak özellikler",
+     "bodyHtml": "<figure style='margin:18px auto;max-width:540px;background:#f8fafc;border:1px solid #cbd5e1;border-radius:16px;padding:10px'><svg viewBox='0 0 340 458' width='100%' role='img' aria-label='Canlıların ortak özellikleri' xmlns='http://www.w3.org/2000/svg' font-family='system-ui,sans-serif'><rect x='10' y='8' width='320' height='42' rx='11' fill='#fff' stroke='#059669' stroke-width='2'/><text x='34' y='36' text-anchor='middle' font-size='19' font-weight='400' fill='#0f172a'>🔋</text><text x='60' y='26' text-anchor='start' font-size='12.5' font-weight='700' fill='#0f172a'>Enerji ve metabolizma</text><text x='60' y='42' text-anchor='start' font-size='10.5' font-weight='400' fill='#475569'>Solunumla ATP üretir; yapım ve yıkım olur.</text><rect x='10' y='58' width='320' height='42' rx='11' fill='#fff' stroke='#059669' stroke-width='2'/><text x='34' y='86' text-anchor='middle' font-size='19' font-weight='400' fill='#0f172a'>🌡️</text><text x='60' y='76' text-anchor='start' font-size='12.5' font-weight='700' fill='#0f172a'>Homeostazi</text><text x='60' y='92' text-anchor='start' font-size='10.5' font-weight='400' fill='#475569'>İç dengeyi korur (ör. vücut sıcaklığı).</text><rect x='10' y='108' width='320' height='42' rx='11' fill='#fff' stroke='#059669' stroke-width='2'/><text x='34' y='136' text-anchor='middle' font-size='19' font-weight='400' fill='#0f172a'>🗑️</text><text x='60' y='126' text-anchor='start' font-size='12.5' font-weight='700' fill='#0f172a'>Boşaltım</text><text x='60' y='142' text-anchor='start' font-size='10.5' font-weight='400' fill='#475569'>Metabolizma atıklarını uzaklaştırır.</text><rect x='10' y='158' width='320' height='42' rx='11' fill='#fff' stroke='#059669' stroke-width='2'/><text x='34' y='186' text-anchor='middle' font-size='19' font-weight='400' fill='#0f172a'>👆</text><text x='60' y='176' text-anchor='start' font-size='12.5' font-weight='700' fill='#0f172a'>Uyarılara tepki</text><text x='60' y='192' text-anchor='start' font-size='10.5' font-weight='400' fill='#475569'>Küstüm otu dokununca yapraklarını kapatır.</text><rect x='10' y='208' width='320' height='42' rx='11' fill='#fff' stroke='#059669' stroke-width='2'/><text x='34' y='236' text-anchor='middle' font-size='19' font-weight='400' fill='#0f172a'>🏃</text><text x='60' y='226' text-anchor='start' font-size='12.5' font-weight='700' fill='#0f172a'>Hareket</text><text x='60' y='242' text-anchor='start' font-size='10.5' font-weight='400' fill='#475569'>Ayçiçeği gövdesi ışığa yönelir.</text><rect x='10' y='258' width='320' height='42' rx='11' fill='#fff' stroke='#059669' stroke-width='2'/><text x='34' y='286' text-anchor='middle' font-size='19' font-weight='400' fill='#0f172a'>📈</text><text x='60' y='276' text-anchor='start' font-size='12.5' font-weight='700' fill='#0f172a'>Büyüme ve gelişme</text><text x='60' y='292' text-anchor='start' font-size='10.5' font-weight='400' fill='#475569'>Hücre sayısı veya hacmi artar.</text><rect x='10' y='308' width='320' height='42' rx='11' fill='#fff' stroke='#059669' stroke-width='2'/><text x='34' y='336' text-anchor='middle' font-size='19' font-weight='400' fill='#0f172a'>🐣</text><text x='60' y='326' text-anchor='start' font-size='12.5' font-weight='700' fill='#0f172a'>Üreme</text><text x='60' y='342' text-anchor='start' font-size='10.5' font-weight='400' fill='#475569'>Eşeyli ya da eşeysiz; soyun devamını sağlar.</text><rect x='10' y='358' width='320' height='42' rx='11' fill='#fff' stroke='#059669' stroke-width='2'/><text x='34' y='386' text-anchor='middle' font-size='19' font-weight='400' fill='#0f172a'>🐫</text><text x='60' y='376' text-anchor='start' font-size='12.5' font-weight='700' fill='#0f172a'>Adaptasyon</text><text x='60' y='392' text-anchor='start' font-size='10.5' font-weight='400' fill='#475569'>Kalıtsal özelliklerle ortama uyum sağlar.</text><rect x='10' y='408' width='320' height='42' rx='11' fill='#fff' stroke='#059669' stroke-width='2'/><text x='34' y='436' text-anchor='middle' font-size='19' font-weight='400' fill='#0f172a'>🧩</text><text x='60' y='426' text-anchor='start' font-size='12.5' font-weight='700' fill='#0f172a'>Organizasyon</text><text x='60' y='442' text-anchor='start' font-size='10.5' font-weight='400' fill='#475569'>Yapılar düzenli biçimde bir araya gelir.</text></svg></figure>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "🦠 Virüsler neden tartışmalı?",
+     "bodyHtml": "<div style='overflow-x:auto'><table style='width:100%;border-collapse:collapse;font-size:13px'><thead><tr><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>Cansızlara benzeyen yönü</th><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>Canlılara benzeyen yönü</th></tr></thead><tbody><tr><td style='border:1px solid #cbd5e1;padding:6px'>Hücresel yapısı yoktur</td><td style='border:1px solid #cbd5e1;padding:6px'>Kalıtım maddesi (DNA veya RNA) taşır</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Kendi metabolizması, enerji üretimi yoktur</td><td style='border:1px solid #cbd5e1;padding:6px'>Konak hücrede çoğalır</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Konak dışında kristalleşebilir</td><td style='border:1px solid #cbd5e1;padding:6px'>Mutasyon geçirip değişebilir</td></tr></tbody></table></div><p>Bu yüzden virüsler <strong>canlı ya da cansız olarak kesin biçimde sınıflandırılmaz</strong>; zorunlu hücre içi parazitlerdir.</p>"
+    },
+    {
+     "type": "IMPORTANT_INFO",
+     "title": "⚠️ Unutma",
+     "bodyHtml": "<p>Üreme, bireyin yaşaması için zorunlu değildir; <strong>türün devamı</strong> için gereklidir.</p>"
+    }
+   ],
+   "glossary": [
+    {
+     "term": "Prokaryot",
+     "definition": "Zarlı çekirdeği olmayan hücre yapısı."
+    },
+    {
+     "term": "Ökaryot",
+     "definition": "Zarlı çekirdek ve organelleri olan hücre yapısı."
+    },
+    {
+     "term": "Homeostazi",
+     "definition": "İç dengenin korunması."
+    },
+    {
+     "term": "Adaptasyon",
+     "definition": "Yaşama ve üreme şansını artıran kalıtsal özellik."
+    },
+    {
+     "term": "Virüs",
+     "definition": "Yalnızca konak hücrede çoğalabilen hücresiz yapı."
+    }
+   ],
+   "activity": {
+    "title": "Bahçe gözlemi",
+    "materials": "Defter, büyüteç, kalem",
+    "steps": "Okul bahçesinden beş canlı seç. Beslenme, hareket, tepki ve üreme özelliklerini gözlemleyip tabloya kaydet; ortak olanları işaretle.",
+    "safetyNotes": "Canlıları koparma, zarar verme; bilmediğin bitki ve mantara dokunma."
+   },
+   "quiz": [
+    {
+     "body": "Tüm canlılarda ortak olan yapısal özellik hangisidir?",
+     "options": [
+      "Hücreden oluşmak",
+      "Zarlı çekirdek taşımak",
+      "Fotosentez yapmak",
+      "Akciğer solunumu yapmak"
+     ],
+     "answer": 0,
+     "explanation": "Prokaryotlarda zarlı çekirdek yoktur ama hepsi hücrelidir.",
+     "difficulty": "EASY"
+    },
+    {
+     "body": "Terleyerek vücut sıcaklığının dengelenmesi hangi özelliğe örnektir?",
+     "options": [
+      "Üreme",
+      "Homeostazi",
+      "Beslenme",
+      "Büyüme"
+     ],
+     "answer": 1,
+     "explanation": "İç denge korunmaktadır.",
+     "difficulty": "EASY"
+    },
+    {
+     "body": "Küstüm otunun dokunulunca yapraklarını kapatması neyi gösterir?",
+     "options": [
+      "Boşaltım",
+      "Adaptasyonun kaybolması",
+      "Uyarılara tepki",
+      "Eşeyli üreme"
+     ],
+     "answer": 2,
+     "explanation": "Dokunma bir uyarıdır.",
+     "difficulty": "EASY"
+    },
+    {
+     "body": "Aşağıdakilerden hangisi virüslerin canlı kabul edilmesini güçleştirir?",
+     "options": [
+      "Kalıtım maddesi taşımaları",
+      "Kendi metabolizmalarının olmaması",
+      "Mutasyon geçirmeleri",
+      "Konakta çoğalmaları"
+     ],
+     "answer": 1,
+     "explanation": "Virüsler enerji üretemez ve protein sentezleyemez.",
+     "difficulty": "MEDIUM"
+    },
+    {
+     "body": "Bir prokaryot hücrede aşağıdakilerden hangisi bulunmaz?",
+     "options": [
+      "DNA",
+      "Ribozom",
+      "Hücre zarı",
+      "Zarlı çekirdek"
+     ],
+     "answer": 3,
+     "explanation": "Prokaryotlarda kalıtım maddesi sitoplazmadadır.",
+     "difficulty": "MEDIUM"
+    },
+    {
+     "body": "Hem fotosentez yapabilen hem dışarıdan besin alabilen canlı hangisidir?",
+     "options": [
+      "Şapkalı mantar",
+      "Aslan",
+      "Küf mantarı",
+      "Öglena"
+     ],
+     "answer": 3,
+     "explanation": "Öglena hem ototrof hem heterotrof beslenebilir.",
+     "difficulty": "HARD"
+    }
+   ],
+   "links": []
+  },
+  {
+   "slug": "inorganik-molekuller",
+   "title": "İnorganik Moleküller: Su ve Mineraller",
+   "summary": "Küçük ama vazgeçilmez: suyun özellikleri ve minerallerin görevleri.",
+   "outcome": {
+    "code": "BİY.9.1.5",
+    "description": "İnorganik moleküllerin önemi hakkında bilimsel çıkarım yapabilme",
+    "details": [
+     "İnorganik moleküllerin özelliklerini tanımlar.",
+     "Suyun özellikleri ve minerallerin görevleriyle ilgili veri toplar ve kaydeder.",
+     "Verileri yorumlar ve değerlendirir."
+    ]
+   },
+   "skills": [
+    "Bilimsel çıkarım"
+   ],
+   "sections": [
+    {
+     "type": "DAILY_LIFE",
+     "title": "🥤 Susadın mı?",
+     "bodyHtml": "<p>İnsan vücudunun yarıdan fazlası sudur. Besinsiz haftalarca, susuz ise yalnızca birkaç gün yaşanabilir.</p>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "🧱 İnorganik moleküllerin özellikleri",
+     "bodyHtml": "<ul><li>Canlı vücudunda sentezlenen temel yapı taşları değildir; çoğunlukla dışarıdan hazır alınır.</li><li>Sindirilmeden hücre zarından geçebilirler.</li><li>Enerji verici olarak kullanılmazlar.</li><li>Düzenleyici ve yapıya katılıcı görevleri vardır.</li></ul><p>Su, mineraller, asitler, bazlar ve tuzlar inorganiktir.</p>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "💧 Suyun yapısı",
+     "bodyHtml": "<figure style='margin:18px auto;max-width:540px;background:#f8fafc;border:1px solid #cbd5e1;border-radius:16px;padding:10px'><svg viewBox='0 0 340 162' width='100%' role='img' aria-label='Su molekülleri ve hidrojen bağı' xmlns='http://www.w3.org/2000/svg' font-family='system-ui,sans-serif'><circle cx='95' cy='70' r='30' fill='#fca5a5' stroke='#334155'/><circle cx='55' cy='108' r='18' fill='#e2e8f0' stroke='#334155'/><circle cx='135' cy='108' r='18' fill='#e2e8f0' stroke='#334155'/><circle cx='245' cy='70' r='30' fill='#fca5a5' stroke='#334155'/><circle cx='205' cy='108' r='18' fill='#e2e8f0' stroke='#334155'/><circle cx='285' cy='108' r='18' fill='#e2e8f0' stroke='#334155'/><text x='95' y='75' text-anchor='middle' font-size='15' font-weight='700' fill='#0f172a'>O</text><text x='55' y='113' text-anchor='middle' font-size='12' font-weight='700' fill='#0f172a'>H</text><text x='135' y='113' text-anchor='middle' font-size='12' font-weight='700' fill='#0f172a'>H</text><text x='245' y='75' text-anchor='middle' font-size='15' font-weight='700' fill='#0f172a'>O</text><text x='205' y='113' text-anchor='middle' font-size='12' font-weight='700' fill='#0f172a'>H</text><text x='285' y='113' text-anchor='middle' font-size='12' font-weight='700' fill='#0f172a'>H</text><line x1='150' y1='102' x2='218' y2='80' stroke='#2563eb' stroke-width='3' stroke-dasharray='5 5'/><text x='170' y='30' text-anchor='middle' font-size='12' font-weight='700' fill='#1d4ed8'>Hidrojen bağı su moleküllerini bir arada tutar</text><text x='170' y='150' text-anchor='middle' font-size='11' font-weight='400' fill='#475569'>Su molekülü: 2 H + 1 O</text></svg></figure>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "✨ Suyun özellikleri",
+     "bodyHtml": "<figure style='margin:18px auto;max-width:540px;background:#f8fafc;border:1px solid #cbd5e1;border-radius:16px;padding:10px'><svg viewBox='0 0 340 308' width='100%' role='img' aria-label='Suyun özellikleri' xmlns='http://www.w3.org/2000/svg' font-family='system-ui,sans-serif'><rect x='10' y='8' width='320' height='42' rx='11' fill='#fff' stroke='#2563eb' stroke-width='2'/><text x='34' y='36' text-anchor='middle' font-size='19' font-weight='400' fill='#0f172a'>🧲</text><text x='60' y='26' text-anchor='start' font-size='12.5' font-weight='700' fill='#0f172a'>Kohezyon</text><text x='60' y='42' text-anchor='start' font-size='10.5' font-weight='400' fill='#475569'>Su molekülleri birbirini çeker.</text><rect x='10' y='58' width='320' height='42' rx='11' fill='#fff' stroke='#2563eb' stroke-width='2'/><text x='34' y='86' text-anchor='middle' font-size='19' font-weight='400' fill='#0f172a'>🪟</text><text x='60' y='76' text-anchor='start' font-size='12.5' font-weight='700' fill='#0f172a'>Adezyon</text><text x='60' y='92' text-anchor='start' font-size='10.5' font-weight='400' fill='#475569'>Su başka yüzeylere tutunur.</text><rect x='10' y='108' width='320' height='42' rx='11' fill='#fff' stroke='#2563eb' stroke-width='2'/><text x='34' y='136' text-anchor='middle' font-size='19' font-weight='400' fill='#0f172a'>🦟</text><text x='60' y='126' text-anchor='start' font-size='12.5' font-weight='700' fill='#0f172a'>Yüzey gerilimi</text><text x='60' y='142' text-anchor='start' font-size='10.5' font-weight='400' fill='#475569'>Bazı böcekler su üstünde yürür.</text><rect x='10' y='158' width='320' height='42' rx='11' fill='#fff' stroke='#2563eb' stroke-width='2'/><text x='34' y='186' text-anchor='middle' font-size='19' font-weight='400' fill='#0f172a'>🧂</text><text x='60' y='176' text-anchor='start' font-size='12.5' font-weight='700' fill='#0f172a'>Çözücülük</text><text x='60' y='192' text-anchor='start' font-size='10.5' font-weight='400' fill='#475569'>Pek çok maddeyi çözer ve taşır.</text><rect x='10' y='208' width='320' height='42' rx='11' fill='#fff' stroke='#2563eb' stroke-width='2'/><text x='34' y='236' text-anchor='middle' font-size='19' font-weight='400' fill='#0f172a'>🌡️</text><text x='60' y='226' text-anchor='start' font-size='12.5' font-weight='700' fill='#0f172a'>Yüksek öz ısı</text><text x='60' y='242' text-anchor='start' font-size='10.5' font-weight='400' fill='#475569'>Sıcaklık değişimine direnir.</text><rect x='10' y='258' width='320' height='42' rx='11' fill='#fff' stroke='#2563eb' stroke-width='2'/><text x='34' y='286' text-anchor='middle' font-size='19' font-weight='400' fill='#0f172a'>🧊</text><text x='60' y='276' text-anchor='start' font-size='12.5' font-weight='700' fill='#0f172a'>Buz suda yüzer</text><text x='60' y='292' text-anchor='start' font-size='10.5' font-weight='400' fill='#475569'>Buzun altında canlılar yaşayabilir.</text></svg></figure><p>Kohezyon ve adezyon, suyun bitkide kökten yapraklara taşınmasına yardım eder.</p>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "🦴 Minerallerin görevleri",
+     "bodyHtml": "<div style='overflow-x:auto'><table style='width:100%;border-collapse:collapse;font-size:13px'><thead><tr><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>Mineral</th><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>Başlıca görevi</th><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>Kaynak</th></tr></thead><tbody><tr><td style='border:1px solid #cbd5e1;padding:6px'>Kalsiyum</td><td style='border:1px solid #cbd5e1;padding:6px'>Kemik ve diş yapısı, kasılma, pıhtılaşma</td><td style='border:1px solid #cbd5e1;padding:6px'>Süt ürünleri</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Demir</td><td style='border:1px solid #cbd5e1;padding:6px'>Hemoglobin yapısı</td><td style='border:1px solid #cbd5e1;padding:6px'>Kırmızı et, baklagil</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>İyot</td><td style='border:1px solid #cbd5e1;padding:6px'>Tiroit hormonlarının yapısı</td><td style='border:1px solid #cbd5e1;padding:6px'>İyotlu tuz, deniz ürünü</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Fosfor</td><td style='border:1px solid #cbd5e1;padding:6px'>Kemik, ATP ve DNA yapısı</td><td style='border:1px solid #cbd5e1;padding:6px'>Et, süt, yumurta</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Sodyum ve potasyum</td><td style='border:1px solid #cbd5e1;padding:6px'>Sinir iletimi, sıvı dengesi</td><td style='border:1px solid #cbd5e1;padding:6px'>Tuz, sebze, meyve</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Magnezyum</td><td style='border:1px solid #cbd5e1;padding:6px'>Enzimlerin çalışması, klorofil yapısı</td><td style='border:1px solid #cbd5e1;padding:6px'>Yeşil sebzeler</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Flor</td><td style='border:1px solid #cbd5e1;padding:6px'>Diş sağlığı</td><td style='border:1px solid #cbd5e1;padding:6px'>İçme suyu, çay</td></tr></tbody></table></div>"
+    },
+    {
+     "type": "IMPORTANT_INFO",
+     "title": "⚠️ Unutma",
+     "bodyHtml": "<p>Su ve mineraller <strong>enerji vermez</strong>, ama yaşamsal olaylar onlarsız gerçekleşemez.</p>"
+    }
+   ],
+   "glossary": [
+    {
+     "term": "Kohezyon",
+     "definition": "Aynı tür moleküllerin birbirini çekmesi."
+    },
+    {
+     "term": "Adezyon",
+     "definition": "Farklı tür moleküllerin birbirine tutunması."
+    },
+    {
+     "term": "Yüzey gerilimi",
+     "definition": "Sıvı yüzeyinin gergin bir zar gibi davranması."
+    },
+    {
+     "term": "Çözücülük",
+     "definition": "Başka maddeleri çözebilme özelliği."
+    },
+    {
+     "term": "Mineral",
+     "definition": "Vücut için gerekli inorganik madde."
+    }
+   ],
+   "activity": {
+    "title": "Ataşı yüzdür",
+    "materials": "Bardak, su, ataş, kâğıt peçete, sıvı sabun",
+    "steps": "Peçete üzerindeki ataşı suya bırak; peçete batınca ataşı gözle. Sonra bir damla sabun ekle. Gözlemlerini kaydet ve yüzey gerilimiyle açıkla.",
+    "safetyNotes": "Cam bardağı dikkatli kullan, dökülen suyu sil."
+   },
+   "quiz": [
+    {
+     "body": "Aşağıdakilerden hangisi inorganik moleküldür?",
+     "options": [
+      "Protein",
+      "Su",
+      "Yağ",
+      "Glikoz"
+     ],
+     "answer": 1,
+     "explanation": "Su inorganiktir; diğerleri organiktir.",
+     "difficulty": "EASY"
+    },
+    {
+     "body": "Hemoglobinin yapısına katılan mineral hangisidir?",
+     "options": [
+      "İyot",
+      "Flor",
+      "Demir",
+      "Sodyum"
+     ],
+     "answer": 2,
+     "explanation": "Demir eksikliği kansızlığa yol açabilir.",
+     "difficulty": "EASY"
+    },
+    {
+     "body": "Tiroit hormonlarının yapımı için gereken mineral hangisidir?",
+     "options": [
+      "İyot",
+      "Demir",
+      "Kalsiyum",
+      "Flor"
+     ],
+     "answer": 0,
+     "explanation": "İyot eksikliği guatra neden olabilir.",
+     "difficulty": "EASY"
+    },
+    {
+     "body": "Bazı böceklerin su üzerinde batmadan yürümesi neyle açıklanır?",
+     "options": [
+      "Denatürasyon",
+      "Yüzey gerilimi",
+      "Hidroliz",
+      "Polimerleşme"
+     ],
+     "answer": 1,
+     "explanation": "Kohezyon yüzey gerilimini oluşturur.",
+     "difficulty": "MEDIUM"
+    },
+    {
+     "body": "Deniz kıyısında gece gündüz sıcaklık farkının az olması suyun hangi özelliğiyle ilgilidir?",
+     "options": [
+      "Çözücülük",
+      "Adezyon",
+      "Renksizlik",
+      "Yüksek öz ısı"
+     ],
+     "answer": 3,
+     "explanation": "Su geç ısınır ve geç soğur.",
+     "difficulty": "MEDIUM"
+    },
+    {
+     "body": "İnorganik moleküller için hangisi yanlıştır?",
+     "options": [
+      "Sindirilmeden hücreye alınabilirler",
+      "Düzenleyici görevleri olabilir",
+      "Yapıya katılabilirler",
+      "Enerji vermek için parçalanırlar"
+     ],
+     "answer": 3,
+     "explanation": "İnorganik moleküller enerji verici olarak kullanılmaz.",
+     "difficulty": "HARD"
+    }
+   ],
+   "links": []
+  },
+  {
+   "slug": "organik-molekuller",
+   "title": "Organik Moleküller",
+   "summary": "Karbonhidrat, lipit, protein, nükleik asit ve vitaminler.",
+   "outcome": {
+    "code": "BİY.9.1.6",
+    "description": "Organik moleküllerin yapısı ve çeşitleriyle ilgili bilgi toplayabilme",
+    "details": [
+     "Kullanacağı araçları belirler.",
+     "Bilgilere ulaşır.",
+     "Bilgileri doğrular.",
+     "Bilgileri kaydeder."
+    ]
+   },
+   "skills": [
+    "Bilgi toplama"
+   ],
+   "sections": [
+    {
+     "type": "DAILY_LIFE",
+     "title": "🥗 Tabağındaki moleküller",
+     "bodyHtml": "<p>Ekmek, zeytinyağı, yumurta ve meyve farklı organik molekülleri sağlar. Organik moleküllerin temel iskeletini <strong>karbon (C)</strong> ve <strong>hidrojen (H)</strong> oluşturur.</p>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "🔗 Yapım ve yıkım",
+     "bodyHtml": "<figure style='margin:18px auto;max-width:540px;background:#f8fafc;border:1px solid #cbd5e1;border-radius:16px;padding:10px'><svg viewBox='0 0 340 156' width='100%' role='img' aria-label='Dehidrasyon ve hidroliz' xmlns='http://www.w3.org/2000/svg' font-family='system-ui,sans-serif'><circle cx='40' cy='36' r='18' fill='#fde68a' stroke='#b45309' stroke-width='2'/><circle cx='84' cy='36' r='18' fill='#fde68a' stroke='#b45309' stroke-width='2'/><circle cx='128' cy='36' r='18' fill='#fde68a' stroke='#b45309' stroke-width='2'/><line x1='58' y1='36' x2='66' y2='36' stroke='#b45309' stroke-width='3'/><line x1='102' y1='36' x2='110' y2='36' stroke='#b45309' stroke-width='3'/><text x='84' y='74' text-anchor='middle' font-size='11' font-weight='700' fill='#0f172a'>monomerler → polimer</text><text x='225' y='30' text-anchor='middle' font-size='12' font-weight='700' fill='#15803d'>Dehidrasyon →</text><text x='225' y='48' text-anchor='middle' font-size='11' font-weight='400' fill='#475569'>su açığa çıkar 💧</text><text x='225' y='100' text-anchor='middle' font-size='12' font-weight='700' fill='#b91c1c'>← Hidroliz</text><text x='225' y='118' text-anchor='middle' font-size='11' font-weight='400' fill='#475569'>su kullanılır 💧</text><circle cx='34' cy='108' r='18' fill='#fde68a' stroke='#b45309' stroke-width='2'/><circle cx='84' cy='108' r='18' fill='#fde68a' stroke='#b45309' stroke-width='2'/><circle cx='134' cy='108' r='18' fill='#fde68a' stroke='#b45309' stroke-width='2'/><text x='84' y='146' text-anchor='middle' font-size='11' font-weight='700' fill='#0f172a'>ayrı monomerler</text></svg></figure>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "🍞 Karbonhidratlar",
+     "bodyHtml": "<p>Öncelikli enerji kaynağıdır.</p><div style='overflow-x:auto'><table style='width:100%;border-collapse:collapse;font-size:13px'><thead><tr><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>Grup</th><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>Örnek</th><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>Görev / yer</th></tr></thead><tbody><tr><td style='border:1px solid #cbd5e1;padding:6px'>Monosakkarit (5C)</td><td style='border:1px solid #cbd5e1;padding:6px'>Riboz, deoksiriboz</td><td style='border:1px solid #cbd5e1;padding:6px'>RNA ve DNA yapısı</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Monosakkarit (6C)</td><td style='border:1px solid #cbd5e1;padding:6px'>Glikoz, fruktoz, galaktoz</td><td style='border:1px solid #cbd5e1;padding:6px'>Enerji</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Disakkarit</td><td style='border:1px solid #cbd5e1;padding:6px'>Maltoz (glikoz+glikoz)</td><td style='border:1px solid #cbd5e1;padding:6px'>Arpa</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Disakkarit</td><td style='border:1px solid #cbd5e1;padding:6px'>Sükroz (glikoz+fruktoz)</td><td style='border:1px solid #cbd5e1;padding:6px'>Çay şekeri</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Disakkarit</td><td style='border:1px solid #cbd5e1;padding:6px'>Laktoz (glikoz+galaktoz)</td><td style='border:1px solid #cbd5e1;padding:6px'>Süt şekeri</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Polisakkarit</td><td style='border:1px solid #cbd5e1;padding:6px'>Nişasta, glikojen</td><td style='border:1px solid #cbd5e1;padding:6px'>Depo: bitki, hayvan</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Polisakkarit</td><td style='border:1px solid #cbd5e1;padding:6px'>Selüloz, kitin</td><td style='border:1px solid #cbd5e1;padding:6px'>Yapı: bitki duvarı, mantar duvarı ve eklem bacaklı iskeleti</td></tr></tbody></table></div>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "🫒 Lipitler",
+     "bodyHtml": "<p>Suda çözünmez veya az çözünür. Enerji deposudur, yalıtım ve koruma sağlar.</p><div style='overflow-x:auto'><table style='width:100%;border-collapse:collapse;font-size:13px'><thead><tr><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>Çeşit</th><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>Özellik</th></tr></thead><tbody><tr><td style='border:1px solid #cbd5e1;padding:6px'>Trigliserit (nötral yağ)</td><td style='border:1px solid #cbd5e1;padding:6px'>1 gliserol + 3 yağ asidi; depo</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Fosfolipit</td><td style='border:1px solid #cbd5e1;padding:6px'>Hücre zarının temel yapısı</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Steroit</td><td style='border:1px solid #cbd5e1;padding:6px'>Kolesterol, bazı hormonlar, D vitamini öncülü</td></tr></tbody></table></div>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "🥚 Proteinler",
+     "bodyHtml": "<p>Yapı taşları <strong>amino asitlerdir</strong> (20 çeşit). Amino asitler peptit bağıyla bağlanır. Yapım-onarım, enzim, savunma (antikor), taşıma (hemoglobin) ve düzenlemede görevlidir. Amino asitlerin çeşidi, sayısı ve sırası proteini belirler. Yüksek sıcaklık veya uygunsuz pH <strong>denatürasyona</strong> yol açar.</p>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "🧬 Nükleik asitler",
+     "bodyHtml": "<div style='overflow-x:auto'><table style='width:100%;border-collapse:collapse;font-size:13px'><thead><tr><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'></th><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>DNA</th><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>RNA</th></tr></thead><tbody><tr><td style='border:1px solid #cbd5e1;padding:6px'>Şeker</td><td style='border:1px solid #cbd5e1;padding:6px'>Deoksiriboz</td><td style='border:1px solid #cbd5e1;padding:6px'>Riboz</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Bazlar</td><td style='border:1px solid #cbd5e1;padding:6px'>A, T, G, C</td><td style='border:1px solid #cbd5e1;padding:6px'>A, U, G, C</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Yapı</td><td style='border:1px solid #cbd5e1;padding:6px'>Çift zincir</td><td style='border:1px solid #cbd5e1;padding:6px'>Tek zincir</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Görev</td><td style='border:1px solid #cbd5e1;padding:6px'>Kalıtsal bilgiyi taşır</td><td style='border:1px solid #cbd5e1;padding:6px'>Protein sentezinde görev alır</td></tr></tbody></table></div><p>Yapı birimleri <strong>nükleotitlerdir</strong>: fosfat + 5 karbonlu şeker + azotlu baz.</p>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "🍊 Vitaminler",
+     "bodyHtml": "<div style='overflow-x:auto'><table style='width:100%;border-collapse:collapse;font-size:13px'><thead><tr><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>Vitamin</th><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>İşlevi</th><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>Eksikliğinde</th></tr></thead><tbody><tr><td style='border:1px solid #cbd5e1;padding:6px'>A</td><td style='border:1px solid #cbd5e1;padding:6px'>Görme, deri sağlığı</td><td style='border:1px solid #cbd5e1;padding:6px'>Gece körlüğü</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>D</td><td style='border:1px solid #cbd5e1;padding:6px'>Kalsiyum emilimi, kemik</td><td style='border:1px solid #cbd5e1;padding:6px'>Raşitizm</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>E</td><td style='border:1px solid #cbd5e1;padding:6px'>Hücreleri korur</td><td style='border:1px solid #cbd5e1;padding:6px'>Hücre hasarı</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>K</td><td style='border:1px solid #cbd5e1;padding:6px'>Kan pıhtılaşması</td><td style='border:1px solid #cbd5e1;padding:6px'>Pıhtılaşmanın gecikmesi</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>C</td><td style='border:1px solid #cbd5e1;padding:6px'>Bağ doku, bağışıklık</td><td style='border:1px solid #cbd5e1;padding:6px'>Skorbüt</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>B grubu</td><td style='border:1px solid #cbd5e1;padding:6px'>Enzimlere yardımcı</td><td style='border:1px solid #cbd5e1;padding:6px'>Sinir sistemi sorunları, kansızlık</td></tr></tbody></table></div><p>A, D, E, K <strong>yağda</strong>; B ve C <strong>suda</strong> çözünür.</p>"
+    },
+    {
+     "type": "IMPORTANT_INFO",
+     "title": "⚠️ Unutma",
+     "bodyHtml": "<p>Vitaminler enerji vermez; sindirilmeden kana geçer. Enerji veren temel organik moleküller karbonhidrat, lipit ve proteinlerdir.</p>"
+    }
+   ],
+   "glossary": [
+    {
+     "term": "Monomer",
+     "definition": "Büyük molekülün yapı birimi."
+    },
+    {
+     "term": "Polimer",
+     "definition": "Çok sayıda monomerden oluşan molekül."
+    },
+    {
+     "term": "Dehidrasyon",
+     "definition": "Su açığa çıkararak birleşme."
+    },
+    {
+     "term": "Hidroliz",
+     "definition": "Su kullanarak parçalanma."
+    },
+    {
+     "term": "Denatürasyon",
+     "definition": "Proteinin üç boyutlu yapısının bozulması."
+    },
+    {
+     "term": "Nükleotit",
+     "definition": "DNA ve RNA'nın yapı birimi."
+    }
+   ],
+   "activity": {
+    "title": "Etiket araştırması",
+    "materials": "Üç paketli besin etiketi, defter",
+    "steps": "Etiketlerdeki karbonhidrat, yağ, protein ve vitamin bilgilerini tabloya kaydet. Güvenilir bir kaynaktan her grubun görevini doğrula ve karşılaştır.",
+    "safetyNotes": "Son kullanma tarihi geçmiş ürünleri tüketme."
+   },
+   "quiz": [
+    {
+     "body": "Proteinlerin yapı taşı hangisidir?",
+     "options": [
+      "Glikoz",
+      "Nükleotit",
+      "Yağ asidi",
+      "Amino asit"
+     ],
+     "answer": 3,
+     "explanation": "Proteinler amino asitlerden oluşur.",
+     "difficulty": "EASY"
+    },
+    {
+     "body": "Hücre zarının temel yapısını oluşturan lipit hangisidir?",
+     "options": [
+      "Nişasta",
+      "Fosfolipit",
+      "Glikojen",
+      "Selüloz"
+     ],
+     "answer": 1,
+     "explanation": "Zar çift katlı fosfolipit tabakasıdır.",
+     "difficulty": "EASY"
+    },
+    {
+     "body": "Hayvanlarda glikozun depo biçimi hangisidir?",
+     "options": [
+      "Nişasta",
+      "Selüloz",
+      "Glikojen",
+      "Sükroz"
+     ],
+     "answer": 2,
+     "explanation": "Glikojen karaciğer ve kasta depolanır.",
+     "difficulty": "MEDIUM"
+    },
+    {
+     "body": "RNA'da bulunup DNA'da bulunmayan baz hangisidir?",
+     "options": [
+      "Timin",
+      "Urasil",
+      "Adenin",
+      "Guanin"
+     ],
+     "answer": 1,
+     "explanation": "RNA'da timin yerine urasil vardır.",
+     "difficulty": "MEDIUM"
+    },
+    {
+     "body": "Aşağıdaki vitaminlerden hangisi suda çözünür?",
+     "options": [
+      "A",
+      "D",
+      "K",
+      "C"
+     ],
+     "answer": 3,
+     "explanation": "B ve C suda çözünür.",
+     "difficulty": "EASY"
+    },
+    {
+     "body": "100 amino asitten tek zincirli bir protein sentezlenirken kaç su molekülü açığa çıkar?",
+     "options": [
+      "99",
+      "100",
+      "101",
+      "50"
+     ],
+     "answer": 0,
+     "explanation": "Peptit bağı sayısı kadar su çıkar: 100 − 1 = 99.",
+     "difficulty": "HARD"
+    }
+   ],
+   "links": []
+  },
+  {
+   "slug": "besinlerde-ayrac-deneyi",
+   "title": "Deney: Besinlerde Karbonhidrat, Lipit ve Protein",
+   "summary": "Ayraçlarla renk değişimini gözle, besinin içinde ne olduğunu bul.",
+   "outcome": {
+    "code": "BİY.9.1.7",
+    "description": "Besinlerin yapısında karbohidrat, lipit ve protein varlığının belirlenmesiyle ilgili deney yapabilme",
+    "details": [
+     "Deney tasarlar.",
+     "Ayraç kullanarak karbonhidrat, lipit ve protein analizini yapar."
+    ]
+   },
+   "skills": [
+    "Deney yapma"
+   ],
+   "sections": [
+    {
+     "type": "DAILY_LIFE",
+     "title": "🕵️ Sütte ne var?",
+     "bodyHtml": "<p>Gözle bakarak bir besinde hangi moleküllerin olduğunu anlayamayız. <strong>Ayraçlar</strong>, belirli bir molekülle karşılaşınca renk değiştirerek ipucu verir.</p>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "🧪 Ayraçlar ve renkler",
+     "bodyHtml": "<figure style='margin:18px auto;max-width:540px;background:#f8fafc;border:1px solid #cbd5e1;border-radius:16px;padding:10px'><svg viewBox='0 0 340 166' width='100%' role='img' aria-label='Ayraçların pozitif sonuç renkleri' xmlns='http://www.w3.org/2000/svg' font-family='system-ui,sans-serif'><path d='M22 14v82a23 23 0 0 0 46 0V14' fill='#fff' stroke='#334155' stroke-width='2'/><path d='M25 56v40a20 20 0 0 0 40 0V56z' fill='#4338ca'/><text x='45' y='140' text-anchor='middle' font-size='11.5' font-weight='700' fill='#0f172a'>İyot</text><text x='45' y='156' text-anchor='middle' font-size='9' font-weight='400' fill='#475569'>nişasta: mavi-mor</text><path d='M104 14v82a23 23 0 0 0 46 0V14' fill='#fff' stroke='#334155' stroke-width='2'/><path d='M107 56v40a20 20 0 0 0 40 0V56z' fill='#c2410c'/><text x='127' y='140' text-anchor='middle' font-size='11.5' font-weight='700' fill='#0f172a'>Benedict</text><text x='127' y='156' text-anchor='middle' font-size='9' font-weight='400' fill='#475569'>şeker: kiremit</text><path d='M186 14v82a23 23 0 0 0 46 0V14' fill='#fff' stroke='#334155' stroke-width='2'/><path d='M189 56v40a20 20 0 0 0 40 0V56z' fill='#dc2626'/><text x='209' y='140' text-anchor='middle' font-size='11.5' font-weight='700' fill='#0f172a'>Sudan III</text><text x='209' y='156' text-anchor='middle' font-size='9' font-weight='400' fill='#475569'>yağ: kırmızı</text><path d='M268 14v82a23 23 0 0 0 46 0V14' fill='#fff' stroke='#334155' stroke-width='2'/><path d='M271 56v40a20 20 0 0 0 40 0V56z' fill='#7c3aed'/><text x='291' y='140' text-anchor='middle' font-size='11.5' font-weight='700' fill='#0f172a'>Biüret</text><text x='291' y='156' text-anchor='middle' font-size='9' font-weight='400' fill='#475569'>protein: mor</text></svg></figure><div style='overflow-x:auto'><table style='width:100%;border-collapse:collapse;font-size:13px'><thead><tr><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>Aranan</th><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>Ayraç</th><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>Olumlu sonuç</th><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>Not</th></tr></thead><tbody><tr><td style='border:1px solid #cbd5e1;padding:6px'>Nişasta</td><td style='border:1px solid #cbd5e1;padding:6px'>İyot (Lugol)</td><td style='border:1px solid #cbd5e1;padding:6px'>Mavi-mor</td><td style='border:1px solid #cbd5e1;padding:6px'>Oda sıcaklığında</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>İndirgen şeker</td><td style='border:1px solid #cbd5e1;padding:6px'>Benedict</td><td style='border:1px solid #cbd5e1;padding:6px'>Yeşil-sarıdan kiremit kırmızısına</td><td style='border:1px solid #cbd5e1;padding:6px'>Sıcak su banyosunda ısıtılır</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Lipit</td><td style='border:1px solid #cbd5e1;padding:6px'>Sudan III</td><td style='border:1px solid #cbd5e1;padding:6px'>Kırmızı boyanan yağ tabakası</td><td style='border:1px solid #cbd5e1;padding:6px'>Çalkalanıp bekletilir</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Protein</td><td style='border:1px solid #cbd5e1;padding:6px'>Biüret</td><td style='border:1px solid #cbd5e1;padding:6px'>Mor</td><td style='border:1px solid #cbd5e1;padding:6px'>Oda sıcaklığında</td></tr></tbody></table></div>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "📐 Deney tasarımı",
+     "bodyHtml": "<figure style='margin:18px auto;max-width:540px;background:#f8fafc;border:1px solid #cbd5e1;border-radius:16px;padding:10px'><svg viewBox='0 0 340 260' width='100%' role='img' aria-label='Deney tasarım basamakları' xmlns='http://www.w3.org/2000/svg' font-family='system-ui,sans-serif'><rect x='50' y='8' width='240' height='34' rx='17' fill='#ecfdf5' stroke='#059669' stroke-width='2'/><text x='170' y='30' text-anchor='middle' font-size='12' font-weight='700' fill='#0f172a'>❓  Soru: Bu besinde ne var?</text><text x='170' y='57' text-anchor='middle' font-size='11' font-weight='700' fill='#059669'>▼</text><rect x='50' y='60' width='240' height='34' rx='17' fill='#ecfdf5' stroke='#059669' stroke-width='2'/><text x='170' y='82' text-anchor='middle' font-size='12' font-weight='700' fill='#0f172a'>💭  Hipotez kur</text><text x='170' y='109' text-anchor='middle' font-size='11' font-weight='700' fill='#059669'>▼</text><rect x='50' y='112' width='240' height='34' rx='17' fill='#ecfdf5' stroke='#059669' stroke-width='2'/><text x='170' y='134' text-anchor='middle' font-size='12' font-weight='700' fill='#0f172a'>🧫  Kontrol tüpü hazırla (saf su)</text><text x='170' y='161' text-anchor='middle' font-size='11' font-weight='700' fill='#059669'>▼</text><rect x='50' y='164' width='240' height='34' rx='17' fill='#ecfdf5' stroke='#059669' stroke-width='2'/><text x='170' y='186' text-anchor='middle' font-size='12' font-weight='700' fill='#0f172a'>💧  Ayracı eşit miktarda damlat</text><text x='170' y='213' text-anchor='middle' font-size='11' font-weight='700' fill='#059669'>▼</text><rect x='50' y='216' width='240' height='34' rx='17' fill='#ecfdf5' stroke='#059669' stroke-width='2'/><text x='170' y='238' text-anchor='middle' font-size='12' font-weight='700' fill='#0f172a'>📊  Rengi kaydet ve yorumla</text></svg></figure>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "📋 Örnek beklentiler",
+     "bodyHtml": "<div style='overflow-x:auto'><table style='width:100%;border-collapse:collapse;font-size:13px'><thead><tr><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>Besin</th><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>Nişasta</th><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>İndirgen şeker</th><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>Lipit</th><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>Protein</th></tr></thead><tbody><tr><td style='border:1px solid #cbd5e1;padding:6px'>Patates</td><td style='border:1px solid #cbd5e1;padding:6px'>+</td><td style='border:1px solid #cbd5e1;padding:6px'>az</td><td style='border:1px solid #cbd5e1;padding:6px'>−</td><td style='border:1px solid #cbd5e1;padding:6px'>az</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Süt</td><td style='border:1px solid #cbd5e1;padding:6px'>−</td><td style='border:1px solid #cbd5e1;padding:6px'>+</td><td style='border:1px solid #cbd5e1;padding:6px'>+</td><td style='border:1px solid #cbd5e1;padding:6px'>+</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Yumurta akı</td><td style='border:1px solid #cbd5e1;padding:6px'>−</td><td style='border:1px solid #cbd5e1;padding:6px'>−</td><td style='border:1px solid #cbd5e1;padding:6px'>−</td><td style='border:1px solid #cbd5e1;padding:6px'>+</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>Zeytinyağı</td><td style='border:1px solid #cbd5e1;padding:6px'>−</td><td style='border:1px solid #cbd5e1;padding:6px'>−</td><td style='border:1px solid #cbd5e1;padding:6px'>+</td><td style='border:1px solid #cbd5e1;padding:6px'>−</td></tr></tbody></table></div>"
+    },
+    {
+     "type": "IMPORTANT_INFO",
+     "title": "🦺 Güvenlik",
+     "bodyHtml": "<ul><li>Gözlük, eldiven ve önlük kullan.</li><li>Ayraçları tatma ve koklama; biüret yakıcıdır.</li><li>Isıtma işlemini öğretmen gözetiminde yap.</li></ul>"
+    }
+   ],
+   "glossary": [
+    {
+     "term": "Ayraç",
+     "definition": "Belirli bir maddeyi renk vb. değişimle belli eden çözelti."
+    },
+    {
+     "term": "Kontrol grubu",
+     "definition": "Karşılaştırma için kullanılan düzenek."
+    },
+    {
+     "term": "Benedict çözeltisi",
+     "definition": "İndirgen şekerleri belirleyen ayraç."
+    },
+    {
+     "term": "Biüret çözeltisi",
+     "definition": "Peptit bağlarını belirleyen ayraç."
+    }
+   ],
+   "activity": {
+    "title": "Patateste nişasta",
+    "materials": "Patates dilimi, ekmek, peynir, seyreltik iyot çözeltisi, tabak, damlalık",
+    "steps": "Her besine bir damla iyot damlat. Renk değişimini tabloya kaydet ve hangilerinde nişasta olduğuna karar ver.",
+    "safetyNotes": "Öğretmen gözetiminde çalış; deney yapılan besinleri yeme."
+   },
+   "quiz": [
+    {
+     "body": "Patatese damlatılan iyot mavi-mor renk veriyorsa ne anlaşılır?",
+     "options": [
+      "Protein vardır",
+      "Yağ vardır",
+      "Nişasta vardır",
+      "Su yoktur"
+     ],
+     "answer": 2,
+     "explanation": "İyot nişasta ayracıdır.",
+     "difficulty": "EASY"
+    },
+    {
+     "body": "Protein varlığını belirlemek için hangi ayraç kullanılır?",
+     "options": [
+      "Benedict",
+      "Biüret",
+      "İyot",
+      "Sudan III"
+     ],
+     "answer": 1,
+     "explanation": "Biüret proteinle mor renk verir.",
+     "difficulty": "EASY"
+    },
+    {
+     "body": "Benedict deneyinde sonuç görmek için ne yapılmalıdır?",
+     "options": [
+      "Buzda bekletilmeli",
+      "Karışım sıcak su banyosunda ısıtılmalı",
+      "Karanlıkta tutulmalı",
+      "İçine yağ eklenmeli"
+     ],
+     "answer": 1,
+     "explanation": "Benedict tepkimesi ısı gerektirir.",
+     "difficulty": "MEDIUM"
+    },
+    {
+     "body": "Saf su konan tüpün görevi nedir?",
+     "options": [
+      "Kontrol olarak karşılaştırma sağlamak",
+      "Ayracı güçlendirmek",
+      "Besini sindirmek",
+      "Sıcaklığı artırmak"
+     ],
+     "answer": 0,
+     "explanation": "Kontrol tüpü olumsuz sonucu gösterir.",
+     "difficulty": "MEDIUM"
+    },
+    {
+     "body": "Bir besin Sudan III ile kırmızı tabaka, biüret ile mor renk veriyor. Besinde neler vardır?",
+     "options": [
+      "Yalnız nişasta",
+      "Nişasta ve protein",
+      "Yalnız lipit",
+      "Lipit ve protein"
+     ],
+     "answer": 3,
+     "explanation": "Sudan III lipit, biüret protein gösterir.",
+     "difficulty": "MEDIUM"
+    },
+    {
+     "body": "Yalnızca biüretle olumlu sonuç veren örnek hangisi olabilir?",
+     "options": [
+      "Zeytinyağı",
+      "Patates nişastası",
+      "Çay şekeri çözeltisi",
+      "Yumurta akı"
+     ],
+     "answer": 3,
+     "explanation": "Yumurta akı protein bakımından zengindir.",
+     "difficulty": "HARD"
+    }
+   ],
+   "links": []
+  },
+  {
+   "slug": "enzim-aktivitesi-deneyi",
+   "title": "Deney: Enzim Aktivitesine pH ve Sıcaklığın Etkisi",
+   "summary": "Enzimler nasıl çalışır, ne zaman yavaşlar, ne zaman bozulur?",
+   "outcome": {
+    "code": "BİY.9.1.8",
+    "description": "pH ve sıcaklığın enzim aktivitesini etkilediğini gösteren deney yapabilme",
+    "details": [
+     "Deney tasarlar.",
+     "pH ve sıcaklığın etkisini ölçer, sonuçları analiz eder."
+    ]
+   },
+   "skills": [
+    "Deney yapma"
+   ],
+   "sections": [
+    {
+     "type": "DAILY_LIFE",
+     "title": "🫧 Yaraya oksijenli su",
+     "bodyHtml": "<p>Yaraya oksijenli su dökülünce köpürür. Hücrelerdeki <strong>katalaz</strong> enzimi hidrojen peroksiti su ve oksijene ayırır.</p>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "🔑 Enzim nedir?",
+     "bodyHtml": "<p>Tepkimeyi başlatmak için gereken <strong>aktivasyon enerjisini düşüren</strong> biyolojik katalizörlerdir. Tepkimeden değişmeden çıkar, tekrar kullanılır.</p><figure style='margin:18px auto;max-width:540px;background:#f8fafc;border:1px solid #cbd5e1;border-radius:16px;padding:10px'><svg viewBox='0 0 340 156' width='100%' role='img' aria-label='Enzim substrat etkileşimi' xmlns='http://www.w3.org/2000/svg' font-family='system-ui,sans-serif'><rect x='50' y='8' width='240' height='34' rx='17' fill='#ecfdf5' stroke='#059669' stroke-width='2'/><text x='170' y='30' text-anchor='middle' font-size='12' font-weight='700' fill='#0f172a'>🧩  Enzim + substrat</text><text x='170' y='57' text-anchor='middle' font-size='11' font-weight='700' fill='#059669'>▼</text><rect x='50' y='60' width='240' height='34' rx='17' fill='#ecfdf5' stroke='#059669' stroke-width='2'/><text x='170' y='82' text-anchor='middle' font-size='12' font-weight='700' fill='#0f172a'>🤝  Enzim-substrat kompleksi</text><text x='170' y='109' text-anchor='middle' font-size='11' font-weight='700' fill='#059669'>▼</text><rect x='50' y='112' width='240' height='34' rx='17' fill='#ecfdf5' stroke='#059669' stroke-width='2'/><text x='170' y='134' text-anchor='middle' font-size='12' font-weight='700' fill='#0f172a'>✨  Enzim + ürün</text></svg></figure><p><strong>İndüklenmiş uyum:</strong> substrat bağlanırken aktif bölge şeklini hafifçe ayarlar.</p>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "🌡️ Sıcaklığın etkisi",
+     "bodyHtml": "<figure style='margin:18px auto;max-width:540px;background:#f8fafc;border:1px solid #cbd5e1;border-radius:16px;padding:10px'><svg viewBox='0 0 340 172' width='100%' role='img' aria-label='Sıcaklık ve enzim hızı grafiği' xmlns='http://www.w3.org/2000/svg' font-family='system-ui,sans-serif'><line x1='40' y1='14' x2='40' y2='130' stroke='#334155' stroke-width='2'/><line x1='40' y1='130' x2='325' y2='130' stroke='#334155' stroke-width='2'/><path d='M48 126C100 118 150 80 205 34C225 30 240 100 265 128' fill='none' stroke='#059669' stroke-width='4'/><text x='48' y='146' text-anchor='middle' font-size='10' font-weight='400' fill='#475569'>0</text><text x='125' y='146' text-anchor='middle' font-size='10' font-weight='400' fill='#475569'>20</text><text x='205' y='146' text-anchor='middle' font-size='10' font-weight='400' fill='#475569'>37</text><text x='268' y='146' text-anchor='middle' font-size='10' font-weight='400' fill='#475569'>60</text><text x='183' y='164' text-anchor='middle' font-size='11' font-weight='700' fill='#0f172a'>Sıcaklık (°C)</text><text x='46' y='12' text-anchor='start' font-size='11' font-weight='700' fill='#0f172a'>Tepkime hızı</text><text x='205' y='22' text-anchor='middle' font-size='10' font-weight='700' fill='#b91c1c'>optimum</text></svg></figure><p>Düşük sıcaklıkta enzim yavaş çalışır ama genellikle bozulmaz. Optimum sıcaklıkta hız en yüksektir. Yüksek sıcaklıkta enzim <strong>denatüre</strong> olur.</p>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "⚗️ pH'ın etkisi",
+     "bodyHtml": "<figure style='margin:18px auto;max-width:540px;background:#f8fafc;border:1px solid #cbd5e1;border-radius:16px;padding:10px'><svg viewBox='0 0 340 172' width='100%' role='img' aria-label='pH ve enzim hızı grafiği' xmlns='http://www.w3.org/2000/svg' font-family='system-ui,sans-serif'><line x1='40' y1='14' x2='40' y2='130' stroke='#334155' stroke-width='2'/><line x1='40' y1='130' x2='325' y2='130' stroke='#334155' stroke-width='2'/><path d='M55 128C85 128 90 30 115 30S145 128 175 128M175 128C200 128 205 30 230 30S262 128 290 128' fill='none' stroke='#059669' stroke-width='4'/><text x='115' y='146' text-anchor='middle' font-size='10' font-weight='400' fill='#475569'>2</text><text x='230' y='146' text-anchor='middle' font-size='10' font-weight='400' fill='#475569'>8</text><text x='183' y='164' text-anchor='middle' font-size='11' font-weight='700' fill='#0f172a'>pH</text><text x='46' y='12' text-anchor='start' font-size='11' font-weight='700' fill='#0f172a'>Tepkime hızı</text><text x='115' y='22' text-anchor='middle' font-size='10' font-weight='700' fill='#b91c1c'>pepsin</text><text x='235' y='22' text-anchor='middle' font-size='10' font-weight='700' fill='#1d4ed8'>tripsin</text></svg></figure><p>Her enzimin en iyi çalıştığı bir pH vardır: pepsin asidik (≈2), tripsin bazik (≈8) ortamda etkindir.</p>"
+    },
+    {
+     "type": "EXPLANATION",
+     "title": "🧪 Deney tasarımı: karaciğer veya patates + H₂O₂",
+     "bodyHtml": "<div style='overflow-x:auto'><table style='width:100%;border-collapse:collapse;font-size:13px'><thead><tr><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>Tüp</th><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>Koşul</th><th style='border:1px solid #cbd5e1;padding:6px;text-align:left'>Beklenen köpük</th></tr></thead><tbody><tr><td style='border:1px solid #cbd5e1;padding:6px'>1</td><td style='border:1px solid #cbd5e1;padding:6px'>Buzlu su (≈0 °C)</td><td style='border:1px solid #cbd5e1;padding:6px'>Az</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>2</td><td style='border:1px solid #cbd5e1;padding:6px'>Oda / ılık (≈37 °C)</td><td style='border:1px solid #cbd5e1;padding:6px'>Çok</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>3</td><td style='border:1px solid #cbd5e1;padding:6px'>Haşlanmış parça</td><td style='border:1px solid #cbd5e1;padding:6px'>Yok denecek kadar az</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>4</td><td style='border:1px solid #cbd5e1;padding:6px'>Sirkeli ortam (asidik)</td><td style='border:1px solid #cbd5e1;padding:6px'>Az</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>5</td><td style='border:1px solid #cbd5e1;padding:6px'>Saf su ile nötr ortam</td><td style='border:1px solid #cbd5e1;padding:6px'>Çok</td></tr><tr><td style='border:1px solid #cbd5e1;padding:6px'>6</td><td style='border:1px solid #cbd5e1;padding:6px'>Sabunlu veya karbonatlı ortam (bazik)</td><td style='border:1px solid #cbd5e1;padding:6px'>Daha az</td></tr></tbody></table></div><p>Parça boyutu ve sıvı miktarı eşit olmalıdır. Sıcaklık denemesinde yalnız sıcaklık, pH denemesinde yalnız pH değiştirilir. Köpük yüksekliği cetvelle ölçülüp grafiğe aktarılır.</p>"
+    },
+    {
+     "type": "IMPORTANT_INFO",
+     "title": "🦺 Güvenlik",
+     "bodyHtml": "<ul><li>Yalnız %3'lük hidrojen peroksit kullan.</li><li>Gözlük ve eldiven tak; göze ve ağza temas ettirme.</li><li>Isıtma ve haşlama işlemini yetişkin gözetiminde yap.</li></ul>"
+    }
+   ],
+   "glossary": [
+    {
+     "term": "Enzim",
+     "definition": "Biyolojik katalizör."
+    },
+    {
+     "term": "Substrat",
+     "definition": "Enzimin etki ettiği madde."
+    },
+    {
+     "term": "Aktif bölge",
+     "definition": "Substratın bağlandığı kısım."
+    },
+    {
+     "term": "Aktivasyon enerjisi",
+     "definition": "Tepkimeyi başlatmak için gereken en az enerji."
+    },
+    {
+     "term": "Denatürasyon",
+     "definition": "Proteinin yapısının bozulması."
+    },
+    {
+     "term": "Optimum",
+     "definition": "En yüksek verimin görüldüğü koşul."
+    }
+   ],
+   "activity": {
+    "title": "Köpük ölçümü",
+    "materials": "Patates, %3 hidrojen peroksit, ölçülü bardaklar, buz, sirke, cetvel",
+    "steps": "Eşit patates parçalarını soğuk, ılık, haşlanmış ve sirkeli koşullarda dene. Bir dakika sonra köpük yüksekliğini ölç, tablo ve sütun grafiği yap.",
+    "safetyNotes": "Gözlük ve eldiven kullan; yetişkin gözetiminde çalış."
+   },
+   "quiz": [
+    {
+     "body": "Enzimler tepkimeyi nasıl hızlandırır?",
+     "options": [
+      "Aktivasyon enerjisini artırarak",
+      "Ürüne dönüşerek",
+      "Aktivasyon enerjisini düşürerek",
+      "Sıcaklığı yükselterek"
+     ],
+     "answer": 2,
+     "explanation": "Enzimler eşik enerjisini düşürür.",
+     "difficulty": "EASY"
+    },
+    {
+     "body": "Haşlanmış patatesin oksijenli suyla köpürmemesinin nedeni nedir?",
+     "options": [
+      "Patateste su kalmaması",
+      "Katalazın denatüre olması",
+      "Hidrojen peroksitin şekere dönüşmesi",
+      "Enzimin çoğalması"
+     ],
+     "answer": 1,
+     "explanation": "Yüksek sıcaklık protein yapısını bozar.",
+     "difficulty": "MEDIUM"
+    },
+    {
+     "body": "Pepsin enzimi hangi ortamda en iyi çalışır?",
+     "options": [
+      "Asidik",
+      "Bazik",
+      "Nötr",
+      "Her ortamda eşit"
+     ],
+     "answer": 0,
+     "explanation": "Pepsin midenin asidik ortamında etkindir.",
+     "difficulty": "EASY"
+    },
+    {
+     "body": "Sıcaklığın etkisini araştıran deneyde hangisi değiştirilmelidir?",
+     "options": [
+      "pH ve sıcaklık",
+      "Parça büyüklüğü",
+      "Sıvı miktarı",
+      "Yalnız sıcaklık"
+     ],
+     "answer": 3,
+     "explanation": "Tek bağımsız değişken olmalıdır.",
+     "difficulty": "MEDIUM"
+    },
+    {
+     "body": "Buzda bekletilen enzim uygun sıcaklığa getirilirse genellikle ne olur?",
+     "options": [
+      "Kalıcı olarak bozulur",
+      "Yeniden etkinlik gösterir",
+      "Substrata dönüşür",
+      "Lipide dönüşür"
+     ],
+     "answer": 1,
+     "explanation": "Soğuk yavaşlatır, genellikle denatüre etmez.",
+     "difficulty": "MEDIUM"
+    },
+    {
+     "body": "Enzim-substrat bağlanırken aktif bölgenin şeklini hafifçe değiştirmesine ne denir?",
+     "options": [
+      "Hidroliz",
+      "Kohezyon",
+      "Polimerleşme",
+      "İndüklenmiş uyum"
+     ],
+     "answer": 3,
+     "explanation": "Bu modele indüklenmiş uyum denir.",
+     "difficulty": "HARD"
+    }
+   ],
+   "links": []
+  }
+ ]
+}

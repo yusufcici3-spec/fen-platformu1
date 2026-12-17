@@ -34,7 +34,7 @@ export default async function KonularPage() {
     <>
       <PageHeader
         eyebrow="5 · 6 · 7 · 8 · 9. Sınıflar"
-        title="Tüm Fen Bilimleri, Fizik ve Kimya Konuları"
+        title="Tüm Fen Bilimleri, Fizik, Kimya ve Biyoloji Konuları"
         description="Sınıfını seç, ünitelere ve konulara ulaş."
       />
       <section className="mx-auto max-w-6xl px-4 py-14 sm:px-6 lg:px-8">
