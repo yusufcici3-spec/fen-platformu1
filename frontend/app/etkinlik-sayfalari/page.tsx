@@ -14,6 +14,7 @@ const fifthGradeActivities = [
 const sixthGradeActivities = [
   { title: "Çiçeğin Kısımları", image: "/etkinlik-sayfalari/6/cicegin-kisimlari.png?v=2" },
   { title: "Sinir Sistemi", image: "/etkinlik-sayfalari/6/sinir-sistemi.svg?v=1" },
+  { title: "Endokrin Sistem", image: "/etkinlik-sayfalari/6/endokrin-sistemi.png?v=1" },
 ];
 
 const eighthGradeActivities = [
@@ -177,31 +178,15 @@ function WorksheetViewer({ activity, onClose }: { activity: Activity; onClose: (
       </div>
       <div className="flex h-full min-h-0 flex-1 items-center justify-center overflow-hidden px-0 pb-0 pt-14 sm:pt-16">
         <div className="relative flex h-full w-full items-center justify-center">
-          <img
-            ref={imageRef}
-            src={activity.image}
-            alt={activity.title}
-            draggable={false}
-            className="block h-full max-h-full w-auto max-w-full select-none object-contain"
-            onLoad={() => {
-              const image = imageRef.current;
-              const canvas = canvasRef.current;
-              if (image && canvas && (canvas.width !== image.naturalWidth || canvas.height !== image.naturalHeight)) {
-                canvas.width = image.naturalWidth;
-                canvas.height = image.naturalHeight;
-              }
-            }}
-          />
-          <canvas
-            ref={canvasRef}
-            aria-label="Görsel üzerinde kalemle işaretleme alanı"
-            className="absolute inset-0 h-full w-full touch-none"
-            onPointerDown={startDrawing}
-            onPointerMove={draw}
-            onPointerUp={stopDrawing}
-            onPointerCancel={stopDrawing}
-            onLostPointerCapture={stopDrawing}
-          />
+          <img ref={imageRef} src={activity.image} alt={activity.title} draggable={false} className="block h-full max-h-full w-auto max-w-full select-none object-contain" onLoad={() => {
+            const image = imageRef.current;
+            const canvas = canvasRef.current;
+            if (image && canvas && (canvas.width !== image.naturalWidth || canvas.height !== image.naturalHeight)) {
+              canvas.width = image.naturalWidth;
+              canvas.height = image.naturalHeight;
+            }
+          }} />
+          <canvas ref={canvasRef} aria-label="Görsel üzerinde kalemle işaretleme alanı" className="absolute inset-0 h-full w-full touch-none" onPointerDown={startDrawing} onPointerMove={draw} onPointerUp={stopDrawing} onPointerCancel={stopDrawing} onLostPointerCapture={stopDrawing} />
         </div>
       </div>
       <div className="absolute bottom-0 inset-x-0 z-10 bg-slate-950/80 px-3 py-1.5 text-center text-xs text-slate-300 backdrop-blur">
@@ -222,18 +207,11 @@ function ActivityGrid({ activities }: { activities: Activity[] }) {
       <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
         {activities.map((activity) => (
           <article key={activity.image} className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-md dark:border-slate-700 dark:bg-slate-800">
-            <button
-              type="button"
-              onClick={() => setActiveActivity(activity)}
-              aria-label={activity.title + " görselini büyüt ve işaretle"}
-              className="group block w-full cursor-zoom-in bg-white p-2"
-            >
+            <button type="button" onClick={() => setActiveActivity(activity)} aria-label={activity.title + " görselini büyüt ve işaretle"} className="group block w-full cursor-zoom-in bg-white p-2">
               <img src={activity.image} alt={activity.title + " çalışma kâğıdı"} loading="lazy" className="aspect-[9/16] w-full object-contain transition group-hover:scale-[1.01]" />
               <span className="mt-2 block text-sm font-semibold text-teal-700 dark:text-teal-300">⤢ Büyüt ve kalemle işaretle</span>
             </button>
-            <div className="p-4 pt-1">
-              <h3 className="font-bold text-slate-900 dark:text-white">{activity.title}</h3>
-            </div>
+            <div className="p-4 pt-1"><h3 className="font-bold text-slate-900 dark:text-white">{activity.title}</h3></div>
           </article>
         ))}
       </div>
@@ -253,38 +231,21 @@ export default function EtkinlikSayfalariPage() {
           <h1 className="mt-2 text-3xl font-black text-slate-900 dark:text-white">Etkinlik Sayfaları</h1>
           <p className="mt-2 text-slate-600 dark:text-slate-300">Görsele dokunarak büyütebilir, kalemle işaretleyebilir ve işaretli hâlini kaydedebilirsin.</p>
         </div>
-
         <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
           {classes.map((grade) => (
-            <button
-              key={grade}
-              type="button"
-              onClick={() => setSelectedClass(grade)}
-              aria-pressed={selectedClass === grade}
-              className={`rounded-2xl border-2 px-4 py-5 text-left shadow-sm transition hover:-translate-y-0.5 ${selectedClass === grade ? "border-teal-600 bg-teal-600 text-white" : "border-slate-200 bg-white text-slate-800 dark:border-slate-700 dark:bg-slate-800 dark:text-white"}`}
-            >
+            <button key={grade} type="button" onClick={() => setSelectedClass(grade)} aria-pressed={selectedClass === grade} className={`rounded-2xl border-2 px-4 py-5 text-left shadow-sm transition hover:-translate-y-0.5 ${selectedClass === grade ? "border-teal-600 bg-teal-600 text-white" : "border-slate-200 bg-white text-slate-800 dark:border-slate-700 dark:bg-slate-800 dark:text-white"}`}>
               <span className="block text-2xl font-black">{grade}. Sınıf</span>
-              <span className={`mt-1 block text-sm ${selectedClass === grade ? "text-teal-50" : "text-slate-500 dark:text-slate-300"}`}>
-                {`${activitiesByGrade[grade]?.length ?? 0} etkinlik sayfası` }
-              </span>
+              <span className={`mt-1 block text-sm ${selectedClass === grade ? "text-teal-50" : "text-slate-500 dark:text-slate-300"}`}>{`${activitiesByGrade[grade]?.length ?? 0} etkinlik sayfası`}</span>
             </button>
           ))}
         </div>
-
         <section className="mt-8" aria-labelledby={`grade-${selectedClass}-title`} key={selectedClass}>
           <h2 id={`grade-${selectedClass}-title`} className="mb-4 text-2xl font-extrabold text-slate-900 dark:text-white">{selectedClass}. Sınıf Etkinlikleri</h2>
-          {activitiesByGrade[selectedClass]?.length ? (
-            <ActivityGrid activities={activitiesByGrade[selectedClass]} />
-          ) : (
-            <div className="rounded-2xl border border-dashed border-slate-300 bg-white/80 p-8 text-center dark:border-slate-700 dark:bg-slate-800/70">
-              <p className="text-slate-600 dark:text-slate-300">Bu sınıfın etkinlik sayfaları yakında eklenecek.</p>
-            </div>
+          {activitiesByGrade[selectedClass]?.length ? <ActivityGrid activities={activitiesByGrade[selectedClass]} /> : (
+            <div className="rounded-2xl border border-dashed border-slate-300 bg-white/80 p-8 text-center dark:border-slate-700 dark:bg-slate-800/70"><p className="text-slate-600 dark:text-slate-300">Bu sınıfın etkinlik sayfaları yakında eklenecek.</p></div>
           )}
         </section>
-
-        <div className="mt-8">
-          <Link href="/" className="font-semibold text-teal-700 hover:underline dark:text-teal-300">← Ana sayfaya dön</Link>
-        </div>
+        <div className="mt-8"><Link href="/" className="font-semibold text-teal-700 hover:underline dark:text-teal-300">← Ana sayfaya dön</Link></div>
       </div>
     </main>
   );
