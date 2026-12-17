@@ -1,0 +1,1010 @@
+{
+ "9/biyolojideki-donum-noktalari": {
+  "bosluk": {
+   "kelimeler": [
+    "penisilini",
+    "Genom",
+    "hücre",
+    "kalıtımın",
+    "biyoloji",
+    "DNA",
+    "aşıyı"
+   ],
+   "cumleler": [
+    {
+     "once": "Canlıları ve yaşamı inceleyen bilim dalına",
+     "sonra": "denir.",
+     "cevap": "biyoloji",
+     "ipucu": "Ders adımız."
+    },
+    {
+     "once": "Robert Hooke, mantar kesitinde gördüğü odacıklara",
+     "sonra": "adını verdi.",
+     "cevap": "hücre",
+     "ipucu": "Canlının yapı birimi."
+    },
+    {
+     "once": "Edward Jenner çiçek hastalığına karşı ilk",
+     "sonra": "geliştirdi.",
+     "cevap": "aşıyı",
+     "ipucu": "Hastalığa karşı önceden hazırlar."
+    },
+    {
+     "once": "Alexander Fleming ilk antibiyotik olan",
+     "sonra": "keşfetti.",
+     "cevap": "penisilini",
+     "ipucu": "Küf mantarından elde edildi."
+    },
+    {
+     "once": "Gregor Mendel bezelyelerle",
+     "sonra": "temel ilkelerini ortaya koydu.",
+     "cevap": "kalıtımın",
+     "ipucu": "Özelliklerin kuşaktan kuşağa aktarılması."
+    },
+    {
+     "once": "Watson ve Crick 1953'te",
+     "sonra": "modelini ortaya koydu.",
+     "cevap": "DNA",
+     "ipucu": "Kalıtım molekülü."
+    },
+    {
+     "once": "İnsan DNA dizisini okumayı amaçlayan çalışma İnsan",
+     "sonra": "Projesi'dir.",
+     "cevap": "Genom",
+     "ipucu": "Genetik bilginin tamamı."
+    }
+   ]
+  },
+  "dogruYanlis": [
+   {
+    "ifade": "Antibiyotikler virüs hastalıklarını tedavi eder.",
+    "dogru": false,
+    "aciklama": "Antibiyotikler bakterilere etki eder."
+   },
+   {
+    "ifade": "Mikroskop, hücrenin keşfinde önemli rol oynamıştır.",
+    "dogru": true,
+    "aciklama": "Hücreler mikroskopla görülebilmiştir."
+   },
+   {
+    "ifade": "Pasteur, pastörizasyon yöntemini geliştirmiştir.",
+    "dogru": true,
+    "aciklama": "Yöntem adını Pasteur'den alır."
+   },
+   {
+    "ifade": "Dolly, vücut hücresinden kopyalanan ilk memelidir.",
+    "dogru": true,
+    "aciklama": "Dolly 1996'da dünyaya geldi."
+   },
+   {
+    "ifade": "CRISPR-Cas9, mikroskop çeşididir.",
+    "dogru": false,
+    "aciklama": "DNA'yı hedefli düzenleme yöntemidir."
+   },
+   {
+    "ifade": "İnternetteki her sağlık bilgisi doğrudur.",
+    "dogru": false,
+    "aciklama": "Bilgi güvenilir kaynaklardan doğrulanmalıdır."
+   },
+   {
+    "ifade": "Gen teknolojisiyle bakterilere insülin ürettirilebilir.",
+    "dogru": true,
+    "aciklama": "Sağlık alanında önemli bir uygulamadır."
+   },
+   {
+    "ifade": "Aşılar salgınların önlenmesine katkı sağlar.",
+    "dogru": true,
+    "aciklama": "Toplum bağışıklığı oluşturur."
+   }
+  ],
+  "eslestirme": [
+   {
+    "sol": "Hooke",
+    "sag": "Hücre adını ilk kullandı"
+   },
+   {
+    "sol": "Jenner",
+    "sag": "İlk çiçek aşısını geliştirdi"
+   },
+   {
+    "sol": "Pasteur",
+    "sag": "Pastörizasyonu geliştirdi"
+   },
+   {
+    "sol": "Mendel",
+    "sag": "Bezelyelerle kalıtımı inceledi"
+   },
+   {
+    "sol": "Fleming",
+    "sag": "Penisilini keşfetti"
+   },
+   {
+    "sol": "Franklin",
+    "sag": "DNA yapısının anlaşılmasını sağlayan görüntüler elde etti"
+   }
+  ],
+  "acikUclu": []
+ },
+ "9/bilimin-dogasi": {
+  "bosluk": {
+   "kelimeler": [
+    "bağımlı",
+    "yasa",
+    "hipotez",
+    "kontrol",
+    "gözlem",
+    "teori",
+    "bağımsız"
+   ],
+   "cumleler": [
+    {
+     "once": "Duyu organları veya araçlarla bilgi toplamaya",
+     "sonra": "denir.",
+     "cevap": "gözlem",
+     "ipucu": "Araştırmanın başlangıcı."
+    },
+    {
+     "once": "Probleme verilen sınanabilir geçici açıklamaya",
+     "sonra": "denir.",
+     "cevap": "hipotez",
+     "ipucu": "Deneyle sınanır."
+    },
+    {
+     "once": "Araştırmacının bilerek değiştirdiği değişkene",
+     "sonra": "değişken denir.",
+     "cevap": "bağımsız",
+     "ipucu": "Neden tarafı."
+    },
+    {
+     "once": "Değişikliğe bağlı olarak ölçülen değişkene",
+     "sonra": "değişken denir.",
+     "cevap": "bağımlı",
+     "ipucu": "Sonuç tarafı."
+    },
+    {
+     "once": "Deney boyunca sabit tutulanlara",
+     "sonra": "edilen değişkenler denir.",
+     "cevap": "kontrol",
+     "ipucu": "Değişmesine izin verilmez."
+    },
+    {
+     "once": "Pek çok kanıtla desteklenen kapsamlı açıklamaya",
+     "sonra": "denir.",
+     "cevap": "teori",
+     "ipucu": "'Neden olur'u açıklar."
+    },
+    {
+     "once": "Doğadaki düzenli bir ilişkiyi ifade eden bilgiye",
+     "sonra": "denir.",
+     "cevap": "yasa",
+     "ipucu": "'Ne olur'u söyler."
+    }
+   ]
+  },
+  "dogruYanlis": [
+   {
+    "ifade": "Bilimsel bilgi yeni kanıtlarla değişebilir.",
+    "dogru": true,
+    "aciklama": "Bilim gelişime açıktır."
+   },
+   {
+    "ifade": "Teoriler kanıtlanınca yasaya dönüşür.",
+    "dogru": false,
+    "aciklama": "İkisi farklı işlev görür."
+   },
+   {
+    "ifade": "Bilimde hayal gücü ve yaratıcılığın yeri yoktur.",
+    "dogru": false,
+    "aciklama": "Yaratıcılık bilimsel çalışmanın parçasıdır."
+   },
+   {
+    "ifade": "Hipotez sınanabilir olmalıdır.",
+    "dogru": true,
+    "aciklama": "Sınanamayan ifade bilimsel hipotez olamaz."
+   },
+   {
+    "ifade": "Kontrollü deneyde aynı anda bütün değişkenler değiştirilir.",
+    "dogru": false,
+    "aciklama": "Yalnız bağımsız değişken değiştirilir."
+   },
+   {
+    "ifade": "Bilim, toplumun ihtiyaçlarından ve kültüründen etkilenir.",
+    "dogru": true,
+    "aciklama": "Bilim insan etkinliğidir."
+   },
+   {
+    "ifade": "Çıkarım, gözlemlerin yorumlanmasıdır.",
+    "dogru": true,
+    "aciklama": "Gözlem veri, çıkarım yorumdur."
+   },
+   {
+    "ifade": "Bilimsel araştırma basamakları her zaman aynı sırayla ilerler.",
+    "dogru": false,
+    "aciklama": "Geri dönülüp hipotez değiştirilebilir."
+   }
+  ],
+  "eslestirme": [
+   {
+    "sol": "Gözlem",
+    "sag": "Bitkinin boyunu cetvelle ölçmek"
+   },
+   {
+    "sol": "Problem",
+    "sag": "Araştırılacak soru"
+   },
+   {
+    "sol": "Hipotez",
+    "sag": "Sınanabilir geçici açıklama"
+   },
+   {
+    "sol": "Veri",
+    "sag": "Ölçümlerle elde edilen bilgiler"
+   },
+   {
+    "sol": "Teori",
+    "sag": "Kanıtlarla desteklenen kapsamlı açıklama"
+   },
+   {
+    "sol": "Yasa",
+    "sag": "Doğadaki düzenli ilişkinin ifadesi"
+   }
+  ],
+  "acikUclu": []
+ },
+ "9/bilim-etigi": {
+  "bosluk": {
+   "kelimeler": [
+    "gizlilik",
+    "kurul",
+    "onam",
+    "uydurma",
+    "intihal",
+    "çarpıtma",
+    "atıf"
+   ],
+   "cumleler": [
+    {
+     "once": "Başkasının çalışmasını kendisininmiş gibi sunmaya",
+     "sonra": "denir.",
+     "cevap": "intihal",
+     "ipucu": "Fikir hırsızlığı."
+    },
+    {
+     "once": "Katılımcının bilgilendirilip izninin alınmasına bilgilendirilmiş",
+     "sonra": "denir.",
+     "cevap": "onam",
+     "ipucu": "Gönüllü izin."
+    },
+    {
+     "once": "Yararlanılan kaynağın belirtilmesine",
+     "sonra": "yapmak denir.",
+     "cevap": "atıf",
+     "ipucu": "Kaynak gösterme."
+    },
+    {
+     "once": "Katılımcıların kişisel bilgilerinin korunmasına",
+     "sonra": "denir.",
+     "cevap": "gizlilik",
+     "ipucu": "Bilgiler paylaşılmaz."
+    },
+    {
+     "once": "Yapılmamış bir deneye veri üretmeye",
+     "sonra": "denir.",
+     "cevap": "uydurma",
+     "ipucu": "Olmayanı var göstermek."
+    },
+    {
+     "once": "Verileri değiştirmeye veya seçerek atmaya",
+     "sonra": "denir.",
+     "cevap": "çarpıtma",
+     "ipucu": "Sonucu istediği yöne çekmek."
+    },
+    {
+     "once": "Araştırmaları etik açıdan inceleyen topluluğa etik",
+     "sonra": "denir.",
+     "cevap": "kurul",
+     "ipucu": "Onay veren heyet."
+    }
+   ]
+  },
+  "dogruYanlis": [
+   {
+    "ifade": "Beklenmeyen sonuçlar rapordan silinebilir.",
+    "dogru": false,
+    "aciklama": "Veriler olduğu gibi verilmelidir."
+   },
+   {
+    "ifade": "Araştırmada kullanılan kaynaklar belirtilmelidir.",
+    "dogru": true,
+    "aciklama": "Atıf yapmak etik bir zorunluluktur."
+   },
+   {
+    "ifade": "Katılımcılar istemese de araştırmaya katılmak zorundadır.",
+    "dogru": false,
+    "aciklama": "Katılım gönüllüdür."
+   },
+   {
+    "ifade": "Hayvanlara gereksiz acı çektirilmemelidir.",
+    "dogru": true,
+    "aciklama": "Canlıya saygı temel ilkedir."
+   },
+   {
+    "ifade": "Katılımcıların adları izinsiz yayımlanabilir.",
+    "dogru": false,
+    "aciklama": "Gizlilik korunmalıdır."
+   },
+   {
+    "ifade": "Katkısı olmayan kişiyi yazar göstermek etik ihlalidir.",
+    "dogru": true,
+    "aciklama": "Buna haksız yazarlık denir."
+   },
+   {
+    "ifade": "Araştırma yapılırken çevreye zarar verilmemelidir.",
+    "dogru": true,
+    "aciklama": "Çevre duyarlılığı gerekir."
+   },
+   {
+    "ifade": "Kimseye zararı yoksa veri değiştirmek etiktir.",
+    "dogru": false,
+    "aciklama": "Veri değiştirmek her durumda ihlaldir."
+   }
+  ],
+  "eslestirme": [
+   {
+    "sol": "Dürüstlük",
+    "sag": "Verileri olduğu gibi bildirmek"
+   },
+   {
+    "sol": "Atıf",
+    "sag": "Kaynağı belirtmek"
+   },
+   {
+    "sol": "Onam",
+    "sag": "Katılımcıdan izin almak"
+   },
+   {
+    "sol": "Gizlilik",
+    "sag": "Kişisel bilgileri korumak"
+   },
+   {
+    "sol": "İntihal",
+    "sag": "Başkasının ürününü sahiplenmek"
+   },
+   {
+    "sol": "Uydurma",
+    "sag": "Olmayan veriyi üretmek"
+   }
+  ],
+  "acikUclu": []
+ },
+ "9/canlilarin-ortak-ozellikleri": {
+  "bosluk": {
+   "kelimeler": [
+    "heterotrof",
+    "virüs",
+    "prokaryot",
+    "homeostazi",
+    "hücreden",
+    "adaptasyon",
+    "ototrof"
+   ],
+   "cumleler": [
+    {
+     "once": "Bütün canlılar bir veya daha çok",
+     "sonra": "oluşur.",
+     "cevap": "hücreden",
+     "ipucu": "Canlının yapı birimi."
+    },
+    {
+     "once": "Zarlı çekirdeği olmayan hücrelere",
+     "sonra": "hücre denir.",
+     "cevap": "prokaryot",
+     "ipucu": "Bakterilerde görülür."
+    },
+    {
+     "once": "Besinini kendi üreten canlılara",
+     "sonra": "denir.",
+     "cevap": "ototrof",
+     "ipucu": "Bitkiler böyledir."
+    },
+    {
+     "once": "Besinini dışarıdan hazır alan canlılara",
+     "sonra": "denir.",
+     "cevap": "heterotrof",
+     "ipucu": "İnsan böyledir."
+    },
+    {
+     "once": "Canlının iç dengesini korumasına",
+     "sonra": "denir.",
+     "cevap": "homeostazi",
+     "ipucu": "Vücut sıcaklığının dengelenmesi."
+    },
+    {
+     "once": "Ortamda yaşama ve üreme şansını artıran kalıtsal özelliğe",
+     "sonra": "denir.",
+     "cevap": "adaptasyon",
+     "ipucu": "Devenin hörgücü gibi."
+    },
+    {
+     "once": "Yalnızca konak hücrede çoğalabilen hücresiz yapılara",
+     "sonra": "denir.",
+     "cevap": "virüs",
+     "ipucu": "Grip etkeni."
+    }
+   ]
+  },
+  "dogruYanlis": [
+   {
+    "ifade": "Virüslerin hücresel yapısı yoktur.",
+    "dogru": true,
+    "aciklama": "Virüsler hücresizdir."
+   },
+   {
+    "ifade": "Prokaryot hücrelerde kalıtım maddesi bulunmaz.",
+    "dogru": false,
+    "aciklama": "DNA sitoplazmada bulunur."
+   },
+   {
+    "ifade": "Ökaryot hücrelerde zarlı çekirdek vardır.",
+    "dogru": true,
+    "aciklama": "Ökaryotların temel özelliğidir."
+   },
+   {
+    "ifade": "Mantarlar fotosentez yapar.",
+    "dogru": false,
+    "aciklama": "Mantarlar heterotroftur."
+   },
+   {
+    "ifade": "Üreme, bireyin yaşamını sürdürmesi için zorunludur.",
+    "dogru": false,
+    "aciklama": "Türün devamı için gereklidir."
+   },
+   {
+    "ifade": "Terleme, homeostazinin korunmasına yardım eder.",
+    "dogru": true,
+    "aciklama": "Vücut sıcaklığı dengelenir."
+   },
+   {
+    "ifade": "Virüsler kendi başına enerji üretemez.",
+    "dogru": true,
+    "aciklama": "Metabolizmaları yoktur."
+   },
+   {
+    "ifade": "Öglena hem ototrof hem heterotrof beslenebilir.",
+    "dogru": true,
+    "aciklama": "Işık durumuna göre iki yolu da kullanır."
+   }
+  ],
+  "eslestirme": [
+   {
+    "sol": "Homeostazi",
+    "sag": "Terleyerek sıcaklığı dengelemek"
+   },
+   {
+    "sol": "Uyarılara tepki",
+    "sag": "Küstüm otunun yaprak kapatması"
+   },
+   {
+    "sol": "Boşaltım",
+    "sag": "Atık maddeleri uzaklaştırmak"
+   },
+   {
+    "sol": "Üreme",
+    "sag": "Soyun devamını sağlamak"
+   },
+   {
+    "sol": "Büyüme",
+    "sag": "Hücre sayısı veya hacminin artması"
+   },
+   {
+    "sol": "Adaptasyon",
+    "sag": "Kaktüsün su depolayan gövdesi"
+   }
+  ],
+  "acikUclu": []
+ },
+ "9/inorganik-molekuller": {
+  "bosluk": {
+   "kelimeler": [
+    "kalsiyum",
+    "çözücü",
+    "adezyon",
+    "iyot",
+    "kohezyon",
+    "flor",
+    "demir"
+   ],
+   "cumleler": [
+    {
+     "once": "Aynı tür su moleküllerinin birbirini çekmesine",
+     "sonra": "denir.",
+     "cevap": "kohezyon",
+     "ipucu": "Su-su çekimi."
+    },
+    {
+     "once": "Suyun başka yüzeylere tutunmasına",
+     "sonra": "denir.",
+     "cevap": "adezyon",
+     "ipucu": "Su-yüzey çekimi."
+    },
+    {
+     "once": "Hemoglobinin yapısına katılan mineral",
+     "sonra": "elementidir.",
+     "cevap": "demir",
+     "ipucu": "Eksikliği kansızlık yapar."
+    },
+    {
+     "once": "Kemik ve dişlerin yapısında bol bulunan mineral",
+     "sonra": "elementidir.",
+     "cevap": "kalsiyum",
+     "ipucu": "Süt ürünlerinde bol."
+    },
+    {
+     "once": "Tiroit hormonlarının yapısına",
+     "sonra": "katılır.",
+     "cevap": "iyot",
+     "ipucu": "Eksikliği guatr yapar."
+    },
+    {
+     "once": "Diş sağlığında önemli rol oynayan mineral",
+     "sonra": "elementidir.",
+     "cevap": "flor",
+     "ipucu": "Diş macunlarında bulunur."
+    },
+    {
+     "once": "Su, pek çok maddeyi çözdüğü için iyi bir",
+     "sonra": "olarak bilinir.",
+     "cevap": "çözücü",
+     "ipucu": "Tuz suda ne olur?"
+    }
+   ]
+  },
+  "dogruYanlis": [
+   {
+    "ifade": "Su enerji veren bir besindir.",
+    "dogru": false,
+    "aciklama": "Su enerji vermez."
+   },
+   {
+    "ifade": "Mineraller sindirilmeden hücreye alınabilir.",
+    "dogru": true,
+    "aciklama": "Küçük yapılıdırlar."
+   },
+   {
+    "ifade": "Buz suda batar.",
+    "dogru": false,
+    "aciklama": "Buz sudan daha az yoğundur, yüzer."
+   },
+   {
+    "ifade": "Suyun öz ısısı yüksektir.",
+    "dogru": true,
+    "aciklama": "Sıcaklık değişimine direnir."
+   },
+   {
+    "ifade": "Bazı böceklerin suda yürümesi yüzey gerilimiyle ilgilidir.",
+    "dogru": true,
+    "aciklama": "Kohezyon yüzeyi gergin tutar."
+   },
+   {
+    "ifade": "Mineraller vücutta düzenleyici görev yapmaz.",
+    "dogru": false,
+    "aciklama": "Düzenleyici ve yapıya katılıcıdır."
+   },
+   {
+    "ifade": "Magnezyum klorofilin yapısında bulunur.",
+    "dogru": true,
+    "aciklama": "Klorofilin merkezindedir."
+   },
+   {
+    "ifade": "Su, maddelerin vücutta taşınmasına yardım eder.",
+    "dogru": true,
+    "aciklama": "Çözücü özelliği sayesinde."
+   }
+  ],
+  "eslestirme": [
+   {
+    "sol": "Kalsiyum",
+    "sag": "Kemik, diş ve kan pıhtılaşması"
+   },
+   {
+    "sol": "Demir",
+    "sag": "Hemoglobin yapısı"
+   },
+   {
+    "sol": "İyot",
+    "sag": "Tiroit hormonları"
+   },
+   {
+    "sol": "Fosfor",
+    "sag": "ATP ve DNA yapısı"
+   },
+   {
+    "sol": "Potasyum",
+    "sag": "Sinir iletimi ve sıvı dengesi"
+   },
+   {
+    "sol": "Flor",
+    "sag": "Diş sağlığı"
+   }
+  ],
+  "acikUclu": []
+ },
+ "9/organik-molekuller": {
+  "bosluk": {
+   "kelimeler": [
+    "nişasta",
+    "hidroliz",
+    "nükleotit",
+    "fosfolipit",
+    "amino",
+    "dehidrasyon",
+    "glikojen"
+   ],
+   "cumleler": [
+    {
+     "once": "Proteinlerin yapı taşları",
+     "sonra": "asitlerdir.",
+     "cevap": "amino",
+     "ipucu": "20 çeşidi vardır."
+    },
+    {
+     "once": "Nükleik asitlerin yapı birimlerine",
+     "sonra": "denir.",
+     "cevap": "nükleotit",
+     "ipucu": "Fosfat, şeker ve baz."
+    },
+    {
+     "once": "Hayvanlarda glikozun depo biçimi",
+     "sonra": "olarak adlandırılır.",
+     "cevap": "glikojen",
+     "ipucu": "Karaciğerde depolanır."
+    },
+    {
+     "once": "Bitkilerde glikozun depo biçimi",
+     "sonra": "olarak adlandırılır.",
+     "cevap": "nişasta",
+     "ipucu": "Patateste boldur."
+    },
+    {
+     "once": "Hücre zarının temel yapısını",
+     "sonra": "oluşturur.",
+     "cevap": "fosfolipit",
+     "ipucu": "Bir lipit çeşidi."
+    },
+    {
+     "once": "Su açığa çıkararak yapılan birleşmeye",
+     "sonra": "denir.",
+     "cevap": "dehidrasyon",
+     "ipucu": "Yapım tepkimesi."
+    },
+    {
+     "once": "Su kullanarak yapılan parçalanmaya",
+     "sonra": "denir.",
+     "cevap": "hidroliz",
+     "ipucu": "Sindirimdeki tepkime."
+    }
+   ]
+  },
+  "dogruYanlis": [
+   {
+    "ifade": "Vitaminler enerji verir.",
+    "dogru": false,
+    "aciklama": "Vitaminler düzenleyicidir."
+   },
+   {
+    "ifade": "A, D, E ve K vitaminleri yağda çözünür.",
+    "dogru": true,
+    "aciklama": "B ve C ise suda çözünür."
+   },
+   {
+    "ifade": "RNA'da timin bazı bulunur.",
+    "dogru": false,
+    "aciklama": "RNA'da timin yerine urasil bulunur."
+   },
+   {
+    "ifade": "DNA çift zincirli bir moleküldür.",
+    "dogru": true,
+    "aciklama": "RNA tek zincirlidir."
+   },
+   {
+    "ifade": "Selüloz bitki hücre duvarında bulunur.",
+    "dogru": true,
+    "aciklama": "Yapısal polisakkarittir."
+   },
+   {
+    "ifade": "Laktoz bir monosakkarittir.",
+    "dogru": false,
+    "aciklama": "Laktoz disakkarittir."
+   },
+   {
+    "ifade": "Yüksek sıcaklık proteinlerin yapısını bozabilir.",
+    "dogru": true,
+    "aciklama": "Buna denatürasyon denir."
+   },
+   {
+    "ifade": "Trigliserit, 1 gliserol ve 3 yağ asidinden oluşur.",
+    "dogru": true,
+    "aciklama": "Nötr yağdır."
+   }
+  ],
+  "eslestirme": [
+   {
+    "sol": "Glikoz",
+    "sag": "Altı karbonlu monosakkarit"
+   },
+   {
+    "sol": "Kitin",
+    "sag": "Mantar hücre duvarında bulunur"
+   },
+   {
+    "sol": "Antikor",
+    "sag": "Savunmada görevli protein"
+   },
+   {
+    "sol": "DNA",
+    "sag": "Kalıtsal bilgiyi taşır"
+   },
+   {
+    "sol": "D vitamini",
+    "sag": "Eksikliğinde raşitizm görülür"
+   },
+   {
+    "sol": "K vitamini",
+    "sag": "Kanın pıhtılaşmasında görevli"
+   }
+  ],
+  "acikUclu": []
+ },
+ "9/besinlerde-ayrac-deneyi": {
+  "bosluk": {
+   "kelimeler": [
+    "biüret",
+    "banyosunda",
+    "Benedict",
+    "ayraç",
+    "iyot",
+    "kontrol",
+    "Sudan III"
+   ],
+   "cumleler": [
+    {
+     "once": "Nişasta varlığı",
+     "sonra": "çözeltisiyle belirlenir.",
+     "cevap": "iyot",
+     "ipucu": "Lugol."
+    },
+    {
+     "once": "İndirgen şekerler",
+     "sonra": "çözeltisiyle belirlenir.",
+     "cevap": "Benedict",
+     "ipucu": "Isıtma ister."
+    },
+    {
+     "once": "Lipit varlığı",
+     "sonra": "boyasıyla belirlenir.",
+     "cevap": "Sudan III",
+     "ipucu": "Yağı kırmızıya boyar."
+    },
+    {
+     "once": "Protein varlığı",
+     "sonra": "çözeltisiyle belirlenir.",
+     "cevap": "biüret",
+     "ipucu": "Mor renk verir."
+    },
+    {
+     "once": "Belirli bir maddeyi renk değişimiyle belli eden çözeltiye",
+     "sonra": "denir.",
+     "cevap": "ayraç",
+     "ipucu": "Deneyin ipucu verici sıvısı."
+    },
+    {
+     "once": "Karşılaştırma için hazırlanan saf sulu tüpe",
+     "sonra": "tüpü denir.",
+     "cevap": "kontrol",
+     "ipucu": "Olumsuz sonucu gösterir."
+    },
+    {
+     "once": "Benedict deneyinde tüpler sıcak su",
+     "sonra": "ısıtılır.",
+     "cevap": "banyosunda",
+     "ipucu": "Doğrudan ateş değil."
+    }
+   ]
+  },
+  "dogruYanlis": [
+   {
+    "ifade": "İyot, nişasta ile mavi-mor renk verir.",
+    "dogru": true,
+    "aciklama": "Nişasta ayracıdır."
+   },
+   {
+    "ifade": "Biüret, yağları kırmızıya boyar.",
+    "dogru": false,
+    "aciklama": "Biüret protein ayracıdır."
+   },
+   {
+    "ifade": "Benedict deneyinde ısıtma gerekir.",
+    "dogru": true,
+    "aciklama": "Tepkime ısıyla gerçekleşir."
+   },
+   {
+    "ifade": "Ayraçların tadına bakılarak deney kontrol edilebilir.",
+    "dogru": false,
+    "aciklama": "Ayraçlar tadılmaz ve koklanmaz."
+   },
+   {
+    "ifade": "Yumurta akı protein bakımından zengindir.",
+    "dogru": true,
+    "aciklama": "Biüretle mor renk verir."
+   },
+   {
+    "ifade": "Zeytinyağı iyotla mavi-mor renk verir.",
+    "dogru": false,
+    "aciklama": "Zeytinyağında nişasta yoktur."
+   },
+   {
+    "ifade": "Kontrol tüpü sonuçları karşılaştırmaya yarar.",
+    "dogru": true,
+    "aciklama": "Renk değişimi ona göre değerlendirilir."
+   },
+   {
+    "ifade": "Deneyde gözlük ve eldiven kullanılmalıdır.",
+    "dogru": true,
+    "aciklama": "Bazı ayraçlar yakıcıdır."
+   }
+  ],
+  "eslestirme": [
+   {
+    "sol": "İyot",
+    "sag": "Nişastada mavi-mor"
+   },
+   {
+    "sol": "Benedict",
+    "sag": "İndirgen şekerde kiremit kırmızısı"
+   },
+   {
+    "sol": "Sudan III",
+    "sag": "Lipitte kırmızı tabaka"
+   },
+   {
+    "sol": "Biüret",
+    "sag": "Proteinde mor"
+   },
+   {
+    "sol": "Saf su",
+    "sag": "Kontrol tüpü"
+   },
+   {
+    "sol": "Patates",
+    "sag": "Nişasta bakımından zengin örnek"
+   }
+  ],
+  "acikUclu": []
+ },
+ "9/enzim-aktivitesi-deneyi": {
+  "bosluk": {
+   "kelimeler": [
+    "denatürasyon",
+    "pepsin",
+    "substrat",
+    "optimum",
+    "aktivasyon",
+    "katalaz",
+    "aktif"
+   ],
+   "cumleler": [
+    {
+     "once": "Enzimler tepkimenin",
+     "sonra": "enerjisini düşürür.",
+     "cevap": "aktivasyon",
+     "ipucu": "Başlangıç enerjisi."
+    },
+    {
+     "once": "Enzimin etki ettiği maddeye",
+     "sonra": "denir.",
+     "cevap": "substrat",
+     "ipucu": "Aktif bölgeye bağlanır."
+    },
+    {
+     "once": "Substratın enzime bağlandığı kısma",
+     "sonra": "bölge denir.",
+     "cevap": "aktif",
+     "ipucu": "Enzimin iş yapan yeri."
+    },
+    {
+     "once": "Yüksek sıcaklıkta enzimin yapısının bozulmasına",
+     "sonra": "denir.",
+     "cevap": "denatürasyon",
+     "ipucu": "Haşlanınca olan şey."
+    },
+    {
+     "once": "Enzimin en hızlı çalıştığı koşula",
+     "sonra": "koşul denir.",
+     "cevap": "optimum",
+     "ipucu": "En uygun değer."
+    },
+    {
+     "once": "Hidrojen peroksiti parçalayan enzim",
+     "sonra": "enzimidir.",
+     "cevap": "katalaz",
+     "ipucu": "Karaciğerde ve patateste bulunur."
+    },
+    {
+     "once": "Midede asidik ortamda çalışan enzim",
+     "sonra": "enzimidir.",
+     "cevap": "pepsin",
+     "ipucu": "Proteinleri sindirir."
+    }
+   ]
+  },
+  "dogruYanlis": [
+   {
+    "ifade": "Enzimler tepkimeden değişmeden çıkar.",
+    "dogru": true,
+    "aciklama": "Tekrar tekrar kullanılabilirler."
+   },
+   {
+    "ifade": "Enzimler her pH değerinde aynı hızda çalışır.",
+    "dogru": false,
+    "aciklama": "Her enzimin optimum pH'ı vardır."
+   },
+   {
+    "ifade": "Düşük sıcaklık enzimleri genellikle kalıcı olarak bozar.",
+    "dogru": false,
+    "aciklama": "Yavaşlatır, genellikle bozmaz."
+   },
+   {
+    "ifade": "Haşlanmış patates oksijenli suyu belirgin köpürtmez.",
+    "dogru": true,
+    "aciklama": "Katalaz denatüre olmuştur."
+   },
+   {
+    "ifade": "Pepsin bazik ortamda en iyi çalışır.",
+    "dogru": false,
+    "aciklama": "Asidik ortamda çalışır."
+   },
+   {
+    "ifade": "Enzimler aktivasyon enerjisini artırır.",
+    "dogru": false,
+    "aciklama": "Aktivasyon enerjisini düşürür."
+   },
+   {
+    "ifade": "Köpük yüksekliği tepkime hızı hakkında fikir verir.",
+    "dogru": true,
+    "aciklama": "Çıkan oksijen köpük oluşturur."
+   },
+   {
+    "ifade": "pH deneyinde sıcaklık sabit tutulmalıdır.",
+    "dogru": true,
+    "aciklama": "Tek değişken değiştirilir."
+   }
+  ],
+  "eslestirme": [
+   {
+    "sol": "Katalaz",
+    "sag": "Hidrojen peroksiti parçalar"
+   },
+   {
+    "sol": "Substrat",
+    "sag": "Enzimin etki ettiği madde"
+   },
+   {
+    "sol": "Aktif bölge",
+    "sag": "Substratın bağlandığı yer"
+   },
+   {
+    "sol": "Denatürasyon",
+    "sag": "Protein yapısının bozulması"
+   },
+   {
+    "sol": "Pepsin",
+    "sag": "Asidik ortamda etkin"
+   },
+   {
+    "sol": "Tripsin",
+    "sag": "Bazik ortamda etkin"
+   }
+  ],
+  "acikUclu": []
+ }
+}
