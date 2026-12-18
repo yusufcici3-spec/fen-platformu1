@@ -49,7 +49,7 @@
       "label": "Enerji verimliliği",
       "content": "Gün ışığının yeterli olduğu sınıfta lambalar kapatılıyor."
     },
-    "stem": "Bu uygulamanın sonucu hangisidir?",
+    "stem": "Kavanozun işlenmeden ikinci kez değerlendirilmesi hangi uygulamadır?",
     "options": [
       "Elektrik tüketimi artar",
       "Enerji israfı azalır",
@@ -143,21 +143,21 @@
     "id": 23,
     "code": "FB.5.7",
     "topic": "Atık pil",
-    "scenario": "Kullanılmış piller özel toplama kutusuna bırakılıyor.",
+    "scenario": "Kantin iki seçenek düşünüyor: A) tek kullanımlık bardaklar, B) depozitolu ve tekrar kullanılabilir bardaklar.",
     "visual": {
       "type": "concept-card",
       "label": "Atık pil",
       "content": "Kullanılmış piller özel toplama kutusuna bırakılıyor."
     },
-    "stem": "Piller neden ayrı toplanmalıdır?",
+    "stem": "Tek kullanımlık atık miktarını azaltmak için hangi seçenek tercih edilmelidir?",
     "options": [
-      "Kolayca parçalandıkları için",
-      "Yalnız plastik oldukları için",
-      "Çevreye zarar verebilecek maddeler içerebildikleri için",
-      "Geri kazanılamadıkları için"
+      "A seçeneği, çünkü her kullanımda yeni bardak gerekir.",
+      "B seçeneği, çünkü bardaklar yıkanıp tekrar kullanılabilir.",
+      "A seçeneği, çünkü atıklar ayrıştırılmadan doğaya bırakılır.",
+      "İki seçenek de atık miktarını kesinlikle artırır."
     ],
-    "answer": 2,
-    "explanation": "Atık piller zararlı maddeler içerebilir."
+    "answer": 1,
+    "explanation": "Tekrar kullanılabilir bardaklar tek kullanımlık ürün ihtiyacını ve atık oluşumunu azaltır."
   },
   {
     "id": 24,
