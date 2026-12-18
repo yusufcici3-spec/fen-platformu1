@@ -44,9 +44,14 @@ function ParentLinksContent() {
 
   const load = useCallback(async () => {
     if (!accessToken) return;
-    const res = await apiFetch<ParentLink[]>("/veli-baglantilarim", { token: accessToken });
-    setLinks(res.data ?? []);
-    setIsLoading(false);
+    try {
+      const res = await apiFetch<ParentLink[]>("/veli-baglantilarim", { token: accessToken });
+      setLinks(res.data ?? []);
+    } catch (err) {
+      setError(err instanceof Error ? err.message : "Liste yüklenemedi.");
+    } finally {
+      setIsLoading(false);
+    }
   }, [accessToken]);
 
   useEffect(() => {

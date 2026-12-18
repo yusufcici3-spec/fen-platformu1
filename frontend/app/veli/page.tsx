@@ -28,11 +28,16 @@ function ParentPanelContent() {
 
   async function load() {
     if (!accessToken) return;
-    const res = await apiFetch<ChildSummary[]>("/veli/cocuklarim", { token: accessToken });
-    setChildren(res.data ?? []);
-    const pendingRes = await apiFetch<{ id: string; childName: string }[]>("/veli/bekleyen-istekler", { token: accessToken });
-    setPending(pendingRes.data ?? []);
-    setIsLoading(false);
+    try {
+      const res = await apiFetch<ChildSummary[]>("/veli/cocuklarim", { token: accessToken });
+      setChildren(res.data ?? []);
+      const pendingRes = await apiFetch<{ id: string; childName: string }[]>("/veli/bekleyen-istekler", { token: accessToken });
+      setPending(pendingRes.data ?? []);
+    } catch (err) {
+      setError(err instanceof Error ? err.message : "Liste yüklenemedi.");
+    } finally {
+      setIsLoading(false);
+    }
   }
 
   useEffect(() => {
