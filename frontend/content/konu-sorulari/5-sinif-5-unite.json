@@ -3,7 +3,7 @@
   "unit": 5,
   "title": "Maddenin Doğası",
   "slug": "maddenin-dogasi",
-  "description": "Maarif Modeli kazanımlarına göre hazırlanmış 30 senaryo temelli soru.",
+  "description": "Maarif Modeli öğrenme çıktılarıyla uyumlu 40 senaryo temelli soru.",
   "questions": [
     {
       "id": 1,
@@ -604,6 +604,206 @@
       ],
       "answer": 3,
       "explanation": "Isı yalıtımı ısı alışverişini azaltır."
+    },
+    {
+      "id": 31,
+      "code": "FB.5.5",
+      "topic": "Tanecikler arası boşluk",
+      "scenario": "Bir öğrenci şırıngaya bir miktar hava çekip ucunu kapatıyor. Pistonu ittiğinde havanın hacmi küçülebiliyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Şırınga gözlemi",
+        "content": "Hava sıkıştırılabiliyor."
+      },
+      "stem": "Bu gözlem hangi çıkarımı destekler?",
+      "options": [
+        "Gaz tanecikleri arasında boşluk yoktur.",
+        "Gazlar tek parça katıdır.",
+        "Gaz tanecikleri arasında boşluk bulunur.",
+        "Gaz tanecikleri hareketsizdir."
+      ],
+      "answer": 2,
+      "explanation": "Gazlar sıkıştırılabildiği için tanecikleri arasında görece büyük boşluklar bulunduğu sonucuna ulaşılır."
+    },
+    {
+      "id": 32,
+      "code": "FB.5.5",
+      "topic": "Katı tanecikleri",
+      "scenario": "Bir buz parçası masada dururken şeklini koruyor. Tanecik modelinde tanecikler birbirine yakın ve düzenli gösteriliyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Katı model",
+        "content": "Tanecikler yakın ve bulundukları yerde titreşir."
+      },
+      "stem": "Bu model hangi hâli açıklar?",
+      "options": [
+        "Katı",
+        "Sıvı",
+        "Gaz",
+        "Plazma"
+      ],
+      "answer": 0,
+      "explanation": "Katılarda tanecikler birbirine yakındır ve bulundukları konum çevresinde titreşim hareketi yapar."
+    },
+    {
+      "id": 33,
+      "code": "FB.5.5",
+      "topic": "Sıvıların şekli",
+      "scenario": "Su, bardaktan geniş bir kaba aktarıldığında kabın şeklini alıyor ancak miktarı değişmiyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Kap değişimi",
+        "content": "Bardak → geniş kap"
+      },
+      "stem": "Bu gözlem sıvıların hangi özelliğini gösterir?",
+      "options": [
+        "Belirli şekillerinin olması",
+        "Akışkan olup kabın şeklini almaları, hacimlerini korumaları",
+        "Her zaman sıkıştırılabilmeleri",
+        "Taneciklerinin hareketsiz olması"
+      ],
+      "answer": 1,
+      "explanation": "Sıvılar akışkandır ve bulundukları kabın şeklini alır; belirli hacimleri vardır."
+    },
+    {
+      "id": 34,
+      "code": "FB.5.5",
+      "topic": "Tanecik hareketi",
+      "scenario": "Bir modelde katı, sıvı ve gaz tanecikleri farklı hareketlerle gösteriliyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Hareket modeli",
+        "content": "Katı: titreşim · Sıvı: titreşim ve öteleme · Gaz: serbest hareket"
+      },
+      "stem": "Hangi eşleştirme doğrudur?",
+      "options": [
+        "Katı: serbest hareket",
+        "Sıvı: yalnız titreşim",
+        "Gaz: yalnız titreşim",
+        "Gaz: serbestçe hareket"
+      ],
+      "answer": 3,
+      "explanation": "Gaz tanecikleri bulundukları kabın içinde serbestçe hareket eder."
+    },
+    {
+      "id": 35,
+      "code": "FB.5.5",
+      "topic": "Sıcaklık ölçümü",
+      "scenario": "Bir öğrenci iki bardaktaki suyun sıcaklığını termometreyle ölçüyor: A 25 °C, B 60 °C.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Termometre verisi",
+        "content": "A: 25 °C · B: 60 °C"
+      },
+      "stem": "Hangi ifade doğrudur?",
+      "options": [
+        "A daha sıcaktır.",
+        "B’nin sıcaklığı A’dan yüksektir.",
+        "İki suyun sıcaklığı eşittir.",
+        "Sıcaklık Newton ile ölçülür."
+      ],
+      "answer": 1,
+      "explanation": "60 °C, 25 °C’den büyük olduğundan B suyu daha yüksek sıcaklıktadır."
+    },
+    {
+      "id": 36,
+      "code": "FB.5.5",
+      "topic": "Isı ve sıcaklık",
+      "scenario": "Bir öğrenci sıcak çorbaya metal kaşık koyduğunda kaşığın zamanla ısındığını gözlüyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Kaşık gözlemi",
+        "content": "Sıcak çorba → daha soğuk kaşık"
+      },
+      "stem": "Bu olay nasıl açıklanır?",
+      "options": [
+        "Sıcaklık kaşıktan çorbaya akar.",
+        "Kaşık kendi kendine enerji üretir.",
+        "Isı, sıcak çorbadan daha soğuk kaşığa aktarılır.",
+        "Kaşığın kütlesi yok olur."
+      ],
+      "answer": 2,
+      "explanation": "Isı, sıcaklığı yüksek maddeden sıcaklığı düşük maddeye aktarılır."
+    },
+    {
+      "id": 37,
+      "code": "FB.5.5",
+      "topic": "Isı alışverişi",
+      "scenario": "Eşit miktardaki sıcak ve soğuk su aynı kapta karıştırılıyor. Bir süre sonra karışımın sıcaklığı iki başlangıç sıcaklığı arasında ölçülüyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Karışım verisi",
+        "content": "Sıcak su: 70 °C · Soğuk su: 20 °C · Son: 45 °C"
+      },
+      "stem": "Bu sonuç hangi durumu gösterir?",
+      "options": [
+        "Sıcak su soğuk suya ısı vermiştir.",
+        "Soğuk su sıcak suya sürekli ısı vermiştir.",
+        "Karışımda ısı alışverişi olmamıştır.",
+        "Sıcaklıklar ölçülemez."
+      ],
+      "answer": 0,
+      "explanation": "Isı sıcak sudan soğuk suya aktarılmış, sıcaklıklar birbirine yaklaşmıştır."
+    },
+    {
+      "id": 38,
+      "code": "FB.5.5",
+      "topic": "Isı alışverişinin yönü",
+      "scenario": "Bir öğrenci 15 °C suya 50 °C su ekliyor. Kap dış ortamla ısı alışverişi yapmayacak biçimde yalıtılıyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Karıştırma",
+        "content": "15 °C + 50 °C"
+      },
+      "stem": "Isı alışverişinin yönü hangisidir?",
+      "options": [
+        "Soğuk sudan sıcak suya",
+        "Her iki yönde eşit ve sürekli",
+        "Sadece kaba doğru",
+        "Sıcak sudan soğuk suya"
+      ],
+      "answer": 3,
+      "explanation": "Karışımda ısı, sıcaklığı yüksek sudan sıcaklığı düşük suya aktarılır."
+    },
+    {
+      "id": 39,
+      "code": "FB.5.5",
+      "topic": "Tanecik modeli ve sıcaklık",
+      "scenario": "Aynı maddenin iki örneğinden birinin sıcaklığı 20 °C, diğerinin 45 °C ölçülüyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Tanecik modeli",
+        "content": "20 °C < 45 °C"
+      },
+      "stem": "Bu maddelerin tanecikleri için hangi yorum yapılabilir?",
+      "options": [
+        "Daha sıcak örnekte taneciklerin ortalama hareket enerjisi daha yüksektir.",
+        "Daha soğuk örnekte tanecikler kesinlikle yoktur.",
+        "Sıcaklık taneciklerle ilgili değildir.",
+        "İki örneğin tanecikleri aynı durumda olmak zorundadır."
+      ],
+      "answer": 0,
+      "explanation": "Aynı madde için sıcaklığı daha yüksek olan örneğin taneciklerinin ortalama hareket enerjisi daha yüksektir."
+    },
+    {
+      "id": 40,
+      "code": "FB.5.5",
+      "topic": "Deneyde adil karşılaştırma",
+      "scenario": "Öğrenciler farklı sıcaklıktaki suların karıştırılmasıyla ilgili deney yapacak. Miktarların etkisini incelemek istiyorlar.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Deney planı",
+        "content": "Sıcaklıklar ve su miktarları kaydedilecek."
+      },
+      "stem": "Isı alışverişini doğru yorumlamak için hangi yaklaşım uygundur?",
+      "options": [
+        "Ölçüm yapmadan tahminle sonuç yazmak",
+        "Başlangıç sıcaklıklarını ve miktarları kaydedip son sıcaklığı ölçmek",
+        "Kapları sürekli değiştirmek",
+        "Termometreyi kullanmamak"
+      ],
+      "answer": 1,
+      "explanation": "Başlangıç koşulları ve son sıcaklık ölçülürse deney verilerine dayalı yorum yapılabilir."
     }
   ]
 }
