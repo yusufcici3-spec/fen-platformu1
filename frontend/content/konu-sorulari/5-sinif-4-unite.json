@@ -3,608 +3,8 @@
   "unit": 4,
   "title": "Işığın Dünyası",
   "slug": "isigin-dunyasi",
-  "description": "Maarif Modeli öğrenme çıktılarıyla uyumlu 40 senaryo temelli soru.",
+  "description": "15 senaryo temelli, kazanım odaklı soru. Sorular bilimsel doğruluk, seçenek kalitesi ve açıklama bakımından gözden geçirilmiştir.",
   "questions": [
-    {
-      "id": 1,
-      "code": "FB.5.4",
-      "topic": "Işığın yayılması",
-      "scenario": "Okulun fen kulübü bir bilgilendirme panosu hazırlıyor. Öğrenciler, gözlem ve kaynaklardan topladıkları bilgileri karşılaştırıyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Işığın yayılması",
-        "content": "Işık doğrusal yolla yayılır."
-      },
-      "stem": "Bu bilgiyi dikkate alan öğrencinin hangi sonuca ulaşması gerekir?",
-      "options": [
-        "Eğri",
-        "dairesel",
-        "zikzak",
-        "Işık kaynağından çıkan ışık ışınları saydam ve homojen ortamda doğrusal yayılır"
-      ],
-      "answer": 3,
-      "explanation": "Işık doğrusal yolla yayılır."
-    },
-    {
-      "id": 2,
-      "code": "FB.5.4",
-      "topic": "Işık kaynağı",
-      "scenario": "Bilim merkezindeki etkinlikte öğrenciler bir model üzerinde ölçüm yapıp sonuçlarını not ediyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Işık kaynağı",
-        "content": "Işık kaynağı kendi ışığını üreten veya yayan cisimdir."
-      },
-      "stem": "Verilen durumu en doğru açıklayan seçenek hangisidir?",
-      "options": [
-        "kitap",
-        "masa",
-        "Güneş ve yanan ampul ışık kaynağıdır",
-        "taş"
-      ],
-      "answer": 2,
-      "explanation": "Işık kaynağı kendi ışığını üreten veya yayan cisimdir."
-    },
-    {
-      "id": 3,
-      "code": "FB.5.4",
-      "topic": "Saydam maddeler",
-      "scenario": "Bir öğrenci günlük yaşamdan bir örnek veriyor; sınıf arkadaşları bu örneği fen bilgisiyle açıklıyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Saydam maddeler",
-        "content": "Saydam maddeler ışığı büyük ölçüde geçirir."
-      },
-      "stem": "Öğrencilerin raporuna yazması gereken bilimsel ifade hangisidir?",
-      "options": [
-        "metal",
-        "Cam gibi saydam maddeler ışığın büyük bölümünü geçirir",
-        "buzlu cam",
-        "temiz cam"
-      ],
-      "answer": 1,
-      "explanation": "Saydam maddeler ışığı büyük ölçüde geçirir."
-    },
-    {
-      "id": 4,
-      "code": "FB.5.4",
-      "topic": "Yarı saydam maddeler",
-      "scenario": "Okulun fen kulübü bir bilgilendirme panosu hazırlıyor. Öğrenciler, gözlem ve kaynaklardan topladıkları bilgileri karşılaştırıyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Yarı saydam maddeler",
-        "content": "Yarı saydam maddeler ışığı kısmen geçirir."
-      },
-      "stem": "Bu bilgiyi dikkate alan öğrencinin hangi sonuca ulaşması gerekir?",
-      "options": [
-        "Buzlu cam ışığı kısmen geçirir ve arkasındaki görüntüyü net göstermez",
-        "Ayna",
-        "tahta",
-        "metal"
-      ],
-      "answer": 0,
-      "explanation": "Yarı saydam maddeler ışığı kısmen geçirir."
-    },
-    {
-      "id": 5,
-      "code": "FB.5.4",
-      "topic": "Opak maddeler",
-      "scenario": "Bilim merkezindeki etkinlikte öğrenciler bir model üzerinde ölçüm yapıp sonuçlarını not ediyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Opak maddeler",
-        "content": "Opak maddeler ışığı geçirmez."
-      },
-      "stem": "Verilen durumu en doğru açıklayan seçenek hangisidir?",
-      "options": [
-        "Temiz cam",
-        "hava",
-        "su",
-        "Karton gibi opak maddeler ışığın geçişini engeller"
-      ],
-      "answer": 3,
-      "explanation": "Opak maddeler ışığı geçirmez."
-    },
-    {
-      "id": 6,
-      "code": "FB.5.4",
-      "topic": "Gölgenin oluşumu",
-      "scenario": "Bir öğrenci günlük yaşamdan bir örnek veriyor; sınıf arkadaşları bu örneği fen bilgisiyle açıklıyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Gölgenin oluşumu",
-        "content": "Gölge ışığın opak cisim tarafından engellenmesiyle oluşur."
-      },
-      "stem": "Öğrencilerin raporuna yazması gereken bilimsel ifade hangisidir?",
-      "options": [
-        "ses",
-        "ısı",
-        "Işık yolu opak cisimle kesildiğinde cismin arkasında gölge oluşabilir",
-        "buharlaşma"
-      ],
-      "answer": 2,
-      "explanation": "Gölge ışığın opak cisim tarafından engellenmesiyle oluşur."
-    },
-    {
-      "id": 7,
-      "code": "FB.5.4",
-      "topic": "Gölge büyüklüğü",
-      "scenario": "Okulun fen kulübü bir bilgilendirme panosu hazırlıyor. Öğrenciler, gözlem ve kaynaklardan topladıkları bilgileri karşılaştırıyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Gölge büyüklüğü",
-        "content": "Cisim ışık kaynağına yaklaştıkça ekrandaki gölgesi genellikle büyür."
-      },
-      "stem": "Bu bilgiyi dikkate alan öğrencinin hangi sonuca ulaşması gerekir?",
-      "options": [
-        "Küçülür",
-        "Noktasal ışık kaynağına yaklaşan opak cismin ekrandaki gölgesi büyür",
-        "yok olur",
-        "rengi değişir"
-      ],
-      "answer": 1,
-      "explanation": "Cisim ışık kaynağına yaklaştıkça ekrandaki gölgesi genellikle büyür."
-    },
-    {
-      "id": 8,
-      "code": "FB.5.4",
-      "topic": "Gölgeyi etkileyenler",
-      "scenario": "Bilim merkezindeki etkinlikte öğrenciler bir model üzerinde ölçüm yapıp sonuçlarını not ediyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Gölgeyi etkileyenler",
-        "content": "Işık kaynağı, cisim ve ekranın konumu gölgeyi etkiler."
-      },
-      "stem": "Verilen durumu en doğru açıklayan seçenek hangisidir?",
-      "options": [
-        "Gölge boyutu ve konumu ışık kaynağı, cisim ve ekran arasındaki uzaklıklara bağlıdır",
-        "Yalnız cismin rengi",
-        "yalnız koku",
-        "ses"
-      ],
-      "answer": 0,
-      "explanation": "Işık kaynağı, cisim ve ekranın konumu gölgeyi etkiler."
-    },
-    {
-      "id": 9,
-      "code": "FB.5.4",
-      "topic": "Gün içinde gölge",
-      "scenario": "Bir öğrenci günlük yaşamdan bir örnek veriyor; sınıf arkadaşları bu örneği fen bilgisiyle açıklıyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Gün içinde gölge",
-        "content": "Güneş ışınlarının geliş açısı gölge boyunu etkiler."
-      },
-      "stem": "Öğrencilerin raporuna yazması gereken bilimsel ifade hangisidir?",
-      "options": [
-        "hiç oluşmaz",
-        "renk değiştirir",
-        "daima sabit",
-        "Güneş gökyüzünde yükseldikçe öğle saatlerinde gölge genellikle kısalır"
-      ],
-      "answer": 3,
-      "explanation": "Güneş ışınlarının geliş açısı gölge boyunu etkiler."
-    },
-    {
-      "id": 10,
-      "code": "FB.5.4",
-      "topic": "Işık engeli",
-      "scenario": "Okulun fen kulübü bir bilgilendirme panosu hazırlıyor. Öğrenciler, gözlem ve kaynaklardan topladıkları bilgileri karşılaştırıyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Işık engeli",
-        "content": "Işığın önüne opak engel konulursa ışık doğrusal yolunda ilerleyemez."
-      },
-      "stem": "Bu bilgiyi dikkate alan öğrencinin hangi sonuca ulaşması gerekir?",
-      "options": [
-        "ses çıkarır",
-        "gölge oluşabilir",
-        "Işık yoluna opak cisim konulduğunda cismin arkasında aydınlanmayan bölge oluşur",
-        "ışık kaynağı söner"
-      ],
-      "answer": 2,
-      "explanation": "Işığın önüne opak engel konulursa ışık doğrusal yolunda ilerleyemez."
-    },
-    {
-      "id": 11,
-      "code": "FB.5.4",
-      "topic": "Işığın yayılması",
-      "scenario": "Sınıfta kurulan istasyonda öğrenciler farklı durumları karşılaştırıp ortak sonucu belirliyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Işığın yayılması",
-        "content": "Işık doğrusal yolla yayılır."
-      },
-      "stem": "Verilen durumu en doğru açıklayan seçenek hangisidir?",
-      "options": [
-        "Eğri",
-        "Işık kaynağından çıkan ışık ışınları saydam ve homojen ortamda doğrusal yayılır",
-        "dairesel",
-        "zikzak"
-      ],
-      "answer": 1,
-      "explanation": "Işık doğrusal yolla yayılır."
-    },
-    {
-      "id": 12,
-      "code": "FB.5.4",
-      "topic": "Işık kaynağı",
-      "scenario": "Okul sergisinde ziyaretçiler bir düzenek inceliyor ve öğrencilerden bilimsel çıkarım yapmaları isteniyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Işık kaynağı",
-        "content": "Işık kaynağı kendi ışığını üreten veya yayan cisimdir."
-      },
-      "stem": "Öğrencilerin raporuna yazması gereken bilimsel ifade hangisidir?",
-      "options": [
-        "Güneş ve yanan ampul ışık kaynağıdır",
-        "kitap",
-        "masa",
-        "taş"
-      ],
-      "answer": 0,
-      "explanation": "Işık kaynağı kendi ışığını üreten veya yayan cisimdir."
-    },
-    {
-      "id": 13,
-      "code": "FB.5.4",
-      "topic": "Saydam maddeler",
-      "scenario": "Bir grup öğrenci proje raporunda bu kavramı yanlış yorumluyor. Öğretmenleri, kanıta dayanarak doğru açıklamayı bulmalarını istiyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Saydam maddeler",
-        "content": "Saydam maddeler ışığı büyük ölçüde geçirir."
-      },
-      "stem": "Bu bilgiyi dikkate alan öğrencinin hangi sonuca ulaşması gerekir?",
-      "options": [
-        "metal",
-        "buzlu cam",
-        "temiz cam",
-        "Cam gibi saydam maddeler ışığın büyük bölümünü geçirir"
-      ],
-      "answer": 3,
-      "explanation": "Saydam maddeler ışığı büyük ölçüde geçirir."
-    },
-    {
-      "id": 14,
-      "code": "FB.5.4",
-      "topic": "Yarı saydam maddeler",
-      "scenario": "Sınıfta kurulan istasyonda öğrenciler farklı durumları karşılaştırıp ortak sonucu belirliyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Yarı saydam maddeler",
-        "content": "Yarı saydam maddeler ışığı kısmen geçirir."
-      },
-      "stem": "Verilen durumu en doğru açıklayan seçenek hangisidir?",
-      "options": [
-        "Ayna",
-        "tahta",
-        "Buzlu cam ışığı kısmen geçirir ve arkasındaki görüntüyü net göstermez",
-        "metal"
-      ],
-      "answer": 2,
-      "explanation": "Yarı saydam maddeler ışığı kısmen geçirir."
-    },
-    {
-      "id": 15,
-      "code": "FB.5.4",
-      "topic": "Opak maddeler",
-      "scenario": "Okul sergisinde ziyaretçiler bir düzenek inceliyor ve öğrencilerden bilimsel çıkarım yapmaları isteniyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Opak maddeler",
-        "content": "Opak maddeler ışığı geçirmez."
-      },
-      "stem": "Öğrencilerin raporuna yazması gereken bilimsel ifade hangisidir?",
-      "options": [
-        "Temiz cam",
-        "Karton gibi opak maddeler ışığın geçişini engeller",
-        "hava",
-        "su"
-      ],
-      "answer": 1,
-      "explanation": "Opak maddeler ışığı geçirmez."
-    },
-    {
-      "id": 16,
-      "code": "FB.5.4",
-      "topic": "Gölgenin oluşumu",
-      "scenario": "Bir grup öğrenci proje raporunda bu kavramı yanlış yorumluyor. Öğretmenleri, kanıta dayanarak doğru açıklamayı bulmalarını istiyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Gölgenin oluşumu",
-        "content": "Gölge ışığın opak cisim tarafından engellenmesiyle oluşur."
-      },
-      "stem": "Bu bilgiyi dikkate alan öğrencinin hangi sonuca ulaşması gerekir?",
-      "options": [
-        "Işık yolu opak cisimle kesildiğinde cismin arkasında gölge oluşabilir",
-        "ses",
-        "ısı",
-        "buharlaşma"
-      ],
-      "answer": 0,
-      "explanation": "Gölge ışığın opak cisim tarafından engellenmesiyle oluşur."
-    },
-    {
-      "id": 17,
-      "code": "FB.5.4",
-      "topic": "Gölge büyüklüğü",
-      "scenario": "Sınıfta kurulan istasyonda öğrenciler farklı durumları karşılaştırıp ortak sonucu belirliyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Gölge büyüklüğü",
-        "content": "Cisim ışık kaynağına yaklaştıkça ekrandaki gölgesi genellikle büyür."
-      },
-      "stem": "Verilen durumu en doğru açıklayan seçenek hangisidir?",
-      "options": [
-        "Küçülür",
-        "yok olur",
-        "rengi değişir",
-        "Noktasal ışık kaynağına yaklaşan opak cismin ekrandaki gölgesi büyür"
-      ],
-      "answer": 3,
-      "explanation": "Cisim ışık kaynağına yaklaştıkça ekrandaki gölgesi genellikle büyür."
-    },
-    {
-      "id": 18,
-      "code": "FB.5.4",
-      "topic": "Gölgeyi etkileyenler",
-      "scenario": "Okul sergisinde ziyaretçiler bir düzenek inceliyor ve öğrencilerden bilimsel çıkarım yapmaları isteniyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Gölgeyi etkileyenler",
-        "content": "Işık kaynağı, cisim ve ekranın konumu gölgeyi etkiler."
-      },
-      "stem": "Öğrencilerin raporuna yazması gereken bilimsel ifade hangisidir?",
-      "options": [
-        "Yalnız cismin rengi",
-        "yalnız koku",
-        "Gölge boyutu ve konumu ışık kaynağı, cisim ve ekran arasındaki uzaklıklara bağlıdır",
-        "ses"
-      ],
-      "answer": 2,
-      "explanation": "Işık kaynağı, cisim ve ekranın konumu gölgeyi etkiler."
-    },
-    {
-      "id": 19,
-      "code": "FB.5.4",
-      "topic": "Gün içinde gölge",
-      "scenario": "Bir grup öğrenci proje raporunda bu kavramı yanlış yorumluyor. Öğretmenleri, kanıta dayanarak doğru açıklamayı bulmalarını istiyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Gün içinde gölge",
-        "content": "Güneş ışınlarının geliş açısı gölge boyunu etkiler."
-      },
-      "stem": "Bu bilgiyi dikkate alan öğrencinin hangi sonuca ulaşması gerekir?",
-      "options": [
-        "hiç oluşmaz",
-        "Güneş gökyüzünde yükseldikçe öğle saatlerinde gölge genellikle kısalır",
-        "renk değiştirir",
-        "daima sabit"
-      ],
-      "answer": 1,
-      "explanation": "Güneş ışınlarının geliş açısı gölge boyunu etkiler."
-    },
-    {
-      "id": 20,
-      "code": "FB.5.4",
-      "topic": "Işık engeli",
-      "scenario": "Sınıfta kurulan istasyonda öğrenciler farklı durumları karşılaştırıp ortak sonucu belirliyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Işık engeli",
-        "content": "Işığın önüne opak engel konulursa ışık doğrusal yolunda ilerleyemez."
-      },
-      "stem": "Verilen durumu en doğru açıklayan seçenek hangisidir?",
-      "options": [
-        "Işık yoluna opak cisim konulduğunda cismin arkasında aydınlanmayan bölge oluşur",
-        "ses çıkarır",
-        "gölge oluşabilir",
-        "ışık kaynağı söner"
-      ],
-      "answer": 0,
-      "explanation": "Işığın önüne opak engel konulursa ışık doğrusal yolunda ilerleyemez."
-    },
-    {
-      "id": 21,
-      "code": "FB.5.4",
-      "topic": "Işığın yayılması",
-      "scenario": "Bir öğrenci evde karşılaştığı olayı sınıfta anlatıyor. Öğretmeni olayın bilimsel nedenini sorguluyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Işığın yayılması",
-        "content": "Işık doğrusal yolla yayılır."
-      },
-      "stem": "Öğrencilerin raporuna yazması gereken bilimsel ifade hangisidir?",
-      "options": [
-        "Eğri",
-        "dairesel",
-        "zikzak",
-        "Işık kaynağından çıkan ışık ışınları saydam ve homojen ortamda doğrusal yayılır"
-      ],
-      "answer": 3,
-      "explanation": "Işık doğrusal yolla yayılır."
-    },
-    {
-      "id": 22,
-      "code": "FB.5.4",
-      "topic": "Işık kaynağı",
-      "scenario": "Bir belediye/okul etkinliğinde bu konuya ilişkin karar veriliyor. Öğrenciler doğru seçeneği gerekçelendirmeye çalışıyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Işık kaynağı",
-        "content": "Işık kaynağı kendi ışığını üreten veya yayan cisimdir."
-      },
-      "stem": "Bu bilgiyi dikkate alan öğrencinin hangi sonuca ulaşması gerekir?",
-      "options": [
-        "kitap",
-        "masa",
-        "Güneş ve yanan ampul ışık kaynağıdır",
-        "taş"
-      ],
-      "answer": 2,
-      "explanation": "Işık kaynağı kendi ışığını üreten veya yayan cisimdir."
-    },
-    {
-      "id": 23,
-      "code": "FB.5.4",
-      "topic": "Saydam maddeler",
-      "scenario": "Bir gözlem günlüğünde kaydedilen veriler sınıfta tartışılıyor. Öğrenciler hangi açıklamanın verilerle uyumlu olduğunu seçiyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Saydam maddeler",
-        "content": "Saydam maddeler ışığı büyük ölçüde geçirir."
-      },
-      "stem": "Verilen durumu en doğru açıklayan seçenek hangisidir?",
-      "options": [
-        "metal",
-        "Cam gibi saydam maddeler ışığın büyük bölümünü geçirir",
-        "buzlu cam",
-        "temiz cam"
-      ],
-      "answer": 1,
-      "explanation": "Saydam maddeler ışığı büyük ölçüde geçirir."
-    },
-    {
-      "id": 24,
-      "code": "FB.5.4",
-      "topic": "Yarı saydam maddeler",
-      "scenario": "Bir öğrenci evde karşılaştığı olayı sınıfta anlatıyor. Öğretmeni olayın bilimsel nedenini sorguluyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Yarı saydam maddeler",
-        "content": "Yarı saydam maddeler ışığı kısmen geçirir."
-      },
-      "stem": "Öğrencilerin raporuna yazması gereken bilimsel ifade hangisidir?",
-      "options": [
-        "Buzlu cam ışığı kısmen geçirir ve arkasındaki görüntüyü net göstermez",
-        "Ayna",
-        "tahta",
-        "metal"
-      ],
-      "answer": 0,
-      "explanation": "Yarı saydam maddeler ışığı kısmen geçirir."
-    },
-    {
-      "id": 25,
-      "code": "FB.5.4",
-      "topic": "Opak maddeler",
-      "scenario": "Bir belediye/okul etkinliğinde bu konuya ilişkin karar veriliyor. Öğrenciler doğru seçeneği gerekçelendirmeye çalışıyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Opak maddeler",
-        "content": "Opak maddeler ışığı geçirmez."
-      },
-      "stem": "Bu bilgiyi dikkate alan öğrencinin hangi sonuca ulaşması gerekir?",
-      "options": [
-        "Temiz cam",
-        "hava",
-        "su",
-        "Karton gibi opak maddeler ışığın geçişini engeller"
-      ],
-      "answer": 3,
-      "explanation": "Opak maddeler ışığı geçirmez."
-    },
-    {
-      "id": 26,
-      "code": "FB.5.4",
-      "topic": "Gölgenin oluşumu",
-      "scenario": "Bir gözlem günlüğünde kaydedilen veriler sınıfta tartışılıyor. Öğrenciler hangi açıklamanın verilerle uyumlu olduğunu seçiyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Gölgenin oluşumu",
-        "content": "Gölge ışığın opak cisim tarafından engellenmesiyle oluşur."
-      },
-      "stem": "Verilen durumu en doğru açıklayan seçenek hangisidir?",
-      "options": [
-        "ses",
-        "ısı",
-        "Işık yolu opak cisimle kesildiğinde cismin arkasında gölge oluşabilir",
-        "buharlaşma"
-      ],
-      "answer": 2,
-      "explanation": "Gölge ışığın opak cisim tarafından engellenmesiyle oluşur."
-    },
-    {
-      "id": 27,
-      "code": "FB.5.4",
-      "topic": "Gölge büyüklüğü",
-      "scenario": "Bir öğrenci evde karşılaştığı olayı sınıfta anlatıyor. Öğretmeni olayın bilimsel nedenini sorguluyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Gölge büyüklüğü",
-        "content": "Cisim ışık kaynağına yaklaştıkça ekrandaki gölgesi genellikle büyür."
-      },
-      "stem": "Öğrencilerin raporuna yazması gereken bilimsel ifade hangisidir?",
-      "options": [
-        "Küçülür",
-        "Noktasal ışık kaynağına yaklaşan opak cismin ekrandaki gölgesi büyür",
-        "yok olur",
-        "rengi değişir"
-      ],
-      "answer": 1,
-      "explanation": "Cisim ışık kaynağına yaklaştıkça ekrandaki gölgesi genellikle büyür."
-    },
-    {
-      "id": 28,
-      "code": "FB.5.4",
-      "topic": "Gölgeyi etkileyenler",
-      "scenario": "Bir belediye/okul etkinliğinde bu konuya ilişkin karar veriliyor. Öğrenciler doğru seçeneği gerekçelendirmeye çalışıyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Gölgeyi etkileyenler",
-        "content": "Işık kaynağı, cisim ve ekranın konumu gölgeyi etkiler."
-      },
-      "stem": "Bu bilgiyi dikkate alan öğrencinin hangi sonuca ulaşması gerekir?",
-      "options": [
-        "Gölge boyutu ve konumu ışık kaynağı, cisim ve ekran arasındaki uzaklıklara bağlıdır",
-        "Yalnız cismin rengi",
-        "yalnız koku",
-        "ses"
-      ],
-      "answer": 0,
-      "explanation": "Işık kaynağı, cisim ve ekranın konumu gölgeyi etkiler."
-    },
-    {
-      "id": 29,
-      "code": "FB.5.4",
-      "topic": "Gün içinde gölge",
-      "scenario": "Bir gözlem günlüğünde kaydedilen veriler sınıfta tartışılıyor. Öğrenciler hangi açıklamanın verilerle uyumlu olduğunu seçiyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Gün içinde gölge",
-        "content": "Güneş ışınlarının geliş açısı gölge boyunu etkiler."
-      },
-      "stem": "Verilen durumu en doğru açıklayan seçenek hangisidir?",
-      "options": [
-        "hiç oluşmaz",
-        "renk değiştirir",
-        "daima sabit",
-        "Güneş gökyüzünde yükseldikçe öğle saatlerinde gölge genellikle kısalır"
-      ],
-      "answer": 3,
-      "explanation": "Güneş ışınlarının geliş açısı gölge boyunu etkiler."
-    },
-    {
-      "id": 30,
-      "code": "FB.5.4",
-      "topic": "Işık engeli",
-      "scenario": "Bir öğrenci evde karşılaştığı olayı sınıfta anlatıyor. Öğretmeni olayın bilimsel nedenini sorguluyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Işık engeli",
-        "content": "Işığın önüne opak engel konulursa ışık doğrusal yolunda ilerleyemez."
-      },
-      "stem": "Öğrencilerin raporuna yazması gereken bilimsel ifade hangisidir?",
-      "options": [
-        "ses çıkarır",
-        "gölge oluşabilir",
-        "Işık yoluna opak cisim konulduğunda cismin arkasında aydınlanmayan bölge oluşur",
-        "ışık kaynağı söner"
-      ],
-      "answer": 2,
-      "explanation": "Işığın önüne opak engel konulursa ışık doğrusal yolunda ilerleyemez."
-    },
     {
       "id": 31,
       "code": "FB.5.4",
@@ -804,6 +204,106 @@
       ],
       "answer": 1,
       "explanation": "Gölge, ışığın opak cisim tarafından engellenmesi sonucunda ışığın ulaşamadığı bölgede oluşur."
+    },
+    {
+      "id": 11,
+      "code": "FB.5.4",
+      "topic": "Işığın doğrusal yayılması",
+      "scenario": "Üç kartonun ortasına delikler açılıyor. Delikler aynı hizaya getirildiğinde öğrenci ışık kaynağını görebiliyor; ortadaki karton kaydırıldığında göremiyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Deney düzeneği",
+        "content": "Işık kaynağı → delikli kartonlar → göz"
+      },
+      "stem": "Deney hangi sonucu destekler?",
+      "options": [
+        "Işık her zaman eğri yayılır.",
+        "Işık doğrusal yayılır.",
+        "Işık opak maddelerden geçer.",
+        "Işık yalnız karanlıkta yayılır."
+      ],
+      "answer": 1,
+      "explanation": "Delikler aynı doğrultuda olduğunda ışık göze ulaşır; hizalama bozulduğunda ulaşamaz. Bu, ışığın doğrusal yayıldığını destekler."
+    },
+    {
+      "id": 12,
+      "code": "FB.5.4",
+      "topic": "Saydam-yarı saydam-opak",
+      "scenario": "Bir öğrenci üç malzemeyi inceliyor: A camından nesneler net görülüyor, B buzlu camdan ışık geçiyor ama nesneler net seçilemiyor, C kartondan ışık geçmiyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Malzeme gözlemi",
+        "content": "A: net görüntü · B: bulanık görüntü · C: ışık geçirmez"
+      },
+      "stem": "A, B ve C maddelerinin doğru sınıflandırılması hangisidir?",
+      "options": [
+        "A opak, B saydam, C yarı saydam",
+        "A yarı saydam, B opak, C saydam",
+        "A saydam, B yarı saydam, C opak",
+        "Üçü de saydam"
+      ],
+      "answer": 2,
+      "explanation": "Saydam maddeler net görüntü verir; yarı saydamlar ışığı geçirir ancak net görüntü oluşturmaz; opaklar ışığı geçirmez."
+    },
+    {
+      "id": 13,
+      "code": "FB.5.4",
+      "topic": "Gölge boyu",
+      "scenario": "Bir öğrenci el feneri, oyuncak ve perde kullanarak gölge oluşturuyor. Oyuncağı el fenerine yaklaştırdığında perdedeki gölgenin büyüdüğünü gözlüyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Düzenek",
+        "content": "El feneri — oyuncak — perde"
+      },
+      "stem": "Diğer koşullar sabitken bu gözlemin nedeni hangisidir?",
+      "options": [
+        "Oyuncak ışık kaynağına yaklaştıkça gölgesi büyüyebilir.",
+        "Oyuncak yaklaştıkça ışık doğrusal yayılmayı bırakır.",
+        "Perde ışık kaynağına dönüşür.",
+        "Gölge cismin rengine göre oluşur."
+      ],
+      "answer": 0,
+      "explanation": "Işık kaynağı ile cisim arasındaki uzaklık azaldığında perdedeki gölge büyüyebilir."
+    },
+    {
+      "id": 14,
+      "code": "FB.5.4",
+      "topic": "Gölge yönü",
+      "scenario": "Bir öğrenci bahçedeki dik bir direğin gölgesini sabah, öğle ve akşam gözlemleyip yönünün değiştiğini kaydediyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Günlük gözlem",
+        "content": "Sabah, öğle ve akşam gölge yönü farklı"
+      },
+      "stem": "Gölgenin yön değiştirmesinin temel nedeni hangisidir?",
+      "options": [
+        "Direğin gün içinde yer değiştirmesi",
+        "Toprağın renginin değişmesi",
+        "Güneş'in gökyüzündeki görünür konumunun değişmesi",
+        "Direğin kütlesinin değişmesi"
+      ],
+      "answer": 2,
+      "explanation": "Güneş'in gökyüzündeki görünür konumu değiştikçe ışığın geliş yönü ve gölgenin yönü değişir."
+    },
+    {
+      "id": 15,
+      "code": "FB.5.4",
+      "topic": "Kontrollü deney",
+      "scenario": "Öğrenciler gölge boyunun cismin perdeye uzaklığına bağlı olup olmadığını araştırıyor. Her denemede lamba ve cisim aynı kalıyor, yalnızca perde hareket ettiriliyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Deney değişkenleri",
+        "content": "Sabit: lamba ve cisim · Değişen: perde uzaklığı"
+      },
+      "stem": "Bu deneyde bağımsız değişken hangisidir?",
+      "options": [
+        "Lambanın türü",
+        "Perdenin cisme uzaklığı",
+        "Cismin rengi",
+        "Işık kaynağının sayısı"
+      ],
+      "answer": 1,
+      "explanation": "Araştırmacı tarafından değiştirilen değişken perdenin cisme uzaklığıdır."
     }
   ]
 }
