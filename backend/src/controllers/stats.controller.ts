@@ -41,7 +41,7 @@ export const getMyStats = catchAsync(async (req: Request, res: Response) => {
     prisma.$queryRaw<StaticAttemptRow[]>\`
       SELECT "quiz_title", "question_key", "is_correct", "answered_at"
       FROM "static_attempts" WHERE "user_id" = ${userId}
-    \`,
+    `,
   ]);
 
   const totalAnswered = examAnswers.length + staticAttempts.length;
