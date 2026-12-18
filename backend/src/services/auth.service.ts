@@ -3,6 +3,7 @@ import { ApiError } from "../utils/apiResponse";
 import { comparePassword, generateResetToken, hashPassword, hashToken } from "../utils/password";
 import { signAccessToken, signRefreshToken, decodeRefreshToken, verifyRefreshToken } from "../utils/jwt";
 import { env } from "../config/env";
+import { sendPasswordResetMail } from "../utils/mailer";
 import { RoleName } from "../generated/prisma";
 
 interface RegisterInput {
@@ -87,6 +88,14 @@ export async function requestPasswordReset(email: string) {
   });
 
   if (!env.isProd) console.log(`🔑 Şifre sıfırlama token'ı (${email}): ${rawToken}`);
+
+  const resetUrl = `${env.clientUrl.replace(/\/$/, "")}/sifre-sifirla?token=${rawToken}`;
+  try {
+    await sendPasswordResetMail(user.email, user.firstName, resetUrl, env.resetPasswordTokenExpiresMin);
+  } catch (err) {
+    // Hata kullanıcıya yansıtılmaz (e-posta kayıtlı mı bilgisi sızmasın); sunucu günlüğüne yazılır.
+    console.error("Şifre sıfırlama maili gönderilemedi:", err instanceof Error ? err.message : err);
+  }
   return rawToken;
 }
 
