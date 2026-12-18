@@ -3,7 +3,7 @@
   "unit": 6,
   "title": "Yaşamımızdaki Elektrik",
   "slug": "yasamimizdaki-elektrik",
-  "description": "Maarif Modeli kazanımlarına göre hazırlanmış 30 senaryo temelli soru.",
+  "description": "Maarif Modeli öğrenme çıktılarıyla uyumlu 40 senaryo temelli soru.",
   "questions": [
     {
       "id": 1,
@@ -604,6 +604,206 @@
       ],
       "answer": 0,
       "explanation": "Bilimsel karşılaştırmada yalnızca bir değişken değiştirilir."
+    },
+    {
+      "id": 31,
+      "code": "FB.5.6",
+      "topic": "Devre elemanları",
+      "scenario": "Bir öğrenci pil, ampul, bağlantı kablosu ve anahtardan oluşan bir devre modeli hazırlıyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Devre modeli",
+        "content": "Pil — kablo — ampul — anahtar"
+      },
+      "stem": "Devrede elektrik enerjisi sağlayan eleman hangisidir?",
+      "options": [
+        "Anahtar",
+        "Bağlantı kablosu",
+        "Pil",
+        "Ampul"
+      ],
+      "answer": 2,
+      "explanation": "Pil, basit elektrik devresine enerji sağlayan devre elemanıdır."
+    },
+    {
+      "id": 32,
+      "code": "FB.5.6",
+      "topic": "Anahtarın görevi",
+      "scenario": "Bir devrede anahtar açıkken ampul yanmıyor. Anahtar kapatılınca ampul yanıyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Devre durumu",
+        "content": "Açık anahtar: ampul sönük · Kapalı anahtar: ampul yanıyor"
+      },
+      "stem": "Bu gözlem hangi sonucu destekler?",
+      "options": [
+        "Anahtar devreyi açıp kapatır.",
+        "Anahtar ışık üretir.",
+        "Pil anahtara dönüşür.",
+        "Kablo devreden çıkar."
+      ],
+      "answer": 0,
+      "explanation": "Anahtar devrenin tamamlanmasını veya kesilmesini sağlayarak akımın geçişini kontrol eder."
+    },
+    {
+      "id": 33,
+      "code": "FB.5.6",
+      "topic": "Devre şeması",
+      "scenario": "Bir öğrenci devreyi çizimle anlatmak istiyor ve pil, ampul, anahtar için semboller kullanıyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Şematik gösterim",
+        "content": "Sembollerle çizilmiş bağlantı yolu"
+      },
+      "stem": "Devre şeması neyi gösterir?",
+      "options": [
+        "Elemanların gerçek renklerini",
+        "Devre elemanlarının bağlantı biçimini",
+        "Ampulün üretildiği fabrikayı",
+        "Pilin içindeki kimyasal maddelerin miktarını"
+      ],
+      "answer": 1,
+      "explanation": "Devre şeması, devre elemanlarının sembollerle ve bağlantı yollarıyla gösterilmesidir."
+    },
+    {
+      "id": 34,
+      "code": "FB.5.6",
+      "topic": "Kopuk devre",
+      "scenario": "Bir devrede kablonun bir ucu ampul duyundan çıkmış. Pil yeni ve ampul sağlam olmasına rağmen ampul yanmıyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Devre kontrolü",
+        "content": "Pil sağlam · Ampul sağlam · Bağlantı kopuk"
+      },
+      "stem": "Ampulün yanmamasının nedeni hangisidir?",
+      "options": [
+        "Pil çok büyük olduğu için",
+        "Ampul ışık üretmeyi unuttuğu için",
+        "Devrede kapalı ve kesintisiz yol bulunmadığı için",
+        "Kablonun rengi uygun olmadığı için"
+      ],
+      "answer": 2,
+      "explanation": "Elektrik devresinin çalışması için bağlantıların kesintisiz bir yol oluşturması gerekir."
+    },
+    {
+      "id": 35,
+      "code": "FB.5.6",
+      "topic": "Pil sayısı ve parlaklık",
+      "scenario": "Aynı ampul ve aynı bağlantı biçimi kullanılarak iki devre kuruluyor. İkinci devrede pil sayısı artırılıyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Karşılaştırma",
+        "content": "A devresi: 1 pil · B devresi: 2 pil"
+      },
+      "stem": "Uygun koşullarda hangi gözlem beklenir?",
+      "options": [
+        "B devresindeki ampul daha parlak yanabilir.",
+        "A devresindeki ampul kesinlikle söner.",
+        "Pil sayısı ampul parlaklığını hiçbir zaman etkilemez.",
+        "İki devrede de pil kullanılmaz."
+      ],
+      "answer": 0,
+      "explanation": "Diğer koşullar aynıyken pil sayısının artırılması ampulün parlaklığını artırabilir."
+    },
+    {
+      "id": 36,
+      "code": "FB.5.6",
+      "topic": "Ampul sayısı",
+      "scenario": "Aynı pil sayısı ve özdeş ampullerle kurulan iki basit devreden birinde bir, diğerinde iki ampul bulunuyor; ampuller seri bağlanıyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Devre karşılaştırması",
+        "content": "A: 1 ampul · B: 2 seri ampul"
+      },
+      "stem": "Genel olarak hangi sonuç beklenir?",
+      "options": [
+        "İki ampulün de ışık vermesi imkânsızdır.",
+        "Ampul sayısı parlaklığı etkilemez.",
+        "Tek ampullü devre her zaman söner.",
+        "İki ampullü devrede ampuller daha sönük yanabilir."
+      ],
+      "answer": 3,
+      "explanation": "Seri bağlı özdeş ampul sayısı arttığında her bir ampulün parlaklığı genellikle azalır."
+    },
+    {
+      "id": 37,
+      "code": "FB.5.6",
+      "topic": "İletken kablo",
+      "scenario": "Bir devrede pil ve ampul sağlam olduğu hâlde devreye plastik ip bağlandığında ampul yanmıyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Malzeme karşılaştırması",
+        "content": "Bakır tel: ampul yanıyor · Plastik ip: ampul yanmıyor"
+      },
+      "stem": "Bu farkın nedeni hangisidir?",
+      "options": [
+        "Plastik ışığı soğurur.",
+        "Bakır elektrik iletir; plastik yalıtkandır.",
+        "Plastik her zaman pil görevi görür.",
+        "Bakır ampulün yerine geçer."
+      ],
+      "answer": 1,
+      "explanation": "Bakır elektrik iletkenidir; plastik ise elektrik akımını iletmez veya çok zor iletir."
+    },
+    {
+      "id": 38,
+      "code": "FB.5.6",
+      "topic": "Devre şemasında sembol",
+      "scenario": "Bir öğrenci devre şemasında pil sembolünü ampul sembolüyle karıştırıyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Şema okuma",
+        "content": "Pil: enerji kaynağı · Ampul: alıcı"
+      },
+      "stem": "Sembolleri doğru eşleştirmek neden önemlidir?",
+      "options": [
+        "Şemayı süslemek için",
+        "Devredeki elemanların görevlerini ve bağlantılarını doğru anlamak için",
+        "Pilin rengini belirlemek için",
+        "Ampulün boyunu ölçmek için"
+      ],
+      "answer": 1,
+      "explanation": "Sembolleri doğru okumak devrenin nasıl çalıştığını anlamayı sağlar."
+    },
+    {
+      "id": 39,
+      "code": "FB.5.6",
+      "topic": "Kontrollü devre deneyi",
+      "scenario": "Öğrenciler ampul parlaklığının pil sayısına bağlı olup olmadığını araştırıyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Deney düzeni",
+        "content": "Aynı ampul · Aynı kablo · Farklı pil sayısı"
+      },
+      "stem": "Hangi değişken sabit tutulmalıdır?",
+      "options": [
+        "Ampulün türü",
+        "Pil sayısı",
+        "Araştırılan pil sayısı",
+        "Ölçülen parlaklık sonucu"
+      ],
+      "answer": 0,
+      "explanation": "Pil sayısının etkisini incelemek için ampul ve diğer koşullar aynı tutulmalıdır."
+    },
+    {
+      "id": 40,
+      "code": "FB.5.6",
+      "topic": "Devre arızasını bulma",
+      "scenario": "Bir el fenerinin ampulü yanmıyor. Pilin dolu, ampulün sağlam olduğu biliniyor. Anahtar kapalı konumda olmasına rağmen ışık yok.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Arıza incelemesi",
+        "content": "Pil sağlam · Ampul sağlam · Anahtar kapalı"
+      },
+      "stem": "İlk kontrol edilmesi gereken olası sorun hangisidir?",
+      "options": [
+        "Fenerin dış rengini değiştirmek",
+        "Ampulün camını boyamak",
+        "Bağlantı noktalarında kopukluk veya temas sorunu olup olmadığını kontrol etmek",
+        "Pili suya koymak"
+      ],
+      "answer": 2,
+      "explanation": "Devre elemanları sağlam olsa bile bağlantı kopukluğu veya temas sorunu devrenin çalışmasını engelleyebilir."
     }
   ]
 }
