@@ -11,7 +11,8 @@ import bank6 from "@/content/konu-sorulari/5-sinif-6-unite.json";
 import bank7 from "@/content/konu-sorulari/5-sinif-7-unite.json";
 const banks=[bank1,bank2,bank3,bank4,bank5,bank6,bank7] as const;
 export default function UnitQuestionPage({unitSlug}:{unitSlug:string}){
- const bank=banks.find(x=>x.slug===unitSlug);
+ const normalizedSlug=decodeURIComponent(unitSlug).trim().toLocaleLowerCase('tr-TR');
+ const bank=banks.find(x=>x.slug.trim().toLocaleLowerCase('tr-TR')===normalizedSlug);
  const [index,setIndex]=useState(0),[selected,setSelected]=useState<Record<number,number>>({}),[done,setDone]=useState(false);
  if(!bank)return <main className="p-10">Soru seti bulunamadı.</main>;
  const questions=bank.questions, q=questions[index], total=questions.length;
@@ -22,7 +23,7 @@ export default function UnitQuestionPage({unitSlug}:{unitSlug:string}){
  const restart=()=>{setIndex(0);setSelected({});setDone(false)};
  return <main className="min-h-screen bg-lab-paper py-8 dark:bg-lab-ink"><div className="mx-auto max-w-3xl px-4 sm:px-6">
  <Link href={`/sinif/5/${bank.slug}`} className="text-sm font-semibold text-beaker hover:underline">← Ünite içeriğine dön</Link>
- <header className="mt-5 rounded-3xl bg-gradient-to-br from-slate-950 via-indigo-950 to-sky-800 p-6 text-white shadow-lg"><p className="text-xs font-bold uppercase tracking-widest text-cyan-200">5. SINIF FEN BİLİMLERİ · {bank.unit}. ÜNİTE</p><h1 className="mt-2 text-2xl font-extrabold">{bank.title}</h1><p className="mt-2 text-sm text-white/80">15 nitelikli senaryo temelli soru</p><div className="mt-5 flex justify-between text-sm"><span>{done?"Test tamamlandı":`Soru ${index+1} / ${total}`}</span><span>Doğru: {counts.correct} / {total}</span></div><div className="mt-2 h-2 overflow-hidden rounded-full bg-white/20"><div className="h-full rounded-full bg-amber-300 transition-all" style={{width:`${done?100:(index+1)/total*100}%`}}/></div></header>
+ <header className="mt-5 rounded-3xl bg-gradient-to-br from-slate-950 via-indigo-950 to-sky-800 p-6 text-white shadow-lg"><p className="text-xs font-bold uppercase tracking-widest text-cyan-200">5. SINIF FEN BİLİMLERİ · {bank.unit}. ÜNİTE</p><h1 className="mt-2 text-2xl font-extrabold">{bank.title}</h1><p className="mt-2 text-sm text-white/80">30 kazanım odaklı soru</p><div className="mt-5 flex justify-between text-sm"><span>{done?"Test tamamlandı":`Soru ${index+1} / ${total}`}</span><span>Doğru: {counts.correct} / {total}</span></div><div className="mt-2 h-2 overflow-hidden rounded-full bg-white/20"><div className="h-full rounded-full bg-amber-300 transition-all" style={{width:`${done?100:(index+1)/total*100}%`}}/></div></header>
  {!done?<><nav aria-label="Soru numaraları" className="mt-5 grid grid-cols-8 gap-2 sm:grid-cols-10">{questions.map((_,i)=><button key={i} onClick={()=>setIndex(i)} aria-label={`Soru ${i+1}`} className={`rounded-lg border py-2 text-xs font-bold transition ${i===index?"border-beaker bg-beaker text-white":selected[i]!==undefined?"border-emerald-500/50 bg-emerald-500/10 text-emerald-700 dark:text-emerald-300":"border-lab-paperLine bg-white text-lab-ink dark:border-white/10 dark:bg-lab-inkSoft dark:text-lab-paper"}`}>{i+1}</button>)}</nav>
  <section className="mt-5 rounded-2xl border border-lab-paperLine bg-white p-5 shadow-sm dark:border-white/10 dark:bg-lab-inkSoft sm:p-7">
  <div className="flex flex-wrap justify-between gap-2"><span className="rounded-full bg-cyan-100 px-3 py-1 text-xs font-bold text-cyan-900">{q.code} · {q.topic}</span><span className="text-xs text-lab-inkMuted dark:text-lab-paper/60">Senaryoyu incele</span></div>
