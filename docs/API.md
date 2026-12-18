@@ -240,7 +240,15 @@ gönderilmelidir.
 
 ### Veli Paneli (`/veli`) — PARENT rolü
 | GET | `/veli/cocuklarim` | Bağlı çocukları listeler |
-| POST | `/veli/cocuk-bagla` | E-posta ile bir öğrenci hesabını bağlar |
+| POST | `/veli/cocuk-bagla` | E-posta ile öğrenciye bağlantı isteği gönderir (öğrenci onaylayana kadar veri görünmez) |
+| GET | `/veli/bekleyen-istekler` | Öğrenci onayı bekleyen istekler |
+| DELETE | `/veli/bekleyen-istekler/:linkId` | Bekleyen isteği geri çeker |
+
+### Veli Bağlantıları (`/veli-baglantilarim`) — STUDENT rolü
+| GET | `/veli-baglantilarim` | Gelen istekler ve onaylı veliler |
+| POST | `/veli-baglantilarim/:linkId/onayla` | İsteği onaylar |
+| DELETE | `/veli-baglantilarim/:linkId` | İsteği reddeder / veli bağlantısını kaldırır |
+
 | GET | `/veli/cocuk/:childId/rapor` | Çocuğun analiz raporu + deneme sonuçları + öğretmen notları |
 
 ### Yapay Zekâ Destekli Yardımcı (`/asistan`) — giriş yapmış kullanıcı

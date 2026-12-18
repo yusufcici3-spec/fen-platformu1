@@ -21,6 +21,7 @@ import { MyStats, Suggestions } from "@/types/questions";
   { href: "/ogrenci/yanlislarim", label: "Yanlışlarım", icon: "📌" },
   { href: "/ogrenci/istatistiklerim", label: "İstatistiklerim", icon: "📊" },
   { href: "/ogrenci/laboratuvar-gecmisim", label: "Laboratuvar Geçmişim", icon: "🧪" },
+  { href: "/ogrenci/veli-istekleri", label: "Veli Bağlantılarım", icon: "👪" },
   { href: "/liderlik-tablosu", label: "Liderlik Tablosu", icon: "🏆" },
 ];
 

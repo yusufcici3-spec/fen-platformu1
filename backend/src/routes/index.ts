@@ -42,6 +42,7 @@ import notificationRoutes from "./notification.routes";
 import assignmentRoutes from "./assignment.routes";
 import teacherNoteRoutes from "./teacherNote.routes";
 import parentRoutes from "./parent.routes";
+import parentLinkRoutes from "./parentLink.routes";
 import assistantRoutes from "./assistant.routes";
 
 const router = Router();
@@ -89,6 +90,7 @@ router.use("/bildirimler", notificationRoutes);
 router.use("/odevler", assignmentRoutes);
 router.use("/ogretmen-notlari", teacherNoteRoutes);
 router.use("/veli", parentRoutes);
+router.use("/veli-baglantilarim", parentLinkRoutes);
 router.use("/asistan", assistantRoutes);
 
 export default router;

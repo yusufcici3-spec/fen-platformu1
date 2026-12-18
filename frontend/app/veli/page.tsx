@@ -19,6 +19,8 @@ export default function ParentPanelPage() {
 function ParentPanelContent() {
   const { user, accessToken } = useAuth();
   const [children, setChildren] = useState<ChildSummary[]>([]);
+  const [pending, setPending] = useState<{ id: string; childName: string }[]>([]);
+  const [info, setInfo] = useState<string | null>(null);
   const [email, setEmail] = useState("");
   const [error, setError] = useState<string | null>(null);
   const [isLinking, setIsLinking] = useState(false);
@@ -28,6 +30,8 @@ function ParentPanelContent() {
     if (!accessToken) return;
     const res = await apiFetch<ChildSummary[]>("/veli/cocuklarim", { token: accessToken });
     setChildren(res.data ?? []);
+    const pendingRes = await apiFetch<{ id: string; childName: string }[]>("/veli/bekleyen-istekler", { token: accessToken });
+    setPending(pendingRes.data ?? []);
     setIsLoading(false);
   }
 
@@ -40,9 +44,11 @@ function ParentPanelContent() {
     e.preventDefault();
     if (!accessToken) return;
     setError(null);
+    setInfo(null);
     setIsLinking(true);
     try {
-      await apiFetch("/veli/cocuk-bagla", { method: "POST", token: accessToken, body: JSON.stringify({ childEmail: email }) });
+      const res = await apiFetch("/veli/cocuk-bagla", { method: "POST", token: accessToken, body: JSON.stringify({ childEmail: email }) });
+      setInfo(res.message ?? "İstek gönderildi.");
       setEmail("");
       load();
     } catch (err) {
@@ -62,7 +68,7 @@ function ParentPanelContent() {
       <Card className="mt-6">
         <h2 className="font-display text-lg font-semibold">Öğrenci Hesabı Bağla</h2>
         <p className="mt-1 text-sm text-lab-inkMuted dark:text-lab-paper/60">
-          Çocuğunuzun platform kayıt e-postasını girerek hesabınıza bağlayabilirsiniz.
+          Çocuğunuzun platform kayıt e-postasını girin. Öğrenciye onay isteği gönderilir; çocuğunuz onayladıktan sonra raporu görebilirsiniz.
         </p>
         <form onSubmit={handleLink} className="mt-3 flex flex-col gap-2 sm:flex-row">
           <input
@@ -78,11 +84,38 @@ function ParentPanelContent() {
             disabled={isLinking}
             className="rounded-full bg-beaker px-5 py-2.5 text-sm font-semibold text-white hover:bg-beaker-dark disabled:opacity-60"
           >
-            {isLinking ? "Bağlanıyor..." : "Bağla"}
+            {isLinking ? "Gönderiliyor..." : "İstek Gönder"}
           </button>
         </form>
         {error && <p className="mt-2 text-sm text-reaction-dark">{error}</p>}
+        {info && <p className="mt-2 text-sm text-beaker">{info}</p>}
       </Card>
+
+      {pending.length > 0 && (
+        <div className="mt-6">
+          <h2 className="font-display text-lg font-semibold">Onay Bekleyen İstekler</h2>
+          <ul className="mt-3 space-y-2">
+            {pending.map((p) => (
+              <li
+                key={p.id}
+                className="flex items-center justify-between gap-3 rounded-lg border border-lab-paperLine p-3 text-sm dark:border-white/10"
+              >
+                <span>{p.childName} — öğrenci onayı bekleniyor</span>
+                <button
+                  onClick={async () => {
+                    if (!accessToken) return;
+                    await apiFetch(`/veli/bekleyen-istekler/${p.id}`, { method: "DELETE", token: accessToken });
+                    load();
+                  }}
+                  className="text-xs font-semibold text-beaker hover:underline"
+                >
+                  İptal et
+                </button>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
 
       <div className="mt-8">
         <h2 className="font-display text-lg font-semibold">Çocuklarım</h2>
@@ -90,7 +123,7 @@ function ParentPanelContent() {
           <p className="mt-3 text-sm text-lab-inkMuted">Yükleniyor...</p>
         ) : children.length === 0 ? (
           <p className="mt-3 text-sm text-lab-inkMuted dark:text-lab-paper/60">
-            Henüz bağlı bir öğrenci hesabı yok. Yukarıdaki formu kullanarak bağlayabilirsiniz.
+            Henüz onaylanmış bir öğrenci hesabı yok. Yukarıdaki formla istek gönderebilirsiniz.
           </p>
         ) : (
           <div className="mt-3 grid gap-4 sm:grid-cols-2">

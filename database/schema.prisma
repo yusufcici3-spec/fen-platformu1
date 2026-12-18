@@ -909,6 +909,11 @@ model Announcement {
 // AŞAMA 5: YAPAY ZEKÂ DESTEKLİ KİŞİSELLEŞTİRİLMİŞ ÖĞRENME
 // ----------------------------------------------------------------------------
 
+enum ParentLinkStatus {
+  PENDING
+  APPROVED
+}
+
 /// Veli-öğrenci bağlantısı (bir veli birden fazla çocuğu takip edebilir).
 model ParentChild {
   id String @id @default(uuid())
@@ -918,6 +923,10 @@ model ParentChild {
 
   childId String @map("child_id")
   child   User   @relation("ChildLinks", fields: [childId], references: [id], onDelete: Cascade)
+
+  /// PENDING: veli istek gönderdi, öğrenci onayı bekleniyor. APPROVED: veli çocuğun verisini görebilir.
+  /// Varsayılan APPROVED: bu alan eklenmeden önce kurulmuş bağlantılar geçerli kalır.
+  status    ParentLinkStatus @default(APPROVED)
 
   createdAt DateTime @default(now()) @map("created_at")
 

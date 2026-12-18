@@ -8,7 +8,7 @@ import { TrendChart } from "@/components/analysis/TrendChart";
 import { DevelopmentScoreGauge } from "@/components/analysis/DevelopmentScoreGauge";
 import { useAuth } from "@/context/AuthContext";
 import { apiFetch } from "@/lib/api";
-import { AnalysisReport, TeacherNote } from "@/types/analysis";
+import { AnalysisReport, TeacherNote, TopicRate } from "@/types/analysis";
 
 interface ChildReportResponse {
   child: { id: string; firstName: string; lastName: string; classLevel: number | null; points: number; currentStreak: number };
@@ -83,6 +83,17 @@ function ChildReportContent({ childId }: { childId: string }) {
 
       <div className="mt-6 grid gap-4 lg:grid-cols-2">
         <Card>
+          <h2 className="font-display text-sm font-semibold">💪 Güçlü Olduğu Konular</h2>
+          <TopicRateList topics={report.strongestTopics} emptyText="Konu bazlı sonuç için henüz yeterli soru çözülmedi." tone="good" />
+        </Card>
+        <Card>
+          <h2 className="font-display text-sm font-semibold">🎯 Geliştirmesi Gereken Konular</h2>
+          <TopicRateList topics={report.weakestTopics} emptyText="Konu bazlı sonuç için henüz yeterli soru çözülmedi." tone="weak" />
+        </Card>
+      </div>
+
+      <div className="mt-4 grid gap-4 lg:grid-cols-2">
+        <Card>
           <h2 className="font-display text-sm font-semibold">📝 Son Deneme Sonuçları</h2>
           {examResults.length === 0 ? (
             <p className="mt-2 text-sm text-lab-inkMuted">Henüz deneme sonucu yok.</p>
@@ -99,7 +110,7 @@ function ChildReportContent({ childId }: { childId: string }) {
         </Card>
 
         <Card>
-          <h2 className="font-display text-sm font-semibold">📝 Öğretmen Notları</h2>
+          <h2 className="font-display text-sm font-semibold">👩‍🏫 Öğretmen Notları</h2>
           {teacherNotes.length === 0 ? (
             <p className="mt-2 text-sm text-lab-inkMuted">Henüz öğretmen notu yok.</p>
           ) : (
@@ -118,5 +129,28 @@ function ChildReportContent({ childId }: { childId: string }) {
         </Card>
       </div>
     </div>
+  );
+}
+
+function TopicRateList({ topics, emptyText, tone }: { topics: TopicRate[]; emptyText: string; tone: "good" | "weak" }) {
+  if (!topics || topics.length === 0) {
+    return <p className="mt-2 text-sm text-lab-inkMuted">{emptyText}</p>;
+  }
+  const barColor = tone === "good" ? "bg-beaker" : "bg-reaction";
+  return (
+    <ul className="mt-3 space-y-3">
+      {topics.map((t) => (
+        <li key={t.topicId} className="text-sm">
+          <div className="flex items-center justify-between gap-2">
+            <span>{t.title}</span>
+            <span className="font-mono text-xs">%{Math.round(t.successRate)}</span>
+          </div>
+          <div className="mt-1 h-1.5 overflow-hidden rounded-full bg-lab-paperLine dark:bg-white/10">
+            <div className={`h-full rounded-full ${barColor}`} style={{ width: `${Math.min(100, Math.max(0, t.successRate))}%` }} />
+          </div>
+          <p className="mt-0.5 text-xs text-lab-inkMuted dark:text-lab-paper/50">{t.total} soru</p>
+        </li>
+      ))}
+    </ul>
   );
 }
