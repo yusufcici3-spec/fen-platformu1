@@ -1,0 +1,302 @@
+[
+  {
+    "id": 16,
+    "code": "FB.5.2",
+    "topic": "Kuvvetin yönü",
+    "scenario": "Bir cisim doğuya ve batıya dinamometreyle 4 N kuvvetle çekiliyor.",
+    "visual": {
+      "type": "concept-card",
+      "label": "Kuvvetin yönü",
+      "content": "Bir cisim doğuya ve batıya dinamometreyle 4 N kuvvetle çekiliyor."
+    },
+    "stem": "Bu kuvvetlerin hangi özelliği farklıdır?",
+    "options": [
+      "Büyüklükleri",
+      "Birimleri",
+      "Yönleri",
+      "Ölçüm aracı"
+    ],
+    "answer": 2,
+    "explanation": "Büyüklükler eşit, yönler farklıdır."
+  },
+  {
+    "id": 17,
+    "code": "FB.5.2",
+    "topic": "Kuvvet birimi",
+    "scenario": "Bir raporda kuvvet değeri 6 olarak yazılmış ancak birim belirtilmemiştir.",
+    "visual": {
+      "type": "concept-card",
+      "label": "Kuvvet birimi",
+      "content": "Bir raporda kuvvet değeri 6 olarak yazılmış ancak birim belirtilmemiştir."
+    },
+    "stem": "Doğru birim hangisidir?",
+    "options": [
+      "kg",
+      "N",
+      "cm",
+      "°C"
+    ],
+    "answer": 1,
+    "explanation": "Kuvvet Newton (N) ile ifade edilir."
+  },
+  {
+    "id": 18,
+    "code": "FB.5.2",
+    "topic": "Dinamometre sınırı",
+    "scenario": "0–5 N aralıklı dinamometreyle 8 N ölçülmek isteniyor.",
+    "visual": {
+      "type": "concept-card",
+      "label": "Dinamometre sınırı",
+      "content": "0–5 N aralıklı dinamometreyle 8 N ölçülmek isteniyor."
+    },
+    "stem": "En doğru karar hangisidir?",
+    "options": [
+      "Dinamometreyi zorlamak",
+      "Sonucu 5 N yazmak",
+      "Daha geniş aralıklı dinamometre kullanmak",
+      "Newton yerine kilogram yazmak"
+    ],
+    "answer": 2,
+    "explanation": "Ölçüm aralığı aşılmamalıdır."
+  },
+  {
+    "id": 19,
+    "code": "FB.5.2",
+    "topic": "Dinamometre tasarımı",
+    "scenario": "Öğrenciler yaylı dinamometre yapıp bilinen kuvvetlerle yayı uzatarak ölçeği işaretliyor.",
+    "visual": {
+      "type": "concept-card",
+      "label": "Dinamometre tasarımı",
+      "content": "Öğrenciler yaylı dinamometre yapıp bilinen kuvvetlerle yayı uzatarak ölçeği işaretliyor."
+    },
+    "stem": "Ölçeğin güvenilir olması için ne yapılmalıdır?",
+    "options": [
+      "Yayı rastgele germek",
+      "Tek ölçüm yapmak",
+      "Birim yazmamak",
+      "Bilinen kuvvetlerle kalibrasyon yapmak"
+    ],
+    "answer": 3,
+    "explanation": "Dinamometre bilinen kuvvetlerle kalibre edilmelidir."
+  },
+  {
+    "id": 20,
+    "code": "FB.5.2",
+    "topic": "Kütle ve ağırlık",
+    "scenario": "Aynı astronotun kütlesi Dünya ve Ay'da aynı, ağırlığı Ay'da daha küçüktür.",
+    "visual": {
+      "type": "concept-card",
+      "label": "Kütle ve ağırlık",
+      "content": "Aynı astronotun kütlesi Dünya ve Ay'da aynı, ağırlığı Ay'da daha küçüktür."
+    },
+    "stem": "Bu farkın nedeni nedir?",
+    "options": [
+      "Ay'da yer çekiminin daha küçük olması",
+      "Astronotun madde kaybetmesi",
+      "Kütlenin ağırlıkla aynı olması",
+      "Dinamometrenin kütleyi ölçmesi"
+    ],
+    "answer": 0,
+    "explanation": "Kütle değişmez; ağırlık yer çekimine bağlıdır."
+  },
+  {
+    "id": 21,
+    "code": "FB.5.2",
+    "topic": "Ölçme araçları",
+    "scenario": "Bir öğrenci eşit kollu terazi ve dinamometre kullanıyor.",
+    "visual": {
+      "type": "concept-card",
+      "label": "Ölçme araçları",
+      "content": "Bir öğrenci eşit kollu terazi ve dinamometre kullanıyor."
+    },
+    "stem": "Araçların doğru eşleştirilmesi hangisidir?",
+    "options": [
+      "Terazi ağırlığı, dinamometre kütleyi ölçer",
+      "İkisi de sıcaklığı ölçer",
+      "Terazi kütleyi, dinamometre ağırlığı ölçer",
+      "Dinamometre hacmi ölçer"
+    ],
+    "answer": 2,
+    "explanation": "Terazi kütleyi, dinamometre kuvveti ölçer."
+  },
+  {
+    "id": 22,
+    "code": "FB.5.2",
+    "topic": "Ağırlığın yönü",
+    "scenario": "Bir topun Dünya üzerindeki ağırlık kuvveti okla gösterilecek.",
+    "visual": {
+      "type": "concept-card",
+      "label": "Ağırlığın yönü",
+      "content": "Bir topun Dünya üzerindeki ağırlık kuvveti okla gösterilecek."
+    },
+    "stem": "Ok hangi yönü göstermelidir?",
+    "options": [
+      "Yukarı",
+      "Dünya'nın merkezine doğru",
+      "Kuzeye",
+      "Hareket yönüne"
+    ],
+    "answer": 1,
+    "explanation": "Ağırlık kuvveti Dünya'nın merkezine doğrudur."
+  },
+  {
+    "id": 23,
+    "code": "FB.5.2",
+    "topic": "Sürtünme karşılaştırması",
+    "scenario": "Özdeş bloklar halı ve cilalı zeminde çekiliyor. Halıdaki blok daha zor hareket ediyor.",
+    "visual": {
+      "type": "concept-card",
+      "label": "Sürtünme karşılaştırması",
+      "content": "Özdeş bloklar halı ve cilalı zeminde çekiliyor. Halıdaki blok daha zor hareket ediyor."
+    },
+    "stem": "Bu gözlemin açıklaması hangisidir?",
+    "options": [
+      "Halıda yer çekimi yoktur",
+      "Cilalı zemin kütlesizdir",
+      "Halı kuvvet üretir",
+      "Halıda sürtünme daha büyüktür"
+    ],
+    "answer": 3,
+    "explanation": "Pürüzlü yüzeylerde sürtünme genellikle daha fazladır."
+  },
+  {
+    "id": 24,
+    "code": "FB.5.2",
+    "topic": "Dişli lastik",
+    "scenario": "Bisikletin toprak yolda kullanılan lastikleri derin dişli tasarlanıyor.",
+    "visual": {
+      "type": "concept-card",
+      "label": "Dişli lastik",
+      "content": "Bisikletin toprak yolda kullanılan lastikleri derin dişli tasarlanıyor."
+    },
+    "stem": "Dişli desenin yararı hangisidir?",
+    "options": [
+      "Zeminle tutunmayı artırmak",
+      "Kütleyi sıfırlamak",
+      "Yer çekimini kaldırmak",
+      "Hava direncini yok etmek"
+    ],
+    "answer": 0,
+    "explanation": "Dişli yüzeyler tutunmayı artırabilir."
+  },
+  {
+    "id": 25,
+    "code": "FB.5.2",
+    "topic": "Sürtünmenin olumsuz etkisi",
+    "scenario": "Makinenin hareketli parçaları temas ettikçe ısınıyor ve aşınıyor.",
+    "visual": {
+      "type": "concept-card",
+      "label": "Sürtünmenin olumsuz etkisi",
+      "content": "Makinenin hareketli parçaları temas ettikçe ısınıyor ve aşınıyor."
+    },
+    "stem": "Bu olay sürtünmenin hangi etkisini gösterir?",
+    "options": [
+      "Her zaman yararlı olmasını",
+      "Isınma ve aşınmaya neden olabilmesini",
+      "Kütleyi artırmasını",
+      "Kuvveti ölçmesini"
+    ],
+    "answer": 1,
+    "explanation": "Sürtünme ısınma ve aşınmaya yol açabilir."
+  },
+  {
+    "id": 26,
+    "code": "FB.5.2",
+    "topic": "Yağlama",
+    "scenario": "Bisiklet zincirinin hareketli bağlantılarına yağ sürülüyor.",
+    "visual": {
+      "type": "concept-card",
+      "label": "Yağlama",
+      "content": "Bisiklet zincirinin hareketli bağlantılarına yağ sürülüyor."
+    },
+    "stem": "Bu işlem hangi amaçla yapılır?",
+    "options": [
+      "Sürtünmeyi artırmak",
+      "Bisikletin ağırlığını artırmak",
+      "Sürtünmeyi azaltmak",
+      "Hava direncini artırmak"
+    ],
+    "answer": 2,
+    "explanation": "Yağlayıcılar sürtünmeyi azaltır."
+  },
+  {
+    "id": 27,
+    "code": "FB.5.2",
+    "topic": "Hava direnci",
+    "scenario": "Aynı kütlede iki maketten geniş paraşütlü olan daha yavaş düşüyor.",
+    "visual": {
+      "type": "concept-card",
+      "label": "Hava direnci",
+      "content": "Aynı kütlede iki maketten geniş paraşütlü olan daha yavaş düşüyor."
+    },
+    "stem": "Bunun nedeni hangisidir?",
+    "options": [
+      "Hava direncinin artması",
+      "Yer çekiminin yok olması",
+      "Kütlenin artması",
+      "Havanın ortadan kalkması"
+    ],
+    "answer": 0,
+    "explanation": "Geniş paraşüt hava direncini artırır."
+  },
+  {
+    "id": 28,
+    "code": "FB.5.2",
+    "topic": "Dengelenmiş kuvvetler",
+    "scenario": "Bir kutuya zıt yönlerde 8 N ve 8 N kuvvet uygulanıyor.",
+    "visual": {
+      "type": "concept-card",
+      "label": "Dengelenmiş kuvvetler",
+      "content": "Bir kutuya zıt yönlerde 8 N ve 8 N kuvvet uygulanıyor."
+    },
+    "stem": "Bileşke kuvvet kaç N'dur?",
+    "options": [
+      "16",
+      "8",
+      "4",
+      "0"
+    ],
+    "answer": 3,
+    "explanation": "Eşit ve zıt kuvvetlerin bileşkesi sıfırdır."
+  },
+  {
+    "id": 29,
+    "code": "FB.5.2",
+    "topic": "Dengelenmemiş kuvvetler",
+    "scenario": "Arabaya sağa 9 N, sola 4 N kuvvet uygulanıyor.",
+    "visual": {
+      "type": "concept-card",
+      "label": "Dengelenmemiş kuvvetler",
+      "content": "Arabaya sağa 9 N, sola 4 N kuvvet uygulanıyor."
+    },
+    "stem": "Bileşke kuvvet hangisidir?",
+    "options": [
+      "4 N sola",
+      "5 N sağa",
+      "13 N sağa",
+      "5 N sola"
+    ],
+    "answer": 1,
+    "explanation": "Bileşke 5 N sağadır."
+  },
+  {
+    "id": 30,
+    "code": "FB.5.2",
+    "topic": "Esnek cisim",
+    "scenario": "Sünger sıkıştırılınca şekli değişiyor, bırakılınca eski hâline dönüyor.",
+    "visual": {
+      "type": "concept-card",
+      "label": "Esnek cisim",
+      "content": "Sünger sıkıştırılınca şekli değişiyor, bırakılınca eski hâline dönüyor."
+    },
+    "stem": "Bu olay kuvvetin hangi etkisini gösterir?",
+    "options": [
+      "Sıcaklığı ölçme",
+      "Kütleyi yok etme",
+      "Şekil değiştirme",
+      "Işık üretme"
+    ],
+    "answer": 2,
+    "explanation": "Kuvvet cisimlerin şeklini değiştirebilir."
+  }
+]
