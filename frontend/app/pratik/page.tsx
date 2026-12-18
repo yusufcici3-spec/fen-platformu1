@@ -25,6 +25,8 @@ function PracticeContent() {
     : undefined;
 
   const title = params.get("title") ?? "Soru Çöz";
+  const maxQuestionsParam = Number(params.get("count") ?? 0);
+  const maxQuestions = Number.isFinite(maxQuestionsParam) && maxQuestionsParam > 0 ? Math.min(50, maxQuestionsParam) : undefined;
 
   return (
     <>
@@ -36,6 +38,7 @@ function PracticeContent() {
 
       <section className="mx-auto max-w-2xl px-4 py-10 sm:px-6 lg:px-8">
         <PracticeSession
+          maxQuestions={maxQuestions}
           scope={{
             topicId,
             unitId,
