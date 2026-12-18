@@ -1,0 +1,302 @@
+[
+  {
+    "id": 16,
+    "code": "FB.5.4",
+    "topic": "Işık kaynağı",
+    "scenario": "Karanlık odada el feneri açılınca ayna ve kitap görünür hâle geliyor.",
+    "visual": {
+      "type": "concept-card",
+      "label": "Işık kaynağı",
+      "content": "Karanlık odada el feneri açılınca ayna ve kitap görünür hâle geliyor."
+    },
+    "stem": "Bu nesnelerden hangisi kendi ışığını üretir?",
+    "options": [
+      "El feneri",
+      "Ayna",
+      "Duvar",
+      "Kitap"
+    ],
+    "answer": 0,
+    "explanation": "El feneri ışık üretir; diğer cisimler ışığı yansıtır."
+  },
+  {
+    "id": 17,
+    "code": "FB.5.4",
+    "topic": "Işığın doğrusal yayılması",
+    "scenario": "Üç delikli karton aynı hizaya getirildiğinde ışık ekrana ulaşıyor; biri kaydırılınca ulaşmıyor.",
+    "visual": {
+      "type": "concept-card",
+      "label": "Işığın doğrusal yayılması",
+      "content": "Üç delikli karton aynı hizaya getirildiğinde ışık ekrana ulaşıyor; biri kaydırılınca ulaşmıyor."
+    },
+    "stem": "Bu deney hangi özelliği gösterir?",
+    "options": [
+      "Işık engellerin çevresinden dolanır",
+      "Işık doğrusal yayılır",
+      "Işık yalnız suda yayılır",
+      "Karton ışık üretir"
+    ],
+    "answer": 1,
+    "explanation": "Işık doğrusal yayılır."
+  },
+  {
+    "id": 18,
+    "code": "FB.5.4",
+    "topic": "Saydam madde",
+    "scenario": "Temiz pencere camının arkasındaki yazılar net okunuyor.",
+    "visual": {
+      "type": "concept-card",
+      "label": "Saydam madde",
+      "content": "Temiz pencere camının arkasındaki yazılar net okunuyor."
+    },
+    "stem": "Camın özelliği hangisidir?",
+    "options": [
+      "Opak",
+      "Yarı saydam",
+      "Saydam",
+      "Işık kaynağı"
+    ],
+    "answer": 2,
+    "explanation": "Saydam maddeler ışığı geçirir ve net görüntü sağlar."
+  },
+  {
+    "id": 19,
+    "code": "FB.5.4",
+    "topic": "Yarı saydam madde",
+    "scenario": "Buzlu camın arkasındaki nesnelerin yalnızca bulanık şekilleri görülüyor.",
+    "visual": {
+      "type": "concept-card",
+      "label": "Yarı saydam madde",
+      "content": "Buzlu camın arkasındaki nesnelerin yalnızca bulanık şekilleri görülüyor."
+    },
+    "stem": "Buzlu cam hangi tür maddedir?",
+    "options": [
+      "Saydam",
+      "Opak",
+      "Işık kaynağı",
+      "Yarı saydam"
+    ],
+    "answer": 3,
+    "explanation": "Yarı saydam maddeler ışığı geçirir ancak net görüntü oluşturmaz."
+  },
+  {
+    "id": 20,
+    "code": "FB.5.4",
+    "topic": "Opak madde",
+    "scenario": "Karton ışık kaynağının önüne konulduğunda arkasında ışık görülmüyor.",
+    "visual": {
+      "type": "concept-card",
+      "label": "Opak madde",
+      "content": "Karton ışık kaynağının önüne konulduğunda arkasında ışık görülmüyor."
+    },
+    "stem": "Kartonun özelliği hangisidir?",
+    "options": [
+      "Opak",
+      "Saydam",
+      "Yarı saydam",
+      "Işık kaynağı"
+    ],
+    "answer": 0,
+    "explanation": "Opak maddeler ışığı geçirmez."
+  },
+  {
+    "id": 21,
+    "code": "FB.5.4",
+    "topic": "Gölge şartları",
+    "scenario": "El feneri ile perde arasına tahta blok konulduğunda karanlık bölge oluşuyor.",
+    "visual": {
+      "type": "concept-card",
+      "label": "Gölge şartları",
+      "content": "El feneri ile perde arasına tahta blok konulduğunda karanlık bölge oluşuyor."
+    },
+    "stem": "Gölge oluşması için hangi durum gereklidir?",
+    "options": [
+      "Saydam cisim",
+      "Işığı engelleyen opak cisim",
+      "Işık kaynağının kapalı olması",
+      "Perdenin ışık üretmesi"
+    ],
+    "answer": 1,
+    "explanation": "Opak cisim ışığı engeller ve gölge oluşturur."
+  },
+  {
+    "id": 22,
+    "code": "FB.5.4",
+    "topic": "Gölge boyu",
+    "scenario": "El feneri ve perde sabitken cisim perdeye yaklaştırıldığında gölgesi küçülüyor.",
+    "visual": {
+      "type": "concept-card",
+      "label": "Gölge boyu",
+      "content": "El feneri ve perde sabitken cisim perdeye yaklaştırıldığında gölgesi küçülüyor."
+    },
+    "stem": "Bu düzende araştırmacının değiştirdiği değişken hangisidir?",
+    "options": [
+      "Perdenin rengi",
+      "Işık kaynağının türü",
+      "Cismin perdeye uzaklığı",
+      "Cismin şekli"
+    ],
+    "answer": 2,
+    "explanation": "Değiştirilen değişken cismin perdeye uzaklığıdır."
+  },
+  {
+    "id": 23,
+    "code": "FB.5.4",
+    "topic": "Gölge yönü",
+    "scenario": "Bir direğin gölgesi sabah ve öğleden sonra farklı yönlere düşüyor.",
+    "visual": {
+      "type": "concept-card",
+      "label": "Gölge yönü",
+      "content": "Bir direğin gölgesi sabah ve öğleden sonra farklı yönlere düşüyor."
+    },
+    "stem": "Bu değişimin nedeni hangisidir?",
+    "options": [
+      "Direğin dönmesi",
+      "Toprağın ışık üretmesi",
+      "Ay'ın gölgeyi itmesi",
+      "Dünya'nın dönmesiyle Güneş'in görünür konumunun değişmesi"
+    ],
+    "answer": 3,
+    "explanation": "Dünya'nın dönmesi Güneş'in görünür konumunu değiştirir."
+  },
+  {
+    "id": 24,
+    "code": "FB.5.4",
+    "topic": "Işığın yansıması",
+    "scenario": "El fenerinden gelen ışık düz aynaya çarpıp başka bir duvara ulaşıyor.",
+    "visual": {
+      "type": "concept-card",
+      "label": "Işığın yansıması",
+      "content": "El fenerinden gelen ışık düz aynaya çarpıp başka bir duvara ulaşıyor."
+    },
+    "stem": "Aynada gerçekleşen olay hangisidir?",
+    "options": [
+      "Yansıma",
+      "Buharlaşma",
+      "Donma",
+      "Erime"
+    ],
+    "answer": 0,
+    "explanation": "Ayna üzerine gelen ışığı yansıtır."
+  },
+  {
+    "id": 25,
+    "code": "FB.5.4",
+    "topic": "Gölge ve opaklık",
+    "scenario": "Tiyatro sahnesinde oyuncunun belirgin gölgesinin perdeye düşmesi isteniyor.",
+    "visual": {
+      "type": "concept-card",
+      "label": "Gölge ve opaklık",
+      "content": "Tiyatro sahnesinde oyuncunun belirgin gölgesinin perdeye düşmesi isteniyor."
+    },
+    "stem": "Oyuncunun hangi özellikte olması gerekir?",
+    "options": [
+      "Saydam",
+      "Opak",
+      "Yarı saydam",
+      "Işık kaynağı"
+    ],
+    "answer": 1,
+    "explanation": "Opak cisimler belirgin gölge oluşturur."
+  },
+  {
+    "id": 26,
+    "code": "FB.5.4",
+    "topic": "Işık kirliliği",
+    "scenario": "Bahçe lambaları gökyüzüne yöneltildiği için yıldızları gözlemlemek zorlaşıyor.",
+    "visual": {
+      "type": "concept-card",
+      "label": "Işık kirliliği",
+      "content": "Bahçe lambaları gökyüzüne yöneltildiği için yıldızları gözlemlemek zorlaşıyor."
+    },
+    "stem": "Işık kirliliğini azaltacak çözüm hangisidir?",
+    "options": [
+      "Daha güçlü lambalar takmak",
+      "Işığı gökyüzüne çevirmek",
+      "Işığı yalnız ihtiyaç duyulan alana yöneltmek",
+      "Gereksiz ışıkları açık bırakmak"
+    ],
+    "answer": 2,
+    "explanation": "Işığı doğru yöne ve gerektiği kadar kullanmak ışık kirliliğini azaltır."
+  },
+  {
+    "id": 27,
+    "code": "FB.5.4",
+    "topic": "Deneyde sabit değişken",
+    "scenario": "Gölge boyunun ışık kaynağı-cisim uzaklığına bağlılığı araştırılıyor.",
+    "visual": {
+      "type": "concept-card",
+      "label": "Deneyde sabit değişken",
+      "content": "Gölge boyunun ışık kaynağı-cisim uzaklığına bağlılığı araştırılıyor."
+    },
+    "stem": "Adil deney için hangisi sabit tutulmalıdır?",
+    "options": [
+      "Araştırılan uzaklık",
+      "Gölge boyu",
+      "Sonuç",
+      "Cismin boyutu ve perde konumu"
+    ],
+    "answer": 3,
+    "explanation": "Tek değişkenin etkisini incelemek için diğer koşullar sabit tutulur."
+  },
+  {
+    "id": 28,
+    "code": "FB.5.4",
+    "topic": "Gölge karşılaştırması",
+    "scenario": "Saydam cam ve opak karton aynı ışık kaynağı önünde deneniyor.",
+    "visual": {
+      "type": "concept-card",
+      "label": "Gölge karşılaştırması",
+      "content": "Saydam cam ve opak karton aynı ışık kaynağı önünde deneniyor."
+    },
+    "stem": "Hangi cismin arkasında belirgin gölge oluşur?",
+    "options": [
+      "Opak karton",
+      "Saydam cam",
+      "Her ikisinde eşit",
+      "Işık kaynağında"
+    ],
+    "answer": 0,
+    "explanation": "Opak karton ışığı engeller."
+  },
+  {
+    "id": 29,
+    "code": "FB.5.4",
+    "topic": "Işın modeli",
+    "scenario": "Bir öğrenci ışığın yolunu düz oklarla gösteriyor.",
+    "visual": {
+      "type": "concept-card",
+      "label": "Işın modeli",
+      "content": "Bir öğrenci ışığın yolunu düz oklarla gösteriyor."
+    },
+    "stem": "Oklar neyi temsil eder?",
+    "options": [
+      "Cismin ağırlığını",
+      "Işığın yayılma doğrultusunu",
+      "Gölgenin kütlesini",
+      "Sıcaklığı"
+    ],
+    "answer": 1,
+    "explanation": "Işın çizgileri ışığın ilerleme doğrultusunu gösterir."
+  },
+  {
+    "id": 30,
+    "code": "FB.5.4",
+    "topic": "Gölge boyu değişimi",
+    "scenario": "Cisim ışık kaynağı sabitken perdeye yaklaştırılıyor.",
+    "visual": {
+      "type": "concept-card",
+      "label": "Gölge boyu değişimi",
+      "content": "Cisim ışık kaynağı sabitken perdeye yaklaştırılıyor."
+    },
+    "stem": "Cisim perdeye yaklaştığında gölge genellikle nasıl değişir?",
+    "options": [
+      "Büyür",
+      "Yok olur",
+      "Küçülür",
+      "Işık üretir"
+    ],
+    "answer": 2,
+    "explanation": "Cisim perdeye yaklaştıkça gölge küçülebilir."
+  }
+]
