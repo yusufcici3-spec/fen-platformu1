@@ -11,6 +11,7 @@ export type SonEklenen = {
 };
 
 export const SON_EKLENENLER: SonEklenen[] = [
+  { id: "deneme-5-gorselli", title: "5. Sınıf Görselli Değerlendirme Denemesi (20 soru)", type: "Deneme", label: "Deneme", createdAt: "2026-12-18", href: "/denemeler/yeni-nesil/5-sinif-fen-gorselli-deneme", classLevel: 5 },
   { id: "soru-9-biyoloji-1", title: "9. Sınıf Biyoloji 1. Ünite: 50 Görselli Yeni Nesil Soru", type: "Soru", label: "Soru Çöz", createdAt: "2026-12-18", href: "/sinif/9/yasam/soru-coz", classLevel: 9 },
   { id: "konu-9-biyoloji-2", title: "9. Sınıf Biyoloji 2. Ünite: Organizasyon", type: "Konu", label: "Konu Anlatımı", createdAt: "2026-12-17", href: "/sinif/9/organizasyon", classLevel: 9 },
   { id: "konu-9-biyoloji-1", title: "9. Sınıf Biyoloji 1. Ünite: Yaşam", type: "Konu", label: "Konu Anlatımı", createdAt: "2026-12-17", href: "/sinif/9/yasam", classLevel: 9 },

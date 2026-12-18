@@ -1,0 +1,378 @@
+{
+  "id": "5-sinif-fen-gorselli-deneme",
+  "slug": "5-sinif-fen-gorselli-deneme",
+  "title": "5. Sınıf Görselli Değerlendirme Testi",
+  "description": "5. sınıf Fen Bilimleri; Güneş-Ay-Dünya, kuvvet ve sürtünme, hücre, ışık ve gölge, maddenin tanecikli yapısı, ısı ve sıcaklık konularını kapsayan 20 görselli yeni nesil soru.",
+  "classLevel": 5,
+  "durationMin": 40,
+  "units": [
+    "Güneş, Dünya ve Ay",
+    "Kuvvet",
+    "Hücre",
+    "Işık ve Gölge",
+    "Madde ve Isı"
+  ],
+  "source": "5. sınıf Fen Bilimleri bütünleşik görselli değerlendirme testi.",
+  "questions": [
+    {
+      "no": 1,
+      "unit": "Güneş, Dünya ve Ay",
+      "outcome": "Bütüncül",
+      "skill": "Güneş, Dünya ve Ay’ı modelleme",
+      "scenario": "Bir öğrenci, Güneş, Dünya ve Ay’ı temsil eden üç farklı büyüklükte top kullanarak bir model hazırlıyor. Modelde Güneş’i en büyük, Dünya’yı ondan küçük, Ay’ı ise en küçük topla gösteriyor. Öğrenci ayrıca Ay’ın Dünya çevresindeki hareketini canlandırıyor.",
+      "image": "/denemeler/5-sinif-fen-gorselli-deneme/q01.png",
+      "imageAlt": "Soru 1 görseli",
+      "stem": "Bu modelle ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+      "options": [
+        "Ay kendi ışığını ürettiği için parlak görünür.",
+        "Dünya, Güneş’in doğal uydusudur.",
+        "Ay’ın evreleri, Güneş’ten aldığı ışığın Dünya’dan farklı şekillerde görülmesiyle oluşur.",
+        "Güneş, Dünya’nın etrafında dolanır."
+      ],
+      "answer": 2,
+      "explanation": "Ay kendi ışığını üretmez, Güneş’ten aldığı ışığı yansıtır. Dünya’dan bakınca aydınlık kısmın farklı görünmesi Ay’ın evrelerini oluşturur."
+    },
+    {
+      "no": 2,
+      "unit": "Kuvvet",
+      "outcome": "Bütüncül",
+      "skill": "Dinamometre ile kuvvet ölçme",
+      "scenario": "Bir öğrenci, farklı cisimlere uyguladığı kuvveti ölçmek için bir dinamometre kullanıyor. İlk cismi astığında yay 2 N, ikinci cismi astığında 5 N değerini gösteriyor.",
+      "image": "/denemeler/5-sinif-fen-gorselli-deneme/q02.png",
+      "imageAlt": "Soru 2 görseli",
+      "stem": "Bu ölçümlere göre hangi yorum yapılabilir?",
+      "options": [
+        "İkinci cisme etki eden ağırlık kuvveti daha büyüktür.",
+        "İkinci cismin kütlesi kesinlikle birincinin yarısıdır.",
+        "Dinamometre sıcaklığı ölçmektedir.",
+        "Kuvvetin birimi kilogramdır."
+      ],
+      "answer": 0,
+      "explanation": "Dinamometre kuvveti Newton (N) ile ölçer. 5 N, 2 N’dan büyük olduğundan ikinci cismin ağırlığı daha büyüktür."
+    },
+    {
+      "no": 3,
+      "unit": "Kuvvet",
+      "outcome": "Bütüncül",
+      "skill": "Sürtünme kuvveti",
+      "scenario": "Bir grup öğrenci, aynı oyuncak arabayı önce düz ve pürüzsüz zeminde, sonra halı üzerinde itiyor. Araba düz zeminde daha uzun mesafe ilerlerken halı üzerinde daha kısa mesafede duruyor.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Öğrencilerin gözleminden çıkarılabilecek en uygun sonuç hangisidir?",
+      "options": [
+        "Halı, arabaya uygulanan yer çekimini artırır.",
+        "Pürüzlü yüzeylerde sürtünme kuvveti genellikle daha fazladır.",
+        "Düz zeminde sürtünme kuvveti hiç oluşmaz.",
+        "Sürtünme kuvveti yalnızca hareket etmeyen cisimlerde görülür."
+      ],
+      "answer": 1,
+      "explanation": "Halı pürüzlü olduğundan sürtünme kuvveti daha büyüktür ve araba daha kısa mesafede durur."
+    },
+    {
+      "no": 4,
+      "unit": "Hücre",
+      "outcome": "Bütüncül",
+      "skill": "Bitki hücresi organelleri",
+      "scenario": "Aşağıdaki görselde bitki hücresine ait bazı yapılar şematik olarak gösterilmiştir.",
+      "image": "/denemeler/5-sinif-fen-gorselli-deneme/q04.png",
+      "imageAlt": "Soru 4 görseli",
+      "stem": "Görselde yeşil renkle gösterilen yapının temel görevi aşağıdakilerden hangisidir?",
+      "options": [
+        "Hücreyi dış ortamdan ayırmak",
+        "Hücreye kalıtsal özellikleri aktarmak",
+        "Fotosentez yaparak besin üretimine katkı sağlamak",
+        "Hücre içindeki bütün faaliyetleri yönetmek"
+      ],
+      "answer": 2,
+      "explanation": "Yeşil yapı kloroplasttır; fotosentez yaparak besin üretimine katkı sağlar."
+    },
+    {
+      "no": 5,
+      "unit": "Hücre",
+      "outcome": "Bütüncül",
+      "skill": "Bitki ve hayvan hücresi",
+      "scenario": "Bir öğrenci, soğan zarı ve ağız içi hücresini mikroskopta inceliyor. İki hücrede de hücre zarı, sitoplazma ve çekirdeği gözlemliyor. Ancak soğan zarı hücresinin daha köşeli bir şekle sahip olduğunu fark ediyor.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Bu gözlem aşağıdakilerden hangisini destekler?",
+      "options": [
+        "Bitki ve hayvan hücrelerinin tüm yapıları birbirinden farklıdır.",
+        "Hücrelerin şekilleri ve bazı yapısal özellikleri farklılık gösterebilir.",
+        "Hayvan hücrelerinde çekirdek bulunmaz.",
+        "Bütün hücreler aynı büyüklükte ve şekildedir."
+      ],
+      "answer": 1,
+      "explanation": "İki hücrede de ortak yapılar vardır, ancak şekil ve bazı yapılar farklı olabilir."
+    },
+    {
+      "no": 6,
+      "unit": "Işık ve Gölge",
+      "outcome": "Bütüncül",
+      "skill": "Işığı geçirme",
+      "scenario": "Bir öğrenci, el fenerinden çıkan ışığın önüne önce şeffaf cam, sonra buzlu cam, son olarak karton yerleştiriyor. Her malzemeden geçen ışığın miktarını gözlemliyor.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Malzemelerin ışık geçirgenliği hangi seçenekte doğru sıralanmıştır?",
+      "options": [
+        "Cam: saydam – buzlu cam: yarı saydam – karton: opak",
+        "Cam: opak – buzlu cam: saydam – karton: yarı saydam",
+        "Cam: yarı saydam – buzlu cam: opak – karton: saydam",
+        "Üçü de saydamdır."
+      ],
+      "answer": 0,
+      "explanation": "Şeffaf cam ışığın büyük kısmını geçirir (saydam), buzlu cam bir kısmını geçirir (yarı saydam), karton hiç geçirmez (opak)."
+    },
+    {
+      "no": 7,
+      "unit": "Işık ve Gölge",
+      "outcome": "Bütüncül",
+      "skill": "Gölge boyu",
+      "scenario": "Bir öğrenci, el feneri ile duvar arasına opak bir karton koyarak duvarda tam gölge oluşturuyor. Daha sonra kartonu el fenerine yaklaştırıyor.",
+      "image": "/denemeler/5-sinif-fen-gorselli-deneme/q07.png",
+      "imageAlt": "Soru 7 görseli",
+      "stem": "Diğer koşullar aynı kaldığında kartonun ışık kaynağına yaklaştırılması gölge boyunu nasıl etkiler?",
+      "options": [
+        "Tam gölge küçülür.",
+        "Tam gölge büyür.",
+        "Gölge tamamen yok olur.",
+        "Gölgenin oluşması için kartonun saydam olması gerekir."
+      ],
+      "answer": 1,
+      "explanation": "Cisim ışık kaynağına yaklaştıkça engellediği ışık demeti genişler ve gölge büyür."
+    },
+    {
+      "no": 8,
+      "unit": "Madde ve Isı",
+      "outcome": "Bütüncül",
+      "skill": "Maddenin tanecikli yapısı",
+      "scenario": "Bir öğrenci, katı, sıvı ve gaz maddelerin taneciklerini modellemek için üç ayrı kutuya boncuklar yerleştiriyor. Katı modelinde boncukları sık ve düzenli, sıvı modelinde birbirine yakın ama düzensiz, gaz modelinde ise aralıklı yerleştiriyor.",
+      "image": "/denemeler/5-sinif-fen-gorselli-deneme/q08.png",
+      "imageAlt": "Soru 8 görseli",
+      "stem": "Bu modellerle ilgili hangi ifade doğrudur?",
+      "options": [
+        "Gaz tanecikleri arasında boşluk yoktur.",
+        "Katı tanecikleri hiç hareket etmez.",
+        "Gaz hâlinde tanecikler arasındaki boşluk genellikle daha fazladır.",
+        "Sıvı tanecikleri yalnızca titreşim hareketi yapar."
+      ],
+      "answer": 2,
+      "explanation": "Gazlarda tanecikler arası boşluk, katı ve sıvılara göre çok daha fazladır."
+    },
+    {
+      "no": 9,
+      "unit": "Madde ve Isı",
+      "outcome": "Bütüncül",
+      "skill": "Isı ve sıcaklık",
+      "scenario": "Bir öğrenci, aynı miktardaki suyu iki farklı kaba koyuyor. Kaplardan birindeki suyun sıcaklığı 20 °C, diğerindeki suyun sıcaklığı 60 °C olarak ölçülüyor. Öğrenci bu iki suyu karıştırdığında bir süre sonra karışımın sıcaklığının iki başlangıç sıcaklığı arasında olduğunu gözlemliyor.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Bu olayla ilgili aşağıdaki yorumlardan hangisi doğrudur?",
+      "options": [
+        "Isı, soğuk sudan sıcak suya aktarılır.",
+        "Isı aktarımı sıcaklığı yüksek olan sudan düşük olana doğru gerçekleşir.",
+        "Sıcaklık ve ısı aynı kavramdır.",
+        "Karıştırma sonucunda suyun tanecikleri yok olur."
+      ],
+      "answer": 1,
+      "explanation": "Isı her zaman sıcaktan soğuğa doğru aktarılır."
+    },
+    {
+      "no": 10,
+      "unit": "Madde ve Isı",
+      "outcome": "Bütüncül",
+      "skill": "Isı yalıtımı",
+      "scenario": "Bir öğrenci, kışın evin penceresinden ısı kaybını azaltmak için çift cam kullanıldığını öğreniyor. Çift camların arasında bulunan hava tabakası ısı aktarımını yavaşlatmaya yardımcı oluyor.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Bu uygulamanın temel amacı aşağıdakilerden hangisidir?",
+      "options": [
+        "Isı yalıtımı sağlamak",
+        "Işığın doğrusal yayılmasını durdurmak",
+        "Maddenin kütlesini artırmak",
+        "Sıcaklığı ölçmek"
+      ],
+      "answer": 0,
+      "explanation": "Camlar arasındaki hava tabakası ısı geçişini azaltarak ısı yalıtımı sağlar."
+    },
+    {
+      "no": 11,
+      "unit": "Hücre",
+      "outcome": "Bütüncül",
+      "skill": "Hücreden organizmaya",
+      "scenario": "Bir araştırma grubunda öğrenciler, hücreden organizmaya doğru yapıların nasıl sıralandığını tartışıyor. Öğretmen, aynı görevi yapan benzer hücrelerin bir araya gelerek daha büyük yapılar oluşturduğunu hatırlatıyor.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Bu yapıların küçükten büyüğe doğru sıralanışı hangisidir?",
+      "options": [
+        "Organ – hücre – sistem – doku – organizma",
+        "Hücre – doku – organ – sistem – organizma",
+        "Doku – hücre – organ – organizma – sistem",
+        "Hücre – organ – doku – sistem – organizma"
+      ],
+      "answer": 1,
+      "explanation": "Doğru sıra: hücre, doku, organ, sistem, organizma."
+    },
+    {
+      "no": 12,
+      "unit": "Kuvvet",
+      "outcome": "Bütüncül",
+      "skill": "Kütle ve ağırlık",
+      "scenario": "Bir öğrenci, Dünya’da kütlesi değişmeyen bir cismin Ay’a götürüldüğünde ağırlığının azaldığını öğreniyor. Öğrenci bu durumu kütle ve ağırlık kavramlarıyla açıklamak istiyor.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Öğrencinin yapması gereken açıklama hangisidir?",
+      "options": [
+        "Kütle bulunduğu yere göre değişir, ağırlık sabittir.",
+        "Ay’da cismin madde miktarı azalır.",
+        "Kütle değişmez; yer çekimi daha küçük olduğu için ağırlık azalır.",
+        "Ağırlık kilogramla, kütle Newton ile ölçülür."
+      ],
+      "answer": 2,
+      "explanation": "Kütle madde miktarıdır ve değişmez. Ağırlık yer çekimine bağlıdır; Ay’da yer çekimi daha küçüktür."
+    },
+    {
+      "no": 13,
+      "unit": "Madde ve Isı",
+      "outcome": "Bütüncül",
+      "skill": "Isı iletkenliği",
+      "scenario": "Bir öğrenci, aynı boyuttaki metal ve tahta kaşıkları sıcak su dolu iki ayrı kaba bırakıyor. Bir süre sonra metal kaşığın sapının daha fazla ısındığını gözlemliyor.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Bu gözlem hangi sonucu destekler?",
+      "options": [
+        "Tahta, metale göre daha iyi ısı iletkenidir.",
+        "Metal ve tahta ısıyı aynı hızda iletir.",
+        "Metal genellikle tahtaya göre daha iyi ısı iletkenidir.",
+        "Isı yalnızca sıvılarda iletilir."
+      ],
+      "answer": 2,
+      "explanation": "Metal kaşığın sapı daha çok ısındığına göre metal ısıyı tahtadan daha iyi iletir."
+    },
+    {
+      "no": 14,
+      "unit": "Güneş, Dünya ve Ay",
+      "outcome": "Bütüncül",
+      "skill": "Ay’ın evreleri",
+      "scenario": "Bir öğrenci, Ay’ı birkaç hafta boyunca gözlemleyerek farklı şekillerde gördüğünü not ediyor. Bir gün Ay’ı ince bir yay biçiminde, başka bir gün ise tamamen aydınlık daire biçiminde görüyor.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Bu değişimin temel nedeni aşağıdakilerden hangisidir?",
+      "options": [
+        "Ay’ın şeklinin her hafta değişmesi",
+        "Ay’ın Dünya çevresindeki konumuna göre aydınlık kısmının farklı görünmesi",
+        "Dünya’nın kendi ışığını Ay’a göndermesi",
+        "Güneş’in her gün farklı büyüklükte olması"
+      ],
+      "answer": 1,
+      "explanation": "Ay, Dünya çevresinde dolanırken Dünya’dan görülen aydınlık kısmı değişir."
+    },
+    {
+      "no": 15,
+      "unit": "Kuvvet",
+      "outcome": "Bütüncül",
+      "skill": "Dinamometre kullanımı",
+      "scenario": "Bir öğrenci, dinamometreye farklı ağırlıklarda cisimler asarak yaydaki uzamayı kaydediyor. Cisimlerin ağırlığı arttıkça yayın daha fazla uzadığını fark ediyor. Ancak dinamometrenin ölçebileceği en büyük değerin de bulunduğunu öğreniyor.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Bu bilgiye göre dinamometre kullanılırken nelere dikkat edilmelidir?",
+      "options": [
+        "Ölçüm aralığından daha büyük kuvvet uygulanmamalıdır.",
+        "Dinamometre yalnızca sıvıları ölçmelidir.",
+        "Yayın uzaması ölçümle ilişkili değildir.",
+        "Kuvvet arttıkça dinamometredeki değer azalır."
+      ],
+      "answer": 0,
+      "explanation": "Ölçüm aralığından büyük kuvvet uygulanırsa yay bozulur ve ölçüm yanlış olur."
+    },
+    {
+      "no": 16,
+      "unit": "Işık ve Gölge",
+      "outcome": "Bütüncül",
+      "skill": "Değişkenler",
+      "scenario": "Bir öğrenci, bir odada bulunan masa lambasının önüne opak bir top yerleştiriyor ve topun arkasındaki duvarda gölge oluştuğunu gözlemliyor. Daha sonra topu lambaya yaklaştırıp uzaklaştırarak gölgeyi karşılaştırıyor.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Bu deneyde öğrencinin bağımsız değişkeni aşağıdakilerden hangisidir?",
+      "options": [
+        "Kullanılan topun rengi",
+        "Top ile ışık kaynağı arasındaki uzaklık",
+        "Odanın duvar rengi",
+        "Lambanın markası"
+      ],
+      "answer": 1,
+      "explanation": "Öğrencinin bilerek değiştirdiği değişken top ile ışık kaynağı arasındaki uzaklıktır."
+    },
+    {
+      "no": 17,
+      "unit": "Madde ve Isı",
+      "outcome": "Bütüncül",
+      "skill": "Hâl değişimi",
+      "scenario": "Bir öğrenci, buz küpünü oda sıcaklığında bekletiyor. Bir süre sonra buzun küçüldüğünü ve çevresinde su biriktiğini görüyor. Öğrenci bu sırada buzun çevresinden enerji aldığını ifade ediyor.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Gerçekleşen hâl değişimi ve enerji alışverişi hangisidir?",
+      "options": [
+        "Donma – ısı verme",
+        "Erime – ısı alma",
+        "Yoğuşma – ısı alma",
+        "Buharlaşma – ısı verme"
+      ],
+      "answer": 1,
+      "explanation": "Katı buzun sıvı suya dönüşmesi erimedir ve ısı alarak gerçekleşir."
+    },
+    {
+      "no": 18,
+      "unit": "Madde ve Isı",
+      "outcome": "Bütüncül",
+      "skill": "Maddenin hâlleri",
+      "scenario": "Aşağıdaki öncülleri inceleyiniz.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "I. Katı maddelerin belirli şekli ve hacmi vardır.\nII. Sıvılar bulundukları kabın şeklini alır.\nIII. Gazlar bulundukları kabın tamamına yayılabilir.\nBu öncüllerden hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "I ve II",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "answer": 3,
+      "explanation": "Üç öncül de doğrudur."
+    },
+    {
+      "no": 19,
+      "unit": "Madde ve Isı",
+      "outcome": "Bütüncül",
+      "skill": "Isı alışverişi",
+      "scenario": "Bir öğrenci, birbiriyle temas eden sıcak ve soğuk iki cisimden hangisinin enerji aktaracağını tahmin ediyor. Öğretmeni, cisimler arasında sıcaklık farkı olduğu sürece ısı aktarımının gerçekleşebileceğini söylüyor.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Isı alışverişi tamamlandığında cisimlerle ilgili hangi durum beklenir?",
+      "options": [
+        "Sıcaklıkları eşitlenir.",
+        "İkisinin de kütlesi sıfır olur.",
+        "Soğuk olan cisim her zaman daha sıcak hâle gelir.",
+        "Cisimlerin maddeleri değişir."
+      ],
+      "answer": 0,
+      "explanation": "Isı alışverişi, sıcaklıklar eşitlenene kadar devam eder."
+    },
+    {
+      "no": 20,
+      "unit": "Madde ve Isı",
+      "outcome": "Bütüncül",
+      "skill": "Isı iletkenliği uygulaması",
+      "scenario": "Bir öğrenci, günlük yaşamda kullanılan bazı malzemeleri ısı iletkenliği bakımından sınıflandırıyor. Tencerenin gövdesinde metal, tutma yerinde ise ısıyı daha az ileten plastik kullanıldığını fark ediyor.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Bu tasarımın en uygun açıklaması hangisidir?",
+      "options": [
+        "Metal ısıyı iyi ilettiği için tencereyi ısıtır; plastik ise tutma yerinde ısı aktarımını azaltır.",
+        "Plastik ısıyı metalden daha iyi iletir.",
+        "Tencerenin her parçası aynı malzemeden yapılmalıdır.",
+        "Metal ısıyı tamamen engeller, plastik ise ısı üretir."
+      ],
+      "answer": 0,
+      "explanation": "Metal ısıyı iyi ileterek yemeği pişirir, plastik sap ısıyı az ilettiği için eli yakmaz."
+    }
+  ]
+}
