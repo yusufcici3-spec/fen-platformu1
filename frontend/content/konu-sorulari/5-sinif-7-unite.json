@@ -3,7 +3,7 @@
   "unit": 7,
   "title": "Sürdürülebilir Yaşam ve Geri Dönüşüm",
   "slug": "surdurulebilir-yasam-ve-geri-donusum",
-  "description": "Maarif Modeli kazanımlarına göre hazırlanmış 30 senaryo temelli soru.",
+  "description": "Maarif Modeli öğrenme çıktılarıyla uyumlu 40 senaryo temelli soru.",
   "questions": [
     {
       "id": 1,
@@ -604,6 +604,206 @@
       ],
       "answer": 1,
       "explanation": "Atıkların doğaya bırakılması toprak ve su kirliliğine neden olabilir."
+    },
+    {
+      "id": 31,
+      "code": "FB.5.7",
+      "topic": "Kaynakları koruma",
+      "scenario": "Bir okul, bir ay boyunca su tüketimini azaltmak için musluklara tasarruf aparatı takıyor ve tüketimi kaydediyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Su tüketimi",
+        "content": "Önce: 120 birim · Sonra: 85 birim"
+      },
+      "stem": "Veriler hangi sonucu destekler?",
+      "options": [
+        "Su tüketimi artmıştır.",
+        "Uygulama su tüketimini azaltmış olabilir.",
+        "Su kaynakları sınırsızdır.",
+        "Ölçüm yapılmasına gerek yoktur."
+      ],
+      "answer": 1,
+      "explanation": "Önce ve sonra verileri karşılaştırıldığında tüketim azalmıştır; uygulama tasarrufa katkı sağlamış olabilir."
+    },
+    {
+      "id": 32,
+      "code": "FB.5.7",
+      "topic": "Atık azaltma",
+      "scenario": "Bir öğrenci her gün tek kullanımlık şişe almak yerine tekrar doldurulabilir matara kullanıyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Günlük yaşam",
+        "content": "Tek kullanımlık şişe yerine matara"
+      },
+      "stem": "Bu davranış atık yönetiminin hangi basamağına öncelikle örnektir?",
+      "options": [
+        "Atık oluşumunu azaltma",
+        "Atığı doğaya bırakma",
+        "Yakma",
+        "Atığı karıştırma"
+      ],
+      "answer": 0,
+      "explanation": "Tekrar kullanılabilir matara tercih etmek tek kullanımlık ambalaj atığını azaltır."
+    },
+    {
+      "id": 33,
+      "code": "FB.5.7",
+      "topic": "Yeniden kullanım",
+      "scenario": "Bir kavanoz temizlenerek mutfakta bakliyat saklamak için kullanılıyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Kavanoz örneği",
+        "content": "Kavanoz → saklama kabı"
+      },
+      "stem": "Bu uygulama hangisidir?",
+      "options": [
+        "Geri dönüşüm",
+        "Yakma",
+        "Yeniden kullanım",
+        "Atık bertarafı"
+      ],
+      "answer": 2,
+      "explanation": "Ürün işlenmeden başka bir amaçla tekrar kullanıldığı için yeniden kullanımdır."
+    },
+    {
+      "id": 34,
+      "code": "FB.5.7",
+      "topic": "Geri dönüşüm",
+      "scenario": "Kullanılmış kâğıtlar bir tesiste işlenerek yeni kâğıt üretiminde kullanılabilecek ham maddeye dönüştürülüyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Üretim basamakları",
+        "content": "Toplama → ayırma → işleme → ham madde"
+      },
+      "stem": "Bu süreç hangi kavramdır?",
+      "options": [
+        "Yeniden kullanım",
+        "Geri dönüşüm",
+        "İsraf",
+        "Doğal ayrışma"
+      ],
+      "answer": 1,
+      "explanation": "Atık malzemenin işlenerek yeniden ham maddeye dönüştürülmesi geri dönüşümdür."
+    },
+    {
+      "id": 35,
+      "code": "FB.5.7",
+      "topic": "Atıkların sınıflandırılması",
+      "scenario": "Bir sınıfta temiz kâğıt, cam kavanoz, metal içecek kutusu ve plastik ambalaj ayrı ayrı biriktiriliyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Atık grupları",
+        "content": "Kâğıt · Cam · Metal · Plastik"
+      },
+      "stem": "Bu ayırmanın temel amacı hangisidir?",
+      "options": [
+        "Bütün atıkları aynı yerde toplamak",
+        "Atıkların yeniden değerlendirilmesini kolaylaştırmak",
+        "Atık miktarını artırmak",
+        "Doğal kaynak tüketimini artırmak"
+      ],
+      "answer": 1,
+      "explanation": "Atıkları türlerine göre ayırmak geri dönüşüm ve uygun atık yönetimini kolaylaştırır."
+    },
+    {
+      "id": 36,
+      "code": "FB.5.7",
+      "topic": "Özel atık",
+      "scenario": "Bir öğrenci kullanılmış pilini evsel atık kutusuna atmak yerine okulun pil toplama kutusuna götürüyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Atık pil",
+        "content": "Pil → özel toplama kutusu"
+      },
+      "stem": "Öğrencinin davranışı neden doğrudur?",
+      "options": [
+        "Pillerin içinde çevreye zarar verebilecek maddeler bulunabileceği için ayrı toplanmalıdır.",
+        "Piller kâğıttan yapılır.",
+        "Piller doğada hemen yok olur.",
+        "Piller yeniden kullanılmadan suya atılmalıdır."
+      ],
+      "answer": 0,
+      "explanation": "Atık piller uygun toplama noktalarına bırakılmalıdır; gelişigüzel atılmaları çevreye zarar verebilir."
+    },
+    {
+      "id": 37,
+      "code": "FB.5.7",
+      "topic": "Veri yorumlama",
+      "scenario": "Bir okulda bir haftada 40 kg kâğıt, 25 kg plastik ve 15 kg cam atık ayrı toplanıyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Atık tablosu",
+        "content": "Kâğıt: 40 kg · Plastik: 25 kg · Cam: 15 kg"
+      },
+      "stem": "En fazla hangi atık toplanmıştır?",
+      "options": [
+        "Cam",
+        "Plastik",
+        "Kâğıt",
+        "Hepsi eşit"
+      ],
+      "answer": 2,
+      "explanation": "Tablodaki en büyük miktar 40 kg ile kâğıttır."
+    },
+    {
+      "id": 38,
+      "code": "FB.5.7",
+      "topic": "Sürdürülebilir karar",
+      "scenario": "Bir okul kantini tek kullanımlık ambalaj miktarını azaltmak istiyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Seçenekler",
+        "content": "A: Tek kullanımlık kap · B: Yıkanabilir tekrar kullanılabilir kap"
+      },
+      "stem": "Hangi seçenek sürdürülebilirlik açısından daha uygundur?",
+      "options": [
+        "A seçeneği; daha çok atık üretir.",
+        "B seçeneği; tekrar kullanımı destekler.",
+        "Her iki seçenek de atık üretimini kesinlikle sıfırlar.",
+        "Seçim yapmak gereksizdir."
+      ],
+      "answer": 1,
+      "explanation": "Tekrar kullanılabilir kaplar, uygun biçimde temizlenip kullanıldığında tek kullanımlık atık miktarını azaltabilir."
+    },
+    {
+      "id": 39,
+      "code": "FB.5.7",
+      "topic": "Doğal kaynak ve ürün",
+      "scenario": "Bir defter üretimi için ağaçlardan elde edilen kâğıt kullanılıyor. Öğrenciler kâğıdı dikkatli kullanmanın neden önemli olduğunu tartışıyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Kaynak ilişkisi",
+        "content": "Ağaç → kâğıt → defter"
+      },
+      "stem": "Kâğıdı israf etmemek hangi sonuca katkı sağlar?",
+      "options": [
+        "Orman kaynaklarının daha verimli kullanılmasına",
+        "Daha fazla ağaç kesilmesine",
+        "Atık miktarının artmasına",
+        "Su ve enerji tüketiminin mutlaka artmasına"
+      ],
+      "answer": 0,
+      "explanation": "Kâğıt tüketimini azaltmak ham madde ve üretim için gereken kaynakların korunmasına katkı sağlayabilir."
+    },
+    {
+      "id": 40,
+      "code": "FB.5.7",
+      "topic": "Çözüm önerisi",
+      "scenario": "Bir okul bahçesinde plastik ambalajların gelişigüzel bırakıldığı görülüyor. Öğrenciler uygulanabilir bir çözüm hazırlıyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Okul projesi",
+        "content": "Atıklar için işaretli ayrı toplama kutuları"
+      },
+      "stem": "Hangi adım çözümün etkisini değerlendirmeyi sağlar?",
+      "options": [
+        "Kutuları yerleştirip hiç gözlem yapmamak",
+        "Atıkları karıştırmak",
+        "Yalnızca afişin rengini değiştirmek",
+        "Önce ve sonra toplanan atık miktarlarını karşılaştırmak"
+      ],
+      "answer": 3,
+      "explanation": "Uygulamanın etkisi, düzenli veri toplayıp önceki durumla karşılaştırılarak değerlendirilebilir."
     }
   ]
 }
