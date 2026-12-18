@@ -3,7 +3,7 @@
   "unit": 2,
   "title": "Kuvveti Tanıyalım",
   "slug": "kuvveti-taniyalim",
-  "description": "15 senaryo temelli, kazanım odaklı soru. Sorular bilimsel doğruluk, seçenek kalitesi ve açıklama bakımından gözden geçirilmiştir.",
+  "description": "30 soruluk kazanım odaklı soru bankası.",
   "questions": [
     {
       "id": 31,
@@ -304,6 +304,306 @@
       ],
       "answer": 1,
       "explanation": "Düz kâğıdın hava ile temas eden yüzeyi daha geniştir; hava direnci düşüşünü daha fazla etkiler."
+    },
+    {
+      "id": 16,
+      "code": "FB.5.2",
+      "topic": "Kuvvetin yönü",
+      "scenario": "Yeni uygulama durumu: Bir öğrenci kutuyu önce sağa, sonra sola doğru itiyor. Her iki itişte de dinamometre aynı değeri gösteriyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Uygulama 1 · İtiş gözlemi",
+        "content": "1. deneme: sağa 6 N · 2. deneme: sola 6 N"
+      },
+      "stem": "İki kuvvet arasındaki fark hangisidir?",
+      "options": [
+        "Büyüklükleri farklıdır.",
+        "Yönleri farklı, büyüklükleri aynıdır.",
+        "İkisi de kuvvet değildir.",
+        "Uygulama noktaları kesinlikle aynıdır."
+      ],
+      "answer": 1,
+      "explanation": "Bu soruda ölçülen kazanım: Dinamometre büyüklüğü gösterir. Verilen durumda büyüklükler eşit, yönler farklıdır."
+    },
+    {
+      "id": 17,
+      "code": "FB.5.2",
+      "topic": "Dinamometre",
+      "scenario": "Yeni uygulama durumu: Bir dinamometrenin göstergesi, cisme kuvvet uygulanmadığında sıfırı gösteriyor. Cisim asıldığında gösterge 4 N oluyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Uygulama 2 · Ölçüm sonucu",
+        "content": "Kuvvet uygulanmadan: 0 N · Cisim asılınca: 4 N"
+      },
+      "stem": "Bu ölçüm hangi bilgiyi verir?",
+      "options": [
+        "Cismin hacmi 4 litredir.",
+        "Cismin kütlesi 4 kilogramdır.",
+        "Cisme etki eden kuvvet 4 Newton’dur.",
+        "Cismin sıcaklığı 4 derecedir."
+      ],
+      "answer": 2,
+      "explanation": "Bu soruda ölçülen kazanım: Dinamometre kuvveti ölçer; birimi Newton’dur."
+    },
+    {
+      "id": 18,
+      "code": "FB.5.2",
+      "topic": "Dinamometrenin ölçüm aralığı",
+      "scenario": "Yeni uygulama durumu: Bir öğrenci en fazla 5 N ölçebilen dinamometreye daha büyük bir kuvvet uygulandığında göstergenin sınırın dışına çıktığını fark ediyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Uygulama 3 · Araç seçimi",
+        "content": "Dinamometre kapasitesi: 5 N"
+      },
+      "stem": "Yeni ölçüm için en uygun karar hangisidir?",
+      "options": [
+        "Ölçüm aralığı daha büyük bir dinamometre seçmek",
+        "Dinamometreyi daha hızlı sallamak",
+        "Ölçümü kilogram olarak yazmak",
+        "Göstergenin üzerine sayı eklemek"
+      ],
+      "answer": 0,
+      "explanation": "Bu soruda ölçülen kazanım: Ölçülecek kuvvet aracın kapasitesini aşıyorsa uygun ölçüm aralığına sahip dinamometre kullanılmalıdır."
+    },
+    {
+      "id": 19,
+      "code": "FB.5.2",
+      "topic": "Kuvvetin şekil değiştirme etkisi",
+      "scenario": "Yeni uygulama durumu: Bir öğrenci oyun hamuruna bastırınca hamurun biçiminin değiştiğini gözlüyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Uygulama 4 · Önce ve sonra",
+        "content": "Bastırmadan: küre · Bastırdıktan sonra: yassı şekil"
+      },
+      "stem": "Bu olay kuvvetin hangi etkisine örnektir?",
+      "options": [
+        "Cismin rengini değiştirme",
+        "Cismin sıcaklığını ölçme",
+        "Cismin kütlesini yok etme",
+        "Cismin şeklini değiştirme"
+      ],
+      "answer": 3,
+      "explanation": "Bu soruda ölçülen kazanım: Kuvvet, cisimlerin şeklini değiştirebilir."
+    },
+    {
+      "id": 20,
+      "code": "FB.5.2",
+      "topic": "Kuvvetin hareket üzerindeki etkisi",
+      "scenario": "Yeni uygulama durumu: Duran bir futbol topuna vurulduğunda top hareket etmeye başlıyor. Daha sonra başka yönden gelen oyuncu topa tekrar vuruyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Uygulama 5 · Topun hareketi",
+        "content": "Durgun → hareketli → yön değiştirdi"
+      },
+      "stem": "Bu olayda kuvvetin hangi etkileri görülür?",
+      "options": [
+        "Yalnız renk değiştirme",
+        "Hareket başlatma ve yön değiştirme",
+        "Yalnız sıcaklık artırma",
+        "Kütleyi artırma"
+      ],
+      "answer": 1,
+      "explanation": "Bu soruda ölçülen kazanım: Kuvvet duran cismi hareket ettirebilir ve hareketli cismin yönünü değiştirebilir."
+    },
+    {
+      "id": 21,
+      "code": "FB.5.2",
+      "topic": "Sürtünme ve yüzey",
+      "scenario": "Yeni uygulama durumu: Aynı oyuncak araba, aynı eğimden üç farklı yüzeye bırakılıyor. Arabanın durana kadar aldığı yollar ölçülüyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Uygulama 6 · Deney verisi",
+        "content": "Cam: 180 cm · Karton: 120 cm · Halı: 45 cm"
+      },
+      "stem": "Verilere göre sürtünmenin en fazla olduğu yüzey hangisidir?",
+      "options": [
+        "Cam",
+        "Karton",
+        "Halı",
+        "Üçünde de eşit"
+      ],
+      "answer": 2,
+      "explanation": "Bu soruda ölçülen kazanım: Araba halıda en kısa mesafede durmuştur. Bu, hareketine karşı koyan sürtünmenin daha fazla olduğunu gösterir."
+    },
+    {
+      "id": 22,
+      "code": "FB.5.2",
+      "topic": "Sürtünmenin yararı",
+      "scenario": "Yeni uygulama durumu: Yağmurlu havada yürüyen bir kişi, tabanı çok düz olan ayakkabıyla kayma tehlikesi yaşadığını fark ediyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Uygulama 7 · Günlük yaşam",
+        "content": "Islak zemin + düz taban"
+      },
+      "stem": "Kaymayı azaltmak için hangi özellik yararlı olur?",
+      "options": [
+        "Tabanda tutunmayı artıran desenler bulunması",
+        "Tabanı daha kaygan yapmak",
+        "Ayakkabıyı cilalamak",
+        "Yere yağ dökmek"
+      ],
+      "answer": 0,
+      "explanation": "Bu soruda ölçülen kazanım: Taban desenleri zeminle tutunmayı artırarak kaymayı azaltmaya yardımcı olur."
+    },
+    {
+      "id": 23,
+      "code": "FB.5.2",
+      "topic": "Hava direnci",
+      "scenario": "Yeni uygulama durumu: Aynı yükseklikten bırakılan iki kâğıttan biri buruşturuluyor, diğeri düz bırakılıyor. Buruşturulan kâğıt daha önce yere ulaşıyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Uygulama 8 · Düşme gözlemi",
+        "content": "Düz kâğıt: daha geç · Buruşturulmuş: daha erken"
+      },
+      "stem": "Farkın temel nedeni hangisidir?",
+      "options": [
+        "Kâğıtların kütlesinin mutlaka farklı olması",
+        "Yer çekiminin yalnız buruşturulmuş kâğıda etki etmesi",
+        "Düz kâğıdın ışığı yansıtması",
+        "Düz kâğıda etki eden hava direncinin daha büyük olması"
+      ],
+      "answer": 3,
+      "explanation": "Bu soruda ölçülen kazanım: Düz kâğıdın hava ile temas eden yüzeyi daha geniştir; hava direnci düşüşünü daha fazla etkiler."
+    },
+    {
+      "id": 24,
+      "code": "FB.5.2",
+      "topic": "Sürtünmeyi azaltma",
+      "scenario": "Yeni uygulama durumu: Bir bisikletin hareketli parçalarının daha rahat çalışması için bakım yapılıyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Uygulama 9 · Bakım notu",
+        "content": "Hareketli parçalar arasında sürtünme oluşur."
+      },
+      "stem": "Sürtünmeyi azaltmaya yönelik uygun işlem hangisidir?",
+      "options": [
+        "Parçaları pürüzlendirmek",
+        "Uygun yağlama yapmak",
+        "Parçaları birbirine daha çok bastırmak",
+        "Yüzeylere zımpara uygulamak"
+      ],
+      "answer": 1,
+      "explanation": "Bu soruda ölçülen kazanım: Uygun yağlama, temas eden yüzeyler arasındaki sürtünmeyi azaltabilir."
+    },
+    {
+      "id": 25,
+      "code": "FB.5.2",
+      "topic": "Kontrollü karşılaştırma",
+      "scenario": "Yeni uygulama durumu: Öğrenciler farklı yüzeylerde oyuncak arabanın aldığı yolu karşılaştıracak. Her denemede yalnızca yüzey değiştirilecek.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Uygulama 10 · Deney planı",
+        "content": "Aynı araba · Aynı başlangıç noktası · Aynı eğim"
+      },
+      "stem": "Bu planın bilimsel açıdan güçlü olmasının nedeni nedir?",
+      "options": [
+        "Bütün değişkenlerin değiştirilmesi",
+        "Sonucun önceden belirlenmesi",
+        "Yüzeyin etkisini diğer koşulları sabit tutarak incelemesi",
+        "Ölçüm yapılmaması"
+      ],
+      "answer": 2,
+      "explanation": "Bu soruda ölçülen kazanım: Diğer koşullar sabit tutulduğunda alınan yol farkının yüzeyden kaynaklanıp kaynaklanmadığı daha iyi değerlendirilir."
+    },
+    {
+      "id": 26,
+      "code": "FB.5.2",
+      "topic": "Dinamometre ölçümü",
+      "scenario": "Yeni uygulama durumu: Bir öğrenci, dinamometreye farklı cisimler asarak ölçüm yapıyor. İlk cisim 2 N, ikinci cisim 5 N gösteriyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Uygulama 11 · Ölçüm tablosu",
+        "content": "A cismi: 2 N · B cismi: 5 N"
+      },
+      "stem": "Bu ölçümlerden hangisi kesin olarak söylenebilir?",
+      "options": [
+        "A cismine etki eden kuvvet daha büyüktür.",
+        "B cismine etki eden kuvvet A'nınkinden büyüktür.",
+        "B cisminin kütlesi kesinlikle 5 kg'dır.",
+        "Dinamometre sıcaklığı ölçmüştür."
+      ],
+      "answer": 1,
+      "explanation": "Bu soruda ölçülen kazanım: Newton kuvvet birimidir. 5 N, 2 N'dan büyük olduğu için B cismine etki eden kuvvet daha büyüktür."
+    },
+    {
+      "id": 27,
+      "code": "FB.5.2",
+      "topic": "Kuvvetin yönü",
+      "scenario": "Yeni uygulama durumu: Aynı oyuncak araba önce doğuya, sonra batıya doğru eşit büyüklükte kuvvetlerle çekiliyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Uygulama 12 · Kuvvet gösterimi",
+        "content": "1. uygulama: 4 N doğu · 2. uygulama: 4 N batı"
+      },
+      "stem": "İki kuvvetin hangi özelliği farklıdır?",
+      "options": [
+        "Büyüklükleri",
+        "Birimi",
+        "Yönleri",
+        "Ölçüm aracı"
+      ],
+      "answer": 2,
+      "explanation": "Bu soruda ölçülen kazanım: Kuvvetler 4 N büyüklüğündedir; ancak zıt yönlerde uygulanmıştır."
+    },
+    {
+      "id": 28,
+      "code": "FB.5.2",
+      "topic": "Sürtünme karşılaştırması",
+      "scenario": "Yeni uygulama durumu: Özdeş oyuncak arabalar aynı yükseklikten serbest bırakılıyor. Arabaların farklı yüzeylerde durana kadar aldığı yollar ölçülüyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Uygulama 13 · Deney sonuçları",
+        "content": "Mermer: 160 cm · Tahta: 110 cm · Halı: 40 cm"
+      },
+      "stem": "Hangi yüzeyde sürtünme kuvvetinin daha büyük olması beklenir?",
+      "options": [
+        "Mermer",
+        "Tahta",
+        "Üçünde eşit",
+        "Halı"
+      ],
+      "answer": 3,
+      "explanation": "Bu soruda ölçülen kazanım: Araba halıda en kısa mesafede ilerleyip durmuştur. Bu, hareketi engelleyen sürtünmenin daha büyük olduğunu gösterir."
+    },
+    {
+      "id": 29,
+      "code": "FB.5.2",
+      "topic": "Kuvvetin şekil etkisi",
+      "scenario": "Yeni uygulama durumu: Bir öğrenci, aynı oyun hamurunu önce sıkıştırıyor, sonra çekerek uzatıyor. Her iki durumda da hamurun biçimi değişiyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Uygulama 14 · Önce-sonra gözlemi",
+        "content": "Sıkıştırma: yassılaşma · Çekme: uzama"
+      },
+      "stem": "Bu deney kuvvetin hangi etkisini göstermektedir?",
+      "options": [
+        "Cismin şeklini değiştirebilmesini",
+        "Cismin kütlesini yok etmesini",
+        "Cismin rengini zorunlu olarak değiştirmesini",
+        "Cismin sıcaklığını ölçmesini"
+      ],
+      "answer": 0,
+      "explanation": "Bu soruda ölçülen kazanım: Kuvvet, uygulandığı cismin şeklini değiştirebilir."
+    },
+    {
+      "id": 30,
+      "code": "FB.5.2",
+      "topic": "Hava direnci",
+      "scenario": "Yeni uygulama durumu: Aynı büyüklükte iki kâğıttan biri buruşturularak top hâline getiriliyor, diğeri düz bırakılıyor. İkisi aynı yükseklikten bırakılıyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Uygulama 15 · Düşme gözlemi",
+        "content": "Buruşturulmuş kâğıt daha önce yere ulaşıyor."
+      },
+      "stem": "Bu sonucun en uygun açıklaması hangisidir?",
+      "options": [
+        "Buruşturulmuş kâğıdın kütlesi kesinlikle artmıştır.",
+        "Düz kâğıda etki eden hava direnci daha fazladır.",
+        "Yer çekimi yalnız buruşturulmuş kâğıda etki eder.",
+        "Düz kâğıt ışık üretir."
+      ],
+      "answer": 1,
+      "explanation": "Bu soruda ölçülen kazanım: Düz kâğıdın hava ile temas eden yüzeyi daha geniştir; hava direnci düşüşünü daha fazla etkiler."
     }
   ]
 }
