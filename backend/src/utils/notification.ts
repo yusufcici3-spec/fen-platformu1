@@ -1,4 +1,5 @@
 import { prisma } from "../config/db";
+import { ensureParentLinkSchema } from "./ensureParentLinkSchema";
 import { NotificationType } from "../generated/prisma";
 
 interface CreateNotificationInput {
@@ -39,6 +40,7 @@ export async function notifyClassLevel(classLevel: number, data: Omit<CreateNoti
 
 /** Bir öğrencinin velilerine bildirim gönderir (ör. rozet kazanma, öğretmen notu). */
 export async function notifyParentsOfStudent(studentId: string, data: Omit<CreateNotificationInput, "userId">) {
+  await ensureParentLinkSchema();
   const links = await prisma.parentChild.findMany({ where: { childId: studentId, status: "APPROVED" }, select: { parentId: true } });
   await createNotificationForUsers(
     links.map((l) => l.parentId),
