@@ -53,10 +53,18 @@ function StudentPanelContent() {
 
       <PendingAssignments />
 
-      <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+      <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         <Card>
           <p className="text-xs font-mono text-lab-inkMuted dark:text-lab-paper/50">ÇÖZÜLEN SORU</p>
           <p className="mt-1 font-display text-3xl font-bold">{stats?.totalAnswered ?? 0}</p>
+        </Card>
+        <Card>
+          <p className="text-xs font-mono text-lab-inkMuted dark:text-lab-paper/50">DOĞRU CEVAP</p>
+          <p className="mt-1 font-display text-3xl font-bold text-leaf">{stats?.correctCount ?? 0}</p>
+        </Card>
+        <Card>
+          <p className="text-xs font-mono text-lab-inkMuted dark:text-lab-paper/50">YANLIŞ CEVAP</p>
+          <p className="mt-1 font-display text-3xl font-bold text-reaction-dark">{stats?.wrongCount ?? 0}</p>
         </Card>
         <Card>
           <p className="text-xs font-mono text-lab-inkMuted dark:text-lab-paper/50">BAŞARI YÜZDESİ</p>
@@ -73,6 +81,13 @@ function StudentPanelContent() {
           <p className="mt-1 font-display text-3xl font-bold">{user?.currentStreak ?? 0} gün</p>
         </Card>
       </div>
+
+      <Link
+        href="/ogrenci/istatistiklerim"
+        className="mt-4 inline-flex items-center gap-2 rounded-full border border-beaker/40 px-4 py-2 text-sm font-semibold text-beaker-dark transition hover:bg-beaker/10 dark:text-beaker-light"
+      >
+        📊 Ayrıntılı soru istatistiklerimi gör →
+      </Link>
 
       <div className="mt-6 grid gap-6 lg:grid-cols-2">
         <DailyChallengesWidget />
