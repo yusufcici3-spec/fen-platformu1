@@ -38,7 +38,7 @@ export const getMyStats = catchAsync(async (req: Request, res: Response) => {
     }),
     prisma.wrongQuestion.findMany({ where: { userId } }),
     prisma.favoriteQuestion.count({ where: { userId } }),
-    prisma.$queryRaw<StaticAttemptRow[]>\`
+    prisma.$queryRaw<StaticAttemptRow[]>`
       SELECT "quiz_title", "question_key", "is_correct", "answered_at"
       FROM "static_attempts" WHERE "user_id" = ${userId}
     `,
