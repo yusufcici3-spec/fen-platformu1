@@ -1,0 +1,302 @@
+[
+  {
+    "id": 16,
+    "code": "FB.5.5",
+    "topic": "Tanecik hareketi",
+    "scenario": "Aynı maddenin 15 °C ve 55 °C örnekleri karşılaştırılıyor.",
+    "visual": {
+      "type": "concept-card",
+      "label": "Tanecik hareketi",
+      "content": "Aynı maddenin 15 °C ve 55 °C örnekleri karşılaştırılıyor."
+    },
+    "stem": "Daha sıcak örnekte hangi durum beklenir?",
+    "options": [
+      "Taneciklerin ortalama hareket enerjisinin yüksek olması",
+      "Taneciklerin yok olması",
+      "Taneciklerin büyümesi",
+      "Taneciklerin durması"
+    ],
+    "answer": 0,
+    "explanation": "Sıcaklık arttıkça taneciklerin ortalama hareket enerjisi artar."
+  },
+  {
+    "id": 17,
+    "code": "FB.5.5",
+    "topic": "Katı hâl",
+    "scenario": "Buz bir kaba konulduğunda kabın şeklini almadan kendi şeklini koruyor.",
+    "visual": {
+      "type": "concept-card",
+      "label": "Katı hâl",
+      "content": "Buz bir kaba konulduğunda kabın şeklini almadan kendi şeklini koruyor."
+    },
+    "stem": "Katıların şekillerini korumasının nedeni hangisidir?",
+    "options": [
+      "Taneciklerin uzaklaşması",
+      "Taneciklerin yakın konumlarda titreşmesi",
+      "Taneciklerin kabın tamamına yayılması",
+      "Taneciklerin bulunmaması"
+    ],
+    "answer": 1,
+    "explanation": "Katı tanecikleri yakın konumlarda titreşir."
+  },
+  {
+    "id": 18,
+    "code": "FB.5.5",
+    "topic": "Sıvıların şekli",
+    "scenario": "100 mL su dar kaptan geniş kaba aktarılıyor; miktarı aynı kalırken biçimi değişiyor.",
+    "visual": {
+      "type": "concept-card",
+      "label": "Sıvıların şekli",
+      "content": "100 mL su dar kaptan geniş kaba aktarılıyor; miktarı aynı kalırken biçimi değişiyor."
+    },
+    "stem": "Sıvılar için doğru ifade hangisidir?",
+    "options": [
+      "Belirli şekil ve hacimleri vardır",
+      "Şekilleri ve hacimleri yoktur",
+      "Belirli hacimleri vardır, kabın şeklini alırlar",
+      "Tanecikleri hareketsizdir"
+    ],
+    "answer": 2,
+    "explanation": "Sıvıların hacmi belirli, şekli kaba bağlıdır."
+  },
+  {
+    "id": 19,
+    "code": "FB.5.5",
+    "topic": "Gazların yayılması",
+    "scenario": "Bir odada sıkılan kokulu spreyin kokusu kısa süre sonra her yerde hissediliyor.",
+    "visual": {
+      "type": "concept-card",
+      "label": "Gazların yayılması",
+      "content": "Bir odada sıkılan kokulu spreyin kokusu kısa süre sonra her yerde hissediliyor."
+    },
+    "stem": "Bu durum gazların hangi özelliğini gösterir?",
+    "options": [
+      "Belirli şekillerinin olmasını",
+      "Yalnız aşağı hareket etmelerini",
+      "Hareketsiz olmalarını",
+      "Serbestçe hareket edip yayılmalarını"
+    ],
+    "answer": 3,
+    "explanation": "Gaz tanecikleri serbestçe hareket ederek ortama yayılır."
+  },
+  {
+    "id": 20,
+    "code": "FB.5.5",
+    "topic": "Gazların sıkıştırılması",
+    "scenario": "Kapalı şırıngadaki hava kolayca sıkışırken suyun hacmi çok az değişiyor.",
+    "visual": {
+      "type": "concept-card",
+      "label": "Gazların sıkıştırılması",
+      "content": "Kapalı şırıngadaki hava kolayca sıkışırken suyun hacmi çok az değişiyor."
+    },
+    "stem": "Bu farkın nedeni hangisidir?",
+    "options": [
+      "Gaz tanecikleri arasında daha fazla boşluk bulunması",
+      "Sıvı taneciklerinin bulunmaması",
+      "Gaz taneciklerinin hareketsiz olması",
+      "Suyun katı olması"
+    ],
+    "answer": 0,
+    "explanation": "Gaz tanecikleri arasında daha fazla boşluk vardır."
+  },
+  {
+    "id": 21,
+    "code": "FB.5.5",
+    "topic": "Erime",
+    "scenario": "Buz ısı alarak sıvı suya dönüşüyor.",
+    "visual": {
+      "type": "concept-card",
+      "label": "Erime",
+      "content": "Buz ısı alarak sıvı suya dönüşüyor."
+    },
+    "stem": "Bu hâl değişiminin adı nedir?",
+    "options": [
+      "Donma",
+      "Erime",
+      "Yoğuşma",
+      "Buharlaşma"
+    ],
+    "answer": 1,
+    "explanation": "Katıdan sıvıya geçiş erimedir."
+  },
+  {
+    "id": 22,
+    "code": "FB.5.5",
+    "topic": "Donma",
+    "scenario": "Su soğutulduğunda buz hâline geliyor.",
+    "visual": {
+      "type": "concept-card",
+      "label": "Donma",
+      "content": "Su soğutulduğunda buz hâline geliyor."
+    },
+    "stem": "Bu olayın adı hangisidir?",
+    "options": [
+      "Buharlaşma",
+      "Erime",
+      "Donma",
+      "Yoğuşma"
+    ],
+    "answer": 2,
+    "explanation": "Sıvıdan katıya geçiş donmadır."
+  },
+  {
+    "id": 23,
+    "code": "FB.5.5",
+    "topic": "Buharlaşma",
+    "scenario": "Islak bez sıcak ve rüzgârlı ortamda daha kısa sürede kuruyor.",
+    "visual": {
+      "type": "concept-card",
+      "label": "Buharlaşma",
+      "content": "Islak bez sıcak ve rüzgârlı ortamda daha kısa sürede kuruyor."
+    },
+    "stem": "Bezin kurumasını sağlayan olay hangisidir?",
+    "options": [
+      "Donma",
+      "Yoğuşma",
+      "Erime",
+      "Buharlaşma"
+    ],
+    "answer": 3,
+    "explanation": "Sıvı suyun gaz hâline geçmesi buharlaşmadır."
+  },
+  {
+    "id": 24,
+    "code": "FB.5.5",
+    "topic": "Yoğuşma",
+    "scenario": "Soğuk bardağın dış yüzeyinde su damlacıkları oluşuyor.",
+    "visual": {
+      "type": "concept-card",
+      "label": "Yoğuşma",
+      "content": "Soğuk bardağın dış yüzeyinde su damlacıkları oluşuyor."
+    },
+    "stem": "Damlacıklar nasıl oluşur?",
+    "options": [
+      "Havadaki su buharının soğuyup sıvılaşmasıyla",
+      "Bardaktan su sızmasıyla",
+      "Suyun donmasıyla",
+      "Bardağın su üretmesiyle"
+    ],
+    "answer": 0,
+    "explanation": "Havadaki su buharı soğuk yüzeyde yoğuşur."
+  },
+  {
+    "id": 25,
+    "code": "FB.5.5",
+    "topic": "Isı ve sıcaklık",
+    "scenario": "100 mL ve 400 mL su örneklerinin ikisi de 30 °C ölçülüyor.",
+    "visual": {
+      "type": "concept-card",
+      "label": "Isı ve sıcaklık",
+      "content": "100 mL ve 400 mL su örneklerinin ikisi de 30 °C ölçülüyor."
+    },
+    "stem": "Bu ölçümler için hangi ifade doğrudur?",
+    "options": [
+      "Miktarları ve sıcaklıkları aynı",
+      "Sıcaklıkları eşit, miktarları farklı",
+      "Sıcaklıkları farklı",
+      "Termometre kütleyi ölçmüş"
+    ],
+    "answer": 1,
+    "explanation": "Sıcaklıkları aynı, madde miktarları farklıdır."
+  },
+  {
+    "id": 26,
+    "code": "FB.5.5",
+    "topic": "Isı aktarımı",
+    "scenario": "70 °C çorba 22 °C odada bekletiliyor.",
+    "visual": {
+      "type": "concept-card",
+      "label": "Isı aktarımı",
+      "content": "70 °C çorba 22 °C odada bekletiliyor."
+    },
+    "stem": "Isı hangi yönde aktarılır?",
+    "options": [
+      "Odadan çorbaya",
+      "Her iki yönde eşit",
+      "Çorbadan daha soğuk çevreye",
+      "Isı aktarılmaz"
+    ],
+    "answer": 2,
+    "explanation": "Isı sıcak olandan soğuk olana aktarılır."
+  },
+  {
+    "id": 27,
+    "code": "FB.5.5",
+    "topic": "Isı yalıtımı",
+    "scenario": "Yalıtımlı kaptaki içecek sıcaklığını metal kaba göre daha uzun koruyor.",
+    "visual": {
+      "type": "concept-card",
+      "label": "Isı yalıtımı",
+      "content": "Yalıtımlı kaptaki içecek sıcaklığını metal kaba göre daha uzun koruyor."
+    },
+    "stem": "Yalıtım malzemesi ne yapar?",
+    "options": [
+      "Sıcaklığı kendiliğinden artırır",
+      "Kütleyi yok eder",
+      "Isı aktarımını hızlandırır",
+      "Isı aktarımını yavaşlatır"
+    ],
+    "answer": 3,
+    "explanation": "Yalıtım ısı alışverişini azaltır."
+  },
+  {
+    "id": 28,
+    "code": "FB.5.5",
+    "topic": "Erime sırasında sıcaklık",
+    "scenario": "Saf buz erirken termometre bir süre 0 °C göstermeye devam ediyor.",
+    "visual": {
+      "type": "concept-card",
+      "label": "Erime sırasında sıcaklık",
+      "content": "Saf buz erirken termometre bir süre 0 °C göstermeye devam ediyor."
+    },
+    "stem": "Alınan enerji bu sırada öncelikle ne için kullanılır?",
+    "options": [
+      "Hâl değişimini gerçekleştirmek",
+      "Buzun kütlesini artırmak",
+      "Tanecikleri yok etmek",
+      "Rengi değiştirmek"
+    ],
+    "answer": 0,
+    "explanation": "Erime sırasında enerji hâl değişiminde kullanılır."
+  },
+  {
+    "id": 29,
+    "code": "FB.5.5",
+    "topic": "Yalıtım malzemesi",
+    "scenario": "Bir evin çatısında kışın ısı kaybını azaltmak için malzeme seçiliyor.",
+    "visual": {
+      "type": "concept-card",
+      "label": "Yalıtım malzemesi",
+      "content": "Bir evin çatısında kışın ısı kaybını azaltmak için malzeme seçiliyor."
+    },
+    "stem": "Hangi özellikte malzeme tercih edilmelidir?",
+    "options": [
+      "Isıyı hızlı ileten",
+      "Isıyı az ileten",
+      "Kolay eriyen",
+      "Suyu emen"
+    ],
+    "answer": 1,
+    "explanation": "Isı yalıtımında ısıyı az ileten malzemeler seçilir."
+  },
+  {
+    "id": 30,
+    "code": "FB.5.5",
+    "topic": "Maddenin korunumu",
+    "scenario": "Kapalı kaptaki buz tamamen eriyor ve dışarıya madde çıkmıyor.",
+    "visual": {
+      "type": "concept-card",
+      "label": "Maddenin korunumu",
+      "content": "Kapalı kaptaki buz tamamen eriyor ve dışarıya madde çıkmıyor."
+    },
+    "stem": "Erime sonunda toplam kütle için ne söylenir?",
+    "options": [
+      "İki katına çıkar",
+      "Yok olur",
+      "Değişmez",
+      "Yarıya iner"
+    ],
+    "answer": 2,
+    "explanation": "Hâl değişiminde toplam kütle korunur."
+  }
+]
