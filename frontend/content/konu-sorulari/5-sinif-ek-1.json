@@ -1,0 +1,302 @@
+[
+  {
+    "id": 16,
+    "code": "FB.5.1",
+    "topic": "Güneş'in yıldız olması",
+    "scenario": "Güneş'ten ışık ve ısı yayılır; enerji kendi içinde üretilir.",
+    "visual": {
+      "type": "concept-card",
+      "label": "Güneş'in yıldız olması",
+      "content": "Güneş'ten ışık ve ısı yayılır; enerji kendi içinde üretilir."
+    },
+    "stem": "Güneş'i yıldız yapan özellik hangisidir?",
+    "options": [
+      "Kendi ışık ve ısı enerjisini üretmesi",
+      "Dünya çevresinde dolanması",
+      "Uyduya sahip olması",
+      "Kraterli olması"
+    ],
+    "answer": 0,
+    "explanation": "Yıldızlar kendi enerjilerini üretir."
+  },
+  {
+    "id": 17,
+    "code": "FB.5.1",
+    "topic": "Güneş lekeleri",
+    "scenario": "Aynı Güneş lekesi birkaç gün içinde disk üzerinde farklı konumlarda görülür.",
+    "visual": {
+      "type": "concept-card",
+      "label": "Güneş lekeleri",
+      "content": "Aynı Güneş lekesi birkaç gün içinde disk üzerinde farklı konumlarda görülür."
+    },
+    "stem": "Lekelerin konum değiştirmesi hangi hareketi kanıtlar?",
+    "options": [
+      "Ay'ın dolanmasını",
+      "Güneş'in kendi ekseninde dönmesini",
+      "Dünya'nın şekil değiştirmesini",
+      "Güneş'in Dünya çevresinde dolanmasını"
+    ],
+    "answer": 1,
+    "explanation": "Güneş lekelerinin görünür konumu Güneş'in dönüşüyle değişir."
+  },
+  {
+    "id": 18,
+    "code": "FB.5.1",
+    "topic": "Ay'ın yüzeyi",
+    "scenario": "Ay'da kraterler ve kayalık alanlar görülür; yağmur ve akarsular yaygın değildir.",
+    "visual": {
+      "type": "concept-card",
+      "label": "Ay'ın yüzeyi",
+      "content": "Ay'da kraterler ve kayalık alanlar görülür; yağmur ve akarsular yaygın değildir."
+    },
+    "stem": "Kraterlerin uzun süre korunmasını hangi durum açıklar?",
+    "options": [
+      "Okyanuslarla kaplı olması",
+      "Işık üretmesi",
+      "Belirgin atmosfer ve aşındırıcı hava olaylarının sınırlı olması",
+      "Dünya'dan büyük olması"
+    ],
+    "answer": 2,
+    "explanation": "Ay'da belirgin atmosfer ve aşındırıcı hava olayları çok sınırlıdır."
+  },
+  {
+    "id": 19,
+    "code": "FB.5.1",
+    "topic": "Ay'ın hareketleri",
+    "scenario": "Ay'ın kendi eksenindeki dönme süresi ile Dünya çevresindeki dolanma süresi yaklaşık eşittir.",
+    "visual": {
+      "type": "concept-card",
+      "label": "Ay'ın hareketleri",
+      "content": "Ay'ın kendi eksenindeki dönme süresi ile Dünya çevresindeki dolanma süresi yaklaşık eşittir."
+    },
+    "stem": "Bu eşitlik hangi gözlemi açıklar?",
+    "options": [
+      "Hiç hareket etmemesini",
+      "Her gece kaybolmasını",
+      "Kendi ışığını üretmesini",
+      "Dünya'dan yaklaşık aynı yüzünün görülmesini"
+    ],
+    "answer": 3,
+    "explanation": "Dönme ve dolanma süreleri yaklaşık eşittir."
+  },
+  {
+    "id": 20,
+    "code": "FB.5.1",
+    "topic": "Ay'ın evreleri",
+    "scenario": "Ay'ın aydınlık yarısı hep vardır; Dünya'dan görülen aydınlık bölüm değişir.",
+    "visual": {
+      "type": "concept-card",
+      "label": "Ay'ın evreleri",
+      "content": "Ay'ın aydınlık yarısı hep vardır; Dünya'dan görülen aydınlık bölüm değişir."
+    },
+    "stem": "Evrelerin oluşmasının temel nedeni hangisidir?",
+    "options": [
+      "Ay'ın Dünya çevresinde dolanması",
+      "Ay'ın şeklinin büyüyüp küçülmesi",
+      "Güneş'in ışık vermeyi kesmesi",
+      "Dünya'nın şeklinin değişmesi"
+    ],
+    "answer": 0,
+    "explanation": "Ay'ın konumu değiştikçe aydınlık yarısının görülen bölümü değişir."
+  },
+  {
+    "id": 21,
+    "code": "FB.5.1",
+    "topic": "Yeni ay",
+    "scenario": "Ay, Güneş ile Dünya arasındadır ve aydınlık yüzü Dünya'dan görülmez.",
+    "visual": {
+      "type": "concept-card",
+      "label": "Yeni ay",
+      "content": "Ay, Güneş ile Dünya arasındadır ve aydınlık yüzü Dünya'dan görülmez."
+    },
+    "stem": "Dünya'dan hangi ana evre gözlenir?",
+    "options": [
+      "Dolunay",
+      "Yeni ay",
+      "İlk dördün",
+      "Son dördün"
+    ],
+    "answer": 1,
+    "explanation": "Bu konum yeni ay evresidir."
+  },
+  {
+    "id": 22,
+    "code": "FB.5.1",
+    "topic": "Dolunay",
+    "scenario": "Dünya, Güneş ile Ay arasında bulunur ve Ay'ın Dünya'ya bakan yüzü aydınlıktır.",
+    "visual": {
+      "type": "concept-card",
+      "label": "Dolunay",
+      "content": "Dünya, Güneş ile Ay arasında bulunur ve Ay'ın Dünya'ya bakan yüzü aydınlıktır."
+    },
+    "stem": "Bu konumda hangi evre gözlenir?",
+    "options": [
+      "Yeni ay",
+      "İlk dördün",
+      "Dolunay",
+      "Son dördün"
+    ],
+    "answer": 2,
+    "explanation": "Dolunayda Ay'ın Dünya'ya bakan yüzü aydınlıktır."
+  },
+  {
+    "id": 23,
+    "code": "FB.5.1",
+    "topic": "Ana evrelerin sırası",
+    "scenario": "Bir öğrenci Ay'ın dört ana evresini kartlara yazıp doğru sıraya dizmek istiyor.",
+    "visual": {
+      "type": "concept-card",
+      "label": "Ana evrelerin sırası",
+      "content": "Bir öğrenci Ay'ın dört ana evresini kartlara yazıp doğru sıraya dizmek istiyor."
+    },
+    "stem": "Doğru sıralama hangisidir?",
+    "options": [
+      "Dolunay → yeni ay → son dördün → ilk dördün",
+      "Son dördün → ilk dördün → yeni ay → dolunay",
+      "İlk dördün → dolunay → yeni ay → son dördün",
+      "Yeni ay → ilk dördün → dolunay → son dördün"
+    ],
+    "answer": 3,
+    "explanation": "Ana evreler bu sırayla tekrar eder."
+  },
+  {
+    "id": 24,
+    "code": "FB.5.1",
+    "topic": "Evre döngüsü",
+    "scenario": "İki dolunay tarihi arasında yaklaşık 29,5 gün bulunur.",
+    "visual": {
+      "type": "concept-card",
+      "label": "Evre döngüsü",
+      "content": "İki dolunay tarihi arasında yaklaşık 29,5 gün bulunur."
+    },
+    "stem": "Bu süre neyi ifade eder?",
+    "options": [
+      "Ay'ın aynı evreye yeniden ulaşmasını",
+      "Dünya'nın kendi ekseninde dönmesini",
+      "Bir haftayı",
+      "Güneş'in Dünya çevresinde dolanmasını"
+    ],
+    "answer": 0,
+    "explanation": "Ay'ın evre döngüsü yaklaşık 29,5 gündür."
+  },
+  {
+    "id": 25,
+    "code": "FB.5.1",
+    "topic": "Gök cisimlerinin büyüklüğü",
+    "scenario": "Modelde Güneş en büyük, Dünya orta, Ay en küçük küreyle gösteriliyor.",
+    "visual": {
+      "type": "concept-card",
+      "label": "Gök cisimlerinin büyüklüğü",
+      "content": "Modelde Güneş en büyük, Dünya orta, Ay en küçük küreyle gösteriliyor."
+    },
+    "stem": "Bu sıralama neden doğrudur?",
+    "options": [
+      "Ay Dünya'dan büyük olduğu için",
+      "Güneş Dünya'dan, Dünya da Ay'dan büyük olduğu için",
+      "Üçünün hacmi eşit olduğu için",
+      "Güneş yalnızca ışık kaynağı olduğu için"
+    ],
+    "answer": 1,
+    "explanation": "Hacim bakımından Güneş Dünya'dan, Dünya da Ay'dan büyüktür."
+  },
+  {
+    "id": 26,
+    "code": "FB.5.1",
+    "topic": "Güneş tutulması",
+    "scenario": "Ay, Güneş ile Dünya arasına girerek gölgesini Dünya üzerine düşürüyor.",
+    "visual": {
+      "type": "concept-card",
+      "label": "Güneş tutulması",
+      "content": "Ay, Güneş ile Dünya arasına girerek gölgesini Dünya üzerine düşürüyor."
+    },
+    "stem": "Bu olayın adı nedir?",
+    "options": [
+      "Ay tutulması",
+      "Dolunay",
+      "Güneş tutulması",
+      "Son dördün"
+    ],
+    "answer": 2,
+    "explanation": "Güneş tutulmasında Ay, Güneş ile Dünya arasındadır."
+  },
+  {
+    "id": 27,
+    "code": "FB.5.1",
+    "topic": "Ay tutulması",
+    "scenario": "Dünya, Güneş ile Ay arasına giriyor ve gölgesi Ay üzerine düşüyor.",
+    "visual": {
+      "type": "concept-card",
+      "label": "Ay tutulması",
+      "content": "Dünya, Güneş ile Ay arasına giriyor ve gölgesi Ay üzerine düşüyor."
+    },
+    "stem": "Bu olayın adı hangisidir?",
+    "options": [
+      "Güneş tutulması",
+      "Yeni ay",
+      "İlk dördün",
+      "Ay tutulması"
+    ],
+    "answer": 3,
+    "explanation": "Ay tutulmasında Dünya'nın gölgesi Ay üzerine düşer."
+  },
+  {
+    "id": 28,
+    "code": "FB.5.1",
+    "topic": "Güneş'in görünür hareketi",
+    "scenario": "Bir çubuğun gölgesi sabah uzun, öğle kısa, akşam yeniden uzun ölçülüyor.",
+    "visual": {
+      "type": "concept-card",
+      "label": "Güneş'in görünür hareketi",
+      "content": "Bir çubuğun gölgesi sabah uzun, öğle kısa, akşam yeniden uzun ölçülüyor."
+    },
+    "stem": "Bu değişimin temel nedeni hangi harekettir?",
+    "options": [
+      "Dünya'nın kendi ekseninde dönmesi",
+      "Ay'ın Dünya çevresinde dolanması",
+      "Güneş'in Dünya çevresinde dolanması",
+      "Çubuğun kütlesinin değişmesi"
+    ],
+    "answer": 0,
+    "explanation": "Dünya'nın dönmesi Güneş'in görünür konumunu değiştirir."
+  },
+  {
+    "id": 29,
+    "code": "FB.5.1",
+    "topic": "Ay'ın ışığı",
+    "scenario": "Ay geceleri parlak görünür ancak kendi ışığını üretmez.",
+    "visual": {
+      "type": "concept-card",
+      "label": "Ay'ın ışığı",
+      "content": "Ay geceleri parlak görünür ancak kendi ışığını üretmez."
+    },
+    "stem": "Ay'ın parlak görünmesinin nedeni hangisidir?",
+    "options": [
+      "Bir yıldız olması",
+      "Güneş'ten aldığı ışığı yansıtması",
+      "Dünya'nın ışığını üretmesi",
+      "Yalnız geceleri ışık üretmesi"
+    ],
+    "answer": 1,
+    "explanation": "Ay, Güneş ışığını yansıtır."
+  },
+  {
+    "id": 30,
+    "code": "FB.5.1",
+    "topic": "Modelin ölçek sınırı",
+    "scenario": "Güneş, Dünya ve Ay'ın büyüklükleri uygun kürelerle gösterilmiş; uzaklıklar kısa tutulmuştur.",
+    "visual": {
+      "type": "concept-card",
+      "label": "Modelin ölçek sınırı",
+      "content": "Güneş, Dünya ve Ay'ın büyüklükleri uygun kürelerle gösterilmiş; uzaklıklar kısa tutulmuştur."
+    },
+    "stem": "Modelin sınırlılığı hangisidir?",
+    "options": [
+      "Uzaklıkların gerçek ölçekte olması",
+      "Modelin uzayın birebir kopyası olması",
+      "Hareketlerin modellenememesi",
+      "Boyutlar karşılaştırılabilir ancak uzaklıklar ölçekli değildir"
+    ],
+    "answer": 3,
+    "explanation": "Model boyutları temsil ederken uzaklıkları gerçek ölçekte göstermeyebilir."
+  }
+]
