@@ -3,7 +3,7 @@
   "unit": 4,
   "title": "Işığın Dünyası",
   "slug": "isigin-dunyasi",
-  "description": "15 senaryo temelli, kazanım odaklı soru. Sorular bilimsel doğruluk, seçenek kalitesi ve açıklama bakımından gözden geçirilmiştir.",
+  "description": "30 soruluk kazanım odaklı soru bankası.",
   "questions": [
     {
       "id": 31,
@@ -304,6 +304,306 @@
       ],
       "answer": 1,
       "explanation": "Araştırmacı tarafından değiştirilen değişken perdenin cisme uzaklığıdır."
+    },
+    {
+      "id": 16,
+      "code": "FB.5.4",
+      "topic": "Işığın doğrusal yayılması",
+      "scenario": "Yeni uygulama durumu: Bir öğrenci üç kartondaki delikleri aynı hizaya getirdiğinde arkadaki ışık kaynağını görebiliyor; deliklerden biri kaydırılınca göremiyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Uygulama 1 · Delik deneyi",
+        "content": "Hizalı delikler: ışık görülür · Kaymış delik: görülmez"
+      },
+      "stem": "Deney hangi sonucu destekler?",
+      "options": [
+        "Işık yalnız eğri yollarla yayılır.",
+        "Işık doğrusal yayılır.",
+        "Işık opak maddeden geçer.",
+        "Işık her engelin çevresinden dolaşır."
+      ],
+      "answer": 1,
+      "explanation": "Bu soruda ölçülen kazanım: Delikler hizalıyken ışığın geçmesi, ışığın doğrusal yayıldığını gösterir."
+    },
+    {
+      "id": 17,
+      "code": "FB.5.4",
+      "topic": "Saydam madde",
+      "scenario": "Yeni uygulama durumu: Bir sınıfta pencere camından dışarıdaki ağaçlar net biçimde görülüyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Uygulama 2 · Görüş gözlemi",
+        "content": "Ağaçların görüntüsü net"
+      },
+      "stem": "Pencere camı hangi madde türüne örnektir?",
+      "options": [
+        "Opak",
+        "Yarı saydam",
+        "Saydam",
+        "Işık kaynağı"
+      ],
+      "answer": 2,
+      "explanation": "Bu soruda ölçülen kazanım: Saydam maddeler ışığı büyük ölçüde geçirir ve arkalarındaki cisimler net görülür."
+    },
+    {
+      "id": 18,
+      "code": "FB.5.4",
+      "topic": "Yarı saydam madde",
+      "scenario": "Yeni uygulama durumu: Bir banyo penceresinden ışık geçiyor ancak dışarıdaki kişiler net seçilemiyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Uygulama 3 · Pencere gözlemi",
+        "content": "Işık geçiyor · Görüntü net değil"
+      },
+      "stem": "Kullanılan cam hangi özelliktedir?",
+      "options": [
+        "Yarı saydam",
+        "Tam opak",
+        "Işık kaynağı",
+        "Ayna gibi yansıtıcı"
+      ],
+      "answer": 0,
+      "explanation": "Bu soruda ölçülen kazanım: Yarı saydam maddeler ışığı geçirir ancak görüntünün net görülmesini sağlamaz."
+    },
+    {
+      "id": 19,
+      "code": "FB.5.4",
+      "topic": "Opak madde",
+      "scenario": "Yeni uygulama durumu: Bir öğrenci el fenerinin önüne kalın karton koyduğunda kartonun arkasındaki duvarda aydınlık bölgenin kaybolduğunu gözlüyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Uygulama 4 · Işık deneyi",
+        "content": "El feneri → karton → duvar"
+      },
+      "stem": "Karton hangi tür maddedir?",
+      "options": [
+        "Saydam",
+        "Yarı saydam",
+        "Işık kaynağı",
+        "Opak"
+      ],
+      "answer": 3,
+      "explanation": "Bu soruda ölçülen kazanım: Opak maddeler ışığı geçirmez; ışığın arkasında gölge oluşabilir."
+    },
+    {
+      "id": 20,
+      "code": "FB.5.4",
+      "topic": "Gölge oluşumu",
+      "scenario": "Yeni uygulama durumu: Bir lambanın önüne opak bir oyuncak yerleştiriliyor ve arkasındaki duvarda karanlık bir bölge oluşuyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Uygulama 5 · Düzenek",
+        "content": "Lamba → oyuncak → ekran"
+      },
+      "stem": "Gölgenin oluşmasının temel nedeni hangisidir?",
+      "options": [
+        "Oyuncağın ışık üretmesi",
+        "Opak cismin ışığın ilerlemesini engellemesi",
+        "Ekranın ışığı üretmesi",
+        "Havanın ışığı tamamen yok etmesi"
+      ],
+      "answer": 1,
+      "explanation": "Bu soruda ölçülen kazanım: Opak cisim ışığın doğrusal yolunu engellediğinde arkasında ışığın ulaşmadığı gölge bölgesi oluşur."
+    },
+    {
+      "id": 21,
+      "code": "FB.5.4",
+      "topic": "Gölge boyu",
+      "scenario": "Yeni uygulama durumu: Aynı oyuncak, aynı lamba ve aynı ekran kullanılıyor. Oyuncak lambaya yaklaştırıldığında gölgesi büyüyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Uygulama 6 · Gölge deneyi",
+        "content": "Lambaya yakın: büyük gölge · Ekrana yakın: küçük gölge"
+      },
+      "stem": "Gözlemden hangi sonuç çıkarılır?",
+      "options": [
+        "Cisim ışık kaynağına yaklaştıkça gölgesi büyüyebilir.",
+        "Cisim ışık kaynağına yaklaştıkça gölgesi daima kaybolur.",
+        "Gölge boyu cismin rengine bağlıdır.",
+        "Ekranın yeri hiçbir zaman etkili değildir."
+      ],
+      "answer": 0,
+      "explanation": "Bu soruda ölçülen kazanım: Işık kaynağı ile cisim arasındaki uzaklık azaldığında ekrandaki gölge büyüyebilir."
+    },
+    {
+      "id": 22,
+      "code": "FB.5.4",
+      "topic": "Gölgenin yönü",
+      "scenario": "Yeni uygulama durumu: Bir bahçede dik duran direğin gölgesi sabah batı tarafına, öğleden sonra başka bir yöne düşüyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Uygulama 7 · Gölge gözlemi",
+        "content": "Gün içinde gölge yönü değişiyor."
+      },
+      "stem": "Bu değişimin temel nedeni hangisidir?",
+      "options": [
+        "Direğin kendi kendine dönmesi",
+        "Toprağın renginin değişmesi",
+        "Güneş’in gökyüzündeki görünür konumunun değişmesi",
+        "Direğin kütlesinin değişmesi"
+      ],
+      "answer": 2,
+      "explanation": "Bu soruda ölçülen kazanım: Güneş’in gökyüzündeki görünür konumu değiştikçe gölgenin yönü de değişebilir."
+    },
+    {
+      "id": 23,
+      "code": "FB.5.4",
+      "topic": "Işık ve engel",
+      "scenario": "Yeni uygulama durumu: Bir deneyde ışık kaynağı ile ekran arasına önce saydam cam, sonra opak tahta konuluyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Uygulama 8 · Deney sırası",
+        "content": "Cam: ışık geçer · Tahta: ışık geçmez"
+      },
+      "stem": "Hangi durumda belirgin gölge oluşması beklenir?",
+      "options": [
+        "Saydam cam konulduğunda",
+        "Işık kaynağı kapatıldığında",
+        "Ekran kaldırıldığında",
+        "Opak tahta konulduğunda"
+      ],
+      "answer": 3,
+      "explanation": "Bu soruda ölçülen kazanım: Opak tahta ışığı engellediği için arkasında belirgin gölge oluşabilir."
+    },
+    {
+      "id": 24,
+      "code": "FB.5.4",
+      "topic": "Deneyde değişken",
+      "scenario": "Yeni uygulama durumu: Öğrenciler gölge boyunun uzaklığa bağlılığını araştırıyor. Her denemede ışık kaynağı ve ekran sabit tutuluyor, yalnızca cismin konumu değiştiriliyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Uygulama 9 · Deney planı",
+        "content": "Sabit: lamba ve ekran · Değişen: cismin konumu"
+      },
+      "stem": "Bu deneyde değiştirilen değişken hangisidir?",
+      "options": [
+        "Cismin konumu",
+        "Işık kaynağının türü",
+        "Ekranın rengi",
+        "Lambanın sayısı"
+      ],
+      "answer": 0,
+      "explanation": "Bu soruda ölçülen kazanım: Yalnızca cismin konumu değiştirildiği için bağımsız değişken cismin konumudur."
+    },
+    {
+      "id": 25,
+      "code": "FB.5.4",
+      "topic": "Gölge modeli",
+      "scenario": "Yeni uygulama durumu: Bir öğrenci gölgeyi, cismin ışığı emerek kararması şeklinde açıklıyor. Öğretmeni ışın modeli çizmesini istiyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Uygulama 10 · Işın modeli",
+        "content": "Kaynak → opak cisim → gölge"
+      },
+      "stem": "Doğru açıklama hangisidir?",
+      "options": [
+        "Gölge, cismin ışık üretmesiyle oluşur.",
+        "Işık engellenince cismin arkasında aydınlanmayan bölge kalır.",
+        "Gölge cismin içinden geçen ışığın rengidir.",
+        "Gölge yalnız gece oluşur."
+      ],
+      "answer": 1,
+      "explanation": "Bu soruda ölçülen kazanım: Gölge, ışığın opak cisim tarafından engellenmesi sonucunda ışığın ulaşamadığı bölgede oluşur."
+    },
+    {
+      "id": 26,
+      "code": "FB.5.4",
+      "topic": "Işığın doğrusal yayılması",
+      "scenario": "Yeni uygulama durumu: Üç kartonun ortasına delikler açılıyor. Delikler aynı hizaya getirildiğinde öğrenci ışık kaynağını görebiliyor; ortadaki karton kaydırıldığında göremiyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Uygulama 11 · Deney düzeneği",
+        "content": "Işık kaynağı → delikli kartonlar → göz"
+      },
+      "stem": "Deney hangi sonucu destekler?",
+      "options": [
+        "Işık her zaman eğri yayılır.",
+        "Işık doğrusal yayılır.",
+        "Işık opak maddelerden geçer.",
+        "Işık yalnız karanlıkta yayılır."
+      ],
+      "answer": 1,
+      "explanation": "Bu soruda ölçülen kazanım: Delikler aynı doğrultuda olduğunda ışık göze ulaşır; hizalama bozulduğunda ulaşamaz. Bu, ışığın doğrusal yayıldığını destekler."
+    },
+    {
+      "id": 27,
+      "code": "FB.5.4",
+      "topic": "Saydam-yarı saydam-opak",
+      "scenario": "Yeni uygulama durumu: Bir öğrenci üç malzemeyi inceliyor: A camından nesneler net görülüyor, B buzlu camdan ışık geçiyor ama nesneler net seçilemiyor, C kartondan ışık geçmiyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Uygulama 12 · Malzeme gözlemi",
+        "content": "A: net görüntü · B: bulanık görüntü · C: ışık geçirmez"
+      },
+      "stem": "A, B ve C maddelerinin doğru sınıflandırılması hangisidir?",
+      "options": [
+        "A opak, B saydam, C yarı saydam",
+        "A yarı saydam, B opak, C saydam",
+        "A saydam, B yarı saydam, C opak",
+        "Üçü de saydam"
+      ],
+      "answer": 2,
+      "explanation": "Bu soruda ölçülen kazanım: Saydam maddeler net görüntü verir; yarı saydamlar ışığı geçirir ancak net görüntü oluşturmaz; opaklar ışığı geçirmez."
+    },
+    {
+      "id": 28,
+      "code": "FB.5.4",
+      "topic": "Gölge boyu",
+      "scenario": "Yeni uygulama durumu: Bir öğrenci el feneri, oyuncak ve perde kullanarak gölge oluşturuyor. Oyuncağı el fenerine yaklaştırdığında perdedeki gölgenin büyüdüğünü gözlüyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Uygulama 13 · Düzenek",
+        "content": "El feneri — oyuncak — perde"
+      },
+      "stem": "Diğer koşullar sabitken bu gözlemin nedeni hangisidir?",
+      "options": [
+        "Oyuncak ışık kaynağına yaklaştıkça gölgesi büyüyebilir.",
+        "Oyuncak yaklaştıkça ışık doğrusal yayılmayı bırakır.",
+        "Perde ışık kaynağına dönüşür.",
+        "Gölge cismin rengine göre oluşur."
+      ],
+      "answer": 0,
+      "explanation": "Bu soruda ölçülen kazanım: Işık kaynağı ile cisim arasındaki uzaklık azaldığında perdedeki gölge büyüyebilir."
+    },
+    {
+      "id": 29,
+      "code": "FB.5.4",
+      "topic": "Gölge yönü",
+      "scenario": "Yeni uygulama durumu: Bir öğrenci bahçedeki dik bir direğin gölgesini sabah, öğle ve akşam gözlemleyip yönünün değiştiğini kaydediyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Uygulama 14 · Günlük gözlem",
+        "content": "Sabah, öğle ve akşam gölge yönü farklı"
+      },
+      "stem": "Gölgenin yön değiştirmesinin temel nedeni hangisidir?",
+      "options": [
+        "Direğin gün içinde yer değiştirmesi",
+        "Toprağın renginin değişmesi",
+        "Güneş'in gökyüzündeki görünür konumunun değişmesi",
+        "Direğin kütlesinin değişmesi"
+      ],
+      "answer": 2,
+      "explanation": "Bu soruda ölçülen kazanım: Güneş'in gökyüzündeki görünür konumu değiştikçe ışığın geliş yönü ve gölgenin yönü değişir."
+    },
+    {
+      "id": 30,
+      "code": "FB.5.4",
+      "topic": "Kontrollü deney",
+      "scenario": "Yeni uygulama durumu: Öğrenciler gölge boyunun cismin perdeye uzaklığına bağlı olup olmadığını araştırıyor. Her denemede lamba ve cisim aynı kalıyor, yalnızca perde hareket ettiriliyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Uygulama 15 · Deney değişkenleri",
+        "content": "Sabit: lamba ve cisim · Değişen: perde uzaklığı"
+      },
+      "stem": "Bu deneyde bağımsız değişken hangisidir?",
+      "options": [
+        "Lambanın türü",
+        "Perdenin cisme uzaklığı",
+        "Cismin rengi",
+        "Işık kaynağının sayısı"
+      ],
+      "answer": 1,
+      "explanation": "Bu soruda ölçülen kazanım: Araştırmacı tarafından değiştirilen değişken perdenin cisme uzaklığıdır."
     }
   ]
 }
