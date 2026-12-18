@@ -3,7 +3,7 @@
   "unit": 3,
   "title": "Canlıların Yapısına Yolculuk",
   "slug": "canlilarin-yapisina-yolculuk",
-  "description": "15 senaryo temelli, kazanım odaklı soru. Sorular bilimsel doğruluk, seçenek kalitesi ve açıklama bakımından gözden geçirilmiştir.",
+  "description": "30 soruluk kazanım odaklı soru bankası.",
   "questions": [
     {
       "id": 31,
@@ -304,6 +304,306 @@
       ],
       "answer": 0,
       "explanation": "Eklem, kemiklerin birleştiği ve hareketi mümkün kılan bağlantı bölgesidir."
+    },
+    {
+      "id": 16,
+      "code": "FB.5.3",
+      "topic": "Bitki hücresi",
+      "scenario": "Yeni uygulama durumu: Bir öğrenci mikroskop görüntüsünde hücrenin çevresinde hücre zarının dışında daha dayanıklı bir yapı görüyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Uygulama 1 · Hücre gözlemi",
+        "content": "Hücre zarı dışında destekleyici sınır"
+      },
+      "stem": "Bu yapı bitki hücresinde hangi yapıdır?",
+      "options": [
+        "Hücre duvarı",
+        "Çekirdek",
+        "Sitoplazma",
+        "Koful"
+      ],
+      "answer": 0,
+      "explanation": "Bu soruda ölçülen kazanım: Bitki hücrelerinde hücre zarının dışında hücre duvarı bulunur; hücreye destek sağlar."
+    },
+    {
+      "id": 17,
+      "code": "FB.5.3",
+      "topic": "Hücrenin temel kısımları",
+      "scenario": "Yeni uygulama durumu: Bir hücre modelinde yönetim merkezi, hücreyi saran sınır ve organellerin bulunduğu sıvı bölüm farklı renklerle gösteriliyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Uygulama 2 · Model anahtarı",
+        "content": "Yönetim merkezi · Sınır · İç sıvı"
+      },
+      "stem": "Bu yapılar sırasıyla nasıl adlandırılır?",
+      "options": [
+        "Zar – çekirdek – doku",
+        "Sitoplazma – hücre duvarı – organ",
+        "Çekirdek – hücre zarı – sitoplazma",
+        "Organ – sistem – hücre"
+      ],
+      "answer": 2,
+      "explanation": "Bu soruda ölçülen kazanım: Çekirdek hücreyi yönetir; hücre zarı sınırlar; sitoplazmada hücresel yapılar bulunur."
+    },
+    {
+      "id": 18,
+      "code": "FB.5.3",
+      "topic": "Bitki ve hayvan hücresi",
+      "scenario": "Yeni uygulama durumu: İki hücre çiziminden birinde hücre duvarı ve kloroplast, diğerinde bu yapılar bulunmuyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Uygulama 3 · Karşılaştırma",
+        "content": "A: hücre duvarı ve kloroplast var · B: yok"
+      },
+      "stem": "A hücresinin hangi hücre olması beklenir?",
+      "options": [
+        "Hayvan hücresi",
+        "Bitki hücresi",
+        "Bakteri hücresi olduğu kesin",
+        "Hücre değildir"
+      ],
+      "answer": 1,
+      "explanation": "Bu soruda ölçülen kazanım: Kloroplast ve hücre duvarı, incelenen temel özellikleriyle bitki hücresini ayırt etmeye yardım eder."
+    },
+    {
+      "id": 19,
+      "code": "FB.5.3",
+      "topic": "Hücreden organizmaya",
+      "scenario": "Yeni uygulama durumu: Bir kas dokusundaki benzer görevli hücreler bir araya geliyor. Farklı dokular da birlikte çalışarak bir yapı oluşturuyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Uygulama 4 · Yapı düzeyleri",
+        "content": "Hücre → ? → Organ → Sistem → Organizma"
+      },
+      "stem": "Boş bırakılan basamak hangisidir?",
+      "options": [
+        "Doku",
+        "Atom",
+        "Popülasyon",
+        "Ekosistem"
+      ],
+      "answer": 0,
+      "explanation": "Bu soruda ölçülen kazanım: Benzer hücreler dokuları, dokular organları oluşturur. Sıralama hücre-doku-organ-sistem-organizmadır."
+    },
+    {
+      "id": 20,
+      "code": "FB.5.3",
+      "topic": "Organ örneği",
+      "scenario": "Yeni uygulama durumu: Bir öğrenci kalbin, akciğerlerin ve midenin farklı dokulardan oluştuğunu öğreniyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Uygulama 5 · Canlı organizasyonu",
+        "content": "Birden fazla doku birlikte görev yapar."
+      },
+      "stem": "Bu yapıların ortak adı hangisidir?",
+      "options": [
+        "Hücre",
+        "Doku",
+        "Organ",
+        "Organizma"
+      ],
+      "answer": 2,
+      "explanation": "Bu soruda ölçülen kazanım: Kalp, akciğer ve mide farklı dokuların birlikte çalıştığı organlardır."
+    },
+    {
+      "id": 21,
+      "code": "FB.5.3",
+      "topic": "İskeletin görevi",
+      "scenario": "Yeni uygulama durumu: Bir öğrenci iskelet modelinde kemiklerin vücuda şekil verdiğini ve bazı iç organları koruduğunu belirliyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Uygulama 6 · İskelet modeli",
+        "content": "Kemikler: destek ve koruma"
+      },
+      "stem": "Aşağıdakilerden hangisi iskeletin görevlerinden biridir?",
+      "options": [
+        "Besinleri sindirmek",
+        "Vücuda destek olmak ve bazı organları korumak",
+        "Kanı pompalamak",
+        "Işık üretmek"
+      ],
+      "answer": 1,
+      "explanation": "Bu soruda ölçülen kazanım: İskelet vücuda destek ve şekil verir; beyin ve kalp gibi bazı organları korur."
+    },
+    {
+      "id": 22,
+      "code": "FB.5.3",
+      "topic": "Eklem",
+      "scenario": "Yeni uygulama durumu: Kolun dirsekten bükülmesi sırasında iki kemiğin birleştiği bölgede hareket gerçekleşiyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Uygulama 7 · Kol modeli",
+        "content": "Üst kol kemiği — dirsek — ön kol kemikleri"
+      },
+      "stem": "Kemiklerin birleşerek hareket etmesini sağlayan yapı hangisidir?",
+      "options": [
+        "Kas lifi",
+        "Kıkırdak hücresi",
+        "Kemik iliği",
+        "Eklem"
+      ],
+      "answer": 3,
+      "explanation": "Bu soruda ölçülen kazanım: Eklem, kemiklerin birleştiği ve hareketi mümkün kılan bağlantı bölgesidir."
+    },
+    {
+      "id": 23,
+      "code": "FB.5.3",
+      "topic": "Kasların çalışması",
+      "scenario": "Yeni uygulama durumu: Bir öğrenci kolunu bükerken üst kolundaki kasların şeklinin değiştiğini gözlüyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Uygulama 8 · Kas gözlemi",
+        "content": "Kaslar kasılıp gevşer."
+      },
+      "stem": "Kasların temel görevi hangisidir?",
+      "options": [
+        "Kemikleri hareket ettirmeye yardımcı olmak",
+        "Hücre duvarı oluşturmak",
+        "Işık üretmek",
+        "Besinleri kana taşımak"
+      ],
+      "answer": 0,
+      "explanation": "Bu soruda ölçülen kazanım: Kaslar kasılıp gevşeyerek kemiklerin hareket etmesine yardımcı olur."
+    },
+    {
+      "id": 24,
+      "code": "FB.5.3",
+      "topic": "Destek ve hareket sağlığı",
+      "scenario": "Yeni uygulama durumu: Bir sınıf, kemik ve kas sağlığını destekleyen günlük alışkanlıkları listeliyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Uygulama 9 · Alışkanlık listesi",
+        "content": "Dengeli beslenme · Düzenli hareket · Doğru duruş"
+      },
+      "stem": "Bu alışkanlıkların ortak katkısı nedir?",
+      "options": [
+        "Kemiklerin görevini ortadan kaldırmak",
+        "Kasları hareketsiz bırakmak",
+        "Destek ve hareket sisteminin sağlığını korumaya yardımcı olmak",
+        "Eklemleri gereksiz yere zorlamak"
+      ],
+      "answer": 2,
+      "explanation": "Bu soruda ölçülen kazanım: Dengeli beslenme, hareket ve doğru duruş kemik-kas-eklem sağlığını destekler."
+    },
+    {
+      "id": 25,
+      "code": "FB.5.3",
+      "topic": "Hücre modeli değerlendirme",
+      "scenario": "Yeni uygulama durumu: Bir öğrenci hayvan hücresini çizerken hücre duvarı ekliyor. Arkadaşı modelde hata olduğunu söylüyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Uygulama 10 · Model kontrolü",
+        "content": "Hayvan hücresi çiziminde hücre duvarı gösterilmiş."
+      },
+      "stem": "Arkadaşının uyarısı neden doğrudur?",
+      "options": [
+        "Bütün hücreler hücre duvarına sahiptir.",
+        "Temel hayvan hücresi modelinde hücre duvarı bulunmaz.",
+        "Hayvan hücresinde hücre zarı bulunmaz.",
+        "Hayvan hücresinde sitoplazma yoktur."
+      ],
+      "answer": 1,
+      "explanation": "Bu soruda ölçülen kazanım: Hayvan hücrelerinde hücre zarı, sitoplazma ve çekirdek bulunur; hücre duvarı temel hayvan hücresi yapısında yer almaz."
+    },
+    {
+      "id": 26,
+      "code": "FB.5.3",
+      "topic": "Hücre yapıları",
+      "scenario": "Yeni uygulama durumu: Mikroskopta incelenen bir bitki hücresinde hücre zarının dışında dayanıklı bir yapı, hücre içinde de çekirdek görülüyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Uygulama 11 · Hücre gözlemi",
+        "content": "Hücre zarı dışında destekleyici tabaka"
+      },
+      "stem": "Hücreye destek ve dayanıklılık sağlayan yapı hangisidir?",
+      "options": [
+        "Sitoplazma",
+        "Çekirdek",
+        "Hücre duvarı",
+        "Koful"
+      ],
+      "answer": 2,
+      "explanation": "Bu soruda ölçülen kazanım: Bitki hücresinde hücre zarının dışında bulunan hücre duvarı hücreye destek ve dayanıklılık sağlar."
+    },
+    {
+      "id": 27,
+      "code": "FB.5.3",
+      "topic": "Bitki-hayvan hücresi",
+      "scenario": "Yeni uygulama durumu: İki hücre modelinden K modelinde hücre duvarı ve kloroplast; L modelinde ise bu yapılar gösterilmemiştir.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Uygulama 12 · Model karşılaştırması",
+        "content": "K: hücre duvarı + kloroplast · L: bu yapılar yok"
+      },
+      "stem": "Buna göre hangi yorum doğrudur?",
+      "options": [
+        "K bitki, L hayvan hücresi olabilir.",
+        "K hayvan, L bitki hücresi olmak zorundadır.",
+        "Her iki hücre de kesinlikle bakteridir.",
+        "Hayvan hücresinde hücre zarı bulunmaz."
+      ],
+      "answer": 0,
+      "explanation": "Bu soruda ölçülen kazanım: Kloroplast ve hücre duvarı, temel hücre modellerinde bitki hücresini ayırt etmeye yardımcı olur."
+    },
+    {
+      "id": 28,
+      "code": "FB.5.3",
+      "topic": "Hücreden organizmaya",
+      "scenario": "Yeni uygulama durumu: Bir kasın yapısında benzer görev yapan hücreler bir araya gelerek kas dokusunu oluşturur. Kas dokusu başka dokularla birlikte çalışır.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Uygulama 13 · Yapı basamakları",
+        "content": "Hücre → Doku → ? → Sistem → Organizma"
+      },
+      "stem": "Boş bırakılan basamak hangisidir?",
+      "options": [
+        "Atom",
+        "Organ",
+        "Popülasyon",
+        "Ekosistem"
+      ],
+      "answer": 1,
+      "explanation": "Bu soruda ölçülen kazanım: Benzer hücreler dokuları, farklı dokular organları, organlar sistemleri oluşturur."
+    },
+    {
+      "id": 29,
+      "code": "FB.5.3",
+      "topic": "İskelet ve koruma",
+      "scenario": "Yeni uygulama durumu: Bir öğrenci, kafatasının beyni çevrelediğini ve göğüs kafesinin bazı iç organları koruduğunu model üzerinde gösteriyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Uygulama 14 · İskelet modeli",
+        "content": "Kafatası ve göğüs kafesi"
+      },
+      "stem": "Bu örnek iskeletin hangi görevini vurgular?",
+      "options": [
+        "Besinleri sindirmesini",
+        "Kanı pompalamasını",
+        "Vücudu korumasını",
+        "Oksijen üretmesini"
+      ],
+      "answer": 2,
+      "explanation": "Bu soruda ölçülen kazanım: Kafatası beyni, göğüs kafesi ise kalp ve akciğerleri korumaya yardımcı olur."
+    },
+    {
+      "id": 30,
+      "code": "FB.5.3",
+      "topic": "Eklem ve hareket",
+      "scenario": "Yeni uygulama durumu: Bir öğrenci kolunu dirsekten büküp açıyor. Hareket sırasında üst kol ve ön kol kemiklerinin birleştiği bölgede hareket gerçekleşiyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Uygulama 15 · Kol modeli",
+        "content": "Üst kol kemiği — dirsek — ön kol kemikleri"
+      },
+      "stem": "Kemiklerin birleştiği ve hareketi mümkün kılan yapı hangisidir?",
+      "options": [
+        "Eklem",
+        "Kemik iliği",
+        "Deri",
+        "Akciğer"
+      ],
+      "answer": 0,
+      "explanation": "Bu soruda ölçülen kazanım: Eklem, kemiklerin birleştiği ve hareketi mümkün kılan bağlantı bölgesidir."
     }
   ]
 }
