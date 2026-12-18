@@ -1,0 +1,376 @@
+{
+  "id": "5-sinif-unite-3-canlilarin-yapisina-yolculuk-zor-deneme",
+  "slug": "5-sinif-unite-3-canlilarin-yapisina-yolculuk-zor-deneme",
+  "title": "5. Sınıf 3. Ünite Canlıların Yapısına Yolculuk Zor Test",
+  "description": "5. sınıf Fen Bilimleri 3. ünite Canlıların Yapısına Yolculuk: hücre, hücreden organizmaya, kemik, eklem ve kas konularında 20 zor seviye yeni nesil soru (öncüllü, karşılaştırma ve yorumlama).",
+  "classLevel": 5,
+  "durationMin": 40,
+  "units": [
+    "Hücre",
+    "Hücreden Organizmaya",
+    "Destek ve Hareket Sistemi"
+  ],
+  "source": "Fen ve Bilim Kulübü özgün çalışması; MEB Maarif Modeli 5. sınıf 3. ünite öğrenme çıktıları esas alınmıştır.",
+  "questions": [
+    {
+      "no": 1,
+      "unit": "Hücre",
+      "outcome": "5. Sınıf 3. Ünite",
+      "skill": "Bitki hücresini ayırt etme",
+      "scenario": "Bir öğrenci mikroskopta incelediği hücrede hücre zarı, sitoplazma ve çekirdeği gözlemliyor. Hücrenin bitki hücresi olduğunu düşündüren ek bir yapı arıyor.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Aşağıdakilerden hangisini görmesi bu düşüncesini en güçlü biçimde destekler?",
+      "options": [
+        "Hücre zarı",
+        "Sitoplazma",
+        "Hücre duvarı ve kloroplast",
+        "Çekirdek"
+      ],
+      "answer": 2,
+      "explanation": "Hücre zarı, sitoplazma ve çekirdek her iki hücrede de vardır. Hücre duvarı ve kloroplast bitki hücresine özgüdür."
+    },
+    {
+      "no": 2,
+      "unit": "Hücre",
+      "outcome": "5. Sınıf 3. Ünite",
+      "skill": "Bitki ve hayvan hücresi öncülleri",
+      "scenario": "Bitki ve hayvan hücreleriyle ilgili aşağıdaki ifadeleri inceleyiniz.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "I. Her ikisinde de hücre zarı bulunur.\nII. Her ikisinde de sitoplazma bulunur.\nIII. Her ikisinde de hücre duvarı bulunur.\nBu ifadelerden hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "I ve II",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "answer": 1,
+      "explanation": "Hücre zarı ve sitoplazma iki hücrede de vardır. Hücre duvarı yalnızca bitki hücresinde bulunur."
+    },
+    {
+      "no": 3,
+      "unit": "Hücre",
+      "outcome": "5. Sınıf 3. Ünite",
+      "skill": "Hücre modeli benzetmesi",
+      "scenario": "Bir hücre modelinde çekirdek yönetim merkezine, hücre zarı güvenlik kapısına benzetilmiştir.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Bu benzetmelerin ortak amacı aşağıdakilerden hangisidir?",
+      "options": [
+        "Hücre kısımlarının görevlerini günlük yaşam örnekleriyle açıklamak",
+        "Hücrenin canlı olmadığını göstermek",
+        "Bitki hücresinde çekirdek bulunmadığını anlatmak",
+        "Hücre zarının hücreyi yönettiğini kanıtlamak"
+      ],
+      "answer": 0,
+      "explanation": "Benzetmeler (analojiler) hücre kısımlarının görevlerini tanıdık örneklerle anlamayı kolaylaştırır."
+    },
+    {
+      "no": 4,
+      "unit": "Hücre",
+      "outcome": "5. Sınıf 3. Ünite",
+      "skill": "Bitki hücresine özgü yapı",
+      "scenario": "Bitki ve hayvan hücreleri karşılaştırılıyor.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Aşağıdaki özelliklerden hangisi bitki hücresini hayvan hücresinden ayırt etmede kullanılabilir?",
+      "options": [
+        "Sitoplazma bulundurması",
+        "Hücre zarı bulundurması",
+        "Çekirdek bulundurması",
+        "Kloroplast bulundurması"
+      ],
+      "answer": 3,
+      "explanation": "Kloroplast bitki hücresinde bulunur, hayvan hücresinde bulunmaz."
+    },
+    {
+      "no": 5,
+      "unit": "Hücreden Organizmaya",
+      "outcome": "5. Sınıf 3. Ünite",
+      "skill": "Basamakları tamamlama",
+      "scenario": "Bir araştırmacı, hücreden organizmaya doğru sıralamayı oluşturuyor.\nHücre → … → Organ → … → Organizma",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Boş bırakılan basamaklar hangi seçenekte doğru tamamlanır?",
+      "options": [
+        "Sistem – Doku",
+        "Doku – Sistem",
+        "Organ – Doku",
+        "Organizma – Sistem"
+      ],
+      "answer": 1,
+      "explanation": "Doğru sıra: hücre → doku → organ → sistem → organizma."
+    },
+    {
+      "no": 6,
+      "unit": "Hücreden Organizmaya",
+      "outcome": "5. Sınıf 3. Ünite",
+      "skill": "Dokulardan oluşan yapı",
+      "scenario": "İnsan vücudunda benzer görevi yapan hücreler bir araya gelerek dokuları oluşturur.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Dokuların bir araya gelmesiyle oluşan yapı hangisidir?",
+      "options": [
+        "Organ",
+        "Organizma",
+        "Hücre",
+        "Sistem"
+      ],
+      "answer": 0,
+      "explanation": "Dokular bir araya gelerek organları oluşturur."
+    },
+    {
+      "no": 7,
+      "unit": "Hücreden Organizmaya",
+      "outcome": "5. Sınıf 3. Ünite",
+      "skill": "Doğru örnekleme",
+      "scenario": "Hücre–doku–organ–sistem–organizma sıralaması örneklendiriliyor.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Aşağıdaki örneklerden hangisi bu sıralamaya uygun bir örnekleme içerir?",
+      "options": [
+        "Kas hücresi – kas dokusu – kalp – dolaşım sistemi – insan",
+        "Kalp – kas hücresi – insan – doku – dolaşım sistemi",
+        "İnsan – dolaşım sistemi – kalp – doku – hücre",
+        "Kas dokusu – hücre – dolaşım sistemi – kalp – insan"
+      ],
+      "answer": 0,
+      "explanation": "Küçükten büyüğe doğru sıra: kas hücresi, kas dokusu, kalp (organ), dolaşım sistemi, insan (organizma)."
+    },
+    {
+      "no": 8,
+      "unit": "Hücreden Organizmaya",
+      "outcome": "5. Sınıf 3. Ünite",
+      "skill": "Sınıflandırma gerekçesi",
+      "scenario": "Bir öğrenci kalbi, mideyi ve akciğeri aynı grupta toplamıştır.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Bu sınıflandırmayı hangi gerekçeyle yapmış olabilir?",
+      "options": [
+        "Hepsinin hücre olması",
+        "Hepsinin organ olması",
+        "Hepsinin sistem olması",
+        "Hepsinin kemik olması"
+      ],
+      "answer": 1,
+      "explanation": "Kalp, mide ve akciğer birer organdır."
+    },
+    {
+      "no": 9,
+      "unit": "Destek ve Hareket Sistemi",
+      "outcome": "5. Sınıf 3. Ünite",
+      "skill": "Destek ve hareket sistemi öncülleri",
+      "scenario": "Destek ve hareket sistemiyle ilgili aşağıdaki ifadeleri inceleyiniz.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "I. İskelet; kemik, eklem ve kıkırdak yapılardan oluşur.\nII. Kaslar hareketin gerçekleşmesine katkı sağlar.\nIII. İskelet vücuda şekil ve destek verir.\nBu ifadelerden hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "I ve II",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "answer": 3,
+      "explanation": "Üç ifade de doğrudur."
+    },
+    {
+      "no": 10,
+      "unit": "Destek ve Hareket Sistemi",
+      "outcome": "5. Sınıf 3. Ünite",
+      "skill": "Kemik çeşitleri: yassı",
+      "scenario": "Bir öğrenci kemikleri şekillerine göre sınıflandırıyor.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Kafatası, kaburga ve göğüs kemiği gibi kemikler hangi grupta değerlendirilir?",
+      "options": [
+        "Uzun kemik",
+        "Kısa kemik",
+        "Yassı kemik",
+        "Düzensiz kemik"
+      ],
+      "answer": 2,
+      "explanation": "Kafatası, kaburga ve göğüs kemiği yassı kemiklerdir."
+    },
+    {
+      "no": 11,
+      "unit": "Destek ve Hareket Sistemi",
+      "outcome": "5. Sınıf 3. Ünite",
+      "skill": "Kemik çeşitleri: uzun",
+      "scenario": "Kol ve bacaklarda bulunan kemikler inceleniyor.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Uzunluğu genişliğinden fazla olan bu kemikler genel olarak hangi kemik çeşidine örnektir?",
+      "options": [
+        "Uzun kemik",
+        "Kısa kemik",
+        "Yassı kemik",
+        "Kıkırdak"
+      ],
+      "answer": 0,
+      "explanation": "Kol ve bacak kemikleri uzun kemiklerdir."
+    },
+    {
+      "no": 12,
+      "unit": "Destek ve Hareket Sistemi",
+      "outcome": "5. Sınıf 3. Ünite",
+      "skill": "Kemik çeşitleri: kısa",
+      "scenario": "El bileği ve ayak bileğindeki kemikler inceleniyor.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Bu kemikler hangi gruba örnek verilebilir?",
+      "options": [
+        "Uzun kemik",
+        "Kısa kemik",
+        "Yassı kemik",
+        "Kas"
+      ],
+      "answer": 1,
+      "explanation": "El bileği ve ayak bileği kemikleri kısa kemiklerdir."
+    },
+    {
+      "no": 13,
+      "unit": "Destek ve Hareket Sistemi",
+      "outcome": "5. Sınıf 3. Ünite",
+      "skill": "Eklem eşleştirme",
+      "scenario": "Bazı eklemler ve hareket yetenekleri eşleştiriliyor.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Aşağıdaki eşleştirmelerden hangisi doğrudur?",
+      "options": [
+        "Omuz – oynamaz eklem",
+        "Kafatası kemikleri – oynar eklem",
+        "Dirsek – oynar eklem",
+        "Omurlar arası – oynar eklem"
+      ],
+      "answer": 2,
+      "explanation": "Dirsek oynar eklemdir. Omuz oynar, kafatası oynamaz, omurlar arası yarı oynar eklemdir."
+    },
+    {
+      "no": 14,
+      "unit": "Destek ve Hareket Sistemi",
+      "outcome": "5. Sınıf 3. Ünite",
+      "skill": "Kafatası eklemleri",
+      "scenario": "Kafatası kemikleri arasındaki eklemler inceleniyor.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Bu eklemler hareket yeteneği bakımından hangi gruptadır?",
+      "options": [
+        "Oynar",
+        "Yarı oynar",
+        "Oynamaz",
+        "Hepsi aynı hareketliliğe sahiptir"
+      ],
+      "answer": 2,
+      "explanation": "Kafatası kemikleri arasındaki eklemler oynamaz eklemdir."
+    },
+    {
+      "no": 15,
+      "unit": "Destek ve Hareket Sistemi",
+      "outcome": "5. Sınıf 3. Ünite",
+      "skill": "Omurlar arası eklem",
+      "scenario": "Omurlar arasında bulunan eklemler inceleniyor.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Bu eklemler hareket yeteneği bakımından nasıl sınıflandırılır?",
+      "options": [
+        "Oynar",
+        "Yarı oynar",
+        "Oynamaz",
+        "Eklem değildir"
+      ],
+      "answer": 1,
+      "explanation": "Omurlar arası eklemler yarı oynar eklemdir."
+    },
+    {
+      "no": 16,
+      "unit": "Destek ve Hareket Sistemi",
+      "outcome": "5. Sınıf 3. Ünite",
+      "skill": "Kas çeşitleri öncülleri",
+      "scenario": "Kas çeşitleriyle ilgili aşağıdaki ifadeleri inceleyiniz.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "I. İskelet kasları kemiklere bağlıdır.\nII. Kalp kası kalbin yapısında bulunur.\nIII. Düz kaslar iç organların yapısında bulunabilir.\nBu ifadelerden hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "I ve II",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "answer": 3,
+      "explanation": "Üç ifade de doğrudur."
+    },
+    {
+      "no": 17,
+      "unit": "Destek ve Hareket Sistemi",
+      "outcome": "5. Sınıf 3. Ünite",
+      "skill": "Kolu büküp açma",
+      "scenario": "Bir öğrenci, kolunu büküp açarken kasların birlikte çalıştığını gözlemliyor.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Bu olay aşağıdaki sistemlerden hangisinin görev aldığını gösterir?",
+      "options": [
+        "Sindirim sistemi",
+        "Destek ve hareket sistemi",
+        "Boşaltım sistemi",
+        "Dolaşım sistemi"
+      ],
+      "answer": 1,
+      "explanation": "Kemik, eklem ve kasların birlikte çalışması destek ve hareket sistemine aittir."
+    },
+    {
+      "no": 18,
+      "unit": "Destek ve Hareket Sistemi",
+      "outcome": "5. Sınıf 3. Ünite",
+      "skill": "Sağlığı koruma öncülleri",
+      "scenario": "Destek ve hareket sisteminin sağlığını korumak isteyen bir öğrenci için aşağıdaki davranışlar inceleniyor.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "I. Dengeli beslenmek.\nII. Düzenli ve yaşına uygun fiziksel etkinlik yapmak.\nIII. Ağır çantayı sürekli tek omuzda taşımak.\nBu davranışlardan hangilerini benimsemesi uygundur?",
+      "options": [
+        "Yalnız I",
+        "I ve II",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "answer": 1,
+      "explanation": "Dengeli beslenme ve düzenli etkinlik sağlığı korur. Ağır çantayı sürekli tek omuzda taşımak omurgaya zarar verebilir."
+    },
+    {
+      "no": 19,
+      "unit": "Destek ve Hareket Sistemi",
+      "outcome": "5. Sınıf 3. Ünite",
+      "skill": "Çanta hazırlama",
+      "scenario": "Bir öğrenci okul çantasını hazırlarken gereksiz kitapları çıkarıyor ve çantayı iki omzuna dengeli biçimde takıyor.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Bu davranışın temel amacı nedir?",
+      "options": [
+        "Destek ve hareket sistemine binen yükü uygun biçimde dağıtmak",
+        "Kemiklerin uzamasını durdurmak",
+        "Eklemlerin hareketini tamamen engellemek",
+        "Kasların çalışmasını durdurmak"
+      ],
+      "answer": 0,
+      "explanation": "Çantayı hafifletmek ve dengeli taşımak, iskelete binen yükü dağıtır."
+    },
+    {
+      "no": 20,
+      "unit": "Destek ve Hareket Sistemi",
+      "outcome": "5. Sınıf 3. Ünite",
+      "skill": "Poster bilgisi",
+      "scenario": "Bir sınıf projesinde öğrenciler kemik, eklem ve kasları tanıtan bir poster hazırlıyor.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Poster için aşağıdaki bilgilerden hangisi bilimsel olarak doğrudur?",
+      "options": [
+        "İskelet yalnızca kaslardan oluşur.",
+        "Kemikler vücudu destekler; eklemler kemikler arasında bağlantı kurar; kaslar harekete katkı sağlar.",
+        "Tüm eklemler aynı miktarda hareket eder.",
+        "Kıkırdak yalnızca kasların içinde bulunur."
+      ],
+      "answer": 1,
+      "explanation": "Kemikler destek, eklemler bağlantı, kaslar hareket sağlar."
+    }
+  ]
+}
