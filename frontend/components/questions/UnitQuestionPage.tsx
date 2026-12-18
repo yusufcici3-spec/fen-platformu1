@@ -1,7 +1,7 @@
 "use client";
 import { recordAnswers } from "@/lib/recordAnswers";
 import Link from "next/link";
-import { useMemo, useState } from "react";
+import { useState } from "react";
 import bank1 from "@/content/konu-sorulari/5-sinif-1-unite.json";
 import bank2 from "@/content/konu-sorulari/5-sinif-2-unite.json";
 import bank3 from "@/content/konu-sorulari/5-sinif-3-unite.json";
@@ -15,7 +15,7 @@ export default function UnitQuestionPage({unitSlug}:{unitSlug:string}){
  const [index,setIndex]=useState(0),[selected,setSelected]=useState<Record<number,number>>({}),[done,setDone]=useState(false);
  if(!bank)return <main className="p-10">Soru seti bulunamadı.</main>;
  const questions=bank.questions, q=questions[index], total=questions.length;
- const counts=useMemo(()=>({correct:questions.filter((item,i)=>selected[i]===item.answer).length,wrong:questions.filter((item,i)=>selected[i]!==undefined&&selected[i]!==item.answer).length,blank:questions.filter((_,i)=>selected[i]===undefined).length}),[questions,selected]);
+ const counts={correct:questions.filter((item,i)=>selected[i]===item.answer).length,wrong:questions.filter((item,i)=>selected[i]!==undefined&&selected[i]!==item.answer).length,blank:questions.filter((_,i)=>selected[i]===undefined).length};
  const choose=(i:number)=>setSelected(a=>({...a,[index]:i}));
  const move=(n:number)=>setIndex(v=>Math.max(0,Math.min(total-1,v+n)));
  const finish=()=>{setDone(true);const answered=questions.map((item,i)=>selected[i]===undefined?null:{question:`${item.scenario}\n${item.stem}`,options:item.options,selected:selected[i],answer:item.answer}).filter(Boolean);if(answered.length)recordAnswers(`5. Sınıf: ${bank.title}`,answered as any)};
