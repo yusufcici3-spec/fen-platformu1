@@ -3,608 +3,8 @@
   "unit": 2,
   "title": "Kuvveti Tanıyalım",
   "slug": "kuvveti-taniyalim",
-  "description": "Maarif Modeli öğrenme çıktılarıyla uyumlu 40 senaryo temelli soru.",
+  "description": "15 senaryo temelli, kazanım odaklı soru. Sorular bilimsel doğruluk, seçenek kalitesi ve açıklama bakımından gözden geçirilmiştir.",
   "questions": [
-    {
-      "id": 1,
-      "code": "FB.5.2",
-      "topic": "Kuvvetin etkileri",
-      "scenario": "Okulun fen kulübü bir bilgilendirme panosu hazırlıyor. Öğrenciler, gözlem ve kaynaklardan topladıkları bilgileri karşılaştırıyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Kuvvetin etkileri",
-        "content": "Kuvvet cisimlerin hareketini, hızını, yönünü veya şeklini değiştirebilir."
-      },
-      "stem": "Bu bilgiyi dikkate alan öğrencinin hangi sonuca ulaşması gerekir?",
-      "options": [
-        "Renk",
-        "Kuvvet bir cismin hareket durumunu veya şeklini değiştirebilir",
-        "koku",
-        "sıcaklık"
-      ],
-      "answer": 1,
-      "explanation": "Kuvvet cisimlerin hareketini, hızını, yönünü veya şeklini değiştirebilir."
-    },
-    {
-      "id": 2,
-      "code": "FB.5.2",
-      "topic": "Kuvvetin ölçülmesi",
-      "scenario": "Bilim merkezindeki etkinlikte öğrenciler bir model üzerinde ölçüm yapıp sonuçlarını not ediyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Kuvvetin ölçülmesi",
-        "content": "Kuvvet dinamometre ile ölçülür."
-      },
-      "stem": "Verilen durumu en doğru açıklayan seçenek hangisidir?",
-      "options": [
-        "Kuvveti ölçmek için dinamometre kullanılır",
-        "Terazi",
-        "cetvel",
-        "termometre"
-      ],
-      "answer": 0,
-      "explanation": "Kuvvet dinamometre ile ölçülür."
-    },
-    {
-      "id": 3,
-      "code": "FB.5.2",
-      "topic": "Newton birimi",
-      "scenario": "Bir öğrenci günlük yaşamdan bir örnek veriyor; sınıf arkadaşları bu örneği fen bilgisiyle açıklıyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Newton birimi",
-        "content": "Kuvvetin birimi Newton’dır ve N ile gösterilir."
-      },
-      "stem": "Öğrencilerin raporuna yazması gereken bilimsel ifade hangisidir?",
-      "options": [
-        "kg",
-        "°C",
-        "N",
-        "Kuvvetin SI birimi Newton olup N harfiyle gösterilir"
-      ],
-      "answer": 3,
-      "explanation": "Kuvvetin birimi Newton’dır ve N ile gösterilir."
-    },
-    {
-      "id": 4,
-      "code": "FB.5.2",
-      "topic": "Dinamometrenin çalışma ilkesi",
-      "scenario": "Okulun fen kulübü bir bilgilendirme panosu hazırlıyor. Öğrenciler, gözlem ve kaynaklardan topladıkları bilgileri karşılaştırıyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Dinamometrenin çalışma ilkesi",
-        "content": "Dinamometrede yay uzaması uygulanan kuvvetle ilişkilidir."
-      },
-      "stem": "Bu bilgiyi dikkate alan öğrencinin hangi sonuca ulaşması gerekir?",
-      "options": [
-        "uzama artar",
-        "renk değişir",
-        "Dinamometrede kuvvet arttıkça uygun sınırlar içinde yay uzaması artar",
-        "kütle yok olur"
-      ],
-      "answer": 2,
-      "explanation": "Dinamometrede yay uzaması uygulanan kuvvetle ilişkilidir."
-    },
-    {
-      "id": 5,
-      "code": "FB.5.2",
-      "topic": "Ölçüm aralığı",
-      "scenario": "Bilim merkezindeki etkinlikte öğrenciler bir model üzerinde ölçüm yapıp sonuçlarını not ediyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Ölçüm aralığı",
-        "content": "Dinamometrenin ölçüm aralığı aşılırsa doğru ölçüm yapılamaz ve yay zarar görebilir."
-      },
-      "stem": "Verilen durumu en doğru açıklayan seçenek hangisidir?",
-      "options": [
-        "kapasite artar",
-        "Bir dinamometre kapasitesinden büyük kuvvetle zorlanmamalıdır",
-        "zarar görebilir",
-        "kütle azalır"
-      ],
-      "answer": 1,
-      "explanation": "Dinamometrenin ölçüm aralığı aşılırsa doğru ölçüm yapılamaz ve yay zarar görebilir."
-    },
-    {
-      "id": 6,
-      "code": "FB.5.2",
-      "topic": "Kütle",
-      "scenario": "Bir öğrenci günlük yaşamdan bir örnek veriyor; sınıf arkadaşları bu örneği fen bilgisiyle açıklıyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Kütle",
-        "content": "Kütle madde miktarıdır ve eşit kollu teraziyle ölçülür."
-      },
-      "stem": "Öğrencilerin raporuna yazması gereken bilimsel ifade hangisidir?",
-      "options": [
-        "Kütle madde miktarını belirtir ve teraziyle ölçülür",
-        "kuvvet",
-        "sıcaklık",
-        "hacim"
-      ],
-      "answer": 0,
-      "explanation": "Kütle madde miktarıdır ve eşit kollu teraziyle ölçülür."
-    },
-    {
-      "id": 7,
-      "code": "FB.5.2",
-      "topic": "Ağırlık",
-      "scenario": "Okulun fen kulübü bir bilgilendirme panosu hazırlıyor. Öğrenciler, gözlem ve kaynaklardan topladıkları bilgileri karşılaştırıyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Ağırlık",
-        "content": "Ağırlık yer çekiminin cisme uyguladığı kuvvettir ve dinamometreyle ölçülür."
-      },
-      "stem": "Bu bilgiyi dikkate alan öğrencinin hangi sonuca ulaşması gerekir?",
-      "options": [
-        "Kütle",
-        "hacim",
-        "uzunluk",
-        "Ağırlık bir kuvvettir; dinamometreyle ölçülür ve Newton ile ifade edilir"
-      ],
-      "answer": 3,
-      "explanation": "Ağırlık yer çekiminin cisme uyguladığı kuvvettir ve dinamometreyle ölçülür."
-    },
-    {
-      "id": 8,
-      "code": "FB.5.2",
-      "topic": "Kütle-ağırlık karşılaştırması",
-      "scenario": "Bilim merkezindeki etkinlikte öğrenciler bir model üzerinde ölçüm yapıp sonuçlarını not ediyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Kütle-ağırlık karşılaştırması",
-        "content": "Kütle konuma göre değişmez; ağırlık yer çekimine göre değişebilir."
-      },
-      "stem": "Verilen durumu en doğru açıklayan seçenek hangisidir?",
-      "options": [
-        "kütle sabit",
-        "ağırlık sabit",
-        "Aynı cismin kütlesi farklı gök cisimlerinde aynı kalırken ağırlığı değişebilir",
-        "ikisi sıfır"
-      ],
-      "answer": 2,
-      "explanation": "Kütle konuma göre değişmez; ağırlık yer çekimine göre değişebilir."
-    },
-    {
-      "id": 9,
-      "code": "FB.5.2",
-      "topic": "Sürtünmenin yönü",
-      "scenario": "Bir öğrenci günlük yaşamdan bir örnek veriyor; sınıf arkadaşları bu örneği fen bilgisiyle açıklıyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Sürtünmenin yönü",
-        "content": "Sürtünme kuvveti hareket yönüne zıt yönde etki eder."
-      },
-      "stem": "Öğrencilerin raporuna yazması gereken bilimsel ifade hangisidir?",
-      "options": [
-        "zıt",
-        "Sürtünme kuvveti temas eden yüzeyler arasındaki harekete karşı koyar",
-        "daima yukarı",
-        "daima aşağı"
-      ],
-      "answer": 1,
-      "explanation": "Sürtünme kuvveti hareket yönüne zıt yönde etki eder."
-    },
-    {
-      "id": 10,
-      "code": "FB.5.2",
-      "topic": "Yüzey ve sürtünme",
-      "scenario": "Okulun fen kulübü bir bilgilendirme panosu hazırlıyor. Öğrenciler, gözlem ve kaynaklardan topladıkları bilgileri karşılaştırıyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Yüzey ve sürtünme",
-        "content": "Pürüzlü yüzeylerde sürtünme genellikle daha fazladır."
-      },
-      "stem": "Bu bilgiyi dikkate alan öğrencinin hangi sonuca ulaşması gerekir?",
-      "options": [
-        "Pürüzlü yüzeylerde sürtünme genellikle düzgün yüzeylere göre daha büyüktür",
-        "daha fazla",
-        "sıfır",
-        "değişmez"
-      ],
-      "answer": 0,
-      "explanation": "Pürüzlü yüzeylerde sürtünme genellikle daha fazladır."
-    },
-    {
-      "id": 11,
-      "code": "FB.5.2",
-      "topic": "Kuvvetin etkileri",
-      "scenario": "Sınıfta kurulan istasyonda öğrenciler farklı durumları karşılaştırıp ortak sonucu belirliyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Kuvvetin etkileri",
-        "content": "Kuvvet cisimlerin hareketini, hızını, yönünü veya şeklini değiştirebilir."
-      },
-      "stem": "Verilen durumu en doğru açıklayan seçenek hangisidir?",
-      "options": [
-        "Renk",
-        "koku",
-        "sıcaklık",
-        "Kuvvet bir cismin hareket durumunu veya şeklini değiştirebilir"
-      ],
-      "answer": 3,
-      "explanation": "Kuvvet cisimlerin hareketini, hızını, yönünü veya şeklini değiştirebilir."
-    },
-    {
-      "id": 12,
-      "code": "FB.5.2",
-      "topic": "Kuvvetin ölçülmesi",
-      "scenario": "Okul sergisinde ziyaretçiler bir düzenek inceliyor ve öğrencilerden bilimsel çıkarım yapmaları isteniyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Kuvvetin ölçülmesi",
-        "content": "Kuvvet dinamometre ile ölçülür."
-      },
-      "stem": "Öğrencilerin raporuna yazması gereken bilimsel ifade hangisidir?",
-      "options": [
-        "Terazi",
-        "cetvel",
-        "Kuvveti ölçmek için dinamometre kullanılır",
-        "termometre"
-      ],
-      "answer": 2,
-      "explanation": "Kuvvet dinamometre ile ölçülür."
-    },
-    {
-      "id": 13,
-      "code": "FB.5.2",
-      "topic": "Newton birimi",
-      "scenario": "Bir grup öğrenci proje raporunda bu kavramı yanlış yorumluyor. Öğretmenleri, kanıta dayanarak doğru açıklamayı bulmalarını istiyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Newton birimi",
-        "content": "Kuvvetin birimi Newton’dır ve N ile gösterilir."
-      },
-      "stem": "Bu bilgiyi dikkate alan öğrencinin hangi sonuca ulaşması gerekir?",
-      "options": [
-        "kg",
-        "Kuvvetin SI birimi Newton olup N harfiyle gösterilir",
-        "°C",
-        "N"
-      ],
-      "answer": 1,
-      "explanation": "Kuvvetin birimi Newton’dır ve N ile gösterilir."
-    },
-    {
-      "id": 14,
-      "code": "FB.5.2",
-      "topic": "Dinamometrenin çalışma ilkesi",
-      "scenario": "Sınıfta kurulan istasyonda öğrenciler farklı durumları karşılaştırıp ortak sonucu belirliyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Dinamometrenin çalışma ilkesi",
-        "content": "Dinamometrede yay uzaması uygulanan kuvvetle ilişkilidir."
-      },
-      "stem": "Verilen durumu en doğru açıklayan seçenek hangisidir?",
-      "options": [
-        "Dinamometrede kuvvet arttıkça uygun sınırlar içinde yay uzaması artar",
-        "uzama artar",
-        "renk değişir",
-        "kütle yok olur"
-      ],
-      "answer": 0,
-      "explanation": "Dinamometrede yay uzaması uygulanan kuvvetle ilişkilidir."
-    },
-    {
-      "id": 15,
-      "code": "FB.5.2",
-      "topic": "Ölçüm aralığı",
-      "scenario": "Okul sergisinde ziyaretçiler bir düzenek inceliyor ve öğrencilerden bilimsel çıkarım yapmaları isteniyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Ölçüm aralığı",
-        "content": "Dinamometrenin ölçüm aralığı aşılırsa doğru ölçüm yapılamaz ve yay zarar görebilir."
-      },
-      "stem": "Öğrencilerin raporuna yazması gereken bilimsel ifade hangisidir?",
-      "options": [
-        "kapasite artar",
-        "zarar görebilir",
-        "kütle azalır",
-        "Bir dinamometre kapasitesinden büyük kuvvetle zorlanmamalıdır"
-      ],
-      "answer": 3,
-      "explanation": "Dinamometrenin ölçüm aralığı aşılırsa doğru ölçüm yapılamaz ve yay zarar görebilir."
-    },
-    {
-      "id": 16,
-      "code": "FB.5.2",
-      "topic": "Kütle",
-      "scenario": "Bir grup öğrenci proje raporunda bu kavramı yanlış yorumluyor. Öğretmenleri, kanıta dayanarak doğru açıklamayı bulmalarını istiyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Kütle",
-        "content": "Kütle madde miktarıdır ve eşit kollu teraziyle ölçülür."
-      },
-      "stem": "Bu bilgiyi dikkate alan öğrencinin hangi sonuca ulaşması gerekir?",
-      "options": [
-        "kuvvet",
-        "sıcaklık",
-        "Kütle madde miktarını belirtir ve teraziyle ölçülür",
-        "hacim"
-      ],
-      "answer": 2,
-      "explanation": "Kütle madde miktarıdır ve eşit kollu teraziyle ölçülür."
-    },
-    {
-      "id": 17,
-      "code": "FB.5.2",
-      "topic": "Ağırlık",
-      "scenario": "Sınıfta kurulan istasyonda öğrenciler farklı durumları karşılaştırıp ortak sonucu belirliyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Ağırlık",
-        "content": "Ağırlık yer çekiminin cisme uyguladığı kuvvettir ve dinamometreyle ölçülür."
-      },
-      "stem": "Verilen durumu en doğru açıklayan seçenek hangisidir?",
-      "options": [
-        "Kütle",
-        "Ağırlık bir kuvvettir; dinamometreyle ölçülür ve Newton ile ifade edilir",
-        "hacim",
-        "uzunluk"
-      ],
-      "answer": 1,
-      "explanation": "Ağırlık yer çekiminin cisme uyguladığı kuvvettir ve dinamometreyle ölçülür."
-    },
-    {
-      "id": 18,
-      "code": "FB.5.2",
-      "topic": "Kütle-ağırlık karşılaştırması",
-      "scenario": "Okul sergisinde ziyaretçiler bir düzenek inceliyor ve öğrencilerden bilimsel çıkarım yapmaları isteniyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Kütle-ağırlık karşılaştırması",
-        "content": "Kütle konuma göre değişmez; ağırlık yer çekimine göre değişebilir."
-      },
-      "stem": "Öğrencilerin raporuna yazması gereken bilimsel ifade hangisidir?",
-      "options": [
-        "Aynı cismin kütlesi farklı gök cisimlerinde aynı kalırken ağırlığı değişebilir",
-        "kütle sabit",
-        "ağırlık sabit",
-        "ikisi sıfır"
-      ],
-      "answer": 0,
-      "explanation": "Kütle konuma göre değişmez; ağırlık yer çekimine göre değişebilir."
-    },
-    {
-      "id": 19,
-      "code": "FB.5.2",
-      "topic": "Sürtünmenin yönü",
-      "scenario": "Bir grup öğrenci proje raporunda bu kavramı yanlış yorumluyor. Öğretmenleri, kanıta dayanarak doğru açıklamayı bulmalarını istiyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Sürtünmenin yönü",
-        "content": "Sürtünme kuvveti hareket yönüne zıt yönde etki eder."
-      },
-      "stem": "Bu bilgiyi dikkate alan öğrencinin hangi sonuca ulaşması gerekir?",
-      "options": [
-        "zıt",
-        "daima yukarı",
-        "daima aşağı",
-        "Sürtünme kuvveti temas eden yüzeyler arasındaki harekete karşı koyar"
-      ],
-      "answer": 3,
-      "explanation": "Sürtünme kuvveti hareket yönüne zıt yönde etki eder."
-    },
-    {
-      "id": 20,
-      "code": "FB.5.2",
-      "topic": "Yüzey ve sürtünme",
-      "scenario": "Sınıfta kurulan istasyonda öğrenciler farklı durumları karşılaştırıp ortak sonucu belirliyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Yüzey ve sürtünme",
-        "content": "Pürüzlü yüzeylerde sürtünme genellikle daha fazladır."
-      },
-      "stem": "Verilen durumu en doğru açıklayan seçenek hangisidir?",
-      "options": [
-        "daha fazla",
-        "sıfır",
-        "Pürüzlü yüzeylerde sürtünme genellikle düzgün yüzeylere göre daha büyüktür",
-        "değişmez"
-      ],
-      "answer": 2,
-      "explanation": "Pürüzlü yüzeylerde sürtünme genellikle daha fazladır."
-    },
-    {
-      "id": 21,
-      "code": "FB.5.2",
-      "topic": "Kuvvetin etkileri",
-      "scenario": "Bir öğrenci evde karşılaştığı olayı sınıfta anlatıyor. Öğretmeni olayın bilimsel nedenini sorguluyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Kuvvetin etkileri",
-        "content": "Kuvvet cisimlerin hareketini, hızını, yönünü veya şeklini değiştirebilir."
-      },
-      "stem": "Öğrencilerin raporuna yazması gereken bilimsel ifade hangisidir?",
-      "options": [
-        "Renk",
-        "Kuvvet bir cismin hareket durumunu veya şeklini değiştirebilir",
-        "koku",
-        "sıcaklık"
-      ],
-      "answer": 1,
-      "explanation": "Kuvvet cisimlerin hareketini, hızını, yönünü veya şeklini değiştirebilir."
-    },
-    {
-      "id": 22,
-      "code": "FB.5.2",
-      "topic": "Kuvvetin ölçülmesi",
-      "scenario": "Bir belediye/okul etkinliğinde bu konuya ilişkin karar veriliyor. Öğrenciler doğru seçeneği gerekçelendirmeye çalışıyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Kuvvetin ölçülmesi",
-        "content": "Kuvvet dinamometre ile ölçülür."
-      },
-      "stem": "Bu bilgiyi dikkate alan öğrencinin hangi sonuca ulaşması gerekir?",
-      "options": [
-        "Kuvveti ölçmek için dinamometre kullanılır",
-        "Terazi",
-        "cetvel",
-        "termometre"
-      ],
-      "answer": 0,
-      "explanation": "Kuvvet dinamometre ile ölçülür."
-    },
-    {
-      "id": 23,
-      "code": "FB.5.2",
-      "topic": "Newton birimi",
-      "scenario": "Bir gözlem günlüğünde kaydedilen veriler sınıfta tartışılıyor. Öğrenciler hangi açıklamanın verilerle uyumlu olduğunu seçiyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Newton birimi",
-        "content": "Kuvvetin birimi Newton’dır ve N ile gösterilir."
-      },
-      "stem": "Verilen durumu en doğru açıklayan seçenek hangisidir?",
-      "options": [
-        "kg",
-        "°C",
-        "N",
-        "Kuvvetin SI birimi Newton olup N harfiyle gösterilir"
-      ],
-      "answer": 3,
-      "explanation": "Kuvvetin birimi Newton’dır ve N ile gösterilir."
-    },
-    {
-      "id": 24,
-      "code": "FB.5.2",
-      "topic": "Dinamometrenin çalışma ilkesi",
-      "scenario": "Bir öğrenci evde karşılaştığı olayı sınıfta anlatıyor. Öğretmeni olayın bilimsel nedenini sorguluyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Dinamometrenin çalışma ilkesi",
-        "content": "Dinamometrede yay uzaması uygulanan kuvvetle ilişkilidir."
-      },
-      "stem": "Öğrencilerin raporuna yazması gereken bilimsel ifade hangisidir?",
-      "options": [
-        "uzama artar",
-        "renk değişir",
-        "Dinamometrede kuvvet arttıkça uygun sınırlar içinde yay uzaması artar",
-        "kütle yok olur"
-      ],
-      "answer": 2,
-      "explanation": "Dinamometrede yay uzaması uygulanan kuvvetle ilişkilidir."
-    },
-    {
-      "id": 25,
-      "code": "FB.5.2",
-      "topic": "Ölçüm aralığı",
-      "scenario": "Bir belediye/okul etkinliğinde bu konuya ilişkin karar veriliyor. Öğrenciler doğru seçeneği gerekçelendirmeye çalışıyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Ölçüm aralığı",
-        "content": "Dinamometrenin ölçüm aralığı aşılırsa doğru ölçüm yapılamaz ve yay zarar görebilir."
-      },
-      "stem": "Bu bilgiyi dikkate alan öğrencinin hangi sonuca ulaşması gerekir?",
-      "options": [
-        "kapasite artar",
-        "Bir dinamometre kapasitesinden büyük kuvvetle zorlanmamalıdır",
-        "zarar görebilir",
-        "kütle azalır"
-      ],
-      "answer": 1,
-      "explanation": "Dinamometrenin ölçüm aralığı aşılırsa doğru ölçüm yapılamaz ve yay zarar görebilir."
-    },
-    {
-      "id": 26,
-      "code": "FB.5.2",
-      "topic": "Kütle",
-      "scenario": "Bir gözlem günlüğünde kaydedilen veriler sınıfta tartışılıyor. Öğrenciler hangi açıklamanın verilerle uyumlu olduğunu seçiyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Kütle",
-        "content": "Kütle madde miktarıdır ve eşit kollu teraziyle ölçülür."
-      },
-      "stem": "Verilen durumu en doğru açıklayan seçenek hangisidir?",
-      "options": [
-        "Kütle madde miktarını belirtir ve teraziyle ölçülür",
-        "kuvvet",
-        "sıcaklık",
-        "hacim"
-      ],
-      "answer": 0,
-      "explanation": "Kütle madde miktarıdır ve eşit kollu teraziyle ölçülür."
-    },
-    {
-      "id": 27,
-      "code": "FB.5.2",
-      "topic": "Ağırlık",
-      "scenario": "Bir öğrenci evde karşılaştığı olayı sınıfta anlatıyor. Öğretmeni olayın bilimsel nedenini sorguluyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Ağırlık",
-        "content": "Ağırlık yer çekiminin cisme uyguladığı kuvvettir ve dinamometreyle ölçülür."
-      },
-      "stem": "Öğrencilerin raporuna yazması gereken bilimsel ifade hangisidir?",
-      "options": [
-        "Kütle",
-        "hacim",
-        "uzunluk",
-        "Ağırlık bir kuvvettir; dinamometreyle ölçülür ve Newton ile ifade edilir"
-      ],
-      "answer": 3,
-      "explanation": "Ağırlık yer çekiminin cisme uyguladığı kuvvettir ve dinamometreyle ölçülür."
-    },
-    {
-      "id": 28,
-      "code": "FB.5.2",
-      "topic": "Kütle-ağırlık karşılaştırması",
-      "scenario": "Bir belediye/okul etkinliğinde bu konuya ilişkin karar veriliyor. Öğrenciler doğru seçeneği gerekçelendirmeye çalışıyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Kütle-ağırlık karşılaştırması",
-        "content": "Kütle konuma göre değişmez; ağırlık yer çekimine göre değişebilir."
-      },
-      "stem": "Bu bilgiyi dikkate alan öğrencinin hangi sonuca ulaşması gerekir?",
-      "options": [
-        "kütle sabit",
-        "ağırlık sabit",
-        "Aynı cismin kütlesi farklı gök cisimlerinde aynı kalırken ağırlığı değişebilir",
-        "ikisi sıfır"
-      ],
-      "answer": 2,
-      "explanation": "Kütle konuma göre değişmez; ağırlık yer çekimine göre değişebilir."
-    },
-    {
-      "id": 29,
-      "code": "FB.5.2",
-      "topic": "Sürtünmenin yönü",
-      "scenario": "Bir gözlem günlüğünde kaydedilen veriler sınıfta tartışılıyor. Öğrenciler hangi açıklamanın verilerle uyumlu olduğunu seçiyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Sürtünmenin yönü",
-        "content": "Sürtünme kuvveti hareket yönüne zıt yönde etki eder."
-      },
-      "stem": "Verilen durumu en doğru açıklayan seçenek hangisidir?",
-      "options": [
-        "zıt",
-        "Sürtünme kuvveti temas eden yüzeyler arasındaki harekete karşı koyar",
-        "daima yukarı",
-        "daima aşağı"
-      ],
-      "answer": 1,
-      "explanation": "Sürtünme kuvveti hareket yönüne zıt yönde etki eder."
-    },
-    {
-      "id": 30,
-      "code": "FB.5.2",
-      "topic": "Yüzey ve sürtünme",
-      "scenario": "Bir öğrenci evde karşılaştığı olayı sınıfta anlatıyor. Öğretmeni olayın bilimsel nedenini sorguluyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Yüzey ve sürtünme",
-        "content": "Pürüzlü yüzeylerde sürtünme genellikle daha fazladır."
-      },
-      "stem": "Öğrencilerin raporuna yazması gereken bilimsel ifade hangisidir?",
-      "options": [
-        "Pürüzlü yüzeylerde sürtünme genellikle düzgün yüzeylere göre daha büyüktür",
-        "daha fazla",
-        "sıfır",
-        "değişmez"
-      ],
-      "answer": 0,
-      "explanation": "Pürüzlü yüzeylerde sürtünme genellikle daha fazladır."
-    },
     {
       "id": 31,
       "code": "FB.5.2",
@@ -804,6 +204,106 @@
       ],
       "answer": 2,
       "explanation": "Diğer koşullar sabit tutulduğunda alınan yol farkının yüzeyden kaynaklanıp kaynaklanmadığı daha iyi değerlendirilir."
+    },
+    {
+      "id": 11,
+      "code": "FB.5.2",
+      "topic": "Dinamometre ölçümü",
+      "scenario": "Bir öğrenci, dinamometreye farklı cisimler asarak ölçüm yapıyor. İlk cisim 2 N, ikinci cisim 5 N gösteriyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Ölçüm tablosu",
+        "content": "A cismi: 2 N · B cismi: 5 N"
+      },
+      "stem": "Bu ölçümlerden hangisi kesin olarak söylenebilir?",
+      "options": [
+        "A cismine etki eden kuvvet daha büyüktür.",
+        "B cismine etki eden kuvvet A'nınkinden büyüktür.",
+        "B cisminin kütlesi kesinlikle 5 kg'dır.",
+        "Dinamometre sıcaklığı ölçmüştür."
+      ],
+      "answer": 1,
+      "explanation": "Newton kuvvet birimidir. 5 N, 2 N'dan büyük olduğu için B cismine etki eden kuvvet daha büyüktür."
+    },
+    {
+      "id": 12,
+      "code": "FB.5.2",
+      "topic": "Kuvvetin yönü",
+      "scenario": "Aynı oyuncak araba önce doğuya, sonra batıya doğru eşit büyüklükte kuvvetlerle çekiliyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Kuvvet gösterimi",
+        "content": "1. uygulama: 4 N doğu · 2. uygulama: 4 N batı"
+      },
+      "stem": "İki kuvvetin hangi özelliği farklıdır?",
+      "options": [
+        "Büyüklükleri",
+        "Birimi",
+        "Yönleri",
+        "Ölçüm aracı"
+      ],
+      "answer": 2,
+      "explanation": "Kuvvetler 4 N büyüklüğündedir; ancak zıt yönlerde uygulanmıştır."
+    },
+    {
+      "id": 13,
+      "code": "FB.5.2",
+      "topic": "Sürtünme karşılaştırması",
+      "scenario": "Özdeş oyuncak arabalar aynı yükseklikten serbest bırakılıyor. Arabaların farklı yüzeylerde durana kadar aldığı yollar ölçülüyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Deney sonuçları",
+        "content": "Mermer: 160 cm · Tahta: 110 cm · Halı: 40 cm"
+      },
+      "stem": "Hangi yüzeyde sürtünme kuvvetinin daha büyük olması beklenir?",
+      "options": [
+        "Mermer",
+        "Tahta",
+        "Üçünde eşit",
+        "Halı"
+      ],
+      "answer": 3,
+      "explanation": "Araba halıda en kısa mesafede ilerleyip durmuştur. Bu, hareketi engelleyen sürtünmenin daha büyük olduğunu gösterir."
+    },
+    {
+      "id": 14,
+      "code": "FB.5.2",
+      "topic": "Kuvvetin şekil etkisi",
+      "scenario": "Bir öğrenci, aynı oyun hamurunu önce sıkıştırıyor, sonra çekerek uzatıyor. Her iki durumda da hamurun biçimi değişiyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Önce-sonra gözlemi",
+        "content": "Sıkıştırma: yassılaşma · Çekme: uzama"
+      },
+      "stem": "Bu deney kuvvetin hangi etkisini göstermektedir?",
+      "options": [
+        "Cismin şeklini değiştirebilmesini",
+        "Cismin kütlesini yok etmesini",
+        "Cismin rengini zorunlu olarak değiştirmesini",
+        "Cismin sıcaklığını ölçmesini"
+      ],
+      "answer": 0,
+      "explanation": "Kuvvet, uygulandığı cismin şeklini değiştirebilir."
+    },
+    {
+      "id": 15,
+      "code": "FB.5.2",
+      "topic": "Hava direnci",
+      "scenario": "Aynı büyüklükte iki kâğıttan biri buruşturularak top hâline getiriliyor, diğeri düz bırakılıyor. İkisi aynı yükseklikten bırakılıyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Düşme gözlemi",
+        "content": "Buruşturulmuş kâğıt daha önce yere ulaşıyor."
+      },
+      "stem": "Bu sonucun en uygun açıklaması hangisidir?",
+      "options": [
+        "Buruşturulmuş kâğıdın kütlesi kesinlikle artmıştır.",
+        "Düz kâğıda etki eden hava direnci daha fazladır.",
+        "Yer çekimi yalnız buruşturulmuş kâğıda etki eder.",
+        "Düz kâğıt ışık üretir."
+      ],
+      "answer": 1,
+      "explanation": "Düz kâğıdın hava ile temas eden yüzeyi daha geniştir; hava direnci düşüşünü daha fazla etkiler."
     }
   ]
 }
