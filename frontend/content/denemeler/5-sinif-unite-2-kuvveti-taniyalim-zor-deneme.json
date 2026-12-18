@@ -1,0 +1,376 @@
+{
+  "id": "5-sinif-unite-2-kuvveti-taniyalim-zor-deneme",
+  "slug": "5-sinif-unite-2-kuvveti-taniyalim-zor-deneme",
+  "title": "5. Sınıf 2. Ünite Kuvveti Tanıyalım Zor Test",
+  "description": "5. sınıf Fen Bilimleri 2. ünite Kuvveti Tanıyalım: dinamometre, kütle ve ağırlık, sürtünme ile su ve hava direnci konularında 20 zor seviye yeni nesil soru (öncüllü ve deney yorumlama).",
+  "classLevel": 5,
+  "durationMin": 40,
+  "units": [
+    "Dinamometre ve Kuvvet",
+    "Kütle ve Ağırlık",
+    "Sürtünme ve Direnç"
+  ],
+  "source": "Fen ve Bilim Kulübü özgün çalışması; MEB Maarif Modeli 5. sınıf 2. ünite öğrenme çıktıları esas alınmıştır.",
+  "questions": [
+    {
+      "no": 1,
+      "unit": "Dinamometre ve Kuvvet",
+      "outcome": "5. Sınıf 2. Ünite",
+      "skill": "Dinamometre ve uzama yorumu",
+      "scenario": "Bir öğrenci, dinamometreye önce 2 N, sonra 4 N ve son olarak 6 N’lık kuvvetler uyguluyor. Yayın uzama miktarları sırasıyla 1 cm, 2 cm ve 3 cm ölçülüyor.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Buna göre aşağıdaki yorumlardan hangisi doğrudur?",
+      "options": [
+        "Yayın uzaması uygulanan kuvvetten bağımsızdır.",
+        "Bu dinamometrede kuvvet arttıkça uzama miktarı da artmaktadır.",
+        "6 N kuvvet yayın uzamasını azaltmıştır.",
+        "Dinamometre kütleyi kilogramla ölçmektedir."
+      ],
+      "answer": 1,
+      "explanation": "Kuvvet 2 N, 4 N, 6 N arttıkça uzama 1, 2, 3 cm artıyor; yani kuvvetle uzama doğru orantılı değişiyor."
+    },
+    {
+      "no": 2,
+      "unit": "Dinamometre ve Kuvvet",
+      "outcome": "5. Sınıf 2. Ünite",
+      "skill": "Ölçüm aralığı",
+      "scenario": "Bir dinamometrenin ölçebileceği en büyük kuvvet 5 N’dir.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Bu dinamometreyle 7 N’lık kuvvet ölçülmek istenirse ne yapılmalıdır?",
+      "options": [
+        "Kuvvet uygulanmaya devam edilmelidir.",
+        "Yayın daha fazla uzaması beklenmelidir.",
+        "Ölçüm aralığı uygun, daha büyük kuvvetleri ölçebilen dinamometre seçilmelidir.",
+        "Newton yerine kilogram kullanılmalıdır."
+      ],
+      "answer": 2,
+      "explanation": "Ölçüm sınırını aşan kuvvet yayı bozar. 7 N için ölçüm aralığı daha büyük bir dinamometre seçilmelidir."
+    },
+    {
+      "no": 3,
+      "unit": "Dinamometre ve Kuvvet",
+      "outcome": "5. Sınıf 2. Ünite",
+      "skill": "Özdeş yaylarla karşılaştırma",
+      "scenario": "Özdeş yaylarla hazırlanan K ve L dinamometrelerine eşit kuvvetler uygulanıyor. K dinamometresinin yayı 2 cm, L dinamometresinin yayı 4 cm uzuyor.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Bu deneyden hangi çıkarım yapılabilir?",
+      "options": [
+        "L dinamometresinin yayı aynı kuvvette daha fazla uzamıştır.",
+        "K dinamometresine daha büyük kuvvet uygulanmıştır.",
+        "Yayların uzaması kuvvetle ilişkili değildir.",
+        "L dinamometresi kesinlikle daha büyük kuvvetleri ölçer."
+      ],
+      "answer": 0,
+      "explanation": "Kuvvetler eşit olduğuna göre L’deki 4 cm uzama, L’nin yayının aynı kuvvette daha fazla uzadığını gösterir."
+    },
+    {
+      "no": 4,
+      "unit": "Dinamometre ve Kuvvet",
+      "outcome": "5. Sınıf 2. Ünite",
+      "skill": "Dinamometre tasarımı",
+      "scenario": "Bir öğrenci kendi dinamometresini tasarlarken ölçek üzerindeki eşit aralıkları farklı kuvvet değerleriyle etiketliyor.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Bu tasarımın temel sorunu nedir?",
+      "options": [
+        "Dinamometrenin kuvveti ölçmesi",
+        "Ölçeklendirmede eşit uzama aralıklarının tutarlı kuvvet değerleriyle ilişkilendirilmemesi",
+        "Yay kullanılması",
+        "Kuvvet biriminin Newton olması"
+      ],
+      "answer": 1,
+      "explanation": "Eşit uzama aralıkları eşit kuvvet farklarına karşılık gelmelidir; etiketler tutarlı olmazsa ölçüm güvenilmez olur."
+    },
+    {
+      "no": 5,
+      "unit": "Kütle ve Ağırlık",
+      "outcome": "5. Sınıf 2. Ünite",
+      "skill": "Kütle ve ağırlık öncülleri",
+      "scenario": "Kütle ve ağırlıkla ilgili aşağıdaki ifadeleri inceleyiniz.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "I. Kütle madde miktarının ölçüsüdür.\nII. Ağırlık, cisme etki eden yer çekimi kuvvetidir.\nIII. Kütlenin birimi Newton’dur.\nBu ifadelerden hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "I ve II",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "answer": 1,
+      "explanation": "Kütle madde miktarıdır, ağırlık yer çekimi kuvvetidir. Kütlenin birimi kilogramdır, Newton kuvvet birimidir."
+    },
+    {
+      "no": 6,
+      "unit": "Kütle ve Ağırlık",
+      "outcome": "5. Sınıf 2. Ünite",
+      "skill": "Astronot Ay’da",
+      "scenario": "Bir astronotun kütlesi Dünya’da 60 kg olarak ölçülüyor.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Astronot Ay’a gittiğinde kütlesi ve ağırlığı için hangi ifade doğrudur?",
+      "options": [
+        "Kütlesi ve ağırlığı değişmez.",
+        "Kütlesi değişir, ağırlığı değişmez.",
+        "Kütlesi aynı kalır, ağırlığı azalır.",
+        "Kütlesi artar, ağırlığı azalır."
+      ],
+      "answer": 2,
+      "explanation": "Kütle madde miktarıdır, yer değiştirmekle değişmez. Ay’da yer çekimi daha küçük olduğundan ağırlık azalır."
+    },
+    {
+      "no": 7,
+      "unit": "Kütle ve Ağırlık",
+      "outcome": "5. Sınıf 2. Ünite",
+      "skill": "Ay’da ağırlık neden azalır",
+      "scenario": "Aynı cisim Dünya ve Ay’da ölçülüyor. Ay’daki ağırlığının Dünya’dakinden küçük olduğu biliniyor.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Bunun temel nedeni aşağıdakilerden hangisidir?",
+      "options": [
+        "Cismin madde miktarının Ay’da azalması",
+        "Ay’daki yer çekimi etkisinin Dünya’dakinden daha küçük olması",
+        "Cismin hacminin Ay’da küçülmesi",
+        "Cismin Ay’da kütlesiz hâle gelmesi"
+      ],
+      "answer": 1,
+      "explanation": "Ağırlık yer çekimine bağlıdır. Ay’ın yer çekimi Dünya’nınkinden küçük olduğu için ağırlık azalır."
+    },
+    {
+      "no": 8,
+      "unit": "Kütle ve Ağırlık",
+      "outcome": "5. Sınıf 2. Ünite",
+      "skill": "Ölçüm araçları",
+      "scenario": "Bir öğrenci eşit kollu teraziyle bir cismin kütlesini, dinamometreyle ağırlığını ölçüyor.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Bu ölçüm araçlarıyla ilgili doğru eşleştirme hangisidir?",
+      "options": [
+        "Eşit kollu terazi–ağırlık / Dinamometre–kütle",
+        "Eşit kollu terazi–kütle / Dinamometre–ağırlık",
+        "Her ikisi de yalnız kütleyi ölçer.",
+        "Her ikisi de yalnız ağırlığı ölçer."
+      ],
+      "answer": 1,
+      "explanation": "Eşit kollu terazi kütleyi, dinamometre ağırlığı (kuvveti) ölçer."
+    },
+    {
+      "no": 9,
+      "unit": "Sürtünme ve Direnç",
+      "outcome": "5. Sınıf 2. Ünite",
+      "skill": "Yüzey ve sürtünme",
+      "scenario": "Bir deneyde aynı oyuncak araba, aynı başlangıç koşullarında farklı yüzeylerde hareket ettiriliyor. Araba pürüzlü yüzeyde daha kısa mesafe ilerliyor.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Bu sonuç hangi açıklamayı destekler?",
+      "options": [
+        "Pürüzlü yüzeyde sürtünme etkisi daha fazladır.",
+        "Pürüzlü yüzeyde yer çekimi yoktur.",
+        "Sürtünme hareketi her zaman hızlandırır.",
+        "Arabanın kütlesi yüzeye göre değişir."
+      ],
+      "answer": 0,
+      "explanation": "Pürüzlü yüzeyde sürtünme daha büyüktür; araba daha çabuk yavaşlar ve daha kısa mesafe gider."
+    },
+    {
+      "no": 10,
+      "unit": "Sürtünme ve Direnç",
+      "outcome": "5. Sınıf 2. Ünite",
+      "skill": "Sürtünme öncülleri",
+      "scenario": "Sürtünme kuvvetiyle ilgili aşağıdaki ifadeleri inceleyiniz.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "I. Hareketi zorlaştırabilir.\nII. Bazı durumlarda hareketi kolaylaştırır.\nIII. Yalnız katı yüzeylerde ortaya çıkar.\nBu ifadelerden hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "I ve II",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "answer": 1,
+      "explanation": "Sürtünme hareketi zorlaştırabilir, yürümeyi ise mümkün kılar. Su ve havada da (akışkan direnci olarak) görülür, yalnız katılara özgü değildir."
+    },
+    {
+      "no": 11,
+      "unit": "Sürtünme ve Direnç",
+      "outcome": "5. Sınıf 2. Ünite",
+      "skill": "Islak zeminde fren",
+      "scenario": "Bir bisikletli, yağmurlu havada fren yaptığında durma mesafesinin uzayabildiğini gözlemliyor.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Bu durumun en uygun açıklaması hangisidir?",
+      "options": [
+        "Islak zeminde lastik ile yol arasındaki sürtünme azalabilir.",
+        "Yağmur bisikletin kütlesini sıfırlar.",
+        "Islak zeminde sürtünme her zaman artar.",
+        "Fren yapmak ağırlığı ortadan kaldırır."
+      ],
+      "answer": 0,
+      "explanation": "Islak zeminde lastik ile yol arasındaki sürtünme azalır, bu yüzden bisiklet daha geç durur."
+    },
+    {
+      "no": 12,
+      "unit": "Sürtünme ve Direnç",
+      "outcome": "5. Sınıf 2. Ünite",
+      "skill": "Akışkan direnci",
+      "scenario": "Bir yüzücü suda ilerlerken suyun hareketine karşı bir direnç hisseder. Paraşütçü ise havada ilerlerken benzer biçimde hareketini zorlaştıran bir etkiyle karşılaşır.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Bu iki olay hangi ortak kavramla açıklanır?",
+      "options": [
+        "Manyetik kuvvet",
+        "Esneklik kuvveti",
+        "Akışkan direnci",
+        "Elektriksel kuvvet"
+      ],
+      "answer": 2,
+      "explanation": "Su ve hava akışkandır; içlerinde hareket eden cisimlere akışkan direnci etki eder."
+    },
+    {
+      "no": 13,
+      "unit": "Sürtünme ve Direnç",
+      "outcome": "5. Sınıf 2. Ünite",
+      "skill": "Sürtünmeyi azaltma",
+      "scenario": "Günlük yaşam uygulamaları inceleniyor.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Aşağıdaki günlük yaşam uygulamalarından hangisinde sürtünmenin azaltılması amaçlanır?",
+      "options": [
+        "Ayakkabı tabanına desen yapılması",
+        "Buz pateni bıçağının buz üzerinde kayması",
+        "Araç lastiklerinin dişli tasarlanması",
+        "Merdiven basamaklarının pürüzlendirilmesi"
+      ],
+      "answer": 1,
+      "explanation": "Buz patenin amacı kaymaktır, bu yüzden sürtünmenin az olması istenir. Diğerlerinde tutunmak için sürtünme artırılır."
+    },
+    {
+      "no": 14,
+      "unit": "Sürtünme ve Direnç",
+      "outcome": "5. Sınıf 2. Ünite",
+      "skill": "Ağır makineyi taşıma",
+      "scenario": "Bir mühendis, ağır bir makineyi zeminde daha kolay hareket ettirmek istiyor.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Aşağıdaki tasarımlardan hangisi bu amaca en uygundur?",
+      "options": [
+        "Makinenin altına tekerlek yerleştirmek",
+        "Zemini daha pürüzlü hâle getirmek",
+        "Makine ile zemin arasına tutunmayı artıran malzeme koymak",
+        "Makineyi zemine daha fazla bastırmak"
+      ],
+      "answer": 0,
+      "explanation": "Tekerlek sürtünmeyi azaltır ve makinenin hareketini kolaylaştırır. Diğer seçenekler sürtünmeyi artırır."
+    },
+    {
+      "no": 15,
+      "unit": "Sürtünme ve Direnç",
+      "outcome": "5. Sınıf 2. Ünite",
+      "skill": "Dinamometre değerleri",
+      "scenario": "Bir öğrenci, aynı büyüklükteki iki cismi farklı yüzeylerde çekerek dinamometre değerlerini kaydediyor.\nK yüzeyi: 3 N\nL yüzeyi: 5 N",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Buna göre hangisi söylenebilir?",
+      "options": [
+        "L yüzeyinde cismi çekmek için daha büyük kuvvet gerekmiştir.",
+        "K yüzeyinde sürtünme daha fazladır.",
+        "Cisimlerin kütleleri kesinlikle farklıdır.",
+        "Dinamometre ağırlığı kilogramla ölçmüştür."
+      ],
+      "answer": 0,
+      "explanation": "L yüzeyinde dinamometre 5 N gösterdiğine göre cismi çekmek için daha büyük kuvvet gerekmiştir."
+    },
+    {
+      "no": 16,
+      "unit": "Sürtünme ve Direnç",
+      "outcome": "5. Sınıf 2. Ünite",
+      "skill": "Zemin kaplaması",
+      "scenario": "Bir tasarım ekibi, spor salonunda kaymayı azaltmak için zemin kaplaması seçiyor.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Aşağıdaki seçeneklerden hangisi amaca uygundur?",
+      "options": [
+        "Çok kaygan ve cilalı yüzey",
+        "Tutunmayı artıran, uygun pürüzlülükte yüzey",
+        "Zemini yağlamak",
+        "Zemine ince buz tabakası oluşturmak"
+      ],
+      "answer": 1,
+      "explanation": "Kaymayı azaltmak için sürtünmeyi artıran, tutunmayı sağlayan yüzey seçilir."
+    },
+    {
+      "no": 17,
+      "unit": "Dinamometre ve Kuvvet",
+      "outcome": "5. Sınıf 2. Ünite",
+      "skill": "Dinamometre öncülleri",
+      "scenario": "Dinamometreyle ilgili aşağıdaki ifadeleri inceleyiniz.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "I. Kuvvetin büyüklüğünü ölçer.\nII. Ölçüm sonucu Newton birimiyle ifade edilir.\nIII. İçerisinde esnek bir yay bulunabilir.\nBu ifadelerden hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "I ve II",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "answer": 3,
+      "explanation": "Üç ifade de doğrudur: dinamometre içindeki esnek yayla kuvveti ölçer ve sonucu Newton ile verir."
+    },
+    {
+      "no": 18,
+      "unit": "Kütle ve Ağırlık",
+      "outcome": "5. Sınıf 2. Ünite",
+      "skill": "Gezegenlerde ağırlık",
+      "scenario": "Bir öğrenci, aynı cismin ağırlığını farklı gezegenlerde karşılaştıran bir araştırma yapıyor. Araştırmada kütle sabit tutulduğunda ağırlığın değişebildiğini görüyor.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Bu bulgu hangi sonuca ulaştırır?",
+      "options": [
+        "Kütle ve ağırlık aynı kavramdır.",
+        "Ağırlık bulunulan gök cisminin yer çekimi etkisine bağlıdır.",
+        "Kütle yer çekimine bağlı olarak değişir.",
+        "Ağırlığın birimi kilogramdır."
+      ],
+      "answer": 1,
+      "explanation": "Kütle sabitken ağırlığın değişmesi, ağırlığın bulunulan gök cisminin yer çekimine bağlı olduğunu gösterir."
+    },
+    {
+      "no": 19,
+      "unit": "Sürtünme ve Direnç",
+      "outcome": "5. Sınıf 2. Ünite",
+      "skill": "Tekne tasarımı",
+      "scenario": "Bir tekne suda ilerlerken su direnciyle karşılaşır.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Teknenin biçiminin sivri ve akıcı tasarlanması hangi amaçla yapılır?",
+      "options": [
+        "Su direncini azaltmak",
+        "Teknenin kütlesini artırmak",
+        "Yer çekimini ortadan kaldırmak",
+        "Sürtünmeyi her yönde artırmak"
+      ],
+      "answer": 0,
+      "explanation": "Akıcı biçim, suyun tekneye uyguladığı direnci azaltır."
+    },
+    {
+      "no": 20,
+      "unit": "Sürtünme ve Direnç",
+      "outcome": "5. Sınıf 2. Ünite",
+      "skill": "Üç düzenek",
+      "scenario": "Bir öğrenci sürtünmenin etkilerini araştırmak için üç düzenek kuruyor: halıda kayan blok, suda ilerleyen oyuncak tekne ve havada düşen kâğıt.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Bu düzeneklerde gözlenen direnç türleri sırasıyla hangisidir?",
+      "options": [
+        "Hava – su – katı yüzey sürtünmesi",
+        "Katı yüzey sürtünmesi – su direnci – hava direnci",
+        "Su direnci – katı yüzey sürtünmesi – hava direnci",
+        "Katı yüzey sürtünmesi – hava direnci – su direnci"
+      ],
+      "answer": 1,
+      "explanation": "Halıda kayan blok katı yüzey sürtünmesi, suda ilerleyen tekne su direnci, havada düşen kâğıt hava direnci yaşar."
+    }
+  ]
+}

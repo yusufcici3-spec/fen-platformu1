@@ -11,6 +11,7 @@ import examMevsimDnaBasinc from "@/content/denemeler/8-sinif-mevsim-iklim-dna-ba
 import examMevsimDnaBasinc2 from "@/content/denemeler/8-sinif-mevsim-iklim-dna-basinc-deneme-2.json";
 import exam7Unite13 from "@/content/denemeler/7-sinif-unite-1-3-deneme.json";
 import exam5Gorselli from "@/content/denemeler/5-sinif-fen-gorselli-deneme.json";
+import exam5Unite2 from "@/content/denemeler/5-sinif-unite-2-kuvveti-taniyalim-zor-deneme.json";
 
 export interface StaticExamQuestion {
   no: number;
@@ -58,6 +59,7 @@ const ACTIVE_EXAMS: StaticExam[] = [
   examMevsimDnaBasinc2 as unknown as StaticExam,
   exam7Unite13 as unknown as StaticExam,
   exam5Gorselli as unknown as StaticExam,
+  exam5Unite2 as unknown as StaticExam,
 ];
 
 export const KONU_TARAMA_EXAMS: StaticExam[] = ACTIVE_EXAMS.filter((e) => e.category === "konu-tarama");
