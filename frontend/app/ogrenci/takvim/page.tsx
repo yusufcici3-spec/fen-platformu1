@@ -114,7 +114,7 @@ function CalendarContent() {
                     {!item.isCompleted ? (
                       <div className="flex gap-2">
                         <Link
-                          href={TYPE_LINKS[item.type]?.(item) ?? "/"}
+                          href={item.type === "QUESTION_PRACTICE" ? `/pratik?classLevel=${user?.classLevel ?? ""}&count=10&title=${encodeURIComponent(`${user?.classLevel ?? ""}. Sınıf - 10 Yeni Soru`)}` : TYPE_LINKS[item.type]?.(item) ?? "/"}
                           className="rounded-full bg-beaker px-3 py-1.5 text-xs font-semibold text-white hover:bg-beaker-dark"
                         >
                           Başla
