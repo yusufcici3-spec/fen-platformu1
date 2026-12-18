@@ -3,608 +3,8 @@
   "unit": 5,
   "title": "Maddenin Doğası",
   "slug": "maddenin-dogasi",
-  "description": "Maarif Modeli öğrenme çıktılarıyla uyumlu 40 senaryo temelli soru.",
+  "description": "15 senaryo temelli, kazanım odaklı soru. Sorular bilimsel doğruluk, seçenek kalitesi ve açıklama bakımından gözden geçirilmiştir.",
   "questions": [
-    {
-      "id": 1,
-      "code": "FB.5.5",
-      "topic": "Tanecikli yapı",
-      "scenario": "Okulun fen kulübü bir bilgilendirme panosu hazırlıyor. Öğrenciler, gözlem ve kaynaklardan topladıkları bilgileri karşılaştırıyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Tanecikli yapı",
-        "content": "Maddeler taneciklerden oluşur."
-      },
-      "stem": "Bu bilgiyi dikkate alan öğrencinin hangi sonuca ulaşması gerekir?",
-      "options": [
-        "Maddenin temel yapısının taneciklerden oluştuğunu gösteren model hangisidir",
-        "tanecikli model",
-        "yalnız boşluk",
-        "ışın"
-      ],
-      "answer": 0,
-      "explanation": "Maddeler taneciklerden oluşur."
-    },
-    {
-      "id": 2,
-      "code": "FB.5.5",
-      "topic": "Katıların tanecikleri",
-      "scenario": "Bilim merkezindeki etkinlikte öğrenciler bir model üzerinde ölçüm yapıp sonuçlarını not ediyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Katıların tanecikleri",
-        "content": "Katılarda tanecikler yakın ve düzenli konumlarda titreşim hareketi yapar."
-      },
-      "stem": "Verilen durumu en doğru açıklayan seçenek hangisidir?",
-      "options": [
-        "Çok uzak",
-        "serbestçe akar",
-        "hiç hareket etmez",
-        "Katı maddelerde tanecikler birbirine yakın olup bulundukları yerde titreşir"
-      ],
-      "answer": 3,
-      "explanation": "Katılarda tanecikler yakın ve düzenli konumlarda titreşim hareketi yapar."
-    },
-    {
-      "id": 3,
-      "code": "FB.5.5",
-      "topic": "Sıvıların tanecikleri",
-      "scenario": "Bir öğrenci günlük yaşamdan bir örnek veriyor; sınıf arkadaşları bu örneği fen bilgisiyle açıklıyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Sıvıların tanecikleri",
-        "content": "Sıvılarda tanecikler birbirine yakın olup yer değiştirebilir."
-      },
-      "stem": "Öğrencilerin raporuna yazması gereken bilimsel ifade hangisidir?",
-      "options": [
-        "Sabit konum",
-        "hiç hareket etmez",
-        "Sıvılar akabilir; tanecikleri birbirinin üzerinden kayarak yer değiştirebilir",
-        "yok olur"
-      ],
-      "answer": 2,
-      "explanation": "Sıvılarda tanecikler birbirine yakın olup yer değiştirebilir."
-    },
-    {
-      "id": 4,
-      "code": "FB.5.5",
-      "topic": "Gazların tanecikleri",
-      "scenario": "Okulun fen kulübü bir bilgilendirme panosu hazırlıyor. Öğrenciler, gözlem ve kaynaklardan topladıkları bilgileri karşılaştırıyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Gazların tanecikleri",
-        "content": "Gazlarda tanecikler arasındaki boşluk fazladır ve tanecikler serbestçe hareket eder."
-      },
-      "stem": "Bu bilgiyi dikkate alan öğrencinin hangi sonuca ulaşması gerekir?",
-      "options": [
-        "Sabit şekil",
-        "Gazların bulundukları kabı doldurmasının nedeni taneciklerinin serbest hareket etmesidir",
-        "tanecik yokluğu",
-        "yalnız titreşim"
-      ],
-      "answer": 1,
-      "explanation": "Gazlarda tanecikler arasındaki boşluk fazladır ve tanecikler serbestçe hareket eder."
-    },
-    {
-      "id": 5,
-      "code": "FB.5.5",
-      "topic": "Isı ve sıcaklık",
-      "scenario": "Bilim merkezindeki etkinlikte öğrenciler bir model üzerinde ölçüm yapıp sonuçlarını not ediyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Isı ve sıcaklık",
-        "content": "Isı sıcaklık farkı nedeniyle aktarılan enerjidir."
-      },
-      "stem": "Verilen durumu en doğru açıklayan seçenek hangisidir?",
-      "options": [
-        "Sıcaklığı farklı iki madde temas ettiğinde enerji sıcak olandan soğuk olana aktarılır",
-        "ısı aktarımı",
-        "kütle aktarımı",
-        "ışık aktarımı"
-      ],
-      "answer": 0,
-      "explanation": "Isı sıcaklık farkı nedeniyle aktarılan enerjidir."
-    },
-    {
-      "id": 6,
-      "code": "FB.5.5",
-      "topic": "Sıcaklığın ölçülmesi",
-      "scenario": "Bir öğrenci günlük yaşamdan bir örnek veriyor; sınıf arkadaşları bu örneği fen bilgisiyle açıklıyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Sıcaklığın ölçülmesi",
-        "content": "Sıcaklık termometre ile ölçülür."
-      },
-      "stem": "Öğrencilerin raporuna yazması gereken bilimsel ifade hangisidir?",
-      "options": [
-        "Dinamometre",
-        "terazi",
-        "kronometre",
-        "Sıcaklığı ölçmek için kullanılan araç termometredir"
-      ],
-      "answer": 3,
-      "explanation": "Sıcaklık termometre ile ölçülür."
-    },
-    {
-      "id": 7,
-      "code": "FB.5.5",
-      "topic": "Erime",
-      "scenario": "Okulun fen kulübü bir bilgilendirme panosu hazırlıyor. Öğrenciler, gözlem ve kaynaklardan topladıkları bilgileri karşılaştırıyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Erime",
-        "content": "Erime katıdan sıvıya geçiştir."
-      },
-      "stem": "Bu bilgiyi dikkate alan öğrencinin hangi sonuca ulaşması gerekir?",
-      "options": [
-        "erime",
-        "yoğuşma",
-        "Buzun suya dönüşmesi hangi hâl değişimidir",
-        "süblimleşme"
-      ],
-      "answer": 2,
-      "explanation": "Erime katıdan sıvıya geçiştir."
-    },
-    {
-      "id": 8,
-      "code": "FB.5.5",
-      "topic": "Donma",
-      "scenario": "Bilim merkezindeki etkinlikte öğrenciler bir model üzerinde ölçüm yapıp sonuçlarını not ediyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Donma",
-        "content": "Donma sıvıdan katıya geçiştir."
-      },
-      "stem": "Verilen durumu en doğru açıklayan seçenek hangisidir?",
-      "options": [
-        "erime",
-        "Suyun soğuyarak buza dönüşmesi hangi hâl değişimidir",
-        "donma",
-        "yoğuşma"
-      ],
-      "answer": 1,
-      "explanation": "Donma sıvıdan katıya geçiştir."
-    },
-    {
-      "id": 9,
-      "code": "FB.5.5",
-      "topic": "Buharlaşma",
-      "scenario": "Bir öğrenci günlük yaşamdan bir örnek veriyor; sınıf arkadaşları bu örneği fen bilgisiyle açıklıyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Buharlaşma",
-        "content": "Buharlaşma sıvının gaz hâline geçmesidir ve yüzeyde gerçekleşebilir."
-      },
-      "stem": "Öğrencilerin raporuna yazması gereken bilimsel ifade hangisidir?",
-      "options": [
-        "Islak çamaşırın kuruması suyun hangi hâl değişimine örnektir",
-        "erime",
-        "buharlaşma",
-        "yoğuşma"
-      ],
-      "answer": 0,
-      "explanation": "Buharlaşma sıvının gaz hâline geçmesidir ve yüzeyde gerçekleşebilir."
-    },
-    {
-      "id": 10,
-      "code": "FB.5.5",
-      "topic": "Isı yalıtımı",
-      "scenario": "Okulun fen kulübü bir bilgilendirme panosu hazırlıyor. Öğrenciler, gözlem ve kaynaklardan topladıkları bilgileri karşılaştırıyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Isı yalıtımı",
-        "content": "Isı yalıtımı ısı alışverişini azaltır."
-      },
-      "stem": "Bu bilgiyi dikkate alan öğrencinin hangi sonuca ulaşması gerekir?",
-      "options": [
-        "Isı aktarımını artırmak",
-        "ışık üretmek",
-        "kütleyi değiştirmek",
-        "Binalarda yalıtım malzemeleri kullanmanın temel amacı ısı alışverişini azaltmaktır"
-      ],
-      "answer": 3,
-      "explanation": "Isı yalıtımı ısı alışverişini azaltır."
-    },
-    {
-      "id": 11,
-      "code": "FB.5.5",
-      "topic": "Tanecikli yapı",
-      "scenario": "Sınıfta kurulan istasyonda öğrenciler farklı durumları karşılaştırıp ortak sonucu belirliyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Tanecikli yapı",
-        "content": "Maddeler taneciklerden oluşur."
-      },
-      "stem": "Verilen durumu en doğru açıklayan seçenek hangisidir?",
-      "options": [
-        "tanecikli model",
-        "yalnız boşluk",
-        "Maddenin temel yapısının taneciklerden oluştuğunu gösteren model hangisidir",
-        "ışın"
-      ],
-      "answer": 2,
-      "explanation": "Maddeler taneciklerden oluşur."
-    },
-    {
-      "id": 12,
-      "code": "FB.5.5",
-      "topic": "Katıların tanecikleri",
-      "scenario": "Okul sergisinde ziyaretçiler bir düzenek inceliyor ve öğrencilerden bilimsel çıkarım yapmaları isteniyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Katıların tanecikleri",
-        "content": "Katılarda tanecikler yakın ve düzenli konumlarda titreşim hareketi yapar."
-      },
-      "stem": "Öğrencilerin raporuna yazması gereken bilimsel ifade hangisidir?",
-      "options": [
-        "Çok uzak",
-        "Katı maddelerde tanecikler birbirine yakın olup bulundukları yerde titreşir",
-        "serbestçe akar",
-        "hiç hareket etmez"
-      ],
-      "answer": 1,
-      "explanation": "Katılarda tanecikler yakın ve düzenli konumlarda titreşim hareketi yapar."
-    },
-    {
-      "id": 13,
-      "code": "FB.5.5",
-      "topic": "Sıvıların tanecikleri",
-      "scenario": "Bir grup öğrenci proje raporunda bu kavramı yanlış yorumluyor. Öğretmenleri, kanıta dayanarak doğru açıklamayı bulmalarını istiyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Sıvıların tanecikleri",
-        "content": "Sıvılarda tanecikler birbirine yakın olup yer değiştirebilir."
-      },
-      "stem": "Bu bilgiyi dikkate alan öğrencinin hangi sonuca ulaşması gerekir?",
-      "options": [
-        "Sıvılar akabilir; tanecikleri birbirinin üzerinden kayarak yer değiştirebilir",
-        "Sabit konum",
-        "hiç hareket etmez",
-        "yok olur"
-      ],
-      "answer": 0,
-      "explanation": "Sıvılarda tanecikler birbirine yakın olup yer değiştirebilir."
-    },
-    {
-      "id": 14,
-      "code": "FB.5.5",
-      "topic": "Gazların tanecikleri",
-      "scenario": "Sınıfta kurulan istasyonda öğrenciler farklı durumları karşılaştırıp ortak sonucu belirliyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Gazların tanecikleri",
-        "content": "Gazlarda tanecikler arasındaki boşluk fazladır ve tanecikler serbestçe hareket eder."
-      },
-      "stem": "Verilen durumu en doğru açıklayan seçenek hangisidir?",
-      "options": [
-        "Sabit şekil",
-        "tanecik yokluğu",
-        "yalnız titreşim",
-        "Gazların bulundukları kabı doldurmasının nedeni taneciklerinin serbest hareket etmesidir"
-      ],
-      "answer": 3,
-      "explanation": "Gazlarda tanecikler arasındaki boşluk fazladır ve tanecikler serbestçe hareket eder."
-    },
-    {
-      "id": 15,
-      "code": "FB.5.5",
-      "topic": "Isı ve sıcaklık",
-      "scenario": "Okul sergisinde ziyaretçiler bir düzenek inceliyor ve öğrencilerden bilimsel çıkarım yapmaları isteniyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Isı ve sıcaklık",
-        "content": "Isı sıcaklık farkı nedeniyle aktarılan enerjidir."
-      },
-      "stem": "Öğrencilerin raporuna yazması gereken bilimsel ifade hangisidir?",
-      "options": [
-        "ısı aktarımı",
-        "kütle aktarımı",
-        "Sıcaklığı farklı iki madde temas ettiğinde enerji sıcak olandan soğuk olana aktarılır",
-        "ışık aktarımı"
-      ],
-      "answer": 2,
-      "explanation": "Isı sıcaklık farkı nedeniyle aktarılan enerjidir."
-    },
-    {
-      "id": 16,
-      "code": "FB.5.5",
-      "topic": "Sıcaklığın ölçülmesi",
-      "scenario": "Bir grup öğrenci proje raporunda bu kavramı yanlış yorumluyor. Öğretmenleri, kanıta dayanarak doğru açıklamayı bulmalarını istiyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Sıcaklığın ölçülmesi",
-        "content": "Sıcaklık termometre ile ölçülür."
-      },
-      "stem": "Bu bilgiyi dikkate alan öğrencinin hangi sonuca ulaşması gerekir?",
-      "options": [
-        "Dinamometre",
-        "Sıcaklığı ölçmek için kullanılan araç termometredir",
-        "terazi",
-        "kronometre"
-      ],
-      "answer": 1,
-      "explanation": "Sıcaklık termometre ile ölçülür."
-    },
-    {
-      "id": 17,
-      "code": "FB.5.5",
-      "topic": "Erime",
-      "scenario": "Sınıfta kurulan istasyonda öğrenciler farklı durumları karşılaştırıp ortak sonucu belirliyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Erime",
-        "content": "Erime katıdan sıvıya geçiştir."
-      },
-      "stem": "Verilen durumu en doğru açıklayan seçenek hangisidir?",
-      "options": [
-        "Buzun suya dönüşmesi hangi hâl değişimidir",
-        "erime",
-        "yoğuşma",
-        "süblimleşme"
-      ],
-      "answer": 0,
-      "explanation": "Erime katıdan sıvıya geçiştir."
-    },
-    {
-      "id": 18,
-      "code": "FB.5.5",
-      "topic": "Donma",
-      "scenario": "Okul sergisinde ziyaretçiler bir düzenek inceliyor ve öğrencilerden bilimsel çıkarım yapmaları isteniyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Donma",
-        "content": "Donma sıvıdan katıya geçiştir."
-      },
-      "stem": "Öğrencilerin raporuna yazması gereken bilimsel ifade hangisidir?",
-      "options": [
-        "erime",
-        "donma",
-        "yoğuşma",
-        "Suyun soğuyarak buza dönüşmesi hangi hâl değişimidir"
-      ],
-      "answer": 3,
-      "explanation": "Donma sıvıdan katıya geçiştir."
-    },
-    {
-      "id": 19,
-      "code": "FB.5.5",
-      "topic": "Buharlaşma",
-      "scenario": "Bir grup öğrenci proje raporunda bu kavramı yanlış yorumluyor. Öğretmenleri, kanıta dayanarak doğru açıklamayı bulmalarını istiyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Buharlaşma",
-        "content": "Buharlaşma sıvının gaz hâline geçmesidir ve yüzeyde gerçekleşebilir."
-      },
-      "stem": "Bu bilgiyi dikkate alan öğrencinin hangi sonuca ulaşması gerekir?",
-      "options": [
-        "erime",
-        "buharlaşma",
-        "Islak çamaşırın kuruması suyun hangi hâl değişimine örnektir",
-        "yoğuşma"
-      ],
-      "answer": 2,
-      "explanation": "Buharlaşma sıvının gaz hâline geçmesidir ve yüzeyde gerçekleşebilir."
-    },
-    {
-      "id": 20,
-      "code": "FB.5.5",
-      "topic": "Isı yalıtımı",
-      "scenario": "Sınıfta kurulan istasyonda öğrenciler farklı durumları karşılaştırıp ortak sonucu belirliyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Isı yalıtımı",
-        "content": "Isı yalıtımı ısı alışverişini azaltır."
-      },
-      "stem": "Verilen durumu en doğru açıklayan seçenek hangisidir?",
-      "options": [
-        "Isı aktarımını artırmak",
-        "Binalarda yalıtım malzemeleri kullanmanın temel amacı ısı alışverişini azaltmaktır",
-        "ışık üretmek",
-        "kütleyi değiştirmek"
-      ],
-      "answer": 1,
-      "explanation": "Isı yalıtımı ısı alışverişini azaltır."
-    },
-    {
-      "id": 21,
-      "code": "FB.5.5",
-      "topic": "Tanecikli yapı",
-      "scenario": "Bir öğrenci evde karşılaştığı olayı sınıfta anlatıyor. Öğretmeni olayın bilimsel nedenini sorguluyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Tanecikli yapı",
-        "content": "Maddeler taneciklerden oluşur."
-      },
-      "stem": "Öğrencilerin raporuna yazması gereken bilimsel ifade hangisidir?",
-      "options": [
-        "Maddenin temel yapısının taneciklerden oluştuğunu gösteren model hangisidir",
-        "tanecikli model",
-        "yalnız boşluk",
-        "ışın"
-      ],
-      "answer": 0,
-      "explanation": "Maddeler taneciklerden oluşur."
-    },
-    {
-      "id": 22,
-      "code": "FB.5.5",
-      "topic": "Katıların tanecikleri",
-      "scenario": "Bir belediye/okul etkinliğinde bu konuya ilişkin karar veriliyor. Öğrenciler doğru seçeneği gerekçelendirmeye çalışıyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Katıların tanecikleri",
-        "content": "Katılarda tanecikler yakın ve düzenli konumlarda titreşim hareketi yapar."
-      },
-      "stem": "Bu bilgiyi dikkate alan öğrencinin hangi sonuca ulaşması gerekir?",
-      "options": [
-        "Çok uzak",
-        "serbestçe akar",
-        "hiç hareket etmez",
-        "Katı maddelerde tanecikler birbirine yakın olup bulundukları yerde titreşir"
-      ],
-      "answer": 3,
-      "explanation": "Katılarda tanecikler yakın ve düzenli konumlarda titreşim hareketi yapar."
-    },
-    {
-      "id": 23,
-      "code": "FB.5.5",
-      "topic": "Sıvıların tanecikleri",
-      "scenario": "Bir gözlem günlüğünde kaydedilen veriler sınıfta tartışılıyor. Öğrenciler hangi açıklamanın verilerle uyumlu olduğunu seçiyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Sıvıların tanecikleri",
-        "content": "Sıvılarda tanecikler birbirine yakın olup yer değiştirebilir."
-      },
-      "stem": "Verilen durumu en doğru açıklayan seçenek hangisidir?",
-      "options": [
-        "Sabit konum",
-        "hiç hareket etmez",
-        "Sıvılar akabilir; tanecikleri birbirinin üzerinden kayarak yer değiştirebilir",
-        "yok olur"
-      ],
-      "answer": 2,
-      "explanation": "Sıvılarda tanecikler birbirine yakın olup yer değiştirebilir."
-    },
-    {
-      "id": 24,
-      "code": "FB.5.5",
-      "topic": "Gazların tanecikleri",
-      "scenario": "Bir öğrenci evde karşılaştığı olayı sınıfta anlatıyor. Öğretmeni olayın bilimsel nedenini sorguluyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Gazların tanecikleri",
-        "content": "Gazlarda tanecikler arasındaki boşluk fazladır ve tanecikler serbestçe hareket eder."
-      },
-      "stem": "Öğrencilerin raporuna yazması gereken bilimsel ifade hangisidir?",
-      "options": [
-        "Sabit şekil",
-        "Gazların bulundukları kabı doldurmasının nedeni taneciklerinin serbest hareket etmesidir",
-        "tanecik yokluğu",
-        "yalnız titreşim"
-      ],
-      "answer": 1,
-      "explanation": "Gazlarda tanecikler arasındaki boşluk fazladır ve tanecikler serbestçe hareket eder."
-    },
-    {
-      "id": 25,
-      "code": "FB.5.5",
-      "topic": "Isı ve sıcaklık",
-      "scenario": "Bir belediye/okul etkinliğinde bu konuya ilişkin karar veriliyor. Öğrenciler doğru seçeneği gerekçelendirmeye çalışıyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Isı ve sıcaklık",
-        "content": "Isı sıcaklık farkı nedeniyle aktarılan enerjidir."
-      },
-      "stem": "Bu bilgiyi dikkate alan öğrencinin hangi sonuca ulaşması gerekir?",
-      "options": [
-        "Sıcaklığı farklı iki madde temas ettiğinde enerji sıcak olandan soğuk olana aktarılır",
-        "ısı aktarımı",
-        "kütle aktarımı",
-        "ışık aktarımı"
-      ],
-      "answer": 0,
-      "explanation": "Isı sıcaklık farkı nedeniyle aktarılan enerjidir."
-    },
-    {
-      "id": 26,
-      "code": "FB.5.5",
-      "topic": "Sıcaklığın ölçülmesi",
-      "scenario": "Bir gözlem günlüğünde kaydedilen veriler sınıfta tartışılıyor. Öğrenciler hangi açıklamanın verilerle uyumlu olduğunu seçiyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Sıcaklığın ölçülmesi",
-        "content": "Sıcaklık termometre ile ölçülür."
-      },
-      "stem": "Verilen durumu en doğru açıklayan seçenek hangisidir?",
-      "options": [
-        "Dinamometre",
-        "terazi",
-        "kronometre",
-        "Sıcaklığı ölçmek için kullanılan araç termometredir"
-      ],
-      "answer": 3,
-      "explanation": "Sıcaklık termometre ile ölçülür."
-    },
-    {
-      "id": 27,
-      "code": "FB.5.5",
-      "topic": "Erime",
-      "scenario": "Bir öğrenci evde karşılaştığı olayı sınıfta anlatıyor. Öğretmeni olayın bilimsel nedenini sorguluyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Erime",
-        "content": "Erime katıdan sıvıya geçiştir."
-      },
-      "stem": "Öğrencilerin raporuna yazması gereken bilimsel ifade hangisidir?",
-      "options": [
-        "erime",
-        "yoğuşma",
-        "Buzun suya dönüşmesi hangi hâl değişimidir",
-        "süblimleşme"
-      ],
-      "answer": 2,
-      "explanation": "Erime katıdan sıvıya geçiştir."
-    },
-    {
-      "id": 28,
-      "code": "FB.5.5",
-      "topic": "Donma",
-      "scenario": "Bir belediye/okul etkinliğinde bu konuya ilişkin karar veriliyor. Öğrenciler doğru seçeneği gerekçelendirmeye çalışıyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Donma",
-        "content": "Donma sıvıdan katıya geçiştir."
-      },
-      "stem": "Bu bilgiyi dikkate alan öğrencinin hangi sonuca ulaşması gerekir?",
-      "options": [
-        "erime",
-        "Suyun soğuyarak buza dönüşmesi hangi hâl değişimidir",
-        "donma",
-        "yoğuşma"
-      ],
-      "answer": 1,
-      "explanation": "Donma sıvıdan katıya geçiştir."
-    },
-    {
-      "id": 29,
-      "code": "FB.5.5",
-      "topic": "Buharlaşma",
-      "scenario": "Bir gözlem günlüğünde kaydedilen veriler sınıfta tartışılıyor. Öğrenciler hangi açıklamanın verilerle uyumlu olduğunu seçiyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Buharlaşma",
-        "content": "Buharlaşma sıvının gaz hâline geçmesidir ve yüzeyde gerçekleşebilir."
-      },
-      "stem": "Verilen durumu en doğru açıklayan seçenek hangisidir?",
-      "options": [
-        "Islak çamaşırın kuruması suyun hangi hâl değişimine örnektir",
-        "erime",
-        "buharlaşma",
-        "yoğuşma"
-      ],
-      "answer": 0,
-      "explanation": "Buharlaşma sıvının gaz hâline geçmesidir ve yüzeyde gerçekleşebilir."
-    },
-    {
-      "id": 30,
-      "code": "FB.5.5",
-      "topic": "Isı yalıtımı",
-      "scenario": "Bir öğrenci evde karşılaştığı olayı sınıfta anlatıyor. Öğretmeni olayın bilimsel nedenini sorguluyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Isı yalıtımı",
-        "content": "Isı yalıtımı ısı alışverişini azaltır."
-      },
-      "stem": "Öğrencilerin raporuna yazması gereken bilimsel ifade hangisidir?",
-      "options": [
-        "Isı aktarımını artırmak",
-        "ışık üretmek",
-        "kütleyi değiştirmek",
-        "Binalarda yalıtım malzemeleri kullanmanın temel amacı ısı alışverişini azaltmaktır"
-      ],
-      "answer": 3,
-      "explanation": "Isı yalıtımı ısı alışverişini azaltır."
-    },
     {
       "id": 31,
       "code": "FB.5.5",
@@ -804,6 +204,106 @@
       ],
       "answer": 1,
       "explanation": "Başlangıç koşulları ve son sıcaklık ölçülürse deney verilerine dayalı yorum yapılabilir."
+    },
+    {
+      "id": 11,
+      "code": "FB.5.5",
+      "topic": "Maddenin hâlleri",
+      "scenario": "Bir öğrenci buz, su ve su buharını tanecik modeliyle karşılaştırıyor. Katıda tanecikler yakın ve düzenli, gazda ise birbirinden uzakta gösteriliyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Tanecik modeli",
+        "content": "Katı: yakın ve düzenli · Gaz: uzak ve serbest hareket"
+      },
+      "stem": "Bu modelden hangi sonuç çıkarılır?",
+      "options": [
+        "Gazların belirli şekli ve hacmi vardır.",
+        "Katı tanecikleri hiç hareket etmez.",
+        "Gaz tanecikleri arasında boşluk fazladır ve serbestçe hareket eder.",
+        "Sıvıların tanecikleri yoktur."
+      ],
+      "answer": 2,
+      "explanation": "Gaz tanecikleri arasındaki boşluk fazladır ve tanecikler bulundukları kabın içinde serbestçe hareket eder."
+    },
+    {
+      "id": 12,
+      "code": "FB.5.5",
+      "topic": "Sıvıların özelliği",
+      "scenario": "Aynı miktardaki su önce dar bir bardağa, sonra geniş bir kaba aktarılıyor. Su her iki kabın şeklini alıyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Kap değişimi",
+        "content": "Miktar aynı · Kabın şekli farklı"
+      },
+      "stem": "Bu gözlem sıvılarla ilgili hangi bilgiyi destekler?",
+      "options": [
+        "Sıvıların belirli şekli ve hacmi vardır.",
+        "Sıvıların belirli hacmi vardır ancak belirli şekli yoktur.",
+        "Sıvılar hiç akışkan değildir.",
+        "Sıvılar her koşulda sıkıştırılabilir."
+      ],
+      "answer": 1,
+      "explanation": "Sıvılar bulundukları kabın şeklini alır; ancak belirli hacimleri vardır."
+    },
+    {
+      "id": 13,
+      "code": "FB.5.5",
+      "topic": "Isı alışverişi",
+      "scenario": "20 °C sıcaklıktaki suya 60 °C sıcaklıktaki su ekleniyor. Kap yalıtılmış ve karıştırılıyor. Bir süre sonra karışımın sıcaklığı 40 °C ölçülüyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Sıcaklık ölçümleri",
+        "content": "Soğuk su: 20 °C · Sıcak su: 60 °C · Son: 40 °C"
+      },
+      "stem": "Isı aktarımı hangi yönde gerçekleşmiştir?",
+      "options": [
+        "20 °C sudan 60 °C suya",
+        "Her iki sudan da dış ortama",
+        "Sıcak sudan soğuk suya",
+        "Isı aktarımı gerçekleşmemiştir."
+      ],
+      "answer": 2,
+      "explanation": "Isı, sıcaklığı yüksek olan sudan sıcaklığı düşük olan suya aktarılır."
+    },
+    {
+      "id": 14,
+      "code": "FB.5.5",
+      "topic": "Sıcaklık ve tanecik hareketi",
+      "scenario": "Aynı maddenin iki örneğinden A'nın sıcaklığı 18 °C, B'nin sıcaklığı 45 °C olarak ölçülüyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Termometre verisi",
+        "content": "A: 18 °C · B: 45 °C"
+      },
+      "stem": "Aynı madde için tanecik modeli düşünüldüğünde hangi ifade doğrudur?",
+      "options": [
+        "B örneğinde taneciklerin ortalama hareket enerjisi daha yüksektir.",
+        "A örneğinde tanecikler yoktur.",
+        "B örneğinin tanecikleri kesinlikle daha büyüktür.",
+        "Sıcaklık tanecik hareketiyle ilişkili değildir."
+      ],
+      "answer": 0,
+      "explanation": "Aynı madde için sıcaklığı yüksek olan örnekte taneciklerin ortalama hareket enerjisi daha yüksektir."
+    },
+    {
+      "id": 15,
+      "code": "FB.5.5",
+      "topic": "Gazların sıkıştırılması",
+      "scenario": "Bir öğrenci ucunu kapattığı şırınganın pistonunu ittiğinde içindeki havanın hacminin azaldığını görüyor. Aynı deneyi suyla yaptığında hacim değişimi çok az oluyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Şırınga deneyi",
+        "content": "Hava: belirgin sıkışma · Su: çok az sıkışma"
+      },
+      "stem": "Bu farkın temel nedeni hangisidir?",
+      "options": [
+        "Gaz tanecikleri arasında sıvılara göre daha fazla boşluk bulunması",
+        "Sıvı taneciklerinin bulunmaması",
+        "Gazların taneciksiz olması",
+        "Suyun katı olması"
+      ],
+      "answer": 0,
+      "explanation": "Gaz tanecikleri arasında daha fazla boşluk bulunduğundan gazlar sıvılara göre çok daha kolay sıkıştırılabilir."
     }
   ]
 }
