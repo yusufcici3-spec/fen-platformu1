@@ -3,608 +3,8 @@
   "unit": 7,
   "title": "Sürdürülebilir Yaşam ve Geri Dönüşüm",
   "slug": "surdurulebilir-yasam-ve-geri-donusum",
-  "description": "Maarif Modeli öğrenme çıktılarıyla uyumlu 40 senaryo temelli soru.",
+  "description": "15 senaryo temelli, kazanım odaklı soru. Sorular bilimsel doğruluk, seçenek kalitesi ve açıklama bakımından gözden geçirilmiştir.",
   "questions": [
-    {
-      "id": 1,
-      "code": "FB.5.7",
-      "topic": "Doğal kaynak",
-      "scenario": "Okulun fen kulübü bir bilgilendirme panosu hazırlıyor. Öğrenciler, gözlem ve kaynaklardan topladıkları bilgileri karşılaştırıyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Doğal kaynak",
-        "content": "Su, toprak, hava ve ormanlar doğal kaynaklardır."
-      },
-      "stem": "Bu bilgiyi dikkate alan öğrencinin hangi sonuca ulaşması gerekir?",
-      "options": [
-        "su",
-        "telefon",
-        "Aşağıdakilerden hangisi doğal kaynağa örnektir",
-        "pil"
-      ],
-      "answer": 2,
-      "explanation": "Su, toprak, hava ve ormanlar doğal kaynaklardır."
-    },
-    {
-      "id": 2,
-      "code": "FB.5.7",
-      "topic": "Sürdürülebilirlik",
-      "scenario": "Bilim merkezindeki etkinlikte öğrenciler bir model üzerinde ölçüm yapıp sonuçlarını not ediyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Sürdürülebilirlik",
-        "content": "Kaynakları verimli kullanmak gelecek kuşakların ihtiyaçlarını da gözetir."
-      },
-      "stem": "Verilen durumu en doğru açıklayan seçenek hangisidir?",
-      "options": [
-        "gelecek kuşakları gözetmek",
-        "Sürdürülebilir yaşamın amacı nedir",
-        "atığı artırmak",
-        "israf"
-      ],
-      "answer": 1,
-      "explanation": "Kaynakları verimli kullanmak gelecek kuşakların ihtiyaçlarını da gözetir."
-    },
-    {
-      "id": 3,
-      "code": "FB.5.7",
-      "topic": "Enerji tasarrufu",
-      "scenario": "Bir öğrenci günlük yaşamdan bir örnek veriyor; sınıf arkadaşları bu örneği fen bilgisiyle açıklıyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Enerji tasarrufu",
-        "content": "Kullanılmayan ışıkları kapatmak enerji tasarrufu sağlar."
-      },
-      "stem": "Öğrencilerin raporuna yazması gereken bilimsel ifade hangisidir?",
-      "options": [
-        "Boş sınıftaki ışıkları kapatmak hangi yararı sağlar",
-        "suyu kirletir",
-        "atığı artırır",
-        "kaynakları tüketir"
-      ],
-      "answer": 0,
-      "explanation": "Kullanılmayan ışıkları kapatmak enerji tasarrufu sağlar."
-    },
-    {
-      "id": 4,
-      "code": "FB.5.7",
-      "topic": "Atık yönetimi",
-      "scenario": "Okulun fen kulübü bir bilgilendirme panosu hazırlıyor. Öğrenciler, gözlem ve kaynaklardan topladıkları bilgileri karşılaştırıyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Atık yönetimi",
-        "content": "Azaltma, yeniden kullanma ve geri dönüştürme atık yönetiminin temel adımlarıdır."
-      },
-      "stem": "Bu bilgiyi dikkate alan öğrencinin hangi sonuca ulaşması gerekir?",
-      "options": [
-        "azaltmak",
-        "çöpe atmak",
-        "yakmak",
-        "Atık oluşumunu önlemede ilk tercih genellikle hangisidir"
-      ],
-      "answer": 3,
-      "explanation": "Azaltma, yeniden kullanma ve geri dönüştürme atık yönetiminin temel adımlarıdır."
-    },
-    {
-      "id": 5,
-      "code": "FB.5.7",
-      "topic": "Kâğıt atık",
-      "scenario": "Bilim merkezindeki etkinlikte öğrenciler bir model üzerinde ölçüm yapıp sonuçlarını not ediyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Kâğıt atık",
-        "content": "Kâğıt-karton atıkları uygun toplama sisteminde ayrı biriktirilir."
-      },
-      "stem": "Verilen durumu en doğru açıklayan seçenek hangisidir?",
-      "options": [
-        "kâğıt-karton",
-        "metal",
-        "Kullanılmış temiz defter kâğıdı hangi atık grubunda toplanır",
-        "organik"
-      ],
-      "answer": 2,
-      "explanation": "Kâğıt-karton atıkları uygun toplama sisteminde ayrı biriktirilir."
-    },
-    {
-      "id": 6,
-      "code": "FB.5.7",
-      "topic": "Cam atık",
-      "scenario": "Bir öğrenci günlük yaşamdan bir örnek veriyor; sınıf arkadaşları bu örneği fen bilgisiyle açıklıyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Cam atık",
-        "content": "Cam ambalajlar cam toplama sistemine ayrılır."
-      },
-      "stem": "Öğrencilerin raporuna yazması gereken bilimsel ifade hangisidir?",
-      "options": [
-        "Plastik",
-        "Boş cam kavanoz hangi atık türüdür",
-        "metal",
-        "kâğıt"
-      ],
-      "answer": 1,
-      "explanation": "Cam ambalajlar cam toplama sistemine ayrılır."
-    },
-    {
-      "id": 7,
-      "code": "FB.5.7",
-      "topic": "Metal atık",
-      "scenario": "Okulun fen kulübü bir bilgilendirme panosu hazırlıyor. Öğrenciler, gözlem ve kaynaklardan topladıkları bilgileri karşılaştırıyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Metal atık",
-        "content": "Metal kutular uygun metal geri dönüşüm akışına ayrılır."
-      },
-      "stem": "Bu bilgiyi dikkate alan öğrencinin hangi sonuca ulaşması gerekir?",
-      "options": [
-        "İçecek metal kutusu hangi grupta değerlendirilir",
-        "Cam",
-        "kâğıt",
-        "organik"
-      ],
-      "answer": 0,
-      "explanation": "Metal kutular uygun metal geri dönüşüm akışına ayrılır."
-    },
-    {
-      "id": 8,
-      "code": "FB.5.7",
-      "topic": "Yeniden kullanım ve geri dönüşüm",
-      "scenario": "Bilim merkezindeki etkinlikte öğrenciler bir model üzerinde ölçüm yapıp sonuçlarını not ediyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Yeniden kullanım ve geri dönüşüm",
-        "content": "Yeniden kullanımda ürün başka amaçla tekrar kullanılır; geri dönüşümde malzeme işlenir."
-      },
-      "stem": "Verilen durumu en doğru açıklayan seçenek hangisidir?",
-      "options": [
-        "yeniden kullanım",
-        "yakma",
-        "kompost",
-        "Kavanozu kalemlik yapmak hangi uygulamadır"
-      ],
-      "answer": 3,
-      "explanation": "Yeniden kullanımda ürün başka amaçla tekrar kullanılır; geri dönüşümde malzeme işlenir."
-    },
-    {
-      "id": 9,
-      "code": "FB.5.7",
-      "topic": "Atık pil",
-      "scenario": "Bir öğrenci günlük yaşamdan bir örnek veriyor; sınıf arkadaşları bu örneği fen bilgisiyle açıklıyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Atık pil",
-        "content": "Atık piller özel toplama noktalarına bırakılmalıdır."
-      },
-      "stem": "Öğrencilerin raporuna yazması gereken bilimsel ifade hangisidir?",
-      "options": [
-        "normal çöpe atmak",
-        "pil toplama noktasına bırakmak",
-        "Kullanılmış pil için doğru davranış hangisidir",
-        "yakmak"
-      ],
-      "answer": 2,
-      "explanation": "Atık piller özel toplama noktalarına bırakılmalıdır."
-    },
-    {
-      "id": 10,
-      "code": "FB.5.7",
-      "topic": "Atıkların çevresel etkisi",
-      "scenario": "Okulun fen kulübü bir bilgilendirme panosu hazırlıyor. Öğrenciler, gözlem ve kaynaklardan topladıkları bilgileri karşılaştırıyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Atıkların çevresel etkisi",
-        "content": "Atıkların doğaya bırakılması toprak ve su kirliliğine neden olabilir."
-      },
-      "stem": "Bu bilgiyi dikkate alan öğrencinin hangi sonuca ulaşması gerekir?",
-      "options": [
-        "kaynak artışı",
-        "Atıkların gelişigüzel bırakılması hangi sonuca yol açabilir",
-        "hava temizliği",
-        "su tasarrufu"
-      ],
-      "answer": 1,
-      "explanation": "Atıkların doğaya bırakılması toprak ve su kirliliğine neden olabilir."
-    },
-    {
-      "id": 11,
-      "code": "FB.5.7",
-      "topic": "Doğal kaynak",
-      "scenario": "Sınıfta kurulan istasyonda öğrenciler farklı durumları karşılaştırıp ortak sonucu belirliyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Doğal kaynak",
-        "content": "Su, toprak, hava ve ormanlar doğal kaynaklardır."
-      },
-      "stem": "Verilen durumu en doğru açıklayan seçenek hangisidir?",
-      "options": [
-        "Aşağıdakilerden hangisi doğal kaynağa örnektir",
-        "su",
-        "telefon",
-        "pil"
-      ],
-      "answer": 0,
-      "explanation": "Su, toprak, hava ve ormanlar doğal kaynaklardır."
-    },
-    {
-      "id": 12,
-      "code": "FB.5.7",
-      "topic": "Sürdürülebilirlik",
-      "scenario": "Okul sergisinde ziyaretçiler bir düzenek inceliyor ve öğrencilerden bilimsel çıkarım yapmaları isteniyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Sürdürülebilirlik",
-        "content": "Kaynakları verimli kullanmak gelecek kuşakların ihtiyaçlarını da gözetir."
-      },
-      "stem": "Öğrencilerin raporuna yazması gereken bilimsel ifade hangisidir?",
-      "options": [
-        "gelecek kuşakları gözetmek",
-        "atığı artırmak",
-        "israf",
-        "Sürdürülebilir yaşamın amacı nedir"
-      ],
-      "answer": 3,
-      "explanation": "Kaynakları verimli kullanmak gelecek kuşakların ihtiyaçlarını da gözetir."
-    },
-    {
-      "id": 13,
-      "code": "FB.5.7",
-      "topic": "Enerji tasarrufu",
-      "scenario": "Bir grup öğrenci proje raporunda bu kavramı yanlış yorumluyor. Öğretmenleri, kanıta dayanarak doğru açıklamayı bulmalarını istiyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Enerji tasarrufu",
-        "content": "Kullanılmayan ışıkları kapatmak enerji tasarrufu sağlar."
-      },
-      "stem": "Bu bilgiyi dikkate alan öğrencinin hangi sonuca ulaşması gerekir?",
-      "options": [
-        "suyu kirletir",
-        "atığı artırır",
-        "Boş sınıftaki ışıkları kapatmak hangi yararı sağlar",
-        "kaynakları tüketir"
-      ],
-      "answer": 2,
-      "explanation": "Kullanılmayan ışıkları kapatmak enerji tasarrufu sağlar."
-    },
-    {
-      "id": 14,
-      "code": "FB.5.7",
-      "topic": "Atık yönetimi",
-      "scenario": "Sınıfta kurulan istasyonda öğrenciler farklı durumları karşılaştırıp ortak sonucu belirliyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Atık yönetimi",
-        "content": "Azaltma, yeniden kullanma ve geri dönüştürme atık yönetiminin temel adımlarıdır."
-      },
-      "stem": "Verilen durumu en doğru açıklayan seçenek hangisidir?",
-      "options": [
-        "azaltmak",
-        "Atık oluşumunu önlemede ilk tercih genellikle hangisidir",
-        "çöpe atmak",
-        "yakmak"
-      ],
-      "answer": 1,
-      "explanation": "Azaltma, yeniden kullanma ve geri dönüştürme atık yönetiminin temel adımlarıdır."
-    },
-    {
-      "id": 15,
-      "code": "FB.5.7",
-      "topic": "Kâğıt atık",
-      "scenario": "Okul sergisinde ziyaretçiler bir düzenek inceliyor ve öğrencilerden bilimsel çıkarım yapmaları isteniyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Kâğıt atık",
-        "content": "Kâğıt-karton atıkları uygun toplama sisteminde ayrı biriktirilir."
-      },
-      "stem": "Öğrencilerin raporuna yazması gereken bilimsel ifade hangisidir?",
-      "options": [
-        "Kullanılmış temiz defter kâğıdı hangi atık grubunda toplanır",
-        "kâğıt-karton",
-        "metal",
-        "organik"
-      ],
-      "answer": 0,
-      "explanation": "Kâğıt-karton atıkları uygun toplama sisteminde ayrı biriktirilir."
-    },
-    {
-      "id": 16,
-      "code": "FB.5.7",
-      "topic": "Cam atık",
-      "scenario": "Bir grup öğrenci proje raporunda bu kavramı yanlış yorumluyor. Öğretmenleri, kanıta dayanarak doğru açıklamayı bulmalarını istiyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Cam atık",
-        "content": "Cam ambalajlar cam toplama sistemine ayrılır."
-      },
-      "stem": "Bu bilgiyi dikkate alan öğrencinin hangi sonuca ulaşması gerekir?",
-      "options": [
-        "Plastik",
-        "metal",
-        "kâğıt",
-        "Boş cam kavanoz hangi atık türüdür"
-      ],
-      "answer": 3,
-      "explanation": "Cam ambalajlar cam toplama sistemine ayrılır."
-    },
-    {
-      "id": 17,
-      "code": "FB.5.7",
-      "topic": "Metal atık",
-      "scenario": "Sınıfta kurulan istasyonda öğrenciler farklı durumları karşılaştırıp ortak sonucu belirliyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Metal atık",
-        "content": "Metal kutular uygun metal geri dönüşüm akışına ayrılır."
-      },
-      "stem": "Verilen durumu en doğru açıklayan seçenek hangisidir?",
-      "options": [
-        "Cam",
-        "kâğıt",
-        "İçecek metal kutusu hangi grupta değerlendirilir",
-        "organik"
-      ],
-      "answer": 2,
-      "explanation": "Metal kutular uygun metal geri dönüşüm akışına ayrılır."
-    },
-    {
-      "id": 18,
-      "code": "FB.5.7",
-      "topic": "Yeniden kullanım ve geri dönüşüm",
-      "scenario": "Okul sergisinde ziyaretçiler bir düzenek inceliyor ve öğrencilerden bilimsel çıkarım yapmaları isteniyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Yeniden kullanım ve geri dönüşüm",
-        "content": "Yeniden kullanımda ürün başka amaçla tekrar kullanılır; geri dönüşümde malzeme işlenir."
-      },
-      "stem": "Öğrencilerin raporuna yazması gereken bilimsel ifade hangisidir?",
-      "options": [
-        "yeniden kullanım",
-        "Kavanozu kalemlik yapmak hangi uygulamadır",
-        "yakma",
-        "kompost"
-      ],
-      "answer": 1,
-      "explanation": "Yeniden kullanımda ürün başka amaçla tekrar kullanılır; geri dönüşümde malzeme işlenir."
-    },
-    {
-      "id": 19,
-      "code": "FB.5.7",
-      "topic": "Atık pil",
-      "scenario": "Bir grup öğrenci proje raporunda bu kavramı yanlış yorumluyor. Öğretmenleri, kanıta dayanarak doğru açıklamayı bulmalarını istiyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Atık pil",
-        "content": "Atık piller özel toplama noktalarına bırakılmalıdır."
-      },
-      "stem": "Bu bilgiyi dikkate alan öğrencinin hangi sonuca ulaşması gerekir?",
-      "options": [
-        "Kullanılmış pil için doğru davranış hangisidir",
-        "normal çöpe atmak",
-        "pil toplama noktasına bırakmak",
-        "yakmak"
-      ],
-      "answer": 0,
-      "explanation": "Atık piller özel toplama noktalarına bırakılmalıdır."
-    },
-    {
-      "id": 20,
-      "code": "FB.5.7",
-      "topic": "Atıkların çevresel etkisi",
-      "scenario": "Sınıfta kurulan istasyonda öğrenciler farklı durumları karşılaştırıp ortak sonucu belirliyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Atıkların çevresel etkisi",
-        "content": "Atıkların doğaya bırakılması toprak ve su kirliliğine neden olabilir."
-      },
-      "stem": "Verilen durumu en doğru açıklayan seçenek hangisidir?",
-      "options": [
-        "kaynak artışı",
-        "hava temizliği",
-        "su tasarrufu",
-        "Atıkların gelişigüzel bırakılması hangi sonuca yol açabilir"
-      ],
-      "answer": 3,
-      "explanation": "Atıkların doğaya bırakılması toprak ve su kirliliğine neden olabilir."
-    },
-    {
-      "id": 21,
-      "code": "FB.5.7",
-      "topic": "Doğal kaynak",
-      "scenario": "Bir öğrenci evde karşılaştığı olayı sınıfta anlatıyor. Öğretmeni olayın bilimsel nedenini sorguluyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Doğal kaynak",
-        "content": "Su, toprak, hava ve ormanlar doğal kaynaklardır."
-      },
-      "stem": "Öğrencilerin raporuna yazması gereken bilimsel ifade hangisidir?",
-      "options": [
-        "su",
-        "telefon",
-        "Aşağıdakilerden hangisi doğal kaynağa örnektir",
-        "pil"
-      ],
-      "answer": 2,
-      "explanation": "Su, toprak, hava ve ormanlar doğal kaynaklardır."
-    },
-    {
-      "id": 22,
-      "code": "FB.5.7",
-      "topic": "Sürdürülebilirlik",
-      "scenario": "Bir belediye/okul etkinliğinde bu konuya ilişkin karar veriliyor. Öğrenciler doğru seçeneği gerekçelendirmeye çalışıyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Sürdürülebilirlik",
-        "content": "Kaynakları verimli kullanmak gelecek kuşakların ihtiyaçlarını da gözetir."
-      },
-      "stem": "Bu bilgiyi dikkate alan öğrencinin hangi sonuca ulaşması gerekir?",
-      "options": [
-        "gelecek kuşakları gözetmek",
-        "Sürdürülebilir yaşamın amacı nedir",
-        "atığı artırmak",
-        "israf"
-      ],
-      "answer": 1,
-      "explanation": "Kaynakları verimli kullanmak gelecek kuşakların ihtiyaçlarını da gözetir."
-    },
-    {
-      "id": 23,
-      "code": "FB.5.7",
-      "topic": "Enerji tasarrufu",
-      "scenario": "Bir gözlem günlüğünde kaydedilen veriler sınıfta tartışılıyor. Öğrenciler hangi açıklamanın verilerle uyumlu olduğunu seçiyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Enerji tasarrufu",
-        "content": "Kullanılmayan ışıkları kapatmak enerji tasarrufu sağlar."
-      },
-      "stem": "Verilen durumu en doğru açıklayan seçenek hangisidir?",
-      "options": [
-        "Boş sınıftaki ışıkları kapatmak hangi yararı sağlar",
-        "suyu kirletir",
-        "atığı artırır",
-        "kaynakları tüketir"
-      ],
-      "answer": 0,
-      "explanation": "Kullanılmayan ışıkları kapatmak enerji tasarrufu sağlar."
-    },
-    {
-      "id": 24,
-      "code": "FB.5.7",
-      "topic": "Atık yönetimi",
-      "scenario": "Bir öğrenci evde karşılaştığı olayı sınıfta anlatıyor. Öğretmeni olayın bilimsel nedenini sorguluyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Atık yönetimi",
-        "content": "Azaltma, yeniden kullanma ve geri dönüştürme atık yönetiminin temel adımlarıdır."
-      },
-      "stem": "Öğrencilerin raporuna yazması gereken bilimsel ifade hangisidir?",
-      "options": [
-        "azaltmak",
-        "çöpe atmak",
-        "yakmak",
-        "Atık oluşumunu önlemede ilk tercih genellikle hangisidir"
-      ],
-      "answer": 3,
-      "explanation": "Azaltma, yeniden kullanma ve geri dönüştürme atık yönetiminin temel adımlarıdır."
-    },
-    {
-      "id": 25,
-      "code": "FB.5.7",
-      "topic": "Kâğıt atık",
-      "scenario": "Bir belediye/okul etkinliğinde bu konuya ilişkin karar veriliyor. Öğrenciler doğru seçeneği gerekçelendirmeye çalışıyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Kâğıt atık",
-        "content": "Kâğıt-karton atıkları uygun toplama sisteminde ayrı biriktirilir."
-      },
-      "stem": "Bu bilgiyi dikkate alan öğrencinin hangi sonuca ulaşması gerekir?",
-      "options": [
-        "kâğıt-karton",
-        "metal",
-        "Kullanılmış temiz defter kâğıdı hangi atık grubunda toplanır",
-        "organik"
-      ],
-      "answer": 2,
-      "explanation": "Kâğıt-karton atıkları uygun toplama sisteminde ayrı biriktirilir."
-    },
-    {
-      "id": 26,
-      "code": "FB.5.7",
-      "topic": "Cam atık",
-      "scenario": "Bir gözlem günlüğünde kaydedilen veriler sınıfta tartışılıyor. Öğrenciler hangi açıklamanın verilerle uyumlu olduğunu seçiyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Cam atık",
-        "content": "Cam ambalajlar cam toplama sistemine ayrılır."
-      },
-      "stem": "Verilen durumu en doğru açıklayan seçenek hangisidir?",
-      "options": [
-        "Plastik",
-        "Boş cam kavanoz hangi atık türüdür",
-        "metal",
-        "kâğıt"
-      ],
-      "answer": 1,
-      "explanation": "Cam ambalajlar cam toplama sistemine ayrılır."
-    },
-    {
-      "id": 27,
-      "code": "FB.5.7",
-      "topic": "Metal atık",
-      "scenario": "Bir öğrenci evde karşılaştığı olayı sınıfta anlatıyor. Öğretmeni olayın bilimsel nedenini sorguluyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Metal atık",
-        "content": "Metal kutular uygun metal geri dönüşüm akışına ayrılır."
-      },
-      "stem": "Öğrencilerin raporuna yazması gereken bilimsel ifade hangisidir?",
-      "options": [
-        "İçecek metal kutusu hangi grupta değerlendirilir",
-        "Cam",
-        "kâğıt",
-        "organik"
-      ],
-      "answer": 0,
-      "explanation": "Metal kutular uygun metal geri dönüşüm akışına ayrılır."
-    },
-    {
-      "id": 28,
-      "code": "FB.5.7",
-      "topic": "Yeniden kullanım ve geri dönüşüm",
-      "scenario": "Bir belediye/okul etkinliğinde bu konuya ilişkin karar veriliyor. Öğrenciler doğru seçeneği gerekçelendirmeye çalışıyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Yeniden kullanım ve geri dönüşüm",
-        "content": "Yeniden kullanımda ürün başka amaçla tekrar kullanılır; geri dönüşümde malzeme işlenir."
-      },
-      "stem": "Bu bilgiyi dikkate alan öğrencinin hangi sonuca ulaşması gerekir?",
-      "options": [
-        "yeniden kullanım",
-        "yakma",
-        "kompost",
-        "Kavanozu kalemlik yapmak hangi uygulamadır"
-      ],
-      "answer": 3,
-      "explanation": "Yeniden kullanımda ürün başka amaçla tekrar kullanılır; geri dönüşümde malzeme işlenir."
-    },
-    {
-      "id": 29,
-      "code": "FB.5.7",
-      "topic": "Atık pil",
-      "scenario": "Bir gözlem günlüğünde kaydedilen veriler sınıfta tartışılıyor. Öğrenciler hangi açıklamanın verilerle uyumlu olduğunu seçiyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Atık pil",
-        "content": "Atık piller özel toplama noktalarına bırakılmalıdır."
-      },
-      "stem": "Verilen durumu en doğru açıklayan seçenek hangisidir?",
-      "options": [
-        "normal çöpe atmak",
-        "pil toplama noktasına bırakmak",
-        "Kullanılmış pil için doğru davranış hangisidir",
-        "yakmak"
-      ],
-      "answer": 2,
-      "explanation": "Atık piller özel toplama noktalarına bırakılmalıdır."
-    },
-    {
-      "id": 30,
-      "code": "FB.5.7",
-      "topic": "Atıkların çevresel etkisi",
-      "scenario": "Bir öğrenci evde karşılaştığı olayı sınıfta anlatıyor. Öğretmeni olayın bilimsel nedenini sorguluyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Atıkların çevresel etkisi",
-        "content": "Atıkların doğaya bırakılması toprak ve su kirliliğine neden olabilir."
-      },
-      "stem": "Öğrencilerin raporuna yazması gereken bilimsel ifade hangisidir?",
-      "options": [
-        "kaynak artışı",
-        "Atıkların gelişigüzel bırakılması hangi sonuca yol açabilir",
-        "hava temizliği",
-        "su tasarrufu"
-      ],
-      "answer": 1,
-      "explanation": "Atıkların doğaya bırakılması toprak ve su kirliliğine neden olabilir."
-    },
     {
       "id": 31,
       "code": "FB.5.7",
@@ -804,6 +204,106 @@
       ],
       "answer": 3,
       "explanation": "Uygulamanın etkisi, düzenli veri toplayıp önceki durumla karşılaştırılarak değerlendirilebilir."
+    },
+    {
+      "id": 11,
+      "code": "FB.5.7",
+      "topic": "Atık azaltma",
+      "scenario": "Bir okul kantini, her gün çok sayıda tek kullanımlık bardak atıldığını fark ediyor. Öğrenci meclisi atık miktarını azaltmak için öneri geliştiriyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Öneriler",
+        "content": "A: Tek kullanımlık bardak · B: Yıkanabilir kişisel bardak"
+      },
+      "stem": "Hangi uygulama atık oluşumunu doğrudan azaltmaya yardımcı olur?",
+      "options": [
+        "Her öğrenciye her gün yeni tek kullanımlık bardak vermek",
+        "Yıkanabilir bardakları tekrar kullanmak",
+        "Bardakları karışık çöpe atmak",
+        "Kullanılmış bardakları bahçeye bırakmak"
+      ],
+      "answer": 1,
+      "explanation": "Yıkanabilir bardakların tekrar kullanılması tek kullanımlık atık miktarını azaltır."
+    },
+    {
+      "id": 12,
+      "code": "FB.5.7",
+      "topic": "Yeniden kullanım ve geri dönüşüm",
+      "scenario": "Bir cam kavanoz temizlenerek kalemlik olarak kullanılıyor. Başka bir cam kavanoz ise tesise gönderilip eritilerek yeni cam ürün üretiminde değerlendiriliyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "İki uygulama",
+        "content": "A: Kavanozu kalemlik yapma · B: Camı işleyerek yeni ürün üretme"
+      },
+      "stem": "A ve B uygulamaları sırasıyla nasıl adlandırılır?",
+      "options": [
+        "Geri dönüşüm – yeniden kullanım",
+        "Yeniden kullanım – geri dönüşüm",
+        "Atık bertarafı – israf",
+        "İkisi de atık azaltımı değildir."
+      ],
+      "answer": 1,
+      "explanation": "Kavanozun başka amaçla doğrudan kullanılması yeniden kullanımdır; işlenerek yeni ham maddeye dönüştürülmesi geri dönüşümdür."
+    },
+    {
+      "id": 13,
+      "code": "FB.5.7",
+      "topic": "Atıkların ayrılması",
+      "scenario": "Bir okulda kâğıt, cam, metal ve plastik atıklar için ayrı kutular yerleştiriliyor. Bir hafta sonra geri dönüşüm tesisine gönderilecek atıklar türlerine göre ayrılmış oluyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Atık kutuları",
+        "content": "Kâğıt · Cam · Metal · Plastik"
+      },
+      "stem": "Atıkların ayrı toplanmasının temel yararı hangisidir?",
+      "options": [
+        "Atıkların yeniden değerlendirilmesini kolaylaştırmak",
+        "Atık miktarını artırmak",
+        "Doğal kaynak tüketimini artırmak",
+        "Atıkların tümünü tehlikeli hâle getirmek"
+      ],
+      "answer": 0,
+      "explanation": "Atıkları türlerine göre ayırmak geri dönüşüm sürecini kolaylaştırır ve kaynakların verimli kullanılmasına katkı sağlar."
+    },
+    {
+      "id": 14,
+      "code": "FB.5.7",
+      "topic": "Atık pil",
+      "scenario": "Bir öğrenci kullanılmış pilleri evsel çöp kutusuna atmak yerine okulda bulunan atık pil kutusuna bırakıyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Atık yönetimi",
+        "content": "Kullanılmış pil → özel toplama kutusu"
+      },
+      "stem": "Bu davranış neden doğrudur?",
+      "options": [
+        "Piller doğada hemen yok olduğu için",
+        "Piller yalnızca kâğıtla birlikte toplanabildiği için",
+        "Piller çevreye zarar verebilecek maddeler içerebildiği için ayrı toplanmalıdır.",
+        "Pillerin geri dönüşümü mümkün olmadığı için"
+      ],
+      "answer": 2,
+      "explanation": "Atık piller uygun toplama noktalarında biriktirilmelidir; gelişigüzel atılmaları çevreye zarar verebilir."
+    },
+    {
+      "id": 15,
+      "code": "FB.5.7",
+      "topic": "Veri yorumlama",
+      "scenario": "Bir okul bir ay boyunca atık miktarlarını ölçüyor. İlk ay 50 kg kâğıt, ikinci ay ise 35 kg kâğıt toplanıyor. Öğrenciler kâğıt tasarrufu kampanyası yürütmüş.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Ölçüm sonucu",
+        "content": "Önce: 50 kg · Sonra: 35 kg"
+      },
+      "stem": "Kampanyayla ilgili hangi yorum verilerle desteklenir?",
+      "options": [
+        "Kâğıt atığı 15 kg artmıştır.",
+        "Kâğıt atığı 15 kg azalmıştır.",
+        "Kâğıt atığı değişmemiştir.",
+        "Kampanyanın etkisi ölçülemez."
+      ],
+      "answer": 1,
+      "explanation": "50 kg'dan 35 kg'a düşüş 15 kg azalmadır. Veriler, atık miktarının azaldığını gösterir."
     }
   ]
 }
