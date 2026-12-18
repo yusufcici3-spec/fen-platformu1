@@ -3,7 +3,7 @@
   "unit": 3,
   "title": "Canlıların Yapısına Yolculuk",
   "slug": "canlilarin-yapisina-yolculuk",
-  "description": "Maarif Modeli kazanımlarına göre hazırlanmış 30 senaryo temelli soru.",
+  "description": "Maarif Modeli öğrenme çıktılarıyla uyumlu 40 senaryo temelli soru.",
   "questions": [
     {
       "id": 1,
@@ -604,6 +604,206 @@
       ],
       "answer": 1,
       "explanation": "Kaslar kasılıp gevşeyerek hareketi sağlar; eklemler kemikleri birleştirir."
+    },
+    {
+      "id": 31,
+      "code": "FB.5.3",
+      "topic": "Bitki hücresi",
+      "scenario": "Bir öğrenci mikroskop görüntüsünde hücrenin çevresinde hücre zarının dışında daha dayanıklı bir yapı görüyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Hücre gözlemi",
+        "content": "Hücre zarı dışında destekleyici sınır"
+      },
+      "stem": "Bu yapı bitki hücresinde hangi yapıdır?",
+      "options": [
+        "Hücre duvarı",
+        "Çekirdek",
+        "Sitoplazma",
+        "Koful"
+      ],
+      "answer": 0,
+      "explanation": "Bitki hücrelerinde hücre zarının dışında hücre duvarı bulunur; hücreye destek sağlar."
+    },
+    {
+      "id": 32,
+      "code": "FB.5.3",
+      "topic": "Hücrenin temel kısımları",
+      "scenario": "Bir hücre modelinde yönetim merkezi, hücreyi saran sınır ve organellerin bulunduğu sıvı bölüm farklı renklerle gösteriliyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Model anahtarı",
+        "content": "Yönetim merkezi · Sınır · İç sıvı"
+      },
+      "stem": "Bu yapılar sırasıyla nasıl adlandırılır?",
+      "options": [
+        "Zar – çekirdek – doku",
+        "Sitoplazma – hücre duvarı – organ",
+        "Çekirdek – hücre zarı – sitoplazma",
+        "Organ – sistem – hücre"
+      ],
+      "answer": 2,
+      "explanation": "Çekirdek hücreyi yönetir; hücre zarı sınırlar; sitoplazmada hücresel yapılar bulunur."
+    },
+    {
+      "id": 33,
+      "code": "FB.5.3",
+      "topic": "Bitki ve hayvan hücresi",
+      "scenario": "İki hücre çiziminden birinde hücre duvarı ve kloroplast, diğerinde bu yapılar bulunmuyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Karşılaştırma",
+        "content": "A: hücre duvarı ve kloroplast var · B: yok"
+      },
+      "stem": "A hücresinin hangi hücre olması beklenir?",
+      "options": [
+        "Hayvan hücresi",
+        "Bitki hücresi",
+        "Bakteri hücresi olduğu kesin",
+        "Hücre değildir"
+      ],
+      "answer": 1,
+      "explanation": "Kloroplast ve hücre duvarı, incelenen temel özellikleriyle bitki hücresini ayırt etmeye yardım eder."
+    },
+    {
+      "id": 34,
+      "code": "FB.5.3",
+      "topic": "Hücreden organizmaya",
+      "scenario": "Bir kas dokusundaki benzer görevli hücreler bir araya geliyor. Farklı dokular da birlikte çalışarak bir yapı oluşturuyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Yapı düzeyleri",
+        "content": "Hücre → ? → Organ → Sistem → Organizma"
+      },
+      "stem": "Boş bırakılan basamak hangisidir?",
+      "options": [
+        "Doku",
+        "Atom",
+        "Popülasyon",
+        "Ekosistem"
+      ],
+      "answer": 0,
+      "explanation": "Benzer hücreler dokuları, dokular organları oluşturur. Sıralama hücre-doku-organ-sistem-organizmadır."
+    },
+    {
+      "id": 35,
+      "code": "FB.5.3",
+      "topic": "Organ örneği",
+      "scenario": "Bir öğrenci kalbin, akciğerlerin ve midenin farklı dokulardan oluştuğunu öğreniyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Canlı organizasyonu",
+        "content": "Birden fazla doku birlikte görev yapar."
+      },
+      "stem": "Bu yapıların ortak adı hangisidir?",
+      "options": [
+        "Hücre",
+        "Doku",
+        "Organ",
+        "Organizma"
+      ],
+      "answer": 2,
+      "explanation": "Kalp, akciğer ve mide farklı dokuların birlikte çalıştığı organlardır."
+    },
+    {
+      "id": 36,
+      "code": "FB.5.3",
+      "topic": "İskeletin görevi",
+      "scenario": "Bir öğrenci iskelet modelinde kemiklerin vücuda şekil verdiğini ve bazı iç organları koruduğunu belirliyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "İskelet modeli",
+        "content": "Kemikler: destek ve koruma"
+      },
+      "stem": "Aşağıdakilerden hangisi iskeletin görevlerinden biridir?",
+      "options": [
+        "Besinleri sindirmek",
+        "Vücuda destek olmak ve bazı organları korumak",
+        "Kanı pompalamak",
+        "Işık üretmek"
+      ],
+      "answer": 1,
+      "explanation": "İskelet vücuda destek ve şekil verir; beyin ve kalp gibi bazı organları korur."
+    },
+    {
+      "id": 37,
+      "code": "FB.5.3",
+      "topic": "Eklem",
+      "scenario": "Kolun dirsekten bükülmesi sırasında iki kemiğin birleştiği bölgede hareket gerçekleşiyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Kol modeli",
+        "content": "Üst kol kemiği — dirsek — ön kol kemikleri"
+      },
+      "stem": "Kemiklerin birleşerek hareket etmesini sağlayan yapı hangisidir?",
+      "options": [
+        "Kas lifi",
+        "Kıkırdak hücresi",
+        "Kemik iliği",
+        "Eklem"
+      ],
+      "answer": 3,
+      "explanation": "Eklem, kemiklerin birleştiği ve hareketi mümkün kılan bağlantı bölgesidir."
+    },
+    {
+      "id": 38,
+      "code": "FB.5.3",
+      "topic": "Kasların çalışması",
+      "scenario": "Bir öğrenci kolunu bükerken üst kolundaki kasların şeklinin değiştiğini gözlüyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Kas gözlemi",
+        "content": "Kaslar kasılıp gevşer."
+      },
+      "stem": "Kasların temel görevi hangisidir?",
+      "options": [
+        "Kemikleri hareket ettirmeye yardımcı olmak",
+        "Hücre duvarı oluşturmak",
+        "Işık üretmek",
+        "Besinleri kana taşımak"
+      ],
+      "answer": 0,
+      "explanation": "Kaslar kasılıp gevşeyerek kemiklerin hareket etmesine yardımcı olur."
+    },
+    {
+      "id": 39,
+      "code": "FB.5.3",
+      "topic": "Destek ve hareket sağlığı",
+      "scenario": "Bir sınıf, kemik ve kas sağlığını destekleyen günlük alışkanlıkları listeliyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Alışkanlık listesi",
+        "content": "Dengeli beslenme · Düzenli hareket · Doğru duruş"
+      },
+      "stem": "Bu alışkanlıkların ortak katkısı nedir?",
+      "options": [
+        "Kemiklerin görevini ortadan kaldırmak",
+        "Kasları hareketsiz bırakmak",
+        "Destek ve hareket sisteminin sağlığını korumaya yardımcı olmak",
+        "Eklemleri gereksiz yere zorlamak"
+      ],
+      "answer": 2,
+      "explanation": "Dengeli beslenme, hareket ve doğru duruş kemik-kas-eklem sağlığını destekler."
+    },
+    {
+      "id": 40,
+      "code": "FB.5.3",
+      "topic": "Hücre modeli değerlendirme",
+      "scenario": "Bir öğrenci hayvan hücresini çizerken hücre duvarı ekliyor. Arkadaşı modelde hata olduğunu söylüyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Model kontrolü",
+        "content": "Hayvan hücresi çiziminde hücre duvarı gösterilmiş."
+      },
+      "stem": "Arkadaşının uyarısı neden doğrudur?",
+      "options": [
+        "Bütün hücreler hücre duvarına sahiptir.",
+        "Temel hayvan hücresi modelinde hücre duvarı bulunmaz.",
+        "Hayvan hücresinde hücre zarı bulunmaz.",
+        "Hayvan hücresinde sitoplazma yoktur."
+      ],
+      "answer": 1,
+      "explanation": "Hayvan hücrelerinde hücre zarı, sitoplazma ve çekirdek bulunur; hücre duvarı temel hayvan hücresi yapısında yer almaz."
     }
   ]
 }
