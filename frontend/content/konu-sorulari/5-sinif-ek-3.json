@@ -1,0 +1,302 @@
+[
+  {
+    "id": 16,
+    "code": "FB.5.3",
+    "topic": "Hücrenin temel kısımları",
+    "scenario": "Bir çizimde dış sınır, iç sıvı ortam ve yönetim merkezi gösteriliyor.",
+    "visual": {
+      "type": "concept-card",
+      "label": "Hücrenin temel kısımları",
+      "content": "Bir çizimde dış sınır, iç sıvı ortam ve yönetim merkezi gösteriliyor."
+    },
+    "stem": "Bu yapılar sırasıyla hangileridir?",
+    "options": [
+      "Çekirdek-zar-sitoplazma",
+      "Hücre zarı-sitoplazma-çekirdek",
+      "Sitoplazma-çekirdek-hücre duvarı",
+      "Hücre duvarı-koful-mitokondri"
+    ],
+    "answer": 1,
+    "explanation": "Hücre zarı sınır, sitoplazma iç ortam, çekirdek yönetim merkezidir."
+  },
+  {
+    "id": 17,
+    "code": "FB.5.3",
+    "topic": "Ortak hücre yapıları",
+    "scenario": "Bitki ve hayvan hücresi modelleri karşılaştırılıyor.",
+    "visual": {
+      "type": "concept-card",
+      "label": "Ortak hücre yapıları",
+      "content": "Bitki ve hayvan hücresi modelleri karşılaştırılıyor."
+    },
+    "stem": "Her ikisinde de bulunan yapı grubu hangisidir?",
+    "options": [
+      "Hücre zarı, sitoplazma ve çekirdek",
+      "Hücre duvarı ve kloroplast",
+      "Yalnız kloroplast",
+      "Yalnız hücre duvarı"
+    ],
+    "answer": 0,
+    "explanation": "İki hücrenin ortak temel kısımları zar, sitoplazma ve çekirdektir."
+  },
+  {
+    "id": 18,
+    "code": "FB.5.3",
+    "topic": "Kloroplast",
+    "scenario": "Yaprak hücresinde ışık enerjisi kullanılarak besin üretildiği gözleniyor.",
+    "visual": {
+      "type": "concept-card",
+      "label": "Kloroplast",
+      "content": "Yaprak hücresinde ışık enerjisi kullanılarak besin üretildiği gözleniyor."
+    },
+    "stem": "Bu olayla ilişkili organel hangisidir?",
+    "options": [
+      "Çekirdek",
+      "Koful",
+      "Kloroplast",
+      "Hücre zarı"
+    ],
+    "answer": 2,
+    "explanation": "Kloroplast fotosentezde görev alır."
+  },
+  {
+    "id": 19,
+    "code": "FB.5.3",
+    "topic": "Hücre duvarı",
+    "scenario": "Bitki hücresinin zarının dışında dayanıklı bir tabaka bulunuyor.",
+    "visual": {
+      "type": "concept-card",
+      "label": "Hücre duvarı",
+      "content": "Bitki hücresinin zarının dışında dayanıklı bir tabaka bulunuyor."
+    },
+    "stem": "Bu yapının görevi hangisidir?",
+    "options": [
+      "Hücreyi yönetmek",
+      "Besinleri kana taşımak",
+      "Kasılmayı sağlamak",
+      "Hücreye destek ve dayanıklılık sağlamak"
+    ],
+    "answer": 3,
+    "explanation": "Hücre duvarı destek ve dayanıklılık kazandırır."
+  },
+  {
+    "id": 20,
+    "code": "FB.5.3",
+    "topic": "Koful",
+    "scenario": "Bitki hücresinde su ve bazı maddeleri depolayan kesecikler gözleniyor.",
+    "visual": {
+      "type": "concept-card",
+      "label": "Koful",
+      "content": "Bitki hücresinde su ve bazı maddeleri depolayan kesecikler gözleniyor."
+    },
+    "stem": "Bu yapıların adı nedir?",
+    "options": [
+      "Koful",
+      "Çekirdek",
+      "Hücre zarı",
+      "Hücre duvarı"
+    ],
+    "answer": 0,
+    "explanation": "Kofullar depolama görevinde bulunur."
+  },
+  {
+    "id": 21,
+    "code": "FB.5.3",
+    "topic": "Hücreden dokuya",
+    "scenario": "Bir kas örneğinde benzer görevli çok sayıda hücre bir arada bulunuyor.",
+    "visual": {
+      "type": "concept-card",
+      "label": "Hücreden dokuya",
+      "content": "Bir kas örneğinde benzer görevli çok sayıda hücre bir arada bulunuyor."
+    },
+    "stem": "Bu hücrelerin oluşturduğu yapı hangisidir?",
+    "options": [
+      "Organ",
+      "Doku",
+      "Sistem",
+      "Organizma"
+    ],
+    "answer": 1,
+    "explanation": "Benzer hücreler bir araya gelerek dokuyu oluşturur."
+  },
+  {
+    "id": 22,
+    "code": "FB.5.3",
+    "topic": "Organ örneği",
+    "scenario": "Kalp farklı dokuların bir araya gelmesiyle oluşur ve kanı pompalar.",
+    "visual": {
+      "type": "concept-card",
+      "label": "Organ örneği",
+      "content": "Kalp farklı dokuların bir araya gelmesiyle oluşur ve kanı pompalar."
+    },
+    "stem": "Kalp hangi yapı düzeyindedir?",
+    "options": [
+      "Hücre",
+      "Doku",
+      "Organ",
+      "Sistem"
+    ],
+    "answer": 2,
+    "explanation": "Kalp bir organdır."
+  },
+  {
+    "id": 23,
+    "code": "FB.5.3",
+    "topic": "Organizma basamağı",
+    "scenario": "Hücre, doku, organ ve sistem basamakları küçükten büyüğe sıralanıyor.",
+    "visual": {
+      "type": "concept-card",
+      "label": "Organizma basamağı",
+      "content": "Hücre, doku, organ ve sistem basamakları küçükten büyüğe sıralanıyor."
+    },
+    "stem": "Sıralamanın son basamağı hangisidir?",
+    "options": [
+      "Doku",
+      "Hücre",
+      "Organ",
+      "Organizma"
+    ],
+    "answer": 3,
+    "explanation": "Sistemlerin birlikte çalışmasıyla organizma oluşur."
+  },
+  {
+    "id": 24,
+    "code": "FB.5.3",
+    "topic": "Kemik sınıflandırması",
+    "scenario": "Uyluk ve kol kemikleri iskelet modelinde inceleniyor.",
+    "visual": {
+      "type": "concept-card",
+      "label": "Kemik sınıflandırması",
+      "content": "Uyluk ve kol kemikleri iskelet modelinde inceleniyor."
+    },
+    "stem": "Bu kemikler hangi gruptadır?",
+    "options": [
+      "Uzun kemik",
+      "Kısa kemik",
+      "Yassı kemik",
+      "Düzensiz kemik"
+    ],
+    "answer": 0,
+    "explanation": "Uyluk ve kol kemikleri uzun kemiktir."
+  },
+  {
+    "id": 25,
+    "code": "FB.5.3",
+    "topic": "Kıkırdak",
+    "scenario": "Burun ucunda ve kulak kepçesinde esnek destek dokusu bulunur.",
+    "visual": {
+      "type": "concept-card",
+      "label": "Kıkırdak",
+      "content": "Burun ucunda ve kulak kepçesinde esnek destek dokusu bulunur."
+    },
+    "stem": "Bu doku hangisidir?",
+    "options": [
+      "Kas",
+      "Kıkırdak",
+      "Kemik iliği",
+      "Sinir"
+    ],
+    "answer": 1,
+    "explanation": "Burun ve kulak kepçesinde kıkırdak bulunur."
+  },
+  {
+    "id": 26,
+    "code": "FB.5.3",
+    "topic": "Oynamaz eklem",
+    "scenario": "Kafatası kemikleri beyni koruyacak şekilde sıkı biçimde birleşmiştir.",
+    "visual": {
+      "type": "concept-card",
+      "label": "Oynamaz eklem",
+      "content": "Kafatası kemikleri beyni koruyacak şekilde sıkı biçimde birleşmiştir."
+    },
+    "stem": "Bu eklem türü hangisidir?",
+    "options": [
+      "Oynar",
+      "Yarı oynar",
+      "Oynamaz",
+      "Serbest hareketli"
+    ],
+    "answer": 2,
+    "explanation": "Kafatası kemikleri oynamaz eklemlerle birleşir."
+  },
+  {
+    "id": 27,
+    "code": "FB.5.3",
+    "topic": "Kasların görevi",
+    "scenario": "Kol bükülürken kasların kasılıp gevşediği gözleniyor.",
+    "visual": {
+      "type": "concept-card",
+      "label": "Kasların görevi",
+      "content": "Kol bükülürken kasların kasılıp gevşediği gözleniyor."
+    },
+    "stem": "Kaslar hareketi nasıl sağlar?",
+    "options": [
+      "Kemikleri eriterek",
+      "Eklemleri yok ederek",
+      "Kemiklerin yerine geçerek",
+      "Kasılıp gevşeyerek kemiklere kuvvet uygulayarak"
+    ],
+    "answer": 3,
+    "explanation": "Kaslar kasılıp gevşeyerek kemiklerin hareketini sağlar."
+  },
+  {
+    "id": 28,
+    "code": "FB.5.3",
+    "topic": "Duruş sağlığı",
+    "scenario": "Öğrenci çantasını tek omuzda taşımak yerine iki omzuna dengeli yerleştiriyor.",
+    "visual": {
+      "type": "concept-card",
+      "label": "Duruş sağlığı",
+      "content": "Öğrenci çantasını tek omuzda taşımak yerine iki omzuna dengeli yerleştiriyor."
+    },
+    "stem": "Bu davranış hangi açıdan yararlıdır?",
+    "options": [
+      "Duruş bozukluğu riskini azaltmaya yardımcı olur",
+      "Kemikleri hareketsiz bırakır",
+      "Kasların çalışmasını durdurur",
+      "Eklem sayısını azaltır"
+    ],
+    "answer": 0,
+    "explanation": "Çantayı dengeli taşımak duruş sağlığını destekler."
+  },
+  {
+    "id": 29,
+    "code": "FB.5.3",
+    "topic": "Kemik sağlığı",
+    "scenario": "Öğrenci dengeli besleniyor ve düzenli fiziksel etkinlik yapıyor.",
+    "visual": {
+      "type": "concept-card",
+      "label": "Kemik sağlığı",
+      "content": "Öğrenci dengeli besleniyor ve düzenli fiziksel etkinlik yapıyor."
+    },
+    "stem": "Bu alışkanlıkların ortak amacı nedir?",
+    "options": [
+      "Kasları tamamen dinlendirmek",
+      "Destek ve hareket sisteminin sağlığını korumak",
+      "Eklemlerin hareketini durdurmak",
+      "Kemiklerin görevini azaltmak"
+    ],
+    "answer": 1,
+    "explanation": "Beslenme ve hareket kemik-kas sağlığını destekler."
+  },
+  {
+    "id": 30,
+    "code": "FB.5.3",
+    "topic": "Hücre-doku-organ",
+    "scenario": "Kalp kası hücreleri kalp kası dokusunu, farklı dokular kalbi oluşturur.",
+    "visual": {
+      "type": "concept-card",
+      "label": "Hücre-doku-organ",
+      "content": "Kalp kası hücreleri kalp kası dokusunu, farklı dokular kalbi oluşturur."
+    },
+    "stem": "Kalbin yapı düzeyi hangisidir?",
+    "options": [
+      "Hücre",
+      "Doku",
+      "Organ",
+      "Sistem"
+    ],
+    "answer": 2,
+    "explanation": "Kalp farklı dokulardan oluşan bir organdır."
+  }
+]
