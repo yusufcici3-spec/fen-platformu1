@@ -3,608 +3,8 @@
   "unit": 1,
   "title": "Gökyüzündeki Komşularımız ve Biz",
   "slug": "gokyuzundeki-komsularimiz-ve-biz",
-  "description": "Maarif Modeli öğrenme çıktılarıyla uyumlu 40 senaryo temelli soru.",
+  "description": "15 senaryo temelli, kazanım odaklı soru. Sorular bilimsel doğruluk, seçenek kalitesi ve açıklama bakımından gözden geçirilmiştir.",
   "questions": [
-    {
-      "id": 1,
-      "code": "FB.5.1",
-      "topic": "Güneş’in yıldız olması",
-      "scenario": "Okulun fen kulübü bir bilgilendirme panosu hazırlıyor. Öğrenciler, gözlem ve kaynaklardan topladıkları bilgileri karşılaştırıyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Güneş’in yıldız olması",
-        "content": "Güneş bir yıldızdır ve kendi ışık ve ısısını üretir."
-      },
-      "stem": "Bu bilgiyi dikkate alan öğrencinin hangi sonuca ulaşması gerekir?",
-      "options": [
-        "Güneş kendi ışığını üretir; gezegen değildir",
-        "Ay",
-        "yıldız",
-        "gezegen"
-      ],
-      "answer": 0,
-      "explanation": "Güneş bir yıldızdır ve kendi ışık ve ısısını üretir."
-    },
-    {
-      "id": 2,
-      "code": "FB.5.1",
-      "topic": "Güneş’in enerji kaynağı",
-      "scenario": "Bilim merkezindeki etkinlikte öğrenciler bir model üzerinde ölçüm yapıp sonuçlarını not ediyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Güneş’in enerji kaynağı",
-        "content": "Güneş’in merkezinde çekirdek bulunur; enerji burada üretilir."
-      },
-      "stem": "Verilen durumu en doğru açıklayan seçenek hangisidir?",
-      "options": [
-        "fotosfer",
-        "çekirdek",
-        "kromosfer",
-        "Güneş’in enerjisi çekirdeğinde gerçekleşen süreçlerle üretilir"
-      ],
-      "answer": 3,
-      "explanation": "Güneş’in merkezinde çekirdek bulunur; enerji burada üretilir."
-    },
-    {
-      "id": 3,
-      "code": "FB.5.1",
-      "topic": "Güneş’in dönme hareketi",
-      "scenario": "Bir öğrenci günlük yaşamdan bir örnek veriyor; sınıf arkadaşları bu örneği fen bilgisiyle açıklıyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Güneş’in dönme hareketi",
-        "content": "Güneş lekelerinin konumunun değişmesi Güneş’in döndüğünü gösterir."
-      },
-      "stem": "Öğrencilerin raporuna yazması gereken bilimsel ifade hangisidir?",
-      "options": [
-        "dolanma",
-        "tutulma",
-        "Güneş lekelerinin zamanla yer değiştirmesi kendi ekseni etrafında dönmesine kanıttır",
-        "evre"
-      ],
-      "answer": 2,
-      "explanation": "Güneş lekelerinin konumunun değişmesi Güneş’in döndüğünü gösterir."
-    },
-    {
-      "id": 4,
-      "code": "FB.5.1",
-      "topic": "Ay’ın ışığı",
-      "scenario": "Okulun fen kulübü bir bilgilendirme panosu hazırlıyor. Öğrenciler, gözlem ve kaynaklardan topladıkları bilgileri karşılaştırıyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Ay’ın ışığı",
-        "content": "Ay kendi ışığını üretmez; Güneş ışığını yansıtır."
-      },
-      "stem": "Bu bilgiyi dikkate alan öğrencinin hangi sonuca ulaşması gerekir?",
-      "options": [
-        "yansıma",
-        "Ay’ın parlak görünmesinin nedeni Güneş ışığını yansıtmasıdır",
-        "ısı",
-        "elektrik"
-      ],
-      "answer": 1,
-      "explanation": "Ay kendi ışığını üretmez; Güneş ışığını yansıtır."
-    },
-    {
-      "id": 5,
-      "code": "FB.5.1",
-      "topic": "Ay’ın konumu",
-      "scenario": "Bilim merkezindeki etkinlikte öğrenciler bir model üzerinde ölçüm yapıp sonuçlarını not ediyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Ay’ın konumu",
-        "content": "Ay Dünya’nın doğal uydusudur ve Dünya çevresinde dolanır."
-      },
-      "stem": "Verilen durumu en doğru açıklayan seçenek hangisidir?",
-      "options": [
-        "Ay, Dünya’nın doğal uydusu olarak onun çevresinde dolanır",
-        "Yıldız",
-        "gezegen",
-        "gök taşı"
-      ],
-      "answer": 0,
-      "explanation": "Ay Dünya’nın doğal uydusudur ve Dünya çevresinde dolanır."
-    },
-    {
-      "id": 6,
-      "code": "FB.5.1",
-      "topic": "Ay’da hava olayları",
-      "scenario": "Bir öğrenci günlük yaşamdan bir örnek veriyor; sınıf arkadaşları bu örneği fen bilgisiyle açıklıyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Ay’da hava olayları",
-        "content": "Ay’ın belirgin atmosferi yoktur; bu nedenle hava olayları görülmez."
-      },
-      "stem": "Öğrencilerin raporuna yazması gereken bilimsel ifade hangisidir?",
-      "options": [
-        "okyanus",
-        "bitki",
-        "bulut",
-        "Ay’da Dünya’daki gibi rüzgâr ve yağmur görülmemesinin temel nedeni belirgin atmosferinin olmamasıdır"
-      ],
-      "answer": 3,
-      "explanation": "Ay’ın belirgin atmosferi yoktur; bu nedenle hava olayları görülmez."
-    },
-    {
-      "id": 7,
-      "code": "FB.5.1",
-      "topic": "Ay’ın aynı yüzü",
-      "scenario": "Okulun fen kulübü bir bilgilendirme panosu hazırlıyor. Öğrenciler, gözlem ve kaynaklardan topladıkları bilgileri karşılaştırıyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Ay’ın aynı yüzü",
-        "content": "Ay’ın dönme ve dolanma süreleri yaklaşık eşit olduğundan aynı yüzü görülür."
-      },
-      "stem": "Bu bilgiyi dikkate alan öğrencinin hangi sonuca ulaşması gerekir?",
-      "options": [
-        "eşit süreler",
-        "ışık",
-        "Ay’ın kendi ekseni çevresindeki dönme süresi ile Dünya çevresindeki dolanma süresi yaklaşık eşittir",
-        "gölge"
-      ],
-      "answer": 2,
-      "explanation": "Ay’ın dönme ve dolanma süreleri yaklaşık eşit olduğundan aynı yüzü görülür."
-    },
-    {
-      "id": 8,
-      "code": "FB.5.1",
-      "topic": "Ay’ın evreleri",
-      "scenario": "Bilim merkezindeki etkinlikte öğrenciler bir model üzerinde ölçüm yapıp sonuçlarını not ediyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Ay’ın evreleri",
-        "content": "Ay’ın evreleri, Güneş’in aydınlattığı bölümün Dünya’dan farklı görünmesiyle oluşur."
-      },
-      "stem": "Verilen durumu en doğru açıklayan seçenek hangisidir?",
-      "options": [
-        "Dünya gölgesi",
-        "Ay’ın şekli değişmez; görülen aydınlık bölüm değişir",
-        "görülen aydınlık kısım",
-        "bulut"
-      ],
-      "answer": 1,
-      "explanation": "Ay’ın evreleri, Güneş’in aydınlattığı bölümün Dünya’dan farklı görünmesiyle oluşur."
-    },
-    {
-      "id": 9,
-      "code": "FB.5.1",
-      "topic": "Gece ve gündüz",
-      "scenario": "Bir öğrenci günlük yaşamdan bir örnek veriyor; sınıf arkadaşları bu örneği fen bilgisiyle açıklıyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Gece ve gündüz",
-        "content": "Dünya’nın kendi ekseni etrafında dönmesi gece ve gündüzü oluşturur."
-      },
-      "stem": "Öğrencilerin raporuna yazması gereken bilimsel ifade hangisidir?",
-      "options": [
-        "Dünya’nın kendi ekseni etrafında dönmesi gece ve gündüzün oluşmasını sağlar",
-        "Dolanma",
-        "Ay evresi",
-        "mevsim"
-      ],
-      "answer": 0,
-      "explanation": "Dünya’nın kendi ekseni etrafında dönmesi gece ve gündüzü oluşturur."
-    },
-    {
-      "id": 10,
-      "code": "FB.5.1",
-      "topic": "Bir yılın oluşumu",
-      "scenario": "Okulun fen kulübü bir bilgilendirme panosu hazırlıyor. Öğrenciler, gözlem ve kaynaklardan topladıkları bilgileri karşılaştırıyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Bir yılın oluşumu",
-        "content": "Dünya’nın Güneş çevresinde dolanması yaklaşık bir yıl sürer."
-      },
-      "stem": "Bu bilgiyi dikkate alan öğrencinin hangi sonuca ulaşması gerekir?",
-      "options": [
-        "bir hafta",
-        "bir ay",
-        "bir yıl",
-        "Dünya’nın Güneş çevresindeki bir tam dolanımı yaklaşık 365 gün 6 saat sürer"
-      ],
-      "answer": 3,
-      "explanation": "Dünya’nın Güneş çevresinde dolanması yaklaşık bir yıl sürer."
-    },
-    {
-      "id": 11,
-      "code": "FB.5.1",
-      "topic": "Güneş’in yıldız olması",
-      "scenario": "Sınıfta kurulan istasyonda öğrenciler farklı durumları karşılaştırıp ortak sonucu belirliyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Güneş’in yıldız olması",
-        "content": "Güneş bir yıldızdır ve kendi ışık ve ısısını üretir."
-      },
-      "stem": "Verilen durumu en doğru açıklayan seçenek hangisidir?",
-      "options": [
-        "Ay",
-        "yıldız",
-        "Güneş kendi ışığını üretir; gezegen değildir",
-        "gezegen"
-      ],
-      "answer": 2,
-      "explanation": "Güneş bir yıldızdır ve kendi ışık ve ısısını üretir."
-    },
-    {
-      "id": 12,
-      "code": "FB.5.1",
-      "topic": "Güneş’in enerji kaynağı",
-      "scenario": "Okul sergisinde ziyaretçiler bir düzenek inceliyor ve öğrencilerden bilimsel çıkarım yapmaları isteniyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Güneş’in enerji kaynağı",
-        "content": "Güneş’in merkezinde çekirdek bulunur; enerji burada üretilir."
-      },
-      "stem": "Öğrencilerin raporuna yazması gereken bilimsel ifade hangisidir?",
-      "options": [
-        "fotosfer",
-        "Güneş’in enerjisi çekirdeğinde gerçekleşen süreçlerle üretilir",
-        "çekirdek",
-        "kromosfer"
-      ],
-      "answer": 1,
-      "explanation": "Güneş’in merkezinde çekirdek bulunur; enerji burada üretilir."
-    },
-    {
-      "id": 13,
-      "code": "FB.5.1",
-      "topic": "Güneş’in dönme hareketi",
-      "scenario": "Bir grup öğrenci proje raporunda bu kavramı yanlış yorumluyor. Öğretmenleri, kanıta dayanarak doğru açıklamayı bulmalarını istiyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Güneş’in dönme hareketi",
-        "content": "Güneş lekelerinin konumunun değişmesi Güneş’in döndüğünü gösterir."
-      },
-      "stem": "Bu bilgiyi dikkate alan öğrencinin hangi sonuca ulaşması gerekir?",
-      "options": [
-        "Güneş lekelerinin zamanla yer değiştirmesi kendi ekseni etrafında dönmesine kanıttır",
-        "dolanma",
-        "tutulma",
-        "evre"
-      ],
-      "answer": 0,
-      "explanation": "Güneş lekelerinin konumunun değişmesi Güneş’in döndüğünü gösterir."
-    },
-    {
-      "id": 14,
-      "code": "FB.5.1",
-      "topic": "Ay’ın ışığı",
-      "scenario": "Sınıfta kurulan istasyonda öğrenciler farklı durumları karşılaştırıp ortak sonucu belirliyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Ay’ın ışığı",
-        "content": "Ay kendi ışığını üretmez; Güneş ışığını yansıtır."
-      },
-      "stem": "Verilen durumu en doğru açıklayan seçenek hangisidir?",
-      "options": [
-        "yansıma",
-        "ısı",
-        "elektrik",
-        "Ay’ın parlak görünmesinin nedeni Güneş ışığını yansıtmasıdır"
-      ],
-      "answer": 3,
-      "explanation": "Ay kendi ışığını üretmez; Güneş ışığını yansıtır."
-    },
-    {
-      "id": 15,
-      "code": "FB.5.1",
-      "topic": "Ay’ın konumu",
-      "scenario": "Okul sergisinde ziyaretçiler bir düzenek inceliyor ve öğrencilerden bilimsel çıkarım yapmaları isteniyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Ay’ın konumu",
-        "content": "Ay Dünya’nın doğal uydusudur ve Dünya çevresinde dolanır."
-      },
-      "stem": "Öğrencilerin raporuna yazması gereken bilimsel ifade hangisidir?",
-      "options": [
-        "Yıldız",
-        "gezegen",
-        "Ay, Dünya’nın doğal uydusu olarak onun çevresinde dolanır",
-        "gök taşı"
-      ],
-      "answer": 2,
-      "explanation": "Ay Dünya’nın doğal uydusudur ve Dünya çevresinde dolanır."
-    },
-    {
-      "id": 16,
-      "code": "FB.5.1",
-      "topic": "Ay’da hava olayları",
-      "scenario": "Bir grup öğrenci proje raporunda bu kavramı yanlış yorumluyor. Öğretmenleri, kanıta dayanarak doğru açıklamayı bulmalarını istiyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Ay’da hava olayları",
-        "content": "Ay’ın belirgin atmosferi yoktur; bu nedenle hava olayları görülmez."
-      },
-      "stem": "Bu bilgiyi dikkate alan öğrencinin hangi sonuca ulaşması gerekir?",
-      "options": [
-        "okyanus",
-        "Ay’da Dünya’daki gibi rüzgâr ve yağmur görülmemesinin temel nedeni belirgin atmosferinin olmamasıdır",
-        "bitki",
-        "bulut"
-      ],
-      "answer": 1,
-      "explanation": "Ay’ın belirgin atmosferi yoktur; bu nedenle hava olayları görülmez."
-    },
-    {
-      "id": 17,
-      "code": "FB.5.1",
-      "topic": "Ay’ın aynı yüzü",
-      "scenario": "Sınıfta kurulan istasyonda öğrenciler farklı durumları karşılaştırıp ortak sonucu belirliyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Ay’ın aynı yüzü",
-        "content": "Ay’ın dönme ve dolanma süreleri yaklaşık eşit olduğundan aynı yüzü görülür."
-      },
-      "stem": "Verilen durumu en doğru açıklayan seçenek hangisidir?",
-      "options": [
-        "Ay’ın kendi ekseni çevresindeki dönme süresi ile Dünya çevresindeki dolanma süresi yaklaşık eşittir",
-        "eşit süreler",
-        "ışık",
-        "gölge"
-      ],
-      "answer": 0,
-      "explanation": "Ay’ın dönme ve dolanma süreleri yaklaşık eşit olduğundan aynı yüzü görülür."
-    },
-    {
-      "id": 18,
-      "code": "FB.5.1",
-      "topic": "Ay’ın evreleri",
-      "scenario": "Okul sergisinde ziyaretçiler bir düzenek inceliyor ve öğrencilerden bilimsel çıkarım yapmaları isteniyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Ay’ın evreleri",
-        "content": "Ay’ın evreleri, Güneş’in aydınlattığı bölümün Dünya’dan farklı görünmesiyle oluşur."
-      },
-      "stem": "Öğrencilerin raporuna yazması gereken bilimsel ifade hangisidir?",
-      "options": [
-        "Dünya gölgesi",
-        "görülen aydınlık kısım",
-        "bulut",
-        "Ay’ın şekli değişmez; görülen aydınlık bölüm değişir"
-      ],
-      "answer": 3,
-      "explanation": "Ay’ın evreleri, Güneş’in aydınlattığı bölümün Dünya’dan farklı görünmesiyle oluşur."
-    },
-    {
-      "id": 19,
-      "code": "FB.5.1",
-      "topic": "Gece ve gündüz",
-      "scenario": "Bir grup öğrenci proje raporunda bu kavramı yanlış yorumluyor. Öğretmenleri, kanıta dayanarak doğru açıklamayı bulmalarını istiyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Gece ve gündüz",
-        "content": "Dünya’nın kendi ekseni etrafında dönmesi gece ve gündüzü oluşturur."
-      },
-      "stem": "Bu bilgiyi dikkate alan öğrencinin hangi sonuca ulaşması gerekir?",
-      "options": [
-        "Dolanma",
-        "Ay evresi",
-        "Dünya’nın kendi ekseni etrafında dönmesi gece ve gündüzün oluşmasını sağlar",
-        "mevsim"
-      ],
-      "answer": 2,
-      "explanation": "Dünya’nın kendi ekseni etrafında dönmesi gece ve gündüzü oluşturur."
-    },
-    {
-      "id": 20,
-      "code": "FB.5.1",
-      "topic": "Bir yılın oluşumu",
-      "scenario": "Sınıfta kurulan istasyonda öğrenciler farklı durumları karşılaştırıp ortak sonucu belirliyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Bir yılın oluşumu",
-        "content": "Dünya’nın Güneş çevresinde dolanması yaklaşık bir yıl sürer."
-      },
-      "stem": "Verilen durumu en doğru açıklayan seçenek hangisidir?",
-      "options": [
-        "bir hafta",
-        "Dünya’nın Güneş çevresindeki bir tam dolanımı yaklaşık 365 gün 6 saat sürer",
-        "bir ay",
-        "bir yıl"
-      ],
-      "answer": 1,
-      "explanation": "Dünya’nın Güneş çevresinde dolanması yaklaşık bir yıl sürer."
-    },
-    {
-      "id": 21,
-      "code": "FB.5.1",
-      "topic": "Güneş’in yıldız olması",
-      "scenario": "Bir öğrenci evde karşılaştığı olayı sınıfta anlatıyor. Öğretmeni olayın bilimsel nedenini sorguluyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Güneş’in yıldız olması",
-        "content": "Güneş bir yıldızdır ve kendi ışık ve ısısını üretir."
-      },
-      "stem": "Öğrencilerin raporuna yazması gereken bilimsel ifade hangisidir?",
-      "options": [
-        "Güneş kendi ışığını üretir; gezegen değildir",
-        "Ay",
-        "yıldız",
-        "gezegen"
-      ],
-      "answer": 0,
-      "explanation": "Güneş bir yıldızdır ve kendi ışık ve ısısını üretir."
-    },
-    {
-      "id": 22,
-      "code": "FB.5.1",
-      "topic": "Güneş’in enerji kaynağı",
-      "scenario": "Bir belediye/okul etkinliğinde bu konuya ilişkin karar veriliyor. Öğrenciler doğru seçeneği gerekçelendirmeye çalışıyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Güneş’in enerji kaynağı",
-        "content": "Güneş’in merkezinde çekirdek bulunur; enerji burada üretilir."
-      },
-      "stem": "Bu bilgiyi dikkate alan öğrencinin hangi sonuca ulaşması gerekir?",
-      "options": [
-        "fotosfer",
-        "çekirdek",
-        "kromosfer",
-        "Güneş’in enerjisi çekirdeğinde gerçekleşen süreçlerle üretilir"
-      ],
-      "answer": 3,
-      "explanation": "Güneş’in merkezinde çekirdek bulunur; enerji burada üretilir."
-    },
-    {
-      "id": 23,
-      "code": "FB.5.1",
-      "topic": "Güneş’in dönme hareketi",
-      "scenario": "Bir gözlem günlüğünde kaydedilen veriler sınıfta tartışılıyor. Öğrenciler hangi açıklamanın verilerle uyumlu olduğunu seçiyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Güneş’in dönme hareketi",
-        "content": "Güneş lekelerinin konumunun değişmesi Güneş’in döndüğünü gösterir."
-      },
-      "stem": "Verilen durumu en doğru açıklayan seçenek hangisidir?",
-      "options": [
-        "dolanma",
-        "tutulma",
-        "Güneş lekelerinin zamanla yer değiştirmesi kendi ekseni etrafında dönmesine kanıttır",
-        "evre"
-      ],
-      "answer": 2,
-      "explanation": "Güneş lekelerinin konumunun değişmesi Güneş’in döndüğünü gösterir."
-    },
-    {
-      "id": 24,
-      "code": "FB.5.1",
-      "topic": "Ay’ın ışığı",
-      "scenario": "Bir öğrenci evde karşılaştığı olayı sınıfta anlatıyor. Öğretmeni olayın bilimsel nedenini sorguluyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Ay’ın ışığı",
-        "content": "Ay kendi ışığını üretmez; Güneş ışığını yansıtır."
-      },
-      "stem": "Öğrencilerin raporuna yazması gereken bilimsel ifade hangisidir?",
-      "options": [
-        "yansıma",
-        "Ay’ın parlak görünmesinin nedeni Güneş ışığını yansıtmasıdır",
-        "ısı",
-        "elektrik"
-      ],
-      "answer": 1,
-      "explanation": "Ay kendi ışığını üretmez; Güneş ışığını yansıtır."
-    },
-    {
-      "id": 25,
-      "code": "FB.5.1",
-      "topic": "Ay’ın konumu",
-      "scenario": "Bir belediye/okul etkinliğinde bu konuya ilişkin karar veriliyor. Öğrenciler doğru seçeneği gerekçelendirmeye çalışıyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Ay’ın konumu",
-        "content": "Ay Dünya’nın doğal uydusudur ve Dünya çevresinde dolanır."
-      },
-      "stem": "Bu bilgiyi dikkate alan öğrencinin hangi sonuca ulaşması gerekir?",
-      "options": [
-        "Ay, Dünya’nın doğal uydusu olarak onun çevresinde dolanır",
-        "Yıldız",
-        "gezegen",
-        "gök taşı"
-      ],
-      "answer": 0,
-      "explanation": "Ay Dünya’nın doğal uydusudur ve Dünya çevresinde dolanır."
-    },
-    {
-      "id": 26,
-      "code": "FB.5.1",
-      "topic": "Ay’da hava olayları",
-      "scenario": "Bir gözlem günlüğünde kaydedilen veriler sınıfta tartışılıyor. Öğrenciler hangi açıklamanın verilerle uyumlu olduğunu seçiyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Ay’da hava olayları",
-        "content": "Ay’ın belirgin atmosferi yoktur; bu nedenle hava olayları görülmez."
-      },
-      "stem": "Verilen durumu en doğru açıklayan seçenek hangisidir?",
-      "options": [
-        "okyanus",
-        "bitki",
-        "bulut",
-        "Ay’da Dünya’daki gibi rüzgâr ve yağmur görülmemesinin temel nedeni belirgin atmosferinin olmamasıdır"
-      ],
-      "answer": 3,
-      "explanation": "Ay’ın belirgin atmosferi yoktur; bu nedenle hava olayları görülmez."
-    },
-    {
-      "id": 27,
-      "code": "FB.5.1",
-      "topic": "Ay’ın aynı yüzü",
-      "scenario": "Bir öğrenci evde karşılaştığı olayı sınıfta anlatıyor. Öğretmeni olayın bilimsel nedenini sorguluyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Ay’ın aynı yüzü",
-        "content": "Ay’ın dönme ve dolanma süreleri yaklaşık eşit olduğundan aynı yüzü görülür."
-      },
-      "stem": "Öğrencilerin raporuna yazması gereken bilimsel ifade hangisidir?",
-      "options": [
-        "eşit süreler",
-        "ışık",
-        "Ay’ın kendi ekseni çevresindeki dönme süresi ile Dünya çevresindeki dolanma süresi yaklaşık eşittir",
-        "gölge"
-      ],
-      "answer": 2,
-      "explanation": "Ay’ın dönme ve dolanma süreleri yaklaşık eşit olduğundan aynı yüzü görülür."
-    },
-    {
-      "id": 28,
-      "code": "FB.5.1",
-      "topic": "Ay’ın evreleri",
-      "scenario": "Bir belediye/okul etkinliğinde bu konuya ilişkin karar veriliyor. Öğrenciler doğru seçeneği gerekçelendirmeye çalışıyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Ay’ın evreleri",
-        "content": "Ay’ın evreleri, Güneş’in aydınlattığı bölümün Dünya’dan farklı görünmesiyle oluşur."
-      },
-      "stem": "Bu bilgiyi dikkate alan öğrencinin hangi sonuca ulaşması gerekir?",
-      "options": [
-        "Dünya gölgesi",
-        "Ay’ın şekli değişmez; görülen aydınlık bölüm değişir",
-        "görülen aydınlık kısım",
-        "bulut"
-      ],
-      "answer": 1,
-      "explanation": "Ay’ın evreleri, Güneş’in aydınlattığı bölümün Dünya’dan farklı görünmesiyle oluşur."
-    },
-    {
-      "id": 29,
-      "code": "FB.5.1",
-      "topic": "Gece ve gündüz",
-      "scenario": "Bir gözlem günlüğünde kaydedilen veriler sınıfta tartışılıyor. Öğrenciler hangi açıklamanın verilerle uyumlu olduğunu seçiyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Gece ve gündüz",
-        "content": "Dünya’nın kendi ekseni etrafında dönmesi gece ve gündüzü oluşturur."
-      },
-      "stem": "Verilen durumu en doğru açıklayan seçenek hangisidir?",
-      "options": [
-        "Dünya’nın kendi ekseni etrafında dönmesi gece ve gündüzün oluşmasını sağlar",
-        "Dolanma",
-        "Ay evresi",
-        "mevsim"
-      ],
-      "answer": 0,
-      "explanation": "Dünya’nın kendi ekseni etrafında dönmesi gece ve gündüzü oluşturur."
-    },
-    {
-      "id": 30,
-      "code": "FB.5.1",
-      "topic": "Bir yılın oluşumu",
-      "scenario": "Bir öğrenci evde karşılaştığı olayı sınıfta anlatıyor. Öğretmeni olayın bilimsel nedenini sorguluyor.",
-      "visual": {
-        "type": "concept-card",
-        "label": "Bir yılın oluşumu",
-        "content": "Dünya’nın Güneş çevresinde dolanması yaklaşık bir yıl sürer."
-      },
-      "stem": "Öğrencilerin raporuna yazması gereken bilimsel ifade hangisidir?",
-      "options": [
-        "bir hafta",
-        "bir ay",
-        "bir yıl",
-        "Dünya’nın Güneş çevresindeki bir tam dolanımı yaklaşık 365 gün 6 saat sürer"
-      ],
-      "answer": 3,
-      "explanation": "Dünya’nın Güneş çevresinde dolanması yaklaşık bir yıl sürer."
-    },
     {
       "id": 31,
       "code": "FB.5.1",
@@ -804,6 +204,106 @@
       ],
       "answer": 2,
       "explanation": "Bir model bazı özellikleri doğru gösterebilirken başka özellikleri ölçekli göstermeyebilir; modelin sınırları belirtilmelidir."
+    },
+    {
+      "id": 11,
+      "code": "FB.5.1",
+      "topic": "Güneş'in dönmesi",
+      "scenario": "Fen kulübü, Güneş'i birkaç gün boyunca aynı saatte gözlemleyip bir Güneş lekesinin yerini çizelgeye kaydediyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Gözlem çizelgesi",
+        "content": "1. gün: sol kenara yakın · 4. gün: orta bölüm · 7. gün: sağ bölüm"
+      },
+      "stem": "Öğrenciler bu değişimden hangi sonuca ulaşabilir?",
+      "options": [
+        "Güneş kendi ekseni etrafında dönmektedir.",
+        "Güneş Dünya'nın çevresinde dolanmaktadır.",
+        "Güneş'in şekli değişmektedir.",
+        "Güneş lekeleri Dünya'nın gölgesidir."
+      ],
+      "answer": 0,
+      "explanation": "Güneş lekelerinin görünür konumunun zamanla değişmesi, Güneş'in kendi ekseni etrafında döndüğünü gösterir."
+    },
+    {
+      "id": 12,
+      "code": "FB.5.1",
+      "topic": "Ay'ın evreleri",
+      "scenario": "Defne, Ay'ı yaklaşık bir ay boyunca aynı saatlerde gözlemliyor. Çizimlerinde aydınlık kısmın her gün aynı görünmediğini fark ediyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Gözlem sırası",
+        "content": "İnce yay → yarım daire → tam daire → yarım daire"
+      },
+      "stem": "Ay'ın görünüşündeki bu değişimin temel nedeni hangisidir?",
+      "options": [
+        "Ay'ın gerçek şeklinin değişmesi",
+        "Ay'ın kendi ışığını üretmesi",
+        "Ay'ın aydınlanan kısmının Dünya'dan görülen bölümünün değişmesi",
+        "Dünya'nın gölgesinin her gece Ay'ın üzerine düşmesi"
+      ],
+      "answer": 2,
+      "explanation": "Ay'ın şekli değişmez. Güneş tarafından aydınlatılan bölümün Dünya'dan görülen kısmı değiştiği için evreler oluşur."
+    },
+    {
+      "id": 13,
+      "code": "FB.5.1",
+      "topic": "Güneş-Dünya-Ay modeli",
+      "scenario": "Bir öğrenci, Güneş, Dünya ve Ay'ı farklı büyüklükte toplarla temsil ediyor. Modelde Güneş en büyük, Ay en küçük topla gösteriliyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Modelin boyut sırası",
+        "content": "Güneş > Dünya > Ay"
+      },
+      "stem": "Modeldeki büyüklük sıralamasının doğru olmasının nedeni hangisidir?",
+      "options": [
+        "Ay'ın Dünya'dan büyük olması",
+        "Güneş'in Dünya'dan, Dünya'nın da Ay'dan büyük olması",
+        "Üç gök cisminin eşit büyüklükte olması",
+        "Güneş'in yalnızca ışık kaynağı olması"
+      ],
+      "answer": 1,
+      "explanation": "Güneş, Dünya ve Ay arasında çap bakımından en büyük Güneş, sonra Dünya, sonra Ay gelir."
+    },
+    {
+      "id": 14,
+      "code": "FB.5.1",
+      "topic": "Ay'ın aynı yüzü",
+      "scenario": "Bir öğrenci, Ay Dünya çevresinde dolanırken neden hep yaklaşık aynı yüzünü gördüğümüzü araştırıyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Hareket bilgisi",
+        "content": "Ay'ın kendi ekseni etrafındaki dönme süresi ≈ Dünya çevresindeki dolanma süresi"
+      },
+      "stem": "Bu bilgi hangi gözlemi açıklar?",
+      "options": [
+        "Ay'ın hiç dönmemesini",
+        "Ay'ın her gece farklı yüzünü göstermesini",
+        "Ay'ın ışık kaynağı olmasını",
+        "Dünya'dan Ay'ın yaklaşık aynı yüzünün görülmesini"
+      ],
+      "answer": 3,
+      "explanation": "Ay'ın dönme ve dolanma süreleri yaklaşık eşit olduğundan Dünya'dan çoğunlukla aynı yüzü görülür."
+    },
+    {
+      "id": 15,
+      "code": "FB.5.1",
+      "topic": "Ay yüzeyinin özellikleri",
+      "scenario": "Ay'a gönderilen araçların görüntülerinde çok sayıda krater ve kayalık alan görülüyor. Görüntülerde yağmur, akarsu ya da rüzgârın oluşturduğu izlere rastlanmıyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Yüzey gözlemi",
+        "content": "Kraterler ve kayalık yüzey"
+      },
+      "stem": "Bu gözlemi en iyi açıklayan ifade hangisidir?",
+      "options": [
+        "Ay'da Dünya'daki gibi yoğun hava olayları görülmez; belirgin bir atmosferi yoktur.",
+        "Ay'ın yüzeyi tamamen gazlardan oluşur.",
+        "Ay'da sürekli yağmur yağar.",
+        "Ay'ın yüzeyi canlılar tarafından kaplanmıştır."
+      ],
+      "answer": 0,
+      "explanation": "Ay'ın belirgin bir atmosferi bulunmadığından Dünya'daki gibi rüzgâr ve yağmur olayları görülmez; yüzeyde kraterler korunabilir."
     }
   ]
 }
