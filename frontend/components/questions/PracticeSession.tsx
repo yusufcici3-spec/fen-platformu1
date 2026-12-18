@@ -188,15 +188,17 @@ export default function PracticeSession({ scope = {}, maxQuestions }: PracticeSe
             {isSubmitting ? "Kontrol ediliyor..." : "Cevabı kontrol et"}
           </button>
         ) : (
-          {maxQuestions !== undefined && answeredCount >= maxQuestions ? (
-            <p className="rounded-full bg-emerald-500/10 px-4 py-2 text-sm font-semibold text-emerald-700 dark:text-emerald-300">🎉 10 soruluk çalışma tamamlandı!</p>
-          ) : <button
-            type="button"
-            onClick={nextQuestion}
-            className="rounded-full bg-beaker px-5 py-2.5 text-sm font-semibold text-white"
-          >
-            Sonraki soru
-          </button>}
+          maxQuestions !== undefined && answeredCount >= maxQuestions ? (
+            <p className="rounded-full bg-emerald-500/10 px-4 py-2 text-sm font-semibold text-emerald-700 dark:text-emerald-300">🎉 {maxQuestions} soruluk çalışma tamamlandı!</p>
+          ) : (
+            <button
+              type="button"
+              onClick={nextQuestion}
+              className="rounded-full bg-beaker px-5 py-2.5 text-sm font-semibold text-white"
+            >
+              Sonraki soru
+            </button>
+          )
         )}
       </div>
     </div>
