@@ -1,0 +1,859 @@
+{
+ "grade": 9,
+ "subject": "Biyoloji",
+ "unit": 1,
+ "title": "Yaşam",
+ "slug": "yasam",
+ "questions": [
+  {
+   "id": 1,
+   "code": "BİY.9.1.1",
+   "topic": "Dönüm Noktaları",
+   "image": "/sorular/9-biyoloji-1/q01.svg",
+   "alt": "Biyoloji keşifleri zaman çizelgesi",
+   "scenario": "Bir öğrenci biyoloji tarihiyle ilgili zaman çizelgesi hazırlıyor.",
+   "question": "Çizelgedeki hangi gelişme bakteri enfeksiyonlarının tedavisinde çığır açmıştır?",
+   "options": [
+    "Hücrenin adlandırılması",
+    "Çiçek aşısının geliştirilmesi",
+    "Penisilinin keşfi",
+    "DNA modelinin kurulması"
+   ],
+   "answer": 2,
+   "explanation": "Penisilin ilk antibiyotiktir ve bakterilere etki eder."
+  },
+  {
+   "id": 2,
+   "code": "BİY.9.1.1",
+   "topic": "Dönüm Noktaları",
+   "image": "/sorular/9-biyoloji-1/q02.svg",
+   "alt": "Aşılama oranı ve vaka sayısı tablosu",
+   "scenario": "Bir bölgede aşılama oranı arttıkça görülen vaka sayısı kaydedilmiştir.",
+   "question": "Tablodan hangi çıkarım yapılabilir?",
+   "options": [
+    "Aşılama arttıkça salgın hastalık vakaları azalmıştır",
+    "Aşılama vaka sayısını artırır",
+    "Aşılama ile vaka sayısı arasında ilişki yoktur",
+    "Hastalık yalnızca 2000 yılında görülür"
+   ],
+   "answer": 0,
+   "explanation": "Aşılama oranı arttıkça vaka sayısı düşmüştür."
+  },
+  {
+   "id": 3,
+   "code": "BİY.9.1.1",
+   "topic": "Dönüm Noktaları",
+   "image": "/sorular/9-biyoloji-1/q03.svg",
+   "alt": "Doğrulanmamış sağlık paylaşımı",
+   "scenario": "Bir öğrenci sosyal medyada bir paylaşım görüyor.",
+   "question": "Öğrenci bu bilgiye karşı önce ne yapmalıdır?",
+   "options": [
+    "Hemen arkadaşlarına iletmelidir",
+    "Güvenilir kaynaklardan bilgiyi doğrulamalıdır",
+    "Çayı denemelidir",
+    "Beğeni sayısına bakmalıdır"
+   ],
+   "answer": 1,
+   "explanation": "Bilginin doğruluğu güvenilir kaynaklarla değerlendirilir."
+  },
+  {
+   "id": 4,
+   "code": "BİY.9.1.1",
+   "topic": "Dönüm Noktaları",
+   "image": "/sorular/9-biyoloji-1/q04.svg",
+   "alt": "Keşif ve katkı eşleştirmesi",
+   "scenario": "Bir öğrenci keşifleri katkılarıyla eşleştirmiştir.",
+   "question": "Eşleştirmelerden hangisi yanlıştır?",
+   "options": [
+    "Mikroskop – Hücrelerin görülmesi",
+    "Aşı – Salgınların önlenmesi",
+    "Antibiyotik – Virüs hastalıklarının tedavisi",
+    "DNA yapısı – Genetik tanı"
+   ],
+   "answer": 2,
+   "explanation": "Antibiyotikler virüslere değil bakterilere etki eder."
+  },
+  {
+   "id": 5,
+   "code": "BİY.9.1.1",
+   "topic": "Dönüm Noktaları",
+   "image": "/sorular/9-biyoloji-1/q05.svg",
+   "alt": "Bakteriyle insülin üretimi",
+   "scenario": "Bir ilaç firması insan insülin genini bakteriye aktararak insülin üretmektedir.",
+   "question": "Bu uygulama biyolojinin insan hayatına hangi alanda katkısına örnektir?",
+   "options": [
+    "Mikroskop geliştirmeye",
+    "Canlıları sınıflandırmaya",
+    "Sağlık alanında ilaç üretimine",
+    "Hücrenin keşfine"
+   ],
+   "answer": 2,
+   "explanation": "Gen teknolojisi ilaç üretiminde kullanılır."
+  },
+  {
+   "id": 6,
+   "code": "BİY.9.1.1",
+   "topic": "Dönüm Noktaları",
+   "image": "/sorular/9-biyoloji-1/q06.svg",
+   "alt": "Dirençli bakteri oranı grafiği",
+   "scenario": "Bir hastanede antibiyotiklere dirençli bakteri oranı yıllara göre izlenmiştir.",
+   "question": "Grafikteki artışın olası nedeni hangisidir?",
+   "options": [
+    "Aşıların yaygınlaşması",
+    "Mikroskop kullanımının artması",
+    "Antibiyotiklerin bilinçsiz kullanılması",
+    "Hücre sayısının artması"
+   ],
+   "answer": 2,
+   "explanation": "Bilinçsiz kullanım dirençli bakterilerin seçilmesine yol açar."
+  },
+  {
+   "id": 7,
+   "code": "BİY.9.1.2",
+   "topic": "Bilimin Doğası",
+   "image": "/sorular/9-biyoloji-1/q07.svg",
+   "alt": "Işık süresi ve bitki boyu",
+   "scenario": "Bir öğrenci ışık süresinin fasulye boyuna etkisini inceliyor.",
+   "question": "Bu araştırmada bağımsız değişken hangisidir?",
+   "options": [
+    "Bitki boyu",
+    "Su miktarı",
+    "Işık süresi",
+    "Toprak türü"
+   ],
+   "answer": 2,
+   "explanation": "Araştırmacının değiştirdiği değişken ışık süresidir."
+  },
+  {
+   "id": 8,
+   "code": "BİY.9.1.2",
+   "topic": "Bilimin Doğası",
+   "image": "/sorular/9-biyoloji-1/q08.svg",
+   "alt": "İki saksılı deney düzeneği",
+   "scenario": "Aynı tür tohumlar iki saksıya ekilmiştir. A güneşte, B gölgede tutulmuş; ikisine de 100 mL su ve aynı toprak verilmiştir.",
+   "question": "Bu deneyde kontrol edilen değişkenler hangisidir?",
+   "options": [
+    "Işık miktarı",
+    "Su miktarı ve toprak",
+    "Bitki boyu",
+    "Işık ve bitki boyu"
+   ],
+   "answer": 1,
+   "explanation": "Sabit tutulanlar kontrol edilen değişkenlerdir."
+  },
+  {
+   "id": 9,
+   "code": "BİY.9.1.2",
+   "topic": "Bilimin Doğası",
+   "image": "/sorular/9-biyoloji-1/q09.svg",
+   "alt": "Gübre ve verim grafiği",
+   "scenario": "Gübre miktarının verime etkisi ölçülmüştür.",
+   "question": "Grafiğe göre aşağıdakilerden hangisi söylenebilir?",
+   "options": [
+    "Gübre arttıkça verim hep artar",
+    "Gübrenin verime etkisi yoktur",
+    "40 g gübrede verim en yüksektir",
+    "Verim 20 g gübrede en yüksektir ve sonra azalır"
+   ],
+   "answer": 3,
+   "explanation": "En yüksek değer 20 g'dadır."
+  },
+  {
+   "id": 10,
+   "code": "BİY.9.1.2",
+   "topic": "Bilimin Doğası",
+   "image": "/sorular/9-biyoloji-1/q10.svg",
+   "alt": "Bilimsel modelin güncellenmesi",
+   "scenario": "Bir bilim insanı yeni kanıtlar bulunca daha önce kabul edilen modeli güncellemiştir.",
+   "question": "Bu durum bilimin hangi özelliğini gösterir?",
+   "options": [
+    "Hiç değişmediğini",
+    "Kanıta dayanmadığını",
+    "Yalnız tek kişiye bağlı olduğunu",
+    "Yeni kanıtlarla değişebildiğini"
+   ],
+   "answer": 3,
+   "explanation": "Bilimsel bilgi gelişime açıktır."
+  },
+  {
+   "id": 11,
+   "code": "BİY.9.1.2",
+   "topic": "Bilimin Doğası",
+   "image": "/sorular/9-biyoloji-1/q11.svg",
+   "alt": "Karınca gözlem notları",
+   "scenario": "Bir öğrenci yolda sıra olmuş karıncaları izlemiştir.",
+   "question": "Hangisi çıkarımdır?",
+   "options": [
+    "I",
+    "III",
+    "I ve III",
+    "II"
+   ],
+   "answer": 3,
+   "explanation": "Yiyecek olduğu doğrudan gözlenmemiş, yorumlanmıştır."
+  },
+  {
+   "id": 12,
+   "code": "BİY.9.1.2",
+   "topic": "Bilimin Doğası",
+   "image": "/sorular/9-biyoloji-1/q12.svg",
+   "alt": "Hipotez kartı",
+   "scenario": "Bir öğrenci 'Tuzlu su fasulyenin çimlenmesini yavaşlatır' hipotezini kurmuştur.",
+   "question": "Hipotezi sınamak için hangisi uygundur?",
+   "options": [
+    "Farklı tuz yoğunluklarındaki eşit çözeltilerde eşit sayıda tohum çimlendirmek",
+    "Yalnız tuzlu suda tek tohum bekletmek",
+    "Tuzlu suyu tatmak",
+    "Tohumların rengine bakmak"
+   ],
+   "answer": 0,
+   "explanation": "Tek değişken değiştirilerek kontrollü deney yapılır."
+  },
+  {
+   "id": 13,
+   "code": "BİY.9.1.3",
+   "topic": "Bilim Etiği",
+   "image": "/sorular/9-biyoloji-1/q13.svg",
+   "alt": "Ölçümleri silen öğrenci",
+   "scenario": "Bir öğrenci deney verilerinden kendi hipotezine uymayan üç ölçümü rapordan silmiştir.",
+   "question": "Bu davranış hangi etik ilkeye aykırıdır?",
+   "options": [
+    "Gizlilik",
+    "Dürüstlük",
+    "Canlıya saygı",
+    "Atıf"
+   ],
+   "answer": 1,
+   "explanation": "Veriler olduğu gibi raporlanmalıdır."
+  },
+  {
+   "id": 14,
+   "code": "BİY.9.1.3",
+   "topic": "Bilim Etiği",
+   "image": "/sorular/9-biyoloji-1/q14.svg",
+   "alt": "Kişisel bilgilerin gösterilmesi",
+   "scenario": "Bir anket çalışmasında katılımcıların adları ve telefon numaraları sunumda gösterilmiştir.",
+   "question": "Hangi etik ilke ihlal edilmiştir?",
+   "options": [
+    "Gizlilik",
+    "Atıf",
+    "Hipotez kurma",
+    "Kontrol"
+   ],
+   "answer": 0,
+   "explanation": "Kişisel bilgiler korunmalıdır."
+  },
+  {
+   "id": 15,
+   "code": "BİY.9.1.3",
+   "topic": "Bilim Etiği",
+   "image": "/sorular/9-biyoloji-1/q15.svg",
+   "alt": "Etik kontrol listesi",
+   "scenario": "Bir araştırma için etik kontrol listesi doldurulmuştur.",
+   "question": "Hangi ilkeye uyulmamıştır?",
+   "options": [
+    "Onam",
+    "Atıf",
+    "Dürüstlük",
+    "Etik kurul onayı"
+   ],
+   "answer": 1,
+   "explanation": "Kaynak gösterilmemiştir."
+  },
+  {
+   "id": 16,
+   "code": "BİY.9.1.3",
+   "topic": "Bilim Etiği",
+   "image": "/sorular/9-biyoloji-1/q16.svg",
+   "alt": "Kopyala yapıştır ödevi",
+   "scenario": "Bir öğrenci internette bulduğu paragrafı kaynak belirtmeden ödevine yapıştırmıştır.",
+   "question": "Bu davranışa ne denir?",
+   "options": [
+    "Onam",
+    "İntihal",
+    "Çarpıtma",
+    "Gözlem"
+   ],
+   "answer": 1,
+   "explanation": "Başkasının ürününü sahiplenmek intihaldir."
+  },
+  {
+   "id": 17,
+   "code": "BİY.9.1.3",
+   "topic": "Bilim Etiği",
+   "image": "/sorular/9-biyoloji-1/q17.svg",
+   "alt": "Hayvan araştırması planı",
+   "scenario": "Bir grup, farelerin davranışını inceleyecektir.",
+   "question": "Plandaki yaklaşım hangi ilkeye uygundur?",
+   "options": [
+    "Canlıya saygı",
+    "Uydurma",
+    "İntihal",
+    "Haksız yazarlık"
+   ],
+   "answer": 0,
+   "explanation": "Hayvanlara gereksiz acı çektirilmemelidir."
+  },
+  {
+   "id": 18,
+   "code": "BİY.9.1.4",
+   "topic": "Canlıların Ortak Özellikleri",
+   "image": "/sorular/9-biyoloji-1/q18.svg",
+   "alt": "Öglenanın beslenmesi",
+   "scenario": "Öglena ışıkta fotosentez yapar, ışık yokken çevreden hazır besin alır.",
+   "question": "Öglena beslenme bakımından nasıl adlandırılır?",
+   "options": [
+    "Hem ototrof hem heterotrof",
+    "Yalnız ototrof",
+    "Yalnız heterotrof",
+    "Beslenmez"
+   ],
+   "answer": 0,
+   "explanation": "Her iki yolu da kullanabilir."
+  },
+  {
+   "id": 19,
+   "code": "BİY.9.1.4",
+   "topic": "Canlıların Ortak Özellikleri",
+   "image": "/sorular/9-biyoloji-1/q19.svg",
+   "alt": "Küstüm otu",
+   "scenario": "Küstüm otunun yaprağına dokunulunca yaprak kapanır.",
+   "question": "Bu durum canlıların hangi ortak özelliğine örnektir?",
+   "options": [
+    "Boşaltım",
+    "Üreme",
+    "Uyarılara tepki verme",
+    "Fotosentez"
+   ],
+   "answer": 2,
+   "explanation": "Dokunma bir uyarıdır."
+  },
+  {
+   "id": 20,
+   "code": "BİY.9.1.4",
+   "topic": "Canlıların Ortak Özellikleri",
+   "image": "/sorular/9-biyoloji-1/q20.svg",
+   "alt": "A ve B özellik tablosu",
+   "scenario": "İki varlığın özellikleri tabloda verilmiştir.",
+   "question": "B varlığının virüs olduğu bilindiğine göre onun canlı sayılmasını zorlaştıran özellik hangisidir?",
+   "options": [
+    "Kalıtım maddesi taşıması",
+    "Hücresel yapı ve metabolizmasının olmaması",
+    "Konakta çoğalması",
+    "RNA taşıması"
+   ],
+   "answer": 1,
+   "explanation": "Virüsün kendi metabolizması yoktur."
+  },
+  {
+   "id": 21,
+   "code": "BİY.9.1.4",
+   "topic": "Canlıların Ortak Özellikleri",
+   "image": "/sorular/9-biyoloji-1/q21.svg",
+   "alt": "Hücre X ve Hücre Y",
+   "scenario": "İki hücre mikroskopta incelenmiştir.",
+   "question": "Hücre X hangi gruptadır?",
+   "options": [
+    "Ökaryot",
+    "Virüs",
+    "Bitki",
+    "Prokaryot"
+   ],
+   "answer": 3,
+   "explanation": "Zarlı çekirdeği yoktur."
+  },
+  {
+   "id": 22,
+   "code": "BİY.9.1.4",
+   "topic": "Canlıların Ortak Özellikleri",
+   "image": "/sorular/9-biyoloji-1/q22.svg",
+   "alt": "Koşu sırasında sıcaklık",
+   "scenario": "Koşan bir sporcunun vücut sıcaklığı izlenmiştir.",
+   "question": "Sıcaklığın terleme ile yeniden normale dönmesi hangi özelliğe örnektir?",
+   "options": [
+    "Üreme",
+    "Adaptasyon",
+    "Homeostazi",
+    "Kalıtım"
+   ],
+   "answer": 2,
+   "explanation": "İç denge korunmaktadır."
+  },
+  {
+   "id": 23,
+   "code": "BİY.9.1.4",
+   "topic": "Canlıların Ortak Özellikleri",
+   "image": "/sorular/9-biyoloji-1/q23.svg",
+   "alt": "Kaktüs",
+   "scenario": "Kaktüsün yaprakları dikene dönüşmüş ve gövdesi su depolar.",
+   "question": "Bu yapı canlıların hangi özelliğine örnektir?",
+   "options": [
+    "Homeostazi",
+    "Hareket",
+    "Adaptasyon",
+    "Boşaltım"
+   ],
+   "answer": 2,
+   "explanation": "Ortama uyum sağlayan kalıtsal özelliktir."
+  },
+  {
+   "id": 24,
+   "code": "BİY.9.1.4",
+   "topic": "Canlıların Ortak Özellikleri",
+   "image": "/sorular/9-biyoloji-1/q24.svg",
+   "alt": "Virüs",
+   "scenario": "Bir virüs konak hücreye girip yeni virüsler üretiyor; konak dışında inaktif kalıyor.",
+   "question": "Bu bilgiden hangisi çıkarılabilir?",
+   "options": [
+    "Virüsler hücrelidir",
+    "Virüsler kendi enerjisini üretir",
+    "Virüsler zorunlu hücre içi parazittir",
+    "Virüsler çoğalmaz"
+   ],
+   "answer": 2,
+   "explanation": "Çoğalmak için konak hücreye ihtiyaç duyarlar."
+  },
+  {
+   "id": 25,
+   "code": "BİY.9.1.5",
+   "topic": "İnorganik Moleküller",
+   "image": "/sorular/9-biyoloji-1/q25.svg",
+   "alt": "Su kayması böceği",
+   "scenario": "Su üzerinde yürüyen su kayması böceği batmaz.",
+   "question": "Bunun nedeni hangisidir?",
+   "options": [
+    "Suyun yüzey gerilimi",
+    "Suyun düşük öz ısısı",
+    "Suyun renksizliği",
+    "Suyun enzim içermesi"
+   ],
+   "answer": 0,
+   "explanation": "Kohezyon yüzey gerilimi oluşturur."
+  },
+  {
+   "id": 26,
+   "code": "BİY.9.1.5",
+   "topic": "İnorganik Moleküller",
+   "image": "/sorular/9-biyoloji-1/q26.svg",
+   "alt": "Kansızlık belirtileri",
+   "scenario": "Bir kişide halsizlik ve kansızlık belirtileri görülüyor.",
+   "question": "Hangi mineralin eksikliği düşünülür?",
+   "options": [
+    "İyot",
+    "Flor",
+    "Sodyum",
+    "Demir"
+   ],
+   "answer": 3,
+   "explanation": "Demir hemoglobinin yapısına katılır."
+  },
+  {
+   "id": 27,
+   "code": "BİY.9.1.5",
+   "topic": "İnorganik Moleküller",
+   "image": "/sorular/9-biyoloji-1/q27.svg",
+   "alt": "Su ve yağın ısınması",
+   "scenario": "Eşit kütlede su ve zeytinyağı aynı süre ısıtılmıştır.",
+   "question": "Sonuç suyun hangi özelliğini gösterir?",
+   "options": [
+    "Çözücü olduğunu",
+    "Yüksek öz ısıya sahip olduğunu",
+    "Yüzey geriliminin yüksek olduğunu",
+    "Renksiz olduğunu"
+   ],
+   "answer": 1,
+   "explanation": "Su geç ısınır."
+  },
+  {
+   "id": 28,
+   "code": "BİY.9.1.5",
+   "topic": "İnorganik Moleküller",
+   "image": "/sorular/9-biyoloji-1/q28.svg",
+   "alt": "Ağaçta su taşınması",
+   "scenario": "Yüksek bir ağacın köklerinden yapraklarına su taşınır.",
+   "question": "Taşınmaya hangi özellikler yardım eder?",
+   "options": [
+    "Denatürasyon ve hidroliz",
+    "Kohezyon ve adezyon",
+    "Polimerleşme",
+    "Fermantasyon"
+   ],
+   "answer": 1,
+   "explanation": "Su-su ve su-yüzey çekimi yardımcı olur."
+  },
+  {
+   "id": 29,
+   "code": "BİY.9.1.5",
+   "topic": "İnorganik Moleküller",
+   "image": "/sorular/9-biyoloji-1/q29.svg",
+   "alt": "Bölgesel veri",
+   "scenario": "İyotsuz toprağa sahip bir bölgede guatr görülme oranı yüksektir.",
+   "question": "Hangi önlem uygundur?",
+   "options": [
+    "İyotlu tuz kullanımının yaygınlaştırılması",
+    "Flor eklemek",
+    "Demir hapı vermek",
+    "Su içmeyi azaltmak"
+   ],
+   "answer": 0,
+   "explanation": "İyot tiroit hormonlarının yapısına katılır."
+  },
+  {
+   "id": 30,
+   "code": "BİY.9.1.5",
+   "topic": "İnorganik Moleküller",
+   "image": "/sorular/9-biyoloji-1/q30.svg",
+   "alt": "Buzlu göl",
+   "scenario": "Soğuk bir gölde yüzey buz tutar, altındaki suda balıklar yaşar.",
+   "question": "Bu durumu sağlayan özellik hangisidir?",
+   "options": [
+    "Buzun suda batması",
+    "Buzun sudan az yoğun olması ve suyun donmasını yüzeyden başlatması",
+    "Suyun çözücü olması",
+    "Suyun enerji vermesi"
+   ],
+   "answer": 1,
+   "explanation": "Buz yüzer ve alttaki suyu yalıtır."
+  },
+  {
+   "id": 31,
+   "code": "BİY.9.1.6",
+   "topic": "Organik Moleküller",
+   "image": "/sorular/9-biyoloji-1/q31.svg",
+   "alt": "Amino asitlerin birleşmesi",
+   "scenario": "Üç amino asit birleşerek tek zincirli bir molekül oluşturuyor.",
+   "question": "Bu birleşmede kaç su molekülü açığa çıkar?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "0"
+   ],
+   "answer": 1,
+   "explanation": "n birim birleşirse n−1 su açığa çıkar."
+  },
+  {
+   "id": 32,
+   "code": "BİY.9.1.6",
+   "topic": "Organik Moleküller",
+   "image": "/sorular/9-biyoloji-1/q32.svg",
+   "alt": "Yumurta pişmesi",
+   "scenario": "Yumurta pişirildiğinde akı katılaşıp beyazlaşır.",
+   "question": "Bu olay proteinlerde hangi değişimi gösterir?",
+   "options": [
+    "Denatürasyon",
+    "Dehidrasyon",
+    "Hidroliz",
+    "Fotosentez"
+   ],
+   "answer": 0,
+   "explanation": "Isı proteinin yapısını bozar."
+  },
+  {
+   "id": 33,
+   "code": "BİY.9.1.6",
+   "topic": "Organik Moleküller",
+   "image": "/sorular/9-biyoloji-1/q33.svg",
+   "alt": "Molekül özellikleri",
+   "scenario": "Bir molekülün özellikleri verilmiştir.",
+   "question": "Bu molekül hangisidir?",
+   "options": [
+    "RNA",
+    "DNA",
+    "Glikojen",
+    "Fosfolipit"
+   ],
+   "answer": 0,
+   "explanation": "Riboz ve urasil RNA'ya özgüdür."
+  },
+  {
+   "id": 34,
+   "code": "BİY.9.1.6",
+   "topic": "Organik Moleküller",
+   "image": "/sorular/9-biyoloji-1/q34.svg",
+   "alt": "Hücre zarı",
+   "scenario": "Hücre zarının yapısı incelenmektedir.",
+   "question": "Zarın temel yapısını hangi molekül oluşturur?",
+   "options": [
+    "Nişasta",
+    "Glikojen",
+    "Selüloz",
+    "Fosfolipit"
+   ],
+   "answer": 3,
+   "explanation": "Fosfolipit çift tabakası zarın temelidir."
+  },
+  {
+   "id": 35,
+   "code": "BİY.9.1.6",
+   "topic": "Organik Moleküller",
+   "image": "/sorular/9-biyoloji-1/q35.svg",
+   "alt": "Enerji grafiği",
+   "scenario": "1 g besinden elde edilen enerji karşılaştırılmıştır.",
+   "question": "Aynı kütlede en çok enerji hangisinden elde edilir?",
+   "options": [
+    "Karbonhidrat",
+    "Protein",
+    "Hepsi eşit",
+    "Lipit"
+   ],
+   "answer": 3,
+   "explanation": "Lipit 9 kcal/g verir."
+  },
+  {
+   "id": 36,
+   "code": "BİY.9.1.6",
+   "topic": "Organik Moleküller",
+   "image": "/sorular/9-biyoloji-1/q36.svg",
+   "alt": "Gece körlüğü",
+   "scenario": "Bir kişi gece görmekte zorlanıyor.",
+   "question": "Hangi vitamin eksikliği olabilir?",
+   "options": [
+    "A vitamini",
+    "C vitamini",
+    "D vitamini",
+    "K vitamini"
+   ],
+   "answer": 0,
+   "explanation": "A vitamini görmede önemlidir."
+  },
+  {
+   "id": 37,
+   "code": "BİY.9.1.6",
+   "topic": "Organik Moleküller",
+   "image": "/sorular/9-biyoloji-1/q37.svg",
+   "alt": "Kitin",
+   "scenario": "Mantar hücre duvarında ve böceklerin dış iskeletinde kitin bulunur.",
+   "question": "Kitin hangi organik molekül grubundandır?",
+   "options": [
+    "Lipit",
+    "Karbonhidrat (polisakkarit)",
+    "Protein",
+    "Nükleik asit"
+   ],
+   "answer": 1,
+   "explanation": "Kitin yapısal bir polisakkarittir."
+  },
+  {
+   "id": 38,
+   "code": "BİY.9.1.6",
+   "topic": "Organik Moleküller",
+   "image": "/sorular/9-biyoloji-1/q38.svg",
+   "alt": "Laktoz",
+   "scenario": "Süt şekeri olan laktoz, glikoz ve galaktozun birleşmesiyle oluşur.",
+   "question": "Laktoz hangi grupta yer alır?",
+   "options": [
+    "Monosakkarit",
+    "Polisakkarit",
+    "Disakkarit",
+    "Lipit"
+   ],
+   "answer": 2,
+   "explanation": "İki monosakkarit birleşmiştir."
+  },
+  {
+   "id": 39,
+   "code": "BİY.9.1.7",
+   "topic": "Besin Deneyi",
+   "image": "/sorular/9-biyoloji-1/q39.svg",
+   "alt": "Besin X ayraç sonuçları",
+   "scenario": "Bir besine ayraçlar uygulanmış, sonuçlar tüplerde gösterilmiştir.",
+   "question": "Besin X'te hangileri vardır?",
+   "options": [
+    "Yalnız lipit",
+    "Nişasta ve lipit",
+    "Nişasta ve protein",
+    "Protein ve lipit"
+   ],
+   "answer": 2,
+   "explanation": "İyot nişasta, biüret protein gösterir."
+  },
+  {
+   "id": 40,
+   "code": "BİY.9.1.7",
+   "topic": "Besin Deneyi",
+   "image": "/sorular/9-biyoloji-1/q40.svg",
+   "alt": "Benedict deneyi",
+   "scenario": "Bir öğrenci Benedict deneyinde tüpü ısıtmayı unutmuştur ve renk değişmemiştir.",
+   "question": "Sonuç neden olumsuz çıkmıştır?",
+   "options": [
+    "Glikoz renksiz olduğu için",
+    "Tepkime için sıcak su banyosu gerektiği için",
+    "Ayraç lipit ayracı olduğu için",
+    "Tüp temiz olduğu için"
+   ],
+   "answer": 1,
+   "explanation": "Benedict tepkimesi ısıyla gerçekleşir."
+  },
+  {
+   "id": 41,
+   "code": "BİY.9.1.7",
+   "topic": "Besin Deneyi",
+   "image": "/sorular/9-biyoloji-1/q41.svg",
+   "alt": "Besin sonuç tablosu",
+   "scenario": "Besinlere ayraçlar uygulanmıştır (+: olumlu).",
+   "question": "Hangi besin lipit içerir?",
+   "options": [
+    "Patates",
+    "Yumurta akı",
+    "Hiçbiri",
+    "Zeytinyağı"
+   ],
+   "answer": 3,
+   "explanation": "Sudan III lipit ayracıdır."
+  },
+  {
+   "id": 42,
+   "code": "BİY.9.1.7",
+   "topic": "Besin Deneyi",
+   "image": "/sorular/9-biyoloji-1/q42.svg",
+   "alt": "Kontrol tüpü",
+   "scenario": "Tüplerden birine saf su konmuş ve biüret damlatılmıştır.",
+   "question": "Saf su tüpünün amacı nedir?",
+   "options": [
+    "Karşılaştırma için kontrol sağlamak",
+    "Proteini artırmak",
+    "Ayracı güçlendirmek",
+    "Besini sindirmek"
+   ],
+   "answer": 0,
+   "explanation": "Kontrol olumsuz sonucu gösterir."
+  },
+  {
+   "id": 43,
+   "code": "BİY.9.1.7",
+   "topic": "Besin Deneyi",
+   "image": "/sorular/9-biyoloji-1/q43.svg",
+   "alt": "Süt ayraç sonuçları",
+   "scenario": "Süte ayraçlar uygulanmıştır.",
+   "question": "Sütte hangileri bulunur?",
+   "options": [
+    "Yalnız protein",
+    "Nişasta ve lipit",
+    "Yalnız indirgen şeker",
+    "Lipit, protein ve indirgen şeker"
+   ],
+   "answer": 3,
+   "explanation": "Üç ayracın sonucu da olumludur."
+  },
+  {
+   "id": 44,
+   "code": "BİY.9.1.7",
+   "topic": "Besin Deneyi",
+   "image": "/sorular/9-biyoloji-1/q44.svg",
+   "alt": "Laboratuvar güvenliği",
+   "scenario": "Laboratuvarda biüret çözeltisi kullanılacaktır.",
+   "question": "Hangi davranış doğrudur?",
+   "options": [
+    "Gözlük ve eldiven takıp çözeltiyi tatmamak",
+    "Çözeltiyi koklamak",
+    "Eldivensiz çalışmak",
+    "Ayracı içmek"
+   ],
+   "answer": 0,
+   "explanation": "Ayraçlar tadılmaz ve koklanmaz."
+  },
+  {
+   "id": 45,
+   "code": "BİY.9.1.8",
+   "topic": "Enzim Deneyi",
+   "image": "/sorular/9-biyoloji-1/q45.svg",
+   "alt": "Sıcaklık grafiği",
+   "scenario": "Bir enzimin etkinliği farklı sıcaklıklarda ölçülmüştür.",
+   "question": "Enzim en hızlı hangi sıcaklıkta çalışır?",
+   "options": [
+    "0 °C",
+    "20 °C",
+    "60 °C",
+    "37 °C"
+   ],
+   "answer": 3,
+   "explanation": "Zirve noktası optimum sıcaklıktır."
+  },
+  {
+   "id": 46,
+   "code": "BİY.9.1.8",
+   "topic": "Enzim Deneyi",
+   "image": "/sorular/9-biyoloji-1/q46.svg",
+   "alt": "pH grafiği",
+   "scenario": "Bir enzim pH değerine göre ölçülmüştür.",
+   "question": "Enzimin optimum pH'ı yaklaşık kaçtır ve hangi organda çalışabilir?",
+   "options": [
+    "7, ağız",
+    "2, mide",
+    "12, bağırsak",
+    "0, kan"
+   ],
+   "answer": 1,
+   "explanation": "Zirve pH 2'dedir; mide asidiktir."
+  },
+  {
+   "id": 47,
+   "code": "BİY.9.1.8",
+   "topic": "Enzim Deneyi",
+   "image": "/sorular/9-biyoloji-1/q47.svg",
+   "alt": "Köpük sonuçları",
+   "scenario": "Karaciğer parçası hidrojen peroksitle denenmiştir.",
+   "question": "Haşlanmış parçada köpük oluşmamasının nedeni nedir?",
+   "options": [
+    "Enzimin denatüre olması",
+    "Enzimin çoğalması",
+    "Hidrojen peroksitin bitmesi",
+    "Enzimin aktivasyonu"
+   ],
+   "answer": 0,
+   "explanation": "Yüksek ısı yapıyı bozar."
+  },
+  {
+   "id": 48,
+   "code": "BİY.9.1.8",
+   "topic": "Enzim Deneyi",
+   "image": "/sorular/9-biyoloji-1/q48.svg",
+   "alt": "Aktivasyon enerjisi",
+   "scenario": "Bir tepkimenin aktivasyon enerjisi enzimsiz 50, enzimli 20 birimdir.",
+   "question": "Grafik enzimin hangi işlevini gösterir?",
+   "options": [
+    "Tepkimeye girmesini",
+    "Substratı çoğaltmasını",
+    "Aktivasyon enerjisini düşürmesini",
+    "Enerjiyi artırmasını"
+   ],
+   "answer": 2,
+   "explanation": "Enzim eşik enerjisini düşürür."
+  },
+  {
+   "id": 49,
+   "code": "BİY.9.1.8",
+   "topic": "Enzim Deneyi",
+   "image": "/sorular/9-biyoloji-1/q49.svg",
+   "alt": "Enzim denemesi",
+   "scenario": "Bir enzim buzdolabında yavaşlıyor, oda sıcaklığına çıkınca yeniden çalışıyor; 80 °C'de kalıcı olarak çalışmıyor.",
+   "question": "Farkın nedeni hangisidir?",
+   "options": [
+    "Soğuk enzimi bozar",
+    "Isı enzimi artırır",
+    "Enzim her koşulda aynıdır",
+    "Soğuk enzimi yavaşlatır, yüksek ısı yapıyı bozar"
+   ],
+   "answer": 3,
+   "explanation": "Denatürasyon yüksek ısıda olur."
+  },
+  {
+   "id": 50,
+   "code": "BİY.9.1.8",
+   "topic": "Enzim Deneyi",
+   "image": "/sorular/9-biyoloji-1/q50.svg",
+   "alt": "pH deneyi planı",
+   "scenario": "Bir öğrenci pH'ın enzime etkisini 3, 7 ve 10 pH'lı tüplerde inceleyecektir.",
+   "question": "Hangisi sabit tutulmalıdır?",
+   "options": [
+    "pH",
+    "Köpük yüksekliği",
+    "Hepsi değişmeli",
+    "Sıcaklık ve enzim miktarı"
+   ],
+   "answer": 3,
+   "explanation": "Tek değişken pH olmalıdır."
+  }
+ ]
+}

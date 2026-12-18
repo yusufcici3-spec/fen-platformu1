@@ -11,6 +11,7 @@ export type SonEklenen = {
 };
 
 export const SON_EKLENENLER: SonEklenen[] = [
+  { id: "soru-9-biyoloji-1", title: "9. Sınıf Biyoloji 1. Ünite: 50 Görselli Yeni Nesil Soru", type: "Soru", label: "Soru Çöz", createdAt: "2026-12-18", href: "/sinif/9/yasam/soru-coz", classLevel: 9 },
   { id: "konu-9-biyoloji-2", title: "9. Sınıf Biyoloji 2. Ünite: Organizasyon", type: "Konu", label: "Konu Anlatımı", createdAt: "2026-12-17", href: "/sinif/9/organizasyon", classLevel: 9 },
   { id: "konu-9-biyoloji-1", title: "9. Sınıf Biyoloji 1. Ünite: Yaşam", type: "Konu", label: "Konu Anlatımı", createdAt: "2026-12-17", href: "/sinif/9/yasam", classLevel: 9 },
   { id: "anim-9-atom-modelleri", title: "9. Sınıf Kimya: Geçmişten Günümüze Atom Modelleri Animasyonu", type: "Konu", label: "Animasyon", createdAt: "2026-12-16", href: "/animasyonlar/9/atom-modelleri", classLevel: 9 },
