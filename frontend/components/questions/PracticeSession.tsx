@@ -14,6 +14,7 @@ export interface PracticeScope {
 
 export interface PracticeSessionProps {
   scope?: PracticeScope;
+  maxQuestions?: number;
 }
 
 function buildQuestionUrl(scope: PracticeScope, excludeIds: string[]) {
@@ -29,13 +30,14 @@ function isChoiceQuestion(question: Question) {
   return ["MULTIPLE_CHOICE", "TRUE_FALSE", "MATCHING", "DRAG_DROP"].includes(question.type);
 }
 
-export default function PracticeSession({ scope = {} }: PracticeSessionProps) {
+export default function PracticeSession({ scope = {}, maxQuestions }: PracticeSessionProps) {
   const { accessToken } = useAuth();
   const [question, setQuestion] = useState<Question | null>(null);
   const [selectedOptionId, setSelectedOptionId] = useState<string | null>(null);
   const [answerText, setAnswerText] = useState("");
   const [result, setResult] = useState<PracticeAnswerResult | null>(null);
   const [excludedIds, setExcludedIds] = useState<string[]>([]);
+  const [answeredCount, setAnsweredCount] = useState(0);
   const [isLoading, setIsLoading] = useState(true);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -96,6 +98,7 @@ export default function PracticeSession({ scope = {} }: PracticeSessionProps) {
         }),
       });
       setResult(response.data ?? null);
+      if (response.data) setAnsweredCount((count) => count + 1);
     } catch (err) {
       setError(err instanceof Error ? err.message : "Cevap kontrol edilemedi.");
     } finally {
@@ -104,7 +107,7 @@ export default function PracticeSession({ scope = {} }: PracticeSessionProps) {
   }
 
   async function nextQuestion() {
-    if (!question) return;
+    if (!question || (maxQuestions !== undefined && answeredCount >= maxQuestions)) return;
     const nextIds = [...excludedIds, question.id];
     setExcludedIds(nextIds);
     await loadQuestion(nextIds);
@@ -185,13 +188,15 @@ export default function PracticeSession({ scope = {} }: PracticeSessionProps) {
             {isSubmitting ? "Kontrol ediliyor..." : "Cevabı kontrol et"}
           </button>
         ) : (
-          <button
+          {maxQuestions !== undefined && answeredCount >= maxQuestions ? (
+            <p className="rounded-full bg-emerald-500/10 px-4 py-2 text-sm font-semibold text-emerald-700 dark:text-emerald-300">🎉 10 soruluk çalışma tamamlandı!</p>
+          ) : <button
             type="button"
             onClick={nextQuestion}
             className="rounded-full bg-beaker px-5 py-2.5 text-sm font-semibold text-white"
           >
             Sonraki soru
-          </button>
+          </button>}
         )}
       </div>
     </div>
