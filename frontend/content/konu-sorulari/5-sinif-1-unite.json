@@ -3,7 +3,7 @@
   "unit": 1,
   "title": "Gökyüzündeki Komşularımız ve Biz",
   "slug": "gokyuzundeki-komsularimiz-ve-biz",
-  "description": "15 senaryo temelli, kazanım odaklı soru. Sorular bilimsel doğruluk, seçenek kalitesi ve açıklama bakımından gözden geçirilmiştir.",
+  "description": "30 soruluk kazanım odaklı soru bankası.",
   "questions": [
     {
       "id": 31,
@@ -304,6 +304,306 @@
       ],
       "answer": 0,
       "explanation": "Ay'ın belirgin bir atmosferi bulunmadığından Dünya'daki gibi rüzgâr ve yağmur olayları görülmez; yüzeyde kraterler korunabilir."
+    },
+    {
+      "id": 16,
+      "code": "FB.5.1",
+      "topic": "Güneş lekeleri ve dönme",
+      "scenario": "Yeni uygulama durumu: Bir öğrenci aynı Güneş lekesinin birkaç gün boyunca farklı konumlarda görüldüğünü kaydediyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Uygulama 1 · Güneş lekelerinin konumları",
+        "content": "1. gün: sol bölüm · 3. gün: orta bölüm · 5. gün: sağ bölüm"
+      },
+      "stem": "Bu gözlem hangi çıkarımı destekler?",
+      "options": [
+        "Güneş kendi ekseni etrafında döner.",
+        "Güneş Dünya çevresinde dolanır.",
+        "Güneş’in şekli değişir.",
+        "Lekeler Dünya’nın gölgesidir."
+      ],
+      "answer": 0,
+      "explanation": "Bu soruda ölçülen kazanım: Güneş lekelerinin Güneş diski üzerindeki konumunun zamanla değişmesi, Güneş’in kendi ekseni etrafında döndüğünü gösterir."
+    },
+    {
+      "id": 17,
+      "code": "FB.5.1",
+      "topic": "Ay’ın ışığı",
+      "scenario": "Yeni uygulama durumu: Bir öğrenci Ay’ın parlak görünmesini, Ay’ın kendi lambası varmış gibi açıklıyor. Öğretmeni bir model kurmasını istiyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Uygulama 2 · Işık modeli",
+        "content": "Güneş → Ay → Dünya"
+      },
+      "stem": "Modeldeki okların doğru açıklaması hangisidir?",
+      "options": [
+        "Ay ışık üretir ve Dünya’ya gönderir.",
+        "Güneş ışığı Ay’dan yansıyıp Dünya’ya ulaşır.",
+        "Dünya ışığı Ay’a gönderir.",
+        "Ay, Güneş’in ışığını tamamen soğurur."
+      ],
+      "answer": 1,
+      "explanation": "Bu soruda ölçülen kazanım: Ay kendi ışığını üretmez. Güneş’ten aldığı ışığı yansıttığı için Dünya’dan parlak görünür."
+    },
+    {
+      "id": 18,
+      "code": "FB.5.1",
+      "topic": "Ay’ın dönme ve dolanması",
+      "scenario": "Yeni uygulama durumu: Bir modelde Ay’ın Dünya çevresindeki dolanma süresi ile kendi ekseni çevresindeki dönme süresi eşit gösteriliyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Uygulama 3 · Ay modeli",
+        "content": "Dönme süresi = Dolanma süresi"
+      },
+      "stem": "Bu modelin açıklayabildiği durum hangisidir?",
+      "options": [
+        "Ay’ın hiç hareket etmemesi",
+        "Ay’ın her gün farklı yüzünü göstermesi",
+        "Dünya’dan Ay’ın yaklaşık aynı yüzünün görülmesi",
+        "Ay’ın kendi ışığını üretmesi"
+      ],
+      "answer": 2,
+      "explanation": "Bu soruda ölçülen kazanım: Ay’ın dönme ve dolanma süreleri yaklaşık eşit olduğu için Dünya’dan çoğunlukla aynı yüzü görülür."
+    },
+    {
+      "id": 19,
+      "code": "FB.5.1",
+      "topic": "Ay’ın evreleri",
+      "scenario": "Yeni uygulama durumu: Ece, bir ay boyunca Ay’ı gözlemleyip çizimlerini sıralıyor. Ay’ın bazen ince, bazen yarım, bazen de daire biçiminde göründüğünü fark ediyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Uygulama 4 · Gözlem notu",
+        "content": "İnce yay → yarım daire → tam daire → yarım daire"
+      },
+      "stem": "Bu değişimin temel nedeni nedir?",
+      "options": [
+        "Ay’ın gerçek şeklinin değişmesi",
+        "Ay’ın Dünya’ya yaklaşıp uzaklaşması",
+        "Dünya’nın Ay’ı sürekli örtmesi",
+        "Ay’ın aydınlanan kısmının Dünya’dan farklı görünmesi"
+      ],
+      "answer": 3,
+      "explanation": "Bu soruda ölçülen kazanım: Ay’ın şekli değişmez; Güneş’in aydınlattığı bölümün Dünya’dan görülen kısmı değişir."
+    },
+    {
+      "id": 20,
+      "code": "FB.5.1",
+      "topic": "Yeniay evresi",
+      "scenario": "Yeni uygulama durumu: Bir modelde Ay, Güneş ile Dünya arasına yerleştiriliyor. Öğrenci Dünya’dan Ay’a baktığında aydınlık yüzün kendisine dönük olmadığını görüyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Uygulama 5 · Konum modeli",
+        "content": "Güneş — Ay — Dünya"
+      },
+      "stem": "Bu konumda Dünya’dan görülen evre hangisidir?",
+      "options": [
+        "Dolunay",
+        "Yeniay",
+        "İlk dördün",
+        "Son dördün"
+      ],
+      "answer": 1,
+      "explanation": "Bu soruda ölçülen kazanım: Yeniayda Ay, Güneş ile Dünya arasındadır ve aydınlık yüzü büyük ölçüde Dünya’dan görülemez."
+    },
+    {
+      "id": 21,
+      "code": "FB.5.1",
+      "topic": "Dolunay evresi",
+      "scenario": "Yeni uygulama durumu: Bir gözlem takviminde Ay’ın Dünya’dan görünen yüzünün tamamen aydınlık olduğu gün işaretleniyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Uygulama 6 · Ay gözlem takvimi",
+        "content": "Görünen aydınlık bölüm: tamamı"
+      },
+      "stem": "Takvimde işaretlenen evre hangisidir?",
+      "options": [
+        "Yeniay",
+        "İlk dördün",
+        "Dolunay",
+        "Son dördün"
+      ],
+      "answer": 2,
+      "explanation": "Bu soruda ölçülen kazanım: Dolunayda Ay’ın Dünya’ya bakan yüzünün tamamına yakını aydınlık görünür."
+    },
+    {
+      "id": 22,
+      "code": "FB.5.1",
+      "topic": "Gök cisimlerinin büyüklüğü",
+      "scenario": "Yeni uygulama durumu: Bir öğrenci Güneş, Dünya ve Ay’ı temsil etmek için üç farklı büyüklükte top seçiyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Uygulama 7 · Model seçimi",
+        "content": "En büyük: Güneş · Orta: Dünya · En küçük: Ay"
+      },
+      "stem": "Öğrencinin seçtiği sıralama nasıldır?",
+      "options": [
+        "Güneş > Dünya > Ay",
+        "Dünya > Güneş > Ay",
+        "Ay > Dünya > Güneş",
+        "Güneş > Ay > Dünya"
+      ],
+      "answer": 0,
+      "explanation": "Bu soruda ölçülen kazanım: Hacim bakımından Güneş en büyük, Dünya ondan küçük, Ay ise en küçüktür."
+    },
+    {
+      "id": 23,
+      "code": "FB.5.1",
+      "topic": "Ay’ın yüzey özellikleri",
+      "scenario": "Yeni uygulama durumu: Bir uzay aracı Ay yüzeyinde çok sayıda çukur ve yüksek alan görüntülüyor. Görüntülerde rüzgârla taşınmış kum izlerine rastlanmıyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Uygulama 8 · Yüzey gözlemi",
+        "content": "Çukurlar ve kayalık alanlar"
+      },
+      "stem": "Bu gözlemle uyumlu açıklama hangisidir?",
+      "options": [
+        "Ay’da yoğun yağmur vardır.",
+        "Ay’ın yüzeyi tamamen sıvıdır.",
+        "Ay’da güçlü rüzgârlar sürekli eser.",
+        "Ay’da belirgin atmosfer bulunmadığından Dünya’daki gibi hava olayları görülmez."
+      ],
+      "answer": 3,
+      "explanation": "Bu soruda ölçülen kazanım: Ay’ın belirgin bir atmosferi olmadığı için Dünya’daki gibi rüzgâr, yağmur ve bulut olayları yaşanmaz."
+    },
+    {
+      "id": 24,
+      "code": "FB.5.1",
+      "topic": "Ay’ın ana ve ara evreleri",
+      "scenario": "Yeni uygulama durumu: Bir öğrenci Ay’ın evrelerini gözlem sırasına göre kaydediyor ve ana evreleri ayırmak istiyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Uygulama 9 · Evre dizisi",
+        "content": "Yeniay → İlk dördün → Dolunay → Son dördün"
+      },
+      "stem": "Bu sıralamayla ilgili doğru ifade hangisidir?",
+      "options": [
+        "Ay’ın evreleri her gün aynı görünür.",
+        "Ana evreler yaklaşık birer hafta arayla gözlenir.",
+        "Ay’ın evreleri Dünya’nın gölgesinden oluşur.",
+        "Ay bir ay boyunca hiç hareket etmez."
+      ],
+      "answer": 1,
+      "explanation": "Bu soruda ölçülen kazanım: Ana evreler arasında yaklaşık bir hafta bulunur; evre döngüsü yaklaşık 29,5 günde tamamlanır."
+    },
+    {
+      "id": 25,
+      "code": "FB.5.1",
+      "topic": "Modelin sınırları",
+      "scenario": "Yeni uygulama durumu: Bir öğrenci Güneş, Dünya ve Ay’ı farklı boyutlarda toplarla gösteriyor; ancak toplar arasındaki uzaklıkları gerçeğe göre çok kısa tutuyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Uygulama 10 · Model değerlendirmesi",
+        "content": "Boyutlar farklı, uzaklıklar ölçekli değil"
+      },
+      "stem": "Model hakkında hangi değerlendirme doğrudur?",
+      "options": [
+        "Model hiçbir bilgi vermez.",
+        "Uzaklıklar doğru değilse boyutlar da yanlış olmak zorundadır.",
+        "Model boyut karşılaştırmasını gösterebilir; uzaklıkları gerçeğe uygun temsil etmez.",
+        "Ay’ın hareketleri modelden kesin olarak ölçülür."
+      ],
+      "answer": 2,
+      "explanation": "Bu soruda ölçülen kazanım: Bir model bazı özellikleri doğru gösterebilirken başka özellikleri ölçekli göstermeyebilir; modelin sınırları belirtilmelidir."
+    },
+    {
+      "id": 26,
+      "code": "FB.5.1",
+      "topic": "Güneş'in dönmesi",
+      "scenario": "Yeni uygulama durumu: Fen kulübü, Güneş'i birkaç gün boyunca aynı saatte gözlemleyip bir Güneş lekesinin yerini çizelgeye kaydediyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Uygulama 11 · Gözlem çizelgesi",
+        "content": "1. gün: sol kenara yakın · 4. gün: orta bölüm · 7. gün: sağ bölüm"
+      },
+      "stem": "Öğrenciler bu değişimden hangi sonuca ulaşabilir?",
+      "options": [
+        "Güneş kendi ekseni etrafında dönmektedir.",
+        "Güneş Dünya'nın çevresinde dolanmaktadır.",
+        "Güneş'in şekli değişmektedir.",
+        "Güneş lekeleri Dünya'nın gölgesidir."
+      ],
+      "answer": 0,
+      "explanation": "Bu soruda ölçülen kazanım: Güneş lekelerinin görünür konumunun zamanla değişmesi, Güneş'in kendi ekseni etrafında döndüğünü gösterir."
+    },
+    {
+      "id": 27,
+      "code": "FB.5.1",
+      "topic": "Ay'ın evreleri",
+      "scenario": "Yeni uygulama durumu: Defne, Ay'ı yaklaşık bir ay boyunca aynı saatlerde gözlemliyor. Çizimlerinde aydınlık kısmın her gün aynı görünmediğini fark ediyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Uygulama 12 · Gözlem sırası",
+        "content": "İnce yay → yarım daire → tam daire → yarım daire"
+      },
+      "stem": "Ay'ın görünüşündeki bu değişimin temel nedeni hangisidir?",
+      "options": [
+        "Ay'ın gerçek şeklinin değişmesi",
+        "Ay'ın kendi ışığını üretmesi",
+        "Ay'ın aydınlanan kısmının Dünya'dan görülen bölümünün değişmesi",
+        "Dünya'nın gölgesinin her gece Ay'ın üzerine düşmesi"
+      ],
+      "answer": 2,
+      "explanation": "Bu soruda ölçülen kazanım: Ay'ın şekli değişmez. Güneş tarafından aydınlatılan bölümün Dünya'dan görülen kısmı değiştiği için evreler oluşur."
+    },
+    {
+      "id": 28,
+      "code": "FB.5.1",
+      "topic": "Güneş-Dünya-Ay modeli",
+      "scenario": "Yeni uygulama durumu: Bir öğrenci, Güneş, Dünya ve Ay'ı farklı büyüklükte toplarla temsil ediyor. Modelde Güneş en büyük, Ay en küçük topla gösteriliyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Uygulama 13 · Modelin boyut sırası",
+        "content": "Güneş > Dünya > Ay"
+      },
+      "stem": "Modeldeki büyüklük sıralamasının doğru olmasının nedeni hangisidir?",
+      "options": [
+        "Ay'ın Dünya'dan büyük olması",
+        "Güneş'in Dünya'dan, Dünya'nın da Ay'dan büyük olması",
+        "Üç gök cisminin eşit büyüklükte olması",
+        "Güneş'in yalnızca ışık kaynağı olması"
+      ],
+      "answer": 1,
+      "explanation": "Bu soruda ölçülen kazanım: Güneş, Dünya ve Ay arasında çap bakımından en büyük Güneş, sonra Dünya, sonra Ay gelir."
+    },
+    {
+      "id": 29,
+      "code": "FB.5.1",
+      "topic": "Ay'ın aynı yüzü",
+      "scenario": "Yeni uygulama durumu: Bir öğrenci, Ay Dünya çevresinde dolanırken neden hep yaklaşık aynı yüzünü gördüğümüzü araştırıyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Uygulama 14 · Hareket bilgisi",
+        "content": "Ay'ın kendi ekseni etrafındaki dönme süresi ≈ Dünya çevresindeki dolanma süresi"
+      },
+      "stem": "Bu bilgi hangi gözlemi açıklar?",
+      "options": [
+        "Ay'ın hiç dönmemesini",
+        "Ay'ın her gece farklı yüzünü göstermesini",
+        "Ay'ın ışık kaynağı olmasını",
+        "Dünya'dan Ay'ın yaklaşık aynı yüzünün görülmesini"
+      ],
+      "answer": 3,
+      "explanation": "Bu soruda ölçülen kazanım: Ay'ın dönme ve dolanma süreleri yaklaşık eşit olduğundan Dünya'dan çoğunlukla aynı yüzü görülür."
+    },
+    {
+      "id": 30,
+      "code": "FB.5.1",
+      "topic": "Ay yüzeyinin özellikleri",
+      "scenario": "Yeni uygulama durumu: Ay'a gönderilen araçların görüntülerinde çok sayıda krater ve kayalık alan görülüyor. Görüntülerde yağmur, akarsu ya da rüzgârın oluşturduğu izlere rastlanmıyor.",
+      "visual": {
+        "type": "concept-card",
+        "label": "Uygulama 15 · Yüzey gözlemi",
+        "content": "Kraterler ve kayalık yüzey"
+      },
+      "stem": "Bu gözlemi en iyi açıklayan ifade hangisidir?",
+      "options": [
+        "Ay'da Dünya'daki gibi yoğun hava olayları görülmez; belirgin bir atmosferi yoktur.",
+        "Ay'ın yüzeyi tamamen gazlardan oluşur.",
+        "Ay'da sürekli yağmur yağar.",
+        "Ay'ın yüzeyi canlılar tarafından kaplanmıştır."
+      ],
+      "answer": 0,
+      "explanation": "Bu soruda ölçülen kazanım: Ay'ın belirgin bir atmosferi bulunmadığından Dünya'daki gibi rüzgâr ve yağmur olayları görülmez; yüzeyde kraterler korunabilir."
     }
   ]
 }
