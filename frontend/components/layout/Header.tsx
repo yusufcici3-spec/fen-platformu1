@@ -115,6 +115,15 @@ export function Header() {
       {isOpen && (
         <div className="border-t border-lab-paperLine/70 px-4 pb-4 pt-2 dark:border-white/10 xl:hidden">
           <nav className="grid max-h-[65vh] grid-cols-2 gap-1 overflow-y-auto">
+            {user && (
+              <Link
+                href={user.role === "ADMIN" ? "/yonetici" : user.role === "TEACHER" ? "/ogretmen" : user.role === "PARENT" ? "/veli" : "/ogrenci"}
+                onClick={() => setIsOpen(false)}
+                className="rounded-lg bg-blue-600/10 px-3 py-2 text-sm font-bold text-blue-700 dark:text-sky-300"
+              >
+                {user.role === "STUDENT" ? "🎓 Öğrenci Paneli" : user.role === "TEACHER" ? "📚 Öğretmen Paneli" : user.role === "PARENT" ? "👪 Veli Paneli" : "⚙️ Yönetici Paneli"}
+              </Link>
+            )}
             {NAV_LINKS.map((link) => (
               <Link
                 key={link.href}
