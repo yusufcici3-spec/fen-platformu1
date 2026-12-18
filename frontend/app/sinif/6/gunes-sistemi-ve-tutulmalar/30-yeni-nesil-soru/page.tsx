@@ -1,5 +1,6 @@
 "use client";
 
+import { recordAnswers } from "@/lib/recordAnswers";
 import Link from "next/link";
 import { useState } from "react";
 
@@ -53,7 +54,7 @@ export default function SolarSystemQuizPage() {
  const current=questions[index];
  const score=questions.reduce((sum,q,i)=>sum+(answers[i]===q.answer?1:0),0);
  const choose=(n:number)=>{if(checked)return;setChoice(n);};
- const check=()=>{if(choice===null)return;setAnswers(a=>({...a,[index]:choice}));setChecked(true);};
+ const check=()=>{if(choice===null)return;setAnswers(a=>({...a,[index]:choice}));setChecked(true);recordAnswers("6. Sınıf: Güneş Sistemi ve Tutulmalar",[{question:`${current.scenario}\n${current.question}`,options:current.options,selected:choice,answer:current.answer}]);};
  const next=()=>{if(index<questions.length-1){setIndex(i=>i+1);setChoice(answers[index+1]??null);setChecked(false);}else setFinished(true);};
  const prev=()=>{if(index>0){setIndex(i=>i-1);setChoice(answers[index-1]??null);setChecked(Boolean(answers[index-1]!==undefined));}};
  const restart=()=>{setIndex(0);setChoice(null);setChecked(false);setAnswers({});setFinished(false);};
