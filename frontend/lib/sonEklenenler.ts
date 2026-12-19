@@ -11,6 +11,7 @@ export type SonEklenen = {
 };
 
 export const SON_EKLENENLER: SonEklenen[] = [
+  { id: "deneme-7-sistemler", title: "7. Sınıf Sindirim–Solunum–Dolaşım Denemesi (20 görselli soru)", type: "Deneme", label: "Deneme", createdAt: "2026-12-19", href: "/denemeler/yeni-nesil/7-sinif-sindirim-solunum-dolasim-deneme", classLevel: 7 },
   { id: "deneme-6-bursluluk", title: "6. Sınıf Bursluluk Denemesi: 1–5. Üniteler (20 görselli soru)", type: "Deneme", label: "Deneme", createdAt: "2026-12-19", href: "/denemeler/yeni-nesil/6-sinif-bursluluk-1-5-unite-gorselli-deneme", classLevel: 6 },
   { id: "deneme-5-bursluluk", title: "5. Sınıf Bursluluk Denemesi: 1–5. Üniteler (20 görselli ve öncüllü soru)", type: "Deneme", label: "Deneme", createdAt: "2026-12-19", href: "/denemeler/yeni-nesil/5-sinif-bursluluk-1-5-unite-gorselli-oncullu-deneme", classLevel: 5 },
   { id: "deneme-5-unite-5-zor", title: "5. Sınıf 5. Ünite Maddenin Doğası Zor Denemesi (20 soru)", type: "Deneme", label: "Deneme", createdAt: "2026-12-19", href: "/denemeler/yeni-nesil/5-sinif-unite-5-maddenin-dogasi-zor-deneme", classLevel: 5 },

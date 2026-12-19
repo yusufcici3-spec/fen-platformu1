@@ -1,0 +1,377 @@
+{
+  "id": "7-sinif-sindirim-solunum-dolasim-deneme",
+  "slug": "7-sinif-sindirim-solunum-dolasim-deneme",
+  "title": "7. Sınıf Sindirim–Solunum–Dolaşım Denemesi",
+  "description": "7. sınıf Fen Bilimleri sindirim, solunum ve dolaşım sistemleri konularından 20 görselli soru.",
+  "classLevel": 7,
+  "durationMin": 40,
+  "units": [
+    "Sindirim Sistemi",
+    "Solunum Sistemi",
+    "Dolaşım Sistemi",
+    "Sistemlerin İlişkisi"
+  ],
+  "source": "7. sınıf Fen Bilimleri Sindirim–Solunum–Dolaşım Ünite Değerlendirme Testi.",
+  "questions": [
+    {
+      "no": 1,
+      "unit": "Sindirim Sistemi",
+      "outcome": "Sindirimin tanımı",
+      "skill": "Bilgi",
+      "scenario": "",
+      "image": "/denemeler/7-sinif-sindirim-solunum-dolasim/q01.png",
+      "imageAlt": "Soru 1 şekli",
+      "stem": "Besinlerin kana geçebilecek kadar küçük parçalara ayrılmasına ne ad verilir?",
+      "options": [
+        "Solunum",
+        "Sindirim",
+        "Dolaşım",
+        "Boşaltım"
+      ],
+      "answer": 1,
+      "explanation": "Besinlerin kana geçebilecek kadar küçük parçalara ayrılmasına sindirim denir."
+    },
+    {
+      "no": 2,
+      "unit": "Sindirim Sistemi",
+      "outcome": "Sindirim kanalı organları",
+      "skill": "Şekil yorumlama",
+      "scenario": "",
+      "image": "/denemeler/7-sinif-sindirim-solunum-dolasim/q02.png",
+      "imageAlt": "Soru 2 şekli",
+      "stem": "Aşağıdaki organlardan hangisi sindirim kanalında yer almaz?",
+      "options": [
+        "Yemek borusu",
+        "Mide",
+        "Pankreas",
+        "İnce bağırsak"
+      ],
+      "answer": 2,
+      "explanation": "Yemek borusu, mide ve ince bağırsak sindirim kanalının parçasıdır. Pankreas sindirime yardımcı enzim üretir ama besin ona uğramaz; sindirim kanalında yer almaz."
+    },
+    {
+      "no": 3,
+      "unit": "Sindirim Sistemi",
+      "outcome": "Kimyasal sindirimin başlaması",
+      "skill": "Şekil yorumlama",
+      "scenario": "",
+      "image": "/denemeler/7-sinif-sindirim-solunum-dolasim/q03.png",
+      "imageAlt": "Soru 3 şekli",
+      "stem": "Karbonhidratların kimyasal sindirimi aşağıdaki organlardan hangisinde başlar?",
+      "options": [
+        "Ağız",
+        "Mide",
+        "Kalın bağırsak",
+        "Yemek borusu"
+      ],
+      "answer": 0,
+      "explanation": "Karbonhidratların (nişasta) kimyasal sindirimi ağızda tükürük enzimiyle başlar."
+    },
+    {
+      "no": 4,
+      "unit": "Sindirim Sistemi",
+      "outcome": "Midenin görevi",
+      "skill": "Şekil yorumlama",
+      "scenario": "",
+      "image": "/denemeler/7-sinif-sindirim-solunum-dolasim/q04.png",
+      "imageAlt": "Soru 4 şekli",
+      "stem": "Midenin temel görevlerinden biri aşağıdakilerden hangisidir?",
+      "options": [
+        "Oksijeni kana vermek",
+        "Besinleri karıştırıp proteinlerin sindirimini başlatmak",
+        "Kanı vücutta pompalamak",
+        "Besinlerdeki suyun tamamını emmek"
+      ],
+      "answer": 1,
+      "explanation": "Mide besinleri karıştırır ve proteinlerin kimyasal sindirimini başlatır."
+    },
+    {
+      "no": 5,
+      "unit": "Sindirim Sistemi",
+      "outcome": "Emilim",
+      "skill": "Şekil yorumlama",
+      "scenario": "",
+      "image": "/denemeler/7-sinif-sindirim-solunum-dolasim/q05.png",
+      "imageAlt": "Soru 5 şekli",
+      "stem": "Sindirilmiş besinlerin büyük bir kısmı hangi organda emilerek kana geçer?",
+      "options": [
+        "Mide",
+        "Kalın bağırsak",
+        "İnce bağırsak",
+        "Yutak"
+      ],
+      "answer": 2,
+      "explanation": "Sindirilmiş besinlerin büyük kısmı ince bağırsaktaki bağırsak villuslarından emilerek kana geçer."
+    },
+    {
+      "no": 6,
+      "unit": "Sindirim Sistemi",
+      "outcome": "Kalın bağırsağın görevi",
+      "skill": "Şekil yorumlama",
+      "scenario": "",
+      "image": "/denemeler/7-sinif-sindirim-solunum-dolasim/q06.png",
+      "imageAlt": "Soru 6 şekli",
+      "stem": "Kalın bağırsağın görevlerinden biri aşağıdakilerden hangisidir?",
+      "options": [
+        "Oksijen alışverişi yapmak",
+        "Suyun ve bazı minerallerin emilimine katkı sağlamak",
+        "Kanı pompalamak",
+        "Proteinleri parçalamak"
+      ],
+      "answer": 1,
+      "explanation": "Kalın bağırsak su ve bazı minerallerin geri emilimine katkı sağlar."
+    },
+    {
+      "no": 7,
+      "unit": "Sindirim Sistemi",
+      "outcome": "Safra sıvısı",
+      "skill": "Şekil yorumlama",
+      "scenario": "",
+      "image": "/denemeler/7-sinif-sindirim-solunum-dolasim/q07.png",
+      "imageAlt": "Soru 7 şekli",
+      "stem": "Safra sıvısı ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+      "options": [
+        "Midede üretilir ve proteinleri sindirir.",
+        "Karaciğerde üretilir, yağların fiziksel sindirimine yardımcı olur.",
+        "Akciğerlerde üretilir.",
+        "Kan hücrelerini üretir."
+      ],
+      "answer": 1,
+      "explanation": "Safra sıvısı karaciğerde üretilir, safra kesesinde depolanır. Yağları küçük damlacıklara ayırarak fiziksel sindirimine yardımcı olur."
+    },
+    {
+      "no": 8,
+      "unit": "Solunum Sistemi",
+      "outcome": "Havanın izlediği yol",
+      "skill": "Şekil yorumlama",
+      "scenario": "",
+      "image": "/denemeler/7-sinif-sindirim-solunum-dolasim/q08.png",
+      "imageAlt": "Soru 8 şekli",
+      "stem": "Solunum sisteminde havanın izlediği yol hangi seçenekte doğru verilmiştir?",
+      "options": [
+        "Burun → yutak → gırtlak → soluk borusu → bronş → bronşçuk → alveol",
+        "Burun → yemek borusu → mide → akciğer",
+        "Ağız → kalp → bronş → alveol",
+        "Burun → kalın bağırsak → akciğer"
+      ],
+      "answer": 0,
+      "explanation": "Hava sırasıyla burun, yutak, gırtlak, soluk borusu, bronş, bronşçuk ve alveolden geçer."
+    },
+    {
+      "no": 9,
+      "unit": "Solunum Sistemi",
+      "outcome": "Gaz alışverişi",
+      "skill": "Şekil yorumlama",
+      "scenario": "",
+      "image": "/denemeler/7-sinif-sindirim-solunum-dolasim/q09.png",
+      "imageAlt": "Soru 9 şekli",
+      "stem": "Gaz alışverişinin gerçekleştiği akciğer yapısı hangisidir?",
+      "options": [
+        "Bronş",
+        "Soluk borusu",
+        "Alveol",
+        "Gırtlak"
+      ],
+      "answer": 2,
+      "explanation": "Gaz alışverişi akciğerlerdeki alveollerde gerçekleşir."
+    },
+    {
+      "no": 10,
+      "unit": "Solunum Sistemi",
+      "outcome": "Diyafram hareketi",
+      "skill": "Şekil yorumlama",
+      "scenario": "",
+      "image": "/denemeler/7-sinif-sindirim-solunum-dolasim/q10.png",
+      "imageAlt": "Soru 10 şekli",
+      "stem": "Nefes alma sırasında diyaframın hareketi nasıldır?",
+      "options": [
+        "Gevşeyerek kubbeleşir.",
+        "Kasılıp düzleşerek aşağı iner.",
+        "Tamamen hareketsiz kalır.",
+        "Akciğerlerin içine hava pompalar."
+      ],
+      "answer": 1,
+      "explanation": "Nefes alırken diyafram kasılır, düzleşir ve aşağı iner; göğüs boşluğu genişler."
+    },
+    {
+      "no": 11,
+      "unit": "Dolaşım Sistemi",
+      "outcome": "Oksijen taşınması",
+      "skill": "Şekil yorumlama",
+      "scenario": "",
+      "image": "/denemeler/7-sinif-sindirim-solunum-dolasim/q11.png",
+      "imageAlt": "Soru 11 şekli",
+      "stem": "Oksijenin akciğerlerden vücut hücrelerine taşınmasında temel görev yapan kan hücresi hangisidir?",
+      "options": [
+        "Alyuvar",
+        "Akyuvar",
+        "Kan pulcuğu",
+        "Sinir hücresi"
+      ],
+      "answer": 0,
+      "explanation": "Oksijeni akciğerlerden vücut hücrelerine alyuvarlar taşır."
+    },
+    {
+      "no": 12,
+      "unit": "Solunum Sistemi",
+      "outcome": "Hücresel solunum",
+      "skill": "Şekil yorumlama",
+      "scenario": "",
+      "image": "/denemeler/7-sinif-sindirim-solunum-dolasim/q12.png",
+      "imageAlt": "Soru 12 şekli",
+      "stem": "Hücresel solunumda besinlerden enerji elde edilmesi için aşağıdakilerden hangisi gereklidir?",
+      "options": [
+        "Yalnızca azot",
+        "Oksijen ve besin",
+        "Yalnızca su",
+        "Karbondioksit ve ışık"
+      ],
+      "answer": 1,
+      "explanation": "Hücresel solunumda mitokondride oksijen ve besin kullanılarak enerji (ATP) elde edilir."
+    },
+    {
+      "no": 13,
+      "unit": "Solunum Sistemi",
+      "outcome": "Soluk verme",
+      "skill": "Şekil yorumlama",
+      "scenario": "",
+      "image": "/denemeler/7-sinif-sindirim-solunum-dolasim/q13.png",
+      "imageAlt": "Soru 13 şekli",
+      "stem": "Soluk verme sırasında aşağıdakilerden hangisi gerçekleşir?",
+      "options": [
+        "Diyafram kasılır ve aşağı iner.",
+        "Göğüs boşluğu genişler.",
+        "Diyafram gevşer ve yukarı çıkar.",
+        "Akciğerlere hava dolar."
+      ],
+      "answer": 2,
+      "explanation": "Soluk verirken diyafram gevşer ve yukarı çıkar, göğüs boşluğu daralır, hava akciğerlerden dışarı çıkar."
+    },
+    {
+      "no": 14,
+      "unit": "Dolaşım Sistemi",
+      "outcome": "Kalbin görevi",
+      "skill": "Şekil yorumlama",
+      "scenario": "",
+      "image": "/denemeler/7-sinif-sindirim-solunum-dolasim/q14.png",
+      "imageAlt": "Soru 14 şekli",
+      "stem": "Kanı vücutta pompalayan organ hangisidir?",
+      "options": [
+        "Akciğer",
+        "Kalp",
+        "Karaciğer",
+        "Böbrek"
+      ],
+      "answer": 1,
+      "explanation": "Kanı vücutta pompalayan organ kalptir."
+    },
+    {
+      "no": 15,
+      "unit": "Dolaşım Sistemi",
+      "outcome": "Damar çeşitleri",
+      "skill": "Şekil yorumlama",
+      "scenario": "",
+      "image": "/denemeler/7-sinif-sindirim-solunum-dolasim/q15.png",
+      "imageAlt": "Soru 15 şekli",
+      "stem": "Aşağıdaki damar türlerinden hangisi kanı kalpten uzaklaştırır?",
+      "options": [
+        "Toplardamar",
+        "Kılcal damar",
+        "Atardamar",
+        "Lenf damarı"
+      ],
+      "answer": 2,
+      "explanation": "Atardamarlar kanı kalpten vücuda doğru uzaklaştırır; toplardamarlar kanı kalbe getirir."
+    },
+    {
+      "no": 16,
+      "unit": "Dolaşım Sistemi",
+      "outcome": "Kılcal damarlar",
+      "skill": "Şekil yorumlama",
+      "scenario": "",
+      "image": "/denemeler/7-sinif-sindirim-solunum-dolasim/q16.png",
+      "imageAlt": "Soru 16 şekli",
+      "stem": "Kılcal damarların temel görevi aşağıdakilerden hangisidir?",
+      "options": [
+        "Kanı kalpten çıkarmak",
+        "Madde alışverişini sağlamak",
+        "Kalbin kasılmasını sağlamak",
+        "Kan hücrelerini üretmek"
+      ],
+      "answer": 1,
+      "explanation": "Kılcal damarlar kan ile hücreler arasında oksijen, besin ve atık madde alışverişini sağlar."
+    },
+    {
+      "no": 17,
+      "unit": "Dolaşım Sistemi",
+      "outcome": "Kan hücreleri",
+      "skill": "Şekil yorumlama",
+      "scenario": "",
+      "image": "/denemeler/7-sinif-sindirim-solunum-dolasim/q17.png",
+      "imageAlt": "Soru 17 şekli",
+      "stem": "Kan pulcuklarının temel görevi nedir?",
+      "options": [
+        "Oksijen taşımak",
+        "Mikroplarla savaşmak",
+        "Kanın pıhtılaşmasına yardımcı olmak",
+        "Besinleri sindirmek"
+      ],
+      "answer": 2,
+      "explanation": "Kan pulcukları (trombositler) kanın pıhtılaşmasına yardımcı olur."
+    },
+    {
+      "no": 18,
+      "unit": "Dolaşım Sistemi",
+      "outcome": "Büyük kan dolaşımı",
+      "skill": "Şekil yorumlama",
+      "scenario": "",
+      "image": "/denemeler/7-sinif-sindirim-solunum-dolasim/q18.png",
+      "imageAlt": "Soru 18 şekli",
+      "stem": "Büyük kan dolaşımının temel amacı aşağıdakilerden hangisidir?",
+      "options": [
+        "Kalp ile akciğerler arasında kan taşımak",
+        "Vücuda oksijen ve besin taşınmasına, atıkların uzaklaştırılmasına katkı sağlamak",
+        "Besinleri ince bağırsakta parçalamak",
+        "Havanın akciğerlere girmesini sağlamak"
+      ],
+      "answer": 1,
+      "explanation": "Büyük kan dolaşımı kalpten çıkan oksijen ve besin bakımından zengin kanı vücuda taşır, atıkları kalbe geri getirir."
+    },
+    {
+      "no": 19,
+      "unit": "Sistemlerin İlişkisi",
+      "outcome": "Egzersiz ve sistemler",
+      "skill": "Durum yorumlama",
+      "scenario": "",
+      "image": "/denemeler/7-sinif-sindirim-solunum-dolasim/q19.png",
+      "imageAlt": "Soru 19 şekli",
+      "stem": "Bir öğrenci koşarken soluk alıp verme ve kalp atışının hızlandığını gözlemliyor. Bunun temel nedeni nedir?",
+      "options": [
+        "Kasların daha fazla oksijen ve enerjiye ihtiyaç duyması",
+        "Sindirimin tamamen durması",
+        "Akciğerlerin küçülmesi",
+        "Kanın görevini bırakması"
+      ],
+      "answer": 0,
+      "explanation": "Koşarken kaslar daha çok enerji üretmek için daha çok oksijene ihtiyaç duyar; bu yüzden soluk alıp verme ve kalp atış hızı artar."
+    },
+    {
+      "no": 20,
+      "unit": "Sistemlerin İlişkisi",
+      "outcome": "Sistemlerin birlikte çalışması",
+      "skill": "Şekil yorumlama",
+      "scenario": "",
+      "image": "/denemeler/7-sinif-sindirim-solunum-dolasim/q20.png",
+      "imageAlt": "Soru 20 şekli",
+      "stem": "Sindirim, solunum ve dolaşım sistemlerinin birlikte çalışmasıyla ilgili hangi ifade doğrudur?",
+      "options": [
+        "Sindirim sistemi oksijeni üretir.",
+        "Solunum sistemi besinleri kana emer.",
+        "Sindirimle alınan besinler ve solunumla alınan oksijen kan yoluyla hücrelere taşınır.",
+        "Dolaşım sistemi besinleri mekanik olarak parçalar."
+      ],
+      "answer": 2,
+      "explanation": "Sindirim besinleri kana verir, solunum oksijeni alır, dolaşım sistemi bunları kanla hücrelere taşır."
+    }
+  ]
+}
