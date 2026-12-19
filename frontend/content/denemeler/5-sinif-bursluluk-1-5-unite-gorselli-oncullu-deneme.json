@@ -1,0 +1,379 @@
+{
+  "id": "5-sinif-bursluluk-1-5-unite-gorselli-oncullu-deneme",
+  "slug": "5-sinif-bursluluk-1-5-unite-gorselli-oncullu-deneme",
+  "title": "5. Sınıf Bursluluk Denemesi",
+  "description": "5. sınıf Fen Bilimleri 1–5. ünitelerden bursluluk sınavı tarzında 20 görselli ve öncüllü soru.",
+  "classLevel": 5,
+  "durationMin": 40,
+  "units": [
+    "Gökyüzündeki Komşularımız ve Biz",
+    "Kuvveti Tanıyalım",
+    "Canlıların Yapısına Yolculuk",
+    "Işığın Dünyası",
+    "Maddenin Doğası",
+    "Çevre ve Sürdürülebilirlik"
+  ],
+  "source": "5. sınıf Fen Bilimleri 1–5. Üniteler görselli ve öncüllü bursluluk tarama testi.",
+  "questions": [
+    {
+      "no": 1,
+      "unit": "Gökyüzündeki Komşularımız ve Biz",
+      "outcome": "Ay’ın evreleri",
+      "skill": "Şekil yorumlama",
+      "scenario": "",
+      "image": "/denemeler/5-sinif-bursluluk-1-5-unite/q01.png",
+      "imageAlt": "Soru 1 şekli",
+      "stem": "Şekilde Ay’ın dört ana evresi verilmiştir. Buna göre hangi evrede Ay, Dünya’dan tamamen aydınlık görünür?",
+      "options": [
+        "Yeni ay",
+        "İlk dördün",
+        "Dolunay",
+        "Son dördün"
+      ],
+      "answer": 2,
+      "explanation": "Dolunay evresinde Ay’ın Dünya’ya bakan yüzü tamamen aydınlıktır. Yeni ayda aydınlık yüz görünmez, ilk ve son dördünde yarısı görünür."
+    },
+    {
+      "no": 2,
+      "unit": "Gökyüzündeki Komşularımız ve Biz",
+      "outcome": "Tutulmalar",
+      "skill": "Öncülleri değerlendirme",
+      "scenario": "",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Ay ve Dünya’nın Güneş ışığına göre konumlarıyla ilgili:\nI. Ay, Güneş ile Dünya arasındaysa Güneş tutulması gerçekleşebilir.\nII. Dünya, Güneş ile Ay arasındaysa Ay tutulması gerçekleşebilir.\nIII. Tutulmalar her ay kesinlikle gerçekleşir.\nHangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "I ve II",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "answer": 1,
+      "explanation": "I ve II doğrudur. Üç gök cisminin aynı doğrultuya gelmesi her ay olmadığı için III yanlıştır."
+    },
+    {
+      "no": 3,
+      "unit": "Gökyüzündeki Komşularımız ve Biz",
+      "outcome": "Ay’ın hareketi",
+      "skill": "Öncülleri değerlendirme",
+      "scenario": "",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Bir öğrenci Ay’ın her gece aynı saatte gökyüzünde farklı konumlarda olduğunu gözlemliyor.\nI. Ay, Dünya’nın doğal uydusudur.\nII. Ay kendi ışığını üretir.\nIII. Ay, Dünya etrafında dolanır.\nBu ifadelerden hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 2,
+      "explanation": "Ay Dünya’nın doğal uydusudur ve Dünya etrafında dolanır. Kendi ışığını üretmez, Güneş ışığını yansıtır; II yanlıştır."
+    },
+    {
+      "no": 4,
+      "unit": "Kuvveti Tanıyalım",
+      "outcome": "Net kuvvet",
+      "skill": "Şekil yorumlama ve hesaplama",
+      "scenario": "",
+      "image": "/denemeler/5-sinif-bursluluk-1-5-unite/q04.png",
+      "imageAlt": "Soru 4 şekli",
+      "stem": "Şekilde kutuya sağa doğru 5 N kuvvet uygulanıyor. Sürtünme kuvveti 2 N ve sola doğrudur. Net kuvvetin yönü ve büyüklüğü hangisidir?",
+      "options": [
+        "7 N sağa",
+        "3 N sağa",
+        "3 N sola",
+        "2 N sağa"
+      ],
+      "answer": 1,
+      "explanation": "Zıt yönlü kuvvetler çıkarılır: 5 − 2 = 3 N. Büyük kuvvet sağa olduğu için net kuvvet 3 N sağadır."
+    },
+    {
+      "no": 5,
+      "unit": "Kuvveti Tanıyalım",
+      "outcome": "Kuvvetin etkileri",
+      "skill": "Öncülleri değerlendirme",
+      "scenario": "",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Bir cisme etki eden kuvvetlerle ilgili:\nI. Kuvvet cismin hızını değiştirebilir.\nII. Kuvvet cismin yönünü değiştirebilir.\nIII. Kuvvet yalnızca hareketli cisimlere etki eder.\nHangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "I ve II",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "answer": 1,
+      "explanation": "Kuvvet hızı ve yönü değiştirebilir. Duran cisimlere de etki eder (örneğin onları hareket ettirir), bu yüzden III yanlıştır."
+    },
+    {
+      "no": 6,
+      "unit": "Kuvveti Tanıyalım",
+      "outcome": "Sürtünme kuvveti",
+      "skill": "Öncülleri değerlendirme",
+      "scenario": "",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Aynı cisim farklı yüzeylerde eşit kuvvetle çekiliyor. Pürüzlü yüzeyde daha zor hareket ediyor.\nI. Pürüzlülük arttıkça sürtünme artabilir.\nII. Sürtünme hareketi zorlaştırabilir.\nIII. Sürtünme her zaman istenmeyen bir kuvvettir.\nHangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "I ve II",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "answer": 1,
+      "explanation": "I ve II doğrudur. Sürtünme yürümemizi ve fren yapmayı sağlar, yani her zaman istenmeyen bir kuvvet değildir."
+    },
+    {
+      "no": 7,
+      "unit": "Canlıların Yapısına Yolculuk",
+      "outcome": "Hücre yapısı",
+      "skill": "Şekil yorumlama",
+      "scenario": "",
+      "image": "/denemeler/5-sinif-bursluluk-1-5-unite/q07.png",
+      "imageAlt": "Soru 7 şekli",
+      "stem": "Şekilde numaralandırılan hücre yapılarıyla ilgili doğru eşleştirme hangisidir?\n1: Hücrenin dış sınırı\n2: İç kısmı dolduran yapı\n3: Yönetim merkezi",
+      "options": [
+        "1 çekirdek, 2 hücre zarı, 3 sitoplazma",
+        "1 hücre zarı, 2 sitoplazma, 3 çekirdek",
+        "1 sitoplazma, 2 çekirdek, 3 hücre zarı",
+        "1 hücre duvarı, 2 kloroplast, 3 koful"
+      ],
+      "answer": 1,
+      "explanation": "Dış sınır hücre zarı, iç kısmı dolduran yapı sitoplazma, yönetim merkezi çekirdektir."
+    },
+    {
+      "no": 8,
+      "unit": "Canlıların Yapısına Yolculuk",
+      "outcome": "Bitki ve hayvan hücresi",
+      "skill": "Öncülleri değerlendirme",
+      "scenario": "",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Bitki ve hayvan hücreleriyle ilgili:\nI. Her ikisinde de hücre zarı bulunur.\nII. Bitki hücresinde hücre duvarı bulunur.\nIII. Hayvan hücresinde kloroplast bulunur.\nHangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "I ve II",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "answer": 1,
+      "explanation": "Hücre zarı her hücrede, hücre duvarı bitki hücresinde bulunur. Kloroplast hayvan hücresinde yoktur; III yanlıştır."
+    },
+    {
+      "no": 9,
+      "unit": "Canlıların Yapısına Yolculuk",
+      "outcome": "Yapısal organizasyon",
+      "skill": "Bilgi",
+      "scenario": "",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Canlıların yapısal organizasyonu küçükten büyüğe hangi seçenekte doğru verilmiştir?",
+      "options": [
+        "Hücre–doku–organ–sistem–organizma",
+        "Doku–hücre–organ–organizma–sistem",
+        "Organ–doku–hücre–sistem–organizma",
+        "Hücre–organ–sistem–doku–organizma"
+      ],
+      "answer": 0,
+      "explanation": "Sıralama hücre → doku → organ → sistem → organizma şeklindedir."
+    },
+    {
+      "no": 10,
+      "unit": "Işığın Dünyası",
+      "outcome": "Maddelerin ışığı geçirmesi",
+      "skill": "Öncülleri değerlendirme",
+      "scenario": "",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Işıkla ilgili:\nI. Saydam maddeler ışığın büyük bölümünü geçirir.\nII. Opak maddeler ışığı geçirmez.\nIII. Yarı saydam maddeler ışığı tamamen ve düzenli geçirir.\nHangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "I ve II",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "answer": 1,
+      "explanation": "Yarı saydam maddeler ışığın yalnızca bir kısmını geçirir ve düzenli geçirmez; III yanlıştır."
+    },
+    {
+      "no": 11,
+      "unit": "Işığın Dünyası",
+      "outcome": "Gölge oluşumu",
+      "skill": "Şekil yorumlama",
+      "scenario": "",
+      "image": "/denemeler/5-sinif-bursluluk-1-5-unite/q11.png",
+      "imageAlt": "Soru 11 şekli",
+      "stem": "Şekilde ışık kaynağı, opak cisim ve perde gösterilmiştir. Gölgenin oluşmasının temel nedeni hangisidir?",
+      "options": [
+        "Işığın doğrusal yayılması ve opak cismin ışığı engellemesi",
+        "Işığın her ortamda eğrisel yayılması",
+        "Opak cismin ışığı tamamen geçirmesi",
+        "Perdenin ışık üretmesi"
+      ],
+      "answer": 0,
+      "explanation": "Işık doğrusal yayılır. Opak cisim ışığı engellediği için perdede gölge oluşur."
+    },
+    {
+      "no": 12,
+      "unit": "Işığın Dünyası",
+      "outcome": "Gölge boyutu",
+      "skill": "Öncülleri değerlendirme",
+      "scenario": "",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Bir cismin gölge boyutunu etkileyen değişkenlerle ilgili:\nI. Işık kaynağı ile cisim arasındaki uzaklık\nII. Cisim ile perde arasındaki uzaklık\nIII. Cismin rengi\nHangileri etkilidir?",
+      "options": [
+        "Yalnız I",
+        "I ve II",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "answer": 1,
+      "explanation": "Gölge boyutu kaynak–cisim ve cisim–perde uzaklığına bağlıdır. Cismin rengi gölge boyutunu etkilemez."
+    },
+    {
+      "no": 13,
+      "unit": "Maddenin Doğası",
+      "outcome": "Maddenin tanecikli yapısı",
+      "skill": "Şekil yorumlama",
+      "scenario": "",
+      "image": "/denemeler/5-sinif-bursluluk-1-5-unite/q13.png",
+      "imageAlt": "Soru 13 şekli",
+      "stem": "Tanecik modellerinde katı, sıvı ve gaz taneciklerinin dizilişi gösterilmiştir. Buna göre hangi çıkarım doğrudur?",
+      "options": [
+        "Gaz tanecikleri birbirine en yakındır.",
+        "Katı tanecikleri bulundukları yerde titreşim hareketi yapar.",
+        "Sıvıların belirli şekli vardır.",
+        "Tanecikler yalnızca gazlarda hareket eder."
+      ],
+      "answer": 1,
+      "explanation": "Katı tanecikleri sıkı dizilidir ve yerinde titreşir. Gaz tanecikleri en uzaktır, sıvıların belirli şekli yoktur, taneciklerin hepsi hareket eder."
+    },
+    {
+      "no": 14,
+      "unit": "Maddenin Doğası",
+      "outcome": "Isı ve sıcaklık",
+      "skill": "Öncülleri değerlendirme",
+      "scenario": "",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Isı ve sıcaklıkla ilgili:\nI. Isı bir enerji aktarımıdır.\nII. Sıcaklık termometre ile ölçülür.\nIII. Isı ve sıcaklığın birimleri aynıdır.\nHangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "I ve II",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "answer": 1,
+      "explanation": "Isı enerji aktarımıdır, sıcaklık termometreyle ölçülür. Birimleri farklıdır (ısı joule, sıcaklık °C); III yanlıştır."
+    },
+    {
+      "no": 15,
+      "unit": "Maddenin Doğası",
+      "outcome": "Hâl değişimi",
+      "skill": "Öncülleri değerlendirme",
+      "scenario": "",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Bir buz parçası oda sıcaklığında bekletildiğinde eriyor.\nI. Buz çevresinden ısı alır.\nII. Erime bir hâl değişimidir.\nIII. Erime sırasında saf maddenin sıcaklığı hâl değişimi boyunca sabit kalabilir.\nHangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "I ve II",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "answer": 3,
+      "explanation": "Üç ifade de doğrudur. Buz ısı alarak erir ve erime sırasında saf maddenin sıcaklığı sabit kalır."
+    },
+    {
+      "no": 16,
+      "unit": "Maddenin Doğası",
+      "outcome": "Isı iletimi",
+      "skill": "Şekil yorumlama",
+      "scenario": "",
+      "image": "/denemeler/5-sinif-bursluluk-1-5-unite/q16.png",
+      "imageAlt": "Soru 16 şekli",
+      "stem": "Şekilde metal ve tahta kaşıkların sıcak suya temas eden uçları gösterilmiştir. Isı iletimi bakımından hangi yorum doğrudur?",
+      "options": [
+        "Tahta, metale göre daha iyi ısı iletir.",
+        "Metal genellikle iyi ısı iletkenidir; tahta yalıtkan özellik gösterir.",
+        "İki madde de ısıyı hiç iletmez.",
+        "Isı yalnızca tahta kaşıkta yayılır."
+      ],
+      "answer": 1,
+      "explanation": "Metaller ısıyı iyi iletir, tahta ise yalıtkandır. Bu yüzden metal kaşığın sapı daha çabuk ısınır."
+    },
+    {
+      "no": 17,
+      "unit": "Maddenin Doğası",
+      "outcome": "Isı yalıtımı",
+      "skill": "Öncülleri değerlendirme",
+      "scenario": "",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Isı yalıtımıyla ilgili:\nI. Binalarda yalıtım enerji tasarrufu sağlayabilir.\nII. Isı yalıtımında uygun yalıtkan malzemeler kullanılır.\nIII. Yalıtım, ısı alışverişini tamamen ve her koşulda sıfırlar.\nHangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "I ve II",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "answer": 1,
+      "explanation": "Yalıtım ısı kaybını azaltır ama tamamen sıfırlamaz; III yanlıştır."
+    },
+    {
+      "no": 18,
+      "unit": "Maddenin Doğası",
+      "outcome": "Yoğuşma",
+      "skill": "Günlük hayatla ilişkilendirme",
+      "scenario": "",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Aşağıdaki olaylardan hangisi yoğuşmaya örnektir?",
+      "options": [
+        "Buzun suya dönüşmesi",
+        "Islak çamaşırın kuruması",
+        "Soğuk bardak dış yüzeyinde su damlacıkları oluşması",
+        "Suyun donarak buz olması"
+      ],
+      "answer": 2,
+      "explanation": "Yoğuşma, gazın (su buharının) sıvıya dönüşmesidir. Havadaki su buharı soğuk bardağa değince damlacık oluşturur."
+    },
+    {
+      "no": 19,
+      "unit": "Çevre ve Sürdürülebilirlik",
+      "outcome": "Geri dönüşüm",
+      "skill": "Öncülleri değerlendirme",
+      "scenario": "",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Bir öğrenci atık kâğıt, cam ve plastikleri ayrı kutularda topluyor.\nI. Geri dönüşüm doğal kaynakların korunmasına katkı sağlar.\nII. Atıkların ayrılması geri dönüşümü kolaylaştırır.\nIII. Geri dönüşüm tüm tüketim alışkanlıklarını sınırsız hâle getirir.\nHangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "I ve II",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "answer": 1,
+      "explanation": "I ve II doğrudur. Geri dönüşüm tüketimi sınırsız yapmaz; III yanlıştır."
+    },
+    {
+      "no": 20,
+      "unit": "Çevre ve Sürdürülebilirlik",
+      "outcome": "Sürdürülebilir yaşam",
+      "skill": "Değer ve tutum",
+      "scenario": "",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Sürdürülebilir yaşam için aşağıdaki davranışlardan hangisi en uygundur?",
+      "options": [
+        "Kullanılabilir eşyaları hemen çöpe atmak",
+        "Tek kullanımlık ürünleri gereksiz yere tercih etmek",
+        "Su ve enerjiyi tasarruflu kullanıp atıkları ayrıştırmak",
+        "Geri dönüştürülebilir atıkları karışık çöpe atmak"
+      ],
+      "answer": 2,
+      "explanation": "Tasarruf etmek ve atıkları ayrıştırmak kaynakları korur."
+    }
+  ]
+}
