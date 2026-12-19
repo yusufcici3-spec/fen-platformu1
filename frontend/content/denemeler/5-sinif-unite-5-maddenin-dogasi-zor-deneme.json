@@ -1,0 +1,377 @@
+{
+  "id": "5-sinif-unite-5-maddenin-dogasi-zor-deneme",
+  "slug": "5-sinif-unite-5-maddenin-dogasi-zor-deneme",
+  "title": "5. Sınıf 5. Ünite Maddenin Doğası Zor Test",
+  "description": "5. sınıf Fen Bilimleri 5. ünite Maddenin Doğası: maddenin tanecikli yapısı, ısı ve sıcaklık, hâl değişimleri, ısı iletkenliği ve yalıtım konularında 20 zor seviye yeni nesil soru.",
+  "classLevel": 5,
+  "durationMin": 40,
+  "units": [
+    "Maddenin Tanecikli Yapısı",
+    "Isı ve Sıcaklık",
+    "Hâl Değişimleri",
+    "Isı İletkenliği ve Yalıtım"
+  ],
+  "source": "Fen ve Bilim Kulübü özgün çalışması; MEB Maarif Modeli 5. sınıf 5. ünite içerik çerçevesi esas alınmıştır.",
+  "questions": [
+    {
+      "no": 1,
+      "unit": "Maddenin Tanecikli Yapısı",
+      "outcome": "5. Sınıf 5. Ünite",
+      "skill": "Havanın sıkıştırılması",
+      "scenario": "Kapalı bir şırıngadaki havayı pistonla sıkıştıran öğrenci, havanın hacminin azaldığını görüyor.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Bu gözlem neyi gösterir?",
+      "options": [
+        "Gaz tanecikleri arasında boşluk yoktur.",
+        "Gaz tanecikleri arasında sıkıştırılabilen boşluklar vardır.",
+        "Gaz tanecikleri hareketsizdir.",
+        "Gazların belirli şekli vardır."
+      ],
+      "answer": 1,
+      "explanation": "Hacmin azalması, gaz tanecikleri arasında sıkıştırılabilen boşluklar olduğunu gösterir."
+    },
+    {
+      "no": 2,
+      "unit": "Maddenin Tanecikli Yapısı",
+      "outcome": "5. Sınıf 5. Ünite",
+      "skill": "Tanecikli yapı öncülleri",
+      "scenario": "Maddenin tanecikli yapısıyla ilgili aşağıdaki ifadeleri inceleyiniz.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "I. Maddeler taneciklerden oluşur.\nII. Tanecikler arasında boşluk vardır.\nIII. Tanecikler hareketlidir.\nBu ifadelerden hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "I ve II",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "answer": 3,
+      "explanation": "Üç ifade de doğrudur: madde tanecikli, boşluklu ve hareketli yapıdadır."
+    },
+    {
+      "no": 3,
+      "unit": "Maddenin Tanecikli Yapısı",
+      "outcome": "5. Sınıf 5. Ünite",
+      "skill": "Gıda boyası deneyi",
+      "scenario": "Aynı miktarda gıda boyası sıcak ve soğuk suya damlatılıyor. Sıcak suda daha hızlı yayılıyor.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Bunun nedeni nedir?",
+      "options": [
+        "Sıcak su taneciklerinin daha hızlı hareket etmesi",
+        "Soğuk suda taneciklerin durması",
+        "Sıcak suyun taneciksiz olması",
+        "Boyanın sıcaklığı ölçmesi"
+      ],
+      "answer": 0,
+      "explanation": "Sıcaklık arttıkça tanecikler daha hızlı hareket eder ve boya daha çabuk yayılır. Soğuk suda da tanecikler durmaz."
+    },
+    {
+      "no": 4,
+      "unit": "Maddenin Tanecikli Yapısı",
+      "outcome": "5. Sınıf 5. Ünite",
+      "skill": "Hâllere göre tanecik hareketi",
+      "scenario": "Katı, sıvı ve gaz hâllerde tanecik hareketleri karşılaştırılıyor.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Katı, sıvı ve gaz tanecik hareketleri hangi seçenekte doğru verilmiştir?",
+      "options": [
+        "Katı: titreşim; sıvı: titreşim ve öteleme; gaz: titreşim, dönme ve öteleme",
+        "Katı: hareketsiz; sıvı: yalnız dönme; gaz: yalnız titreşim",
+        "Üç hâlde de tanecikler aynı hareketi yapar.",
+        "Katı: yalnız öteleme; sıvı: hareketsiz; gaz: yalnız titreşim"
+      ],
+      "answer": 0,
+      "explanation": "Katıda tanecikler titreşir; sıvıda titreşim ve ötelemeyle akar; gazda ise titreşim, dönme ve öteleme birlikte görülür."
+    },
+    {
+      "no": 5,
+      "unit": "Maddenin Tanecikli Yapısı",
+      "outcome": "5. Sınıf 5. Ünite",
+      "skill": "Sıvıların özellikleri",
+      "scenario": "Sıvı maddelerin özellikleri inceleniyor.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Sıvılarla ilgili hangi ifade doğrudur?",
+      "options": [
+        "Belirli şekilleri vardır.",
+        "Belirli hacimleri vardır ve kabın şeklini alırlar.",
+        "Kolayca sıkıştırılırlar.",
+        "Tanecikleri hareketsizdir."
+      ],
+      "answer": 1,
+      "explanation": "Sıvıların hacmi sabittir ama şekilleri yoktur, bulundukları kabın şeklini alırlar."
+    },
+    {
+      "no": 6,
+      "unit": "Isı ve Sıcaklık",
+      "outcome": "5. Sınıf 5. Ünite",
+      "skill": "Isı ve sıcaklık öncülleri",
+      "scenario": "Isı ve sıcaklıkla ilgili aşağıdaki ifadeleri inceleyiniz.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "I. Sıcaklık, maddenin sıcaklık durumunu belirtir.\nII. Isı, sıcaklık farkı nedeniyle aktarılan enerjidir.\nIII. Isı ve sıcaklık aynı kavramdır.\nBu ifadelerden hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "I ve II",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "answer": 1,
+      "explanation": "I ve II doğrudur. Isı bir enerji aktarımıdır, sıcaklık ise maddenin sıcaklık durumudur; aynı kavram değildirler."
+    },
+    {
+      "no": 7,
+      "unit": "Isı ve Sıcaklık",
+      "outcome": "5. Sınıf 5. Ünite",
+      "skill": "Miktar ve sıcaklık",
+      "scenario": "Aynı sıcaklıktaki 100 mL ve 500 mL su karşılaştırılıyor.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Hangisi kesinlikle doğrudur?",
+      "options": [
+        "Sıcaklıkları aynıdır.",
+        "500 mL suyun sıcaklığı daha yüksektir.",
+        "100 mL suyun sıcaklığı daha yüksektir.",
+        "Miktar sıcaklığı tek başına belirler."
+      ],
+      "answer": 0,
+      "explanation": "Suların sıcaklıkları baştan eşit verilmiştir. Su miktarı sıcaklığı tek başına belirlemez."
+    },
+    {
+      "no": 8,
+      "unit": "Isı ve Sıcaklık",
+      "outcome": "5. Sınıf 5. Ünite",
+      "skill": "Isı aktarım yönü",
+      "scenario": "İki madde birbirine temas ettiriliyor.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Sıcaklıkları farklı iki madde temas ettirildiğinde ısı hangi yönde aktarılır?",
+      "options": [
+        "Soğuktan sıcağa",
+        "Sıcaktan soğuğa",
+        "Kütlesi büyük olandan küçük olana",
+        "Isı aktarımı olmaz."
+      ],
+      "answer": 1,
+      "explanation": "Isı kendiliğinden sıcaktan soğuğa doğru aktarılır."
+    },
+    {
+      "no": 9,
+      "unit": "Isı ve Sıcaklık",
+      "outcome": "5. Sınıf 5. Ünite",
+      "skill": "Suların karıştırılması",
+      "scenario": "80 °C ve 20 °C sıcaklıktaki sular, çevreyle ısı alışverişi olmadan karıştırılıyor.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Son sıcaklık hangi aralıkta olur?",
+      "options": [
+        "20 °C’den düşük",
+        "80 °C’den yüksek",
+        "20 °C ile 80 °C arasında",
+        "Kesinlikle 80 °C"
+      ],
+      "answer": 2,
+      "explanation": "Sıcak su ısı verir, soğuk su ısı alır; son sıcaklık iki başlangıç sıcaklığı arasında bir değer olur."
+    },
+    {
+      "no": 10,
+      "unit": "Hâl Değişimleri",
+      "outcome": "5. Sınıf 5. Ünite",
+      "skill": "Buzun erimesi",
+      "scenario": "Oda sıcaklığındaki buz zamanla suya dönüşüyor.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Buzun oda sıcaklığında suya dönüşmesi hangi hâl değişimidir ve nasıl gerçekleşir?",
+      "options": [
+        "Donma; ısı verir.",
+        "Erime; çevreden ısı alır.",
+        "Yoğuşma; ısı alır.",
+        "Kırağılaşma; ısı alır."
+      ],
+      "answer": 1,
+      "explanation": "Katının sıvıya dönüşmesi erimedir ve çevreden ısı alarak gerçekleşir."
+    },
+    {
+      "no": 11,
+      "unit": "Hâl Değişimleri",
+      "outcome": "5. Sınıf 5. Ünite",
+      "skill": "Hâl değişimi öncülleri",
+      "scenario": "Hâl değişimleriyle ilgili aşağıdaki ifadeleri inceleyiniz.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "I. Donma sıvının katıya dönüşmesidir.\nII. Yoğuşma gazın sıvıya dönüşmesidir.\nIII. Buharlaşma yalnız kaynama sıcaklığında olur.\nBu ifadelerden hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "I ve II",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "answer": 1,
+      "explanation": "I ve II doğrudur. Buharlaşma her sıcaklıkta olur; kaynama ise belirli sıcaklıkta gerçekleşen hızlı buharlaşmadır."
+    },
+    {
+      "no": 12,
+      "unit": "Hâl Değişimleri",
+      "outcome": "5. Sınıf 5. Ünite",
+      "skill": "Çamaşırın kuruması",
+      "scenario": "Islak çamaşırlar güneşli ve rüzgârlı havada daha hızlı kuruyor.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Bunun nedeni nedir?",
+      "options": [
+        "Buharlaşmanın hızlanması",
+        "Donmanın hızlanması",
+        "Yoğuşmanın artması",
+        "Suyun yok olması"
+      ],
+      "answer": 0,
+      "explanation": "Sıcaklık ve rüzgâr buharlaşmayı hızlandırır; su yok olmaz, gaz hâline geçer."
+    },
+    {
+      "no": 13,
+      "unit": "Hâl Değişimleri",
+      "outcome": "5. Sınıf 5. Ünite",
+      "skill": "Tencere kapağındaki damlalar",
+      "scenario": "Tencere kapağının iç yüzeyinde su damlacıkları oluşuyor.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Bu olay hangi hâl değişimidir?",
+      "options": [
+        "Erime",
+        "Donma",
+        "Yoğuşma",
+        "Süblimleşme"
+      ],
+      "answer": 2,
+      "explanation": "Su buharı soğuk yüzeyde sıvıya dönüşür; buna yoğuşma denir."
+    },
+    {
+      "no": 14,
+      "unit": "Hâl Değişimleri",
+      "outcome": "5. Sınıf 5. Ünite",
+      "skill": "Süblimleşme",
+      "scenario": "Bazı katı maddeler sıvı hâle geçmeden doğrudan gaz hâline geçebilir.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Katı bir maddenin doğrudan gaz hâline geçmesine ne ad verilir?",
+      "options": [
+        "Donma",
+        "Süblimleşme",
+        "Yoğuşma",
+        "Erime"
+      ],
+      "answer": 1,
+      "explanation": "Katının doğrudan gaza dönüşmesine süblimleşme denir (örneğin naftalin)."
+    },
+    {
+      "no": 15,
+      "unit": "Isı İletkenliği ve Yalıtım",
+      "outcome": "5. Sınıf 5. Ünite",
+      "skill": "Isı iletkenliği öncülleri",
+      "scenario": "Isı iletkenliğiyle ilgili aşağıdaki ifadeleri inceleyiniz.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "I. Metaller genellikle iyi iletkendir.\nII. Tahta ve plastik yalıtım amacıyla kullanılabilir.\nIII. Yalıtkanlar ısı geçişini her koşulda tamamen sıfırlar.\nBu ifadelerden hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "I ve II",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "answer": 1,
+      "explanation": "I ve II doğrudur. Yalıtkanlar ısı geçişini azaltır ama tamamen sıfırlamaz."
+    },
+    {
+      "no": 16,
+      "unit": "Isı İletkenliği ve Yalıtım",
+      "outcome": "5. Sınıf 5. Ünite",
+      "skill": "Tencere ve sap",
+      "scenario": "Tencerenin gövdesi metal, sapı plastik yapılmıştır.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Bunun temel nedeni nedir?",
+      "options": [
+        "Metal ısıyı iletir, plastik ısı iletimini azaltır.",
+        "Plastik metalden iyi iletkendir.",
+        "Metal ısıyı hiç iletmez.",
+        "İkisi de aynı oranda iletkendir."
+      ],
+      "answer": 0,
+      "explanation": "Metal ısıyı iyi ileterek yemeği pişirir; plastik sap ısıyı az ilettiği için eli yakmaz."
+    },
+    {
+      "no": 17,
+      "unit": "Isı İletkenliği ve Yalıtım",
+      "outcome": "5. Sınıf 5. Ünite",
+      "skill": "Çift cam ve yalıtım",
+      "scenario": "Binalarda çift cam ve yalıtım malzemeleri kullanılıyor.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Bunun amacı nedir?",
+      "options": [
+        "Isı alışverişini tamamen yok etmek",
+        "Isı transferini yavaşlatıp enerji tasarrufu sağlamak",
+        "Binanın kütlesini azaltmak",
+        "İç ortamı sürekli ısıtmak"
+      ],
+      "answer": 1,
+      "explanation": "Yalıtım ısı geçişini yavaşlatır ve ısıtma ya da soğutmada enerji tasarrufu sağlar."
+    },
+    {
+      "no": 18,
+      "unit": "Isı İletkenliği ve Yalıtım",
+      "outcome": "5. Sınıf 5. Ünite",
+      "skill": "Yünle sarılan kap",
+      "scenario": "Eşit sıcaklıktaki sular özdeş kaplara konuluyor. Bir kap yünle, diğeri ince metal levhayla sarılıyor.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Hangi sonuç beklenir?",
+      "options": [
+        "Yünle sarılan kaptaki su daha yavaş soğuyabilir.",
+        "Metal her zaman en iyi yalıtkandır.",
+        "İki kaptaki su hemen donar.",
+        "Sıcaklıkları hiç değişmez."
+      ],
+      "answer": 0,
+      "explanation": "Yün yalıtkandır, ısı kaybını yavaşlatır. Metal ise ısıyı iyi ilettiği için su daha çabuk soğur."
+    },
+    {
+      "no": 19,
+      "unit": "Isı İletkenliği ve Yalıtım",
+      "outcome": "5. Sınıf 5. Ünite",
+      "skill": "Adil deney",
+      "scenario": "Bir öğrenci ısı iletkenliğini karşılaştıran bir deney tasarlıyor.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Adil bir deney nasıl tasarlanmalıdır?",
+      "options": [
+        "Her örneği farklı miktar ve sıcaklıkta kullanmak",
+        "Eşit boyutlu örneklerle aynı koşulları sağlayıp yalnız madde türünü değiştirmek",
+        "Her örneği farklı süre ısıtmak",
+        "Ölçüm yapmadan tahmin etmek"
+      ],
+      "answer": 1,
+      "explanation": "Adil deneyde yalnız madde türü değiştirilir, diğer koşullar sabit tutulur."
+    },
+    {
+      "no": 20,
+      "unit": "Isı İletkenliği ve Yalıtım",
+      "outcome": "5. Sınıf 5. Ünite",
+      "skill": "Termos",
+      "scenario": "Bir termos içeceği uzun süre sıcak tutuyor.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Termosun içeceği uzun süre sıcak tutmasını en çok hangi özellik sağlar?",
+      "options": [
+        "Isı alışverişini azaltan yalıtımlı duvar ve kapak",
+        "Isıyı hızlı ileten kalın metal gövde",
+        "Kapağın açık bırakılması",
+        "Isı iletken iç yüzey"
+      ],
+      "answer": 0,
+      "explanation": "Termos, yalıtımlı çift duvar ve kapağıyla ısı alışverişini azaltır."
+    }
+  ]
+}
