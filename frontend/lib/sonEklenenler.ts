@@ -11,6 +11,7 @@ export type SonEklenen = {
 };
 
 export const SON_EKLENENLER: SonEklenen[] = [
+  { id: "deneme-5-unite-4-zor", title: "5. Sınıf 4. Ünite Işığın Dünyası Zor Denemesi (20 soru)", type: "Deneme", label: "Deneme", createdAt: "2026-12-19", href: "/denemeler/yeni-nesil/5-sinif-unite-4-isigin-dunyasi-zor-deneme", classLevel: 5 },
   { id: "deneme-5-unite-3-zor", title: "5. Sınıf 3. Ünite Canlıların Yapısına Yolculuk Zor Denemesi (20 soru)", type: "Deneme", label: "Deneme", createdAt: "2026-12-18", href: "/denemeler/yeni-nesil/5-sinif-unite-3-canlilarin-yapisina-yolculuk-zor-deneme", classLevel: 5 },
   { id: "deneme-5-unite-2-zor", title: "5. Sınıf 2. Ünite Kuvveti Tanıyalım Zor Denemesi (20 soru)", type: "Deneme", label: "Deneme", createdAt: "2026-12-18", href: "/denemeler/yeni-nesil/5-sinif-unite-2-kuvveti-taniyalim-zor-deneme", classLevel: 5 },
   { id: "deneme-5-gorselli", title: "5. Sınıf Görselli Değerlendirme Denemesi (20 soru)", type: "Deneme", label: "Deneme", createdAt: "2026-12-18", href: "/denemeler/yeni-nesil/5-sinif-fen-gorselli-deneme", classLevel: 5 },

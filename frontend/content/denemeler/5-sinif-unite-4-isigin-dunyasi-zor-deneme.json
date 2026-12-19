@@ -1,0 +1,376 @@
+{
+  "id": "5-sinif-unite-4-isigin-dunyasi-zor-deneme",
+  "slug": "5-sinif-unite-4-isigin-dunyasi-zor-deneme",
+  "title": "5. Sınıf 4. Ünite Işığın Dünyası Zor Test",
+  "description": "5. sınıf Fen Bilimleri 4. ünite Işığın Dünyası: ışığın yayılması, saydam, yarı saydam ve opak maddeler, tam gölge ve gölge boyunu etkileyen faktörler konularında 20 zor seviye yeni nesil soru.",
+  "classLevel": 5,
+  "durationMin": 40,
+  "units": [
+    "Işığın Yayılması",
+    "Işığı Geçiren Maddeler",
+    "Gölge"
+  ],
+  "source": "Fen ve Bilim Kulübü özgün çalışması; MEB Maarif Modeli 5. sınıf 4. ünite öğrenme çıktıları (FB.5.4.1–FB.5.4.3) esas alınmıştır.",
+  "questions": [
+    {
+      "no": 1,
+      "unit": "Işığın Yayılması",
+      "outcome": "5. Sınıf 4. Ünite",
+      "skill": "Delikli kartonlarla ışık",
+      "scenario": "Bir öğrenci karanlık bir odada el fenerini duvara doğrultuyor. El fenerinin önüne delikleri aynı doğrultuda bulunan üç karton yerleştirildiğinde ışık duvara ulaşıyor. Kartonlardan biri yana kaydırıldığında ışık duvara ulaşmıyor.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Bu gözlem hangi özelliği destekler?",
+      "options": [
+        "Işık yalnızca eğri yollar izler.",
+        "Işık doğrusal bir yol izler.",
+        "Işık yalnızca saydam maddelerden oluşur.",
+        "Işık her ortamda aynı hızla yayılır."
+      ],
+      "answer": 1,
+      "explanation": "Delikler aynı doğrultudayken ışık geçiyor, biri kayınca geçmiyor; bu ışığın doğrusal yol izlediğini gösterir."
+    },
+    {
+      "no": 2,
+      "unit": "Işığın Yayılması",
+      "outcome": "5. Sınıf 4. Ünite",
+      "skill": "Işığın yayılması öncülleri",
+      "scenario": "Bir ışık kaynağından çıkan ışığın yayılmasıyla ilgili aşağıdaki ifadeleri inceleyiniz.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "I. Işık kaynağından farklı yönlere yayılabilir.\nII. Saydam ve homojen bir ortamda doğrusal yayılır.\nIII. Işığın yayılması için mutlaka hava gerekir.\nBu ifadelerden hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "I ve II",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "answer": 1,
+      "explanation": "Işık her yöne yayılır ve saydam, homojen ortamda doğrusal ilerler. Boşlukta da yayıldığı için havaya ihtiyaç yoktur (Güneş’ten Dünya’ya ulaşması gibi)."
+    },
+    {
+      "no": 3,
+      "unit": "Işığın Yayılması",
+      "outcome": "5. Sınıf 4. Ünite",
+      "skill": "Güvenilir deney",
+      "scenario": "Bir öğrenci, ışığın doğrusal yayıldığını göstermek için üç karton ve bir ışık kaynağı kullanıyor.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Deneyin güvenilir olması için hangi koşula dikkat etmelidir?",
+      "options": [
+        "Karton deliklerini aynı doğrultuda tutup yalnızca bir kartonun konumunu değiştirmek",
+        "Her denemede ışık kaynağını farklı türde seçmek",
+        "Delikleri farklı büyüklüklerde açmak",
+        "Deney sırasında hem kartonları hem ışık kaynağını rastgele hareket ettirmek"
+      ],
+      "answer": 0,
+      "explanation": "Güvenilir deneyde yalnız bir değişken değiştirilir; diğer koşullar sabit tutulur."
+    },
+    {
+      "no": 4,
+      "unit": "Işığı Geçiren Maddeler",
+      "outcome": "5. Sınıf 4. Ünite",
+      "skill": "Işığı geçiren madde",
+      "scenario": "Maddeler ışığı geçirme durumlarına göre inceleniyor.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Aşağıdaki maddelerden hangisi üzerine düşen ışığın büyük bölümünü geçirerek arkasındaki cisimlerin net görülmesini sağlar?",
+      "options": [
+        "Buzlu cam",
+        "Tahta levha",
+        "Temiz pencere camı",
+        "Karton"
+      ],
+      "answer": 2,
+      "explanation": "Temiz pencere camı saydamdır; ışığın büyük bölümünü geçirir ve arkası net görünür."
+    },
+    {
+      "no": 5,
+      "unit": "Işığı Geçiren Maddeler",
+      "outcome": "5. Sınıf 4. Ünite",
+      "skill": "Üç örnek",
+      "scenario": "Bir laboratuvarda üç örnek inceleniyor: K örneğinin arkasındaki yazılar net görülüyor; L örneğinin arkasındaki yazılar bulanık görülüyor; M örneğinin arkasından yazılar hiç görülmüyor.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Bu örneklerin sınıflandırması hangisidir?",
+      "options": [
+        "K opak, L saydam, M yarı saydam",
+        "K saydam, L yarı saydam, M opak",
+        "K yarı saydam, L opak, M saydam",
+        "K saydam, L opak, M yarı saydam"
+      ],
+      "answer": 1,
+      "explanation": "Net görülen saydam, bulanık görülen yarı saydam, hiç görülmeyen opaktır."
+    },
+    {
+      "no": 6,
+      "unit": "Işığı Geçiren Maddeler",
+      "outcome": "5. Sınıf 4. Ünite",
+      "skill": "Yanlış eşleştirme",
+      "scenario": "Bazı maddeler ışık geçirme özelliklerine göre eşleştiriliyor.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Aşağıdaki eşleştirmelerden hangisi yanlıştır?",
+      "options": [
+        "Temiz cam – saydam",
+        "Yağlı kâğıt – yarı saydam",
+        "Tahta – opak",
+        "Buzlu cam – opak"
+      ],
+      "answer": 3,
+      "explanation": "Buzlu cam ışığı kısmen geçirir, yani yarı saydamdır; opak değildir."
+    },
+    {
+      "no": 7,
+      "unit": "Işığı Geçiren Maddeler",
+      "outcome": "5. Sınıf 4. Ünite",
+      "skill": "Perde seçimi",
+      "scenario": "Bir sınıfta perde seçimi yapılacaktır. Güneş ışığının içeri girmesi isteniyor ancak dışarıdaki görüntünün net seçilmesi istenmiyor.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Hangi perde türü amaca daha uygundur?",
+      "options": [
+        "Saydam",
+        "Yarı saydam",
+        "Tamamen opak ve kalın",
+        "Ayna yüzeyli"
+      ],
+      "answer": 1,
+      "explanation": "Yarı saydam perde ışığı kısmen geçirir, ama görüntüyü bulanıklaştırır."
+    },
+    {
+      "no": 8,
+      "unit": "Gölge",
+      "outcome": "5. Sınıf 4. Ünite",
+      "skill": "Tam gölge düzeneği",
+      "scenario": "Bir öğrenci, opak bir cismin arkasında tam gölge oluşmasını araştırıyor.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Deneyde aşağıdaki üç unsurdan hangilerinin bulunması gerekir?",
+      "options": [
+        "Işık kaynağı, opak cisim ve ekran",
+        "Yalnız ışık kaynağı ve saydam cisim",
+        "Yalnız ekran ve saydam madde",
+        "İki ekran ve ışık geçiren cisim"
+      ],
+      "answer": 0,
+      "explanation": "Tam gölge için ışık kaynağı, ışığı geçirmeyen opak bir cisim ve gölgenin görüneceği bir ekran gerekir."
+    },
+    {
+      "no": 9,
+      "unit": "Gölge",
+      "outcome": "5. Sınıf 4. Ünite",
+      "skill": "Tam gölge öncülleri",
+      "scenario": "Tam gölge oluşumuyla ilgili aşağıdaki ifadeleri inceleyiniz.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "I. Işık kaynağı, opak cisim ve ekran kullanılabilir.\nII. Opak cisim ışığın ekrana ulaşmasını engeller.\nIII. Tam gölge, ışığın doğrusal yayılmasıyla ilişkilidir.\nBu ifadelerden hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "I ve II",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "answer": 3,
+      "explanation": "Üç ifade de doğrudur."
+    },
+    {
+      "no": 10,
+      "unit": "Gölge",
+      "outcome": "5. Sınıf 4. Ünite",
+      "skill": "Değişkeni belirleme",
+      "scenario": "Bir öğrenci, ışık kaynağı ile ekran arasına opak bir top yerleştiriyor. Top ekrana yaklaştırıldığında gölge boyunun küçüldüğünü gözlemliyor.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Bu deneyde hangi değişken değiştirilmiştir?",
+      "options": [
+        "Işık kaynağının türü",
+        "Cismin rengi",
+        "Cismin ekranla arasındaki uzaklık",
+        "Ekranın şekli"
+      ],
+      "answer": 2,
+      "explanation": "Öğrencinin değiştirdiği şey topun ekrana olan uzaklığıdır."
+    },
+    {
+      "no": 11,
+      "unit": "Gölge",
+      "outcome": "5. Sınıf 4. Ünite",
+      "skill": "Cismin ışığa yaklaşması",
+      "scenario": "Bir deneyde ışık kaynağı ve ekran sabit tutuluyor. Opak cisim ışık kaynağına yaklaştırıldığında ekrandaki tam gölgenin boyu büyüyor.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Bu gözlemden hangi sonuç çıkarılır?",
+      "options": [
+        "Cisim ışık kaynağına yaklaştıkça gölge boyu artabilir.",
+        "Cisim ışık kaynağına yaklaştıkça gölge kaybolur.",
+        "Gölge boyu yalnızca cismin rengine bağlıdır.",
+        "Işık doğrusal yayılmaz."
+      ],
+      "answer": 0,
+      "explanation": "Cisim kaynağa yaklaştıkça engellediği ışık demeti genişler ve gölge büyür."
+    },
+    {
+      "no": 12,
+      "unit": "Gölge",
+      "outcome": "5. Sınıf 4. Ünite",
+      "skill": "Ekran uzaklığı",
+      "scenario": "Aynı opak cisim ve aynı ışık kaynağıyla yapılan iki deneyde ekran uzaklığı değiştirilmiştir. İkinci deneyde ekran cisimden daha uzağa alınmış ve gölge büyümüştür.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Bu sonuç hangi değişkenin gölge boyunu etkileyebileceğini gösterir?",
+      "options": [
+        "Cismin rengi",
+        "Ekran ile cisim arasındaki uzaklık",
+        "Işık kaynağının adı",
+        "Cismin yapıldığı maddenin kokusu"
+      ],
+      "answer": 1,
+      "explanation": "Yalnız ekran uzaklığı değiştiği için gölge boyundaki farkın nedeni budur."
+    },
+    {
+      "no": 13,
+      "unit": "Işığı Geçiren Maddeler",
+      "outcome": "5. Sınıf 4. Ünite",
+      "skill": "Adil deney",
+      "scenario": "Bir öğrenci, farklı maddelerin ışık geçirgenliğini karşılaştırmak istiyor.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Adil bir deney için hangi yaklaşım uygundur?",
+      "options": [
+        "Her maddeyi farklı ışık kaynaklarıyla incelemek",
+        "Işık kaynağı ve ölçüm koşullarını sabit tutup yalnızca maddeyi değiştirmek",
+        "Her maddeyi farklı uzaklıklarda tutmak",
+        "Bir denemede ekran kullanıp diğerinde kullanmamak"
+      ],
+      "answer": 1,
+      "explanation": "Adil deneyde yalnızca incelenen değişken (madde) değiştirilir, diğer koşullar sabit kalır."
+    },
+    {
+      "no": 14,
+      "unit": "Gölge",
+      "outcome": "5. Sınıf 4. Ünite",
+      "skill": "Gölge tiyatrosu",
+      "scenario": "Bir tiyatro gösterisinde perdeye bir kuklanın gölgesi düşürülüyor. Kukla ışık kaynağına yaklaştırıldığında gölgesinin büyümesi isteniyor.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Hangi düzenleme yapılmalıdır?",
+      "options": [
+        "Kukla ışık kaynağına yaklaştırılmalıdır.",
+        "Kukla ekrana yapıştırılmalıdır.",
+        "Işık kaynağı kapatılmalıdır.",
+        "Kukla saydam malzemeden yapılmalıdır."
+      ],
+      "answer": 0,
+      "explanation": "Kukla ışık kaynağına yaklaştıkça gölge büyür."
+    },
+    {
+      "no": 15,
+      "unit": "Gölge",
+      "outcome": "5. Sınıf 4. Ünite",
+      "skill": "Tam gölge oluşmayan durum",
+      "scenario": "Bazı düzeneklerde ışık kaynağı ile ekran arasına farklı cisimler konuluyor.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Aşağıdaki durumlardan hangisinde belirgin bir tam gölge oluşması beklenmez?",
+      "options": [
+        "Opak topun ışık kaynağı ile ekran arasına konulması",
+        "Elin ışık kaynağı ile duvar arasına getirilmesi",
+        "Saydam cam levhanın ışık kaynağı ile ekran arasına konulması",
+        "Karton parçasının ışık kaynağı ile ekran arasına konulması"
+      ],
+      "answer": 2,
+      "explanation": "Saydam cam ışığı büyük oranda geçirir, bu yüzden belirgin tam gölge oluşmaz."
+    },
+    {
+      "no": 16,
+      "unit": "Gölge",
+      "outcome": "5. Sınıf 4. Ünite",
+      "skill": "Kaynağın konumu",
+      "scenario": "Bir öğrenci, aynı opak cismin gölgesini farklı ışık kaynaklarıyla inceliyor. Işık kaynağı noktasal kabul edildiğinde, kaynağın cisme göre konumu değiştirildiğinde gölge boyunun da değiştiğini fark ediyor.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Bu sonuç hangi ifadeyi destekler?",
+      "options": [
+        "Gölge boyu düzenekteki uzaklıklardan etkilenebilir.",
+        "Gölge oluşumu cismin kütlesine bağlıdır.",
+        "Opak cisimler ışığı tamamen geçirir.",
+        "Işık yalnızca ekran üzerinde yayılır."
+      ],
+      "answer": 0,
+      "explanation": "Kaynak, cisim ve ekran arasındaki uzaklıklar değiştikçe gölge boyu da değişebilir."
+    },
+    {
+      "no": 17,
+      "unit": "Işığı Geçiren Maddeler",
+      "outcome": "5. Sınıf 4. Ünite",
+      "skill": "Madde sonuçları öncülleri",
+      "scenario": "Bir öğrenci şu sonuçlara ulaşıyor.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "I. Saydam maddeler ışığı büyük oranda geçirir.\nII. Yarı saydam maddeler ışığı kısmen geçirir.\nIII. Opak maddeler ışığı geçirmez.\nBu sonuçlardan hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "I ve II",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "answer": 3,
+      "explanation": "Üç sonuç da doğrudur."
+    },
+    {
+      "no": 18,
+      "unit": "Işığı Geçiren Maddeler",
+      "outcome": "5. Sınıf 4. Ünite",
+      "skill": "Koridor penceresi",
+      "scenario": "Bir okul, koridor pencerelerinde hem gün ışığından yararlanmak hem de içerinin dışarıdan net görünmesini azaltmak istiyor.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "En uygun malzeme seçimi hangisidir?",
+      "options": [
+        "Saydam pencere camı",
+        "Yarı saydam cam",
+        "Tamamen opak metal levha",
+        "Kalın tahta"
+      ],
+      "answer": 1,
+      "explanation": "Yarı saydam cam ışığı kısmen geçirir ama net görüntüyü engeller."
+    },
+    {
+      "no": 19,
+      "unit": "Gölge",
+      "outcome": "5. Sınıf 4. Ünite",
+      "skill": "Işın modelindeki hata",
+      "scenario": "Bir öğrenci tam gölgeyi modellemek için ışık ışınlarını çiziyor. Modelde ışınlar opak cismin kenarlarından geçerek ekranın arkasına doğru kıvrılıyor.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Modeldeki temel hata nedir?",
+      "options": [
+        "Işık ışınlarının doğrusal çizilmesi gerekir.",
+        "Ekranın kullanılması",
+        "Opak cismin bulunması",
+        "Işık kaynağının kullanılması"
+      ],
+      "answer": 0,
+      "explanation": "Işık doğrusal yayılır, bu yüzden ışınlar eğri değil doğru çizgilerle gösterilmelidir."
+    },
+    {
+      "no": 20,
+      "unit": "Gölge",
+      "outcome": "5. Sınıf 4. Ünite",
+      "skill": "Araştırma planı",
+      "scenario": "Bir araştırma grubunun amacı, gölge boyunu etkileyen faktörleri belirlemektir.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Aşağıdaki araştırma planlarından hangisi bilimsel açıdan en uygundur?",
+      "options": [
+        "Aynı anda ışık kaynağı, cisim ve ekran uzaklıklarını değiştirmek",
+        "Her denemede yalnızca bir uzaklığı değiştirip diğer koşulları sabit tutmak",
+        "Her denemede farklı cisim ve farklı ekran kullanmak",
+        "Ölçüm yapmadan yalnızca tahminde bulunmak"
+      ],
+      "answer": 1,
+      "explanation": "Bilimsel araştırmada her denemede yalnız bir değişken değiştirilir."
+    }
+  ]
+}
