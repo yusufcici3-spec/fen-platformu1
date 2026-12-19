@@ -1,0 +1,379 @@
+{
+  "id": "6-sinif-bursluluk-1-5-unite-gorselli-deneme",
+  "slug": "6-sinif-bursluluk-1-5-unite-gorselli-deneme",
+  "title": "6. Sınıf Bursluluk Denemesi",
+  "description": "6. sınıf Fen Bilimleri 1–5. ünitelerden bursluluk sınavı tarzında 20 görselli soru.",
+  "classLevel": 6,
+  "durationMin": 40,
+  "units": [
+    "Güneş, Dünya ve Ay",
+    "Kuvvetin Etkisinde Hareket",
+    "Canlılarda Üreme, Büyüme ve Gelişme",
+    "Vücudumuzdaki Sistemler",
+    "Işığın Yansıması ve Renkler",
+    "Madde ve Isı"
+  ],
+  "source": "6. sınıf Fen Bilimleri 1–5. Üniteler Konu Değerlendirme Testi (görselli bursluluk tarama testi).",
+  "questions": [
+    {
+      "no": 1,
+      "unit": "Güneş, Dünya ve Ay",
+      "outcome": "Gezegenlerin sınıflandırılması",
+      "skill": "Şekil yorumlama",
+      "scenario": "",
+      "image": "/denemeler/6-sinif-bursluluk-1-5-unite/q01.png",
+      "imageAlt": "Soru 1 şekli",
+      "stem": "Bir öğrenci gezegenleri iki gruba ayırıyor: Karasal gezegenler ve gazsal gezegenler. Buna göre aşağıdaki gruplandırmalardan hangisi doğrudur?",
+      "options": [
+        "Merkür–Venüs–Dünya–Mars / Jüpiter–Satürn–Uranüs–Neptün",
+        "Merkür–Dünya–Jüpiter–Satürn / Venüs–Mars–Uranüs–Neptün",
+        "Venüs–Dünya–Mars–Jüpiter / Merkür–Satürn–Uranüs–Neptün",
+        "Dünya–Mars–Satürn–Neptün / Merkür–Venüs–Jüpiter–Uranüs"
+      ],
+      "answer": 0,
+      "explanation": "Karasal (kayalık) gezegenler Merkür, Venüs, Dünya ve Mars'tır. Jüpiter, Satürn, Uranüs ve Neptün gazsal (devasa gaz yapılı) gezegenlerdir."
+    },
+    {
+      "no": 2,
+      "unit": "Güneş, Dünya ve Ay",
+      "outcome": "Güneş ve Ay tutulmaları",
+      "skill": "Öncülleri değerlendirme",
+      "scenario": "",
+      "image": "/denemeler/6-sinif-bursluluk-1-5-unite/q02.png",
+      "imageAlt": "Soru 2 şekli",
+      "stem": "Bir gök olayında Güneş, Ay ve Dünya aynı doğrultuda diziliyor. Ay, Güneş ile Dünya arasına giriyor ve gölgesi Dünya'nın bir bölümüne düşüyor. I. Ay yeni ay evresindedir. II. Dünya'nın tamamında gece yaşanır. III. Olay Güneş tutulmasıdır. Hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answer": 2,
+      "explanation": "Ay, Güneş ile Dünya arasındayken yeni ay evresindedir ve Güneş tutulması olur (I ve III doğru). Ay'ın gölgesi Dünya'nın yalnızca bir bölümüne düştüğü için Dünya'nın tamamında gece yaşanmaz (II yanlış)."
+    },
+    {
+      "no": 3,
+      "unit": "Güneş, Dünya ve Ay",
+      "outcome": "Meteor ve meteorit",
+      "skill": "Şekil yorumlama",
+      "scenario": "",
+      "image": "/denemeler/6-sinif-bursluluk-1-5-unite/q03.png",
+      "imageAlt": "Soru 3 şekli",
+      "stem": "Parlak bir cisim atmosferden geçerken ışık saçıyor; yere ulaşan parça ise kaya parçası olarak bulunuyor. Bu gözlemde sırasıyla hangi kavramlar kullanılır?",
+      "options": [
+        "Asteroit – kuyruklu yıldız",
+        "Meteor – meteorit",
+        "Meteorit – meteor",
+        "Gezegen – asteroit"
+      ],
+      "answer": 1,
+      "explanation": "Atmosferde yanarak ışık saçan cisme meteor, yere ulaşan kaya parçasına meteorit denir."
+    },
+    {
+      "no": 4,
+      "unit": "Güneş, Dünya ve Ay",
+      "outcome": "Ay tutulması",
+      "skill": "Şekil yorumlama",
+      "scenario": "",
+      "image": "/denemeler/6-sinif-bursluluk-1-5-unite/q04.png",
+      "imageAlt": "Soru 4 şekli",
+      "stem": "Ay tutulmasının her dolunay evresinde gerçekleşmemesinin temel nedeni hangisidir?",
+      "options": [
+        "Ay'ın kendi ışığını üretmemesi",
+        "Dünya'nın kendi ekseni etrafında dönmesi",
+        "Ay'ın yörünge düzleminin Dünya'nın yörünge düzlemiyle eğik olması",
+        "Güneş'in Dünya'dan çok büyük olması"
+      ],
+      "answer": 2,
+      "explanation": "Ay'ın yörünge düzlemi Dünya'nın yörünge düzlemine göre eğiktir. Bu yüzden her dolunayda Güneş, Dünya ve Ay aynı doğrultuya gelmez ve tutulma olmaz."
+    },
+    {
+      "no": 5,
+      "unit": "Kuvvetin Etkisinde Hareket",
+      "outcome": "Bileşke kuvvet",
+      "skill": "Hesaplama",
+      "scenario": "",
+      "image": "/denemeler/6-sinif-bursluluk-1-5-unite/q05.png",
+      "imageAlt": "Soru 5 şekli",
+      "stem": "Bir sandığa doğu yönünde 18 N, batı yönünde 11 N kuvvet uygulanıyor. Bileşke kuvvet hangisidir?",
+      "options": [
+        "29 N doğu",
+        "7 N doğu",
+        "7 N batı",
+        "0 N"
+      ],
+      "answer": 1,
+      "explanation": "Zıt yönlü kuvvetlerin bileşkesi farklarına eşittir: 18 − 11 = 7 N. Bileşke, büyük kuvvetin yönünde, yani doğudadır."
+    },
+    {
+      "no": 6,
+      "unit": "Kuvvetin Etkisinde Hareket",
+      "outcome": "Dengelenmiş kuvvetler",
+      "skill": "Şekil yorumlama",
+      "scenario": "",
+      "image": "/denemeler/6-sinif-bursluluk-1-5-unite/q06.png",
+      "imageAlt": "Soru 6 şekli",
+      "stem": "Yatay ve sürtünmesiz zemindeki araba başlangıçta duruyor. Arabaya zıt yönlerde 12 N ve 12 N kuvvet uygulanıyor. Hangisi doğrudur?",
+      "options": [
+        "Doğu yönünde hızlanır.",
+        "Batı yönünde hızlanır.",
+        "Dengelenmiş kuvvetlerin etkisindedir ve durmaya devam eder.",
+        "Bileşke kuvveti 24 N'dur."
+      ],
+      "answer": 2,
+      "explanation": "Eşit büyüklükte ve zıt yönlü kuvvetlerin bileşkesi 0'dır. Kuvvetler dengelendiği için duran araba durmaya devam eder."
+    },
+    {
+      "no": 7,
+      "unit": "Kuvvetin Etkisinde Hareket",
+      "outcome": "Sürat ve hız",
+      "skill": "Veri yorumlama",
+      "scenario": "",
+      "image": "/denemeler/6-sinif-bursluluk-1-5-unite/q07.png",
+      "imageAlt": "Soru 7 şekli",
+      "stem": "Bir bisikletli doğrusal yolda 4 saniyede 20 m, sonraki 4 saniyede 36 m yol alıyor. Kesinlikle ne söylenebilir?",
+      "options": [
+        "Sürati sabittir.",
+        "Sürati değişmiştir.",
+        "Kesinlikle yön değiştirmiştir.",
+        "Başlangıç noktasına dönmüştür."
+      ],
+      "answer": 1,
+      "explanation": "İlk 4 saniyede sürat 20/4 = 5 m/s, sonraki 4 saniyede 36/4 = 9 m/s'dir. Süratler farklı olduğu için sürat değişmiştir."
+    },
+    {
+      "no": 8,
+      "unit": "Kuvvetin Etkisinde Hareket",
+      "outcome": "Yer değiştirme",
+      "skill": "Şekil yorumlama",
+      "scenario": "",
+      "image": "/denemeler/6-sinif-bursluluk-1-5-unite/q08.png",
+      "imageAlt": "Soru 8 şekli",
+      "stem": "Bir koşucu 100 m uzunluğundaki pistte bir turu tamamlayıp başladığı noktaya dönüyor. Yer değiştirmesi kaç metredir?",
+      "options": [
+        "0",
+        "50",
+        "100",
+        "200"
+      ],
+      "answer": 0,
+      "explanation": "Yer değiştirme, başlangıç ve bitiş noktası arasındaki en kısa uzaklıktır. Koşucu başladığı noktaya döndüğü için yer değiştirmesi 0'dır."
+    },
+    {
+      "no": 9,
+      "unit": "Canlılarda Üreme, Büyüme ve Gelişme",
+      "outcome": "Eşeysiz üreme",
+      "skill": "Şekil yorumlama",
+      "scenario": "",
+      "image": "/denemeler/6-sinif-bursluluk-1-5-unite/q09.png",
+      "imageAlt": "Soru 9 şekli",
+      "stem": "Patatesin göz adı verilen bölümünden yeni patates bitkileri elde ediliyor. Bu üreme şekliyle ilgili hangisi doğrudur?",
+      "options": [
+        "Eşeyli üremedir; iki üreme hücresi birleşir.",
+        "Eşeysiz üremedir; oluşan birey ana canlıya kalıtsal olarak çok benzerdir.",
+        "Yalnız tohumla gerçekleşir.",
+        "Tozlaşma ve döllenme zorunludur."
+      ],
+      "answer": 1,
+      "explanation": "Patates gözünden yeni bitki oluşması eşeysiz (vejetatif) üremedir. Tek ebeveynden oluşan birey, ana canlıya kalıtsal olarak çok benzer."
+    },
+    {
+      "no": 10,
+      "unit": "Canlılarda Üreme, Büyüme ve Gelişme",
+      "outcome": "Tohumun çimlenme şartları",
+      "skill": "Deney yorumlama",
+      "scenario": "",
+      "image": "/denemeler/6-sinif-bursluluk-1-5-unite/q10.png",
+      "imageAlt": "Soru 10 şekli",
+      "stem": "Özdeş tohumlar farklı ortamlarda bekletiliyor: I. Nemli pamuk, uygun sıcaklık, hava var. II. Kuru pamuk, uygun sıcaklık, hava var. III. Nemli pamuk, çok düşük sıcaklık, hava var. IV. Nemli pamuk, uygun sıcaklık, hava yok. En uygun çıkarım hangisidir?",
+      "options": [
+        "Yalnız II kesinlikle çimlenir.",
+        "I. ortam çimlenme için en uygun koşulları sağlar.",
+        "Işık mutlaka gereklidir.",
+        "Sıcaklık çimlenmeyi etkilemez."
+      ],
+      "answer": 1,
+      "explanation": "Çimlenme için su (nem), uygun sıcaklık ve hava (oksijen) gerekir. Üçünü de sağlayan tek ortam I'dir."
+    },
+    {
+      "no": 11,
+      "unit": "Vücudumuzdaki Sistemler",
+      "outcome": "Refleks",
+      "skill": "Şekil yorumlama",
+      "scenario": "",
+      "image": "/denemeler/6-sinif-bursluluk-1-5-unite/q11.png",
+      "imageAlt": "Soru 11 şekli",
+      "stem": "Elini sıcak bir cisme değdiren kişinin elini hızla geri çekmesi olayında temel olarak hangi sistem görev yapar?",
+      "options": [
+        "Sindirim sistemi",
+        "Sinir sistemi",
+        "Dolaşım sistemi",
+        "Boşaltım sistemi"
+      ],
+      "answer": 1,
+      "explanation": "Sıcaklık uyarısını algılayıp ileten ve tepkiyi (eli geri çekme) oluşturan sistem sinir sistemidir."
+    },
+    {
+      "no": 12,
+      "unit": "Vücudumuzdaki Sistemler",
+      "outcome": "Hormonlar",
+      "skill": "Şekil yorumlama",
+      "scenario": "",
+      "image": "/denemeler/6-sinif-bursluluk-1-5-unite/q12.png",
+      "imageAlt": "Soru 12 şekli",
+      "stem": "Büyüme dönemindeki bazı değişimlerin düzenlenmesinde hormonlar görev alır. Hormonların iletimiyle ilgili hangisi doğrudur?",
+      "options": [
+        "Yalnızca sinir hücreleri arasında iletilir.",
+        "Kan yoluyla hedef organlara taşınabilir.",
+        "Sadece dışarıdan alınan besinlerde bulunur.",
+        "Düzenleyici görevleri yoktur."
+      ],
+      "answer": 1,
+      "explanation": "Hormonlar endokrin bezlerde üretilir ve kan yoluyla hedef organlara taşınarak büyüme, kas gelişimi ve ergenlik değişimleri gibi olayları düzenler."
+    },
+    {
+      "no": 13,
+      "unit": "Işığın Yansıması ve Renkler",
+      "outcome": "Işığın yansıması",
+      "skill": "Şekil yorumlama",
+      "scenario": "",
+      "image": "/denemeler/6-sinif-bursluluk-1-5-unite/q13.png",
+      "imageAlt": "Soru 13 şekli",
+      "stem": "Bir ışın düz aynaya, ayna yüzeyine çizilen normale 35° açı yapacak şekilde geliyor. Yansıma açısı kaç derecedir?",
+      "options": [
+        "25°",
+        "35°",
+        "55°",
+        "70°"
+      ],
+      "answer": 1,
+      "explanation": "Yansıma kanununa göre gelme açısı yansıma açısına eşittir. Gelme açısı 35° olduğu için yansıma açısı da 35°'dir."
+    },
+    {
+      "no": 14,
+      "unit": "Işığın Yansıması ve Renkler",
+      "outcome": "Düzgün ve dağınık yansıma",
+      "skill": "Şekil yorumlama",
+      "scenario": "",
+      "image": "/denemeler/6-sinif-bursluluk-1-5-unite/q14.png",
+      "imageAlt": "Soru 14 şekli",
+      "stem": "Pürüzsüz metal levhaya ve buruşturulmuş alüminyum folyoya aynı yönde ışık gönderiliyor. Hangisi beklenir?",
+      "options": [
+        "Her iki yüzeyde yalnız düzgün yansıma oluşur.",
+        "Pürüzsüz yüzeyde düzgün, buruşturulmuş yüzeyde dağınık yansıma baskındır.",
+        "Pürüzlü yüzey ışığı hiç yansıtmaz.",
+        "Yansıma yalnız aynalarda gerçekleşir."
+      ],
+      "answer": 1,
+      "explanation": "Pürüzsüz yüzeyler ışığı aynı yöne yansıtır (düzgün yansıma). Pürüzlü yüzeyler ışığı farklı yönlere yayar (dağınık yansıma)."
+    },
+    {
+      "no": 15,
+      "unit": "Işığın Yansıması ve Renkler",
+      "outcome": "Cisimlerin renkleri",
+      "skill": "Şekil yorumlama",
+      "scenario": "",
+      "image": "/denemeler/6-sinif-bursluluk-1-5-unite/q15.png",
+      "imageAlt": "Soru 15 şekli",
+      "stem": "Kırmızı bir cisim beyaz ışık altında kırmızı görünmektedir. En uygun açıklama hangisidir?",
+      "options": [
+        "Cisim yalnız kırmızı ışık üretir.",
+        "Kırmızı ışığı daha çok yansıtır, diğer renkleri daha çok soğurur.",
+        "Üzerine düşen bütün ışığı soğurur.",
+        "Beyaz ışığın tüm renklerini eşit yansıtır."
+      ],
+      "answer": 1,
+      "explanation": "Bir cisim, üzerine düşen ışıktaki kendi rengini yansıtır, diğer renkleri soğurur. Kırmızı cisim kırmızıyı yansıttığı için kırmızı görünür."
+    },
+    {
+      "no": 16,
+      "unit": "Işığın Yansıması ve Renkler",
+      "outcome": "Küresel aynalar",
+      "skill": "Şekil yorumlama",
+      "scenario": "",
+      "image": "/denemeler/6-sinif-bursluluk-1-5-unite/q16.png",
+      "imageAlt": "Soru 16 şekli",
+      "stem": "Market güvenlik aynasıyla görevli geniş bir alanı görebiliyor. Kullanılan aynanın türü ve görüntü özelliği hangisidir?",
+      "options": [
+        "Çukur ayna – büyük ve düz görüntü",
+        "Düz ayna – ters görüntü",
+        "Tümsek ayna – düz ve küçük görüntü",
+        "Çukur ayna – her zaman küçük ve düz görüntü"
+      ],
+      "answer": 2,
+      "explanation": "Güvenlik aynaları tümsek aynadır. Tümsek ayna geniş görüş alanı sağlar ve her zaman düz, küçük görüntü verir."
+    },
+    {
+      "no": 17,
+      "unit": "Madde ve Isı",
+      "outcome": "Hâl değişimi",
+      "skill": "Grafik yorumlama",
+      "scenario": "",
+      "image": "/denemeler/6-sinif-bursluluk-1-5-unite/q17.png",
+      "imageAlt": "Soru 17 şekli",
+      "stem": "Saf bir katı madde ısıtılırken sıcaklığı bir süre değişmiyor, ancak hâli değişiyor. Bu sırada ne olur?",
+      "options": [
+        "Sıcaklığı kesinlikle artar.",
+        "Madde erir; aldığı enerji hâl değişiminde kullanılır.",
+        "Maddenin kütlesi azalır.",
+        "Madde donar."
+      ],
+      "answer": 1,
+      "explanation": "Erime sırasında saf maddenin sıcaklığı sabit kalır. Alınan ısı enerjisi sıcaklığı artırmak yerine hâl değiştirmek için kullanılır."
+    },
+    {
+      "no": 18,
+      "unit": "Madde ve Isı",
+      "outcome": "Genleşme",
+      "skill": "Şekil yorumlama",
+      "scenario": "",
+      "image": "/denemeler/6-sinif-bursluluk-1-5-unite/q18.png",
+      "imageAlt": "Soru 18 şekli",
+      "stem": "Yaz aylarında tren rayları arasında boşluk bırakılmasının temel nedeni nedir?",
+      "options": [
+        "Rayların soğukta genleşmesini sağlamak",
+        "Rayların ısınınca genleşmesine yer bırakmak",
+        "Rayların kütlesini azaltmak",
+        "Rayların yoğunluğunu artırmak"
+      ],
+      "answer": 1,
+      "explanation": "Katılar ısınınca genleşir. Raylar arasında boşluk bırakılması, ısınan rayların uzayıp birbirine bastırmasını ve eğilmesini önler."
+    },
+    {
+      "no": 19,
+      "unit": "Madde ve Isı",
+      "outcome": "Öz ısı",
+      "skill": "Şekil yorumlama",
+      "scenario": "",
+      "image": "/denemeler/6-sinif-bursluluk-1-5-unite/q19.png",
+      "imageAlt": "Soru 19 şekli",
+      "stem": "Eşit kütledeki A ve B maddelerine eşit miktarda ısı veriliyor. A'nın sıcaklığı 12 °C, B'nin sıcaklığı 5 °C artıyor. Hangisi doğrudur?",
+      "options": [
+        "A'nın öz ısısı B'ninkinden büyüktür.",
+        "B'nin öz ısısı A'nınkinden büyüktür.",
+        "Öz ısıları eşittir.",
+        "Öz ısı hakkında yorum yapılamaz."
+      ],
+      "answer": 1,
+      "explanation": "Kütleler ve verilen ısı eşitken sıcaklığı daha az artan maddenin öz ısısı daha büyüktür. B'nin sıcaklığı daha az arttığı için B'nin öz ısısı büyüktür."
+    },
+    {
+      "no": 20,
+      "unit": "Madde ve Isı",
+      "outcome": "Yoğunluk",
+      "skill": "Hesaplama",
+      "scenario": "",
+      "image": "/denemeler/6-sinif-bursluluk-1-5-unite/q20.png",
+      "imageAlt": "Soru 20 şekli",
+      "stem": "Kütlesi 60 g, hacmi 20 cm³ olan cismin yoğunluğu kaç g/cm³'tür?",
+      "options": [
+        "0,3",
+        "3",
+        "40",
+        "80"
+      ],
+      "answer": 1,
+      "explanation": "Yoğunluk = kütle / hacim = 60 / 20 = 3 g/cm³."
+    }
+  ]
+}
