@@ -92,9 +92,9 @@
   "stem": "Fosil yakıtların dezavantajı nedir?",
   "options": [
    "Tükenmeleri ve hava kirliliği yapmaları",
-   "Çok ucuz olmaları",
-   "Sonsuz olmaları",
-   "Temiz olmaları"
+   "Çok ucuz olmaları ve hiç tükenmemeleri",
+   "Sonsuz olmaları ve her yerde bulunmaları",
+   "Temiz olmaları ve çevreye zarar vermemeleri"
   ],
   "answer": 0,
   "explanation": "Fosil yakıtlar tükenir ve kirlilik yaratır."
@@ -191,10 +191,10 @@
   },
   "stem": "Atık piller nereye atılmalıdır?",
   "options": [
-   "Çöp kutusuna",
+   "Evsel çöp kutusuna",
    "Özel atık pil kutusuna",
-   "Toprağa",
-   "Denize"
+   "Bahçedeki toprağa",
+   "Denize ya da dereye"
   ],
   "answer": 1,
   "explanation": "Atık piller özel toplanmalıdır."
@@ -211,10 +211,10 @@
   },
   "stem": "Kompostun faydası nedir?",
   "options": [
-   "Plastiği çözer",
-   "Camı eritir",
+   "Plastiği çözerek tamamen yok eder",
+   "Camı eritip yeniden şekil verir",
    "Organik atıkları gübreye dönüştürür",
-   "Metali parlatır"
+   "Metali parlatıp temizler"
   ],
   "answer": 2,
   "explanation": "Organik atıklar kompostlanabilir."
@@ -231,7 +231,7 @@
   },
   "stem": "Bu davranış ne sağlar?",
   "options": [
-   "Suyu artırır",
+   "Suyun miktarını artırır",
    "Suyu kirletir",
    "Suyu ısıtır",
    "Suyun israfını önler"
@@ -252,9 +252,9 @@
   "stem": "LED kullanmanın faydası nedir?",
   "options": [
    "Elektrik tasarrufu sağlamak",
-   "Elektrik israfı",
-   "Daha çok kirlilik",
-   "Daha çok ısı"
+   "Elektrik israfına yol açmak",
+   "Daha çok kirlilik oluşturmak",
+   "Daha çok ısı üretip yakmak"
   ],
   "answer": 0,
   "explanation": "LED daha verimlidir."
@@ -311,9 +311,9 @@
   },
   "stem": "Sürdürülebilir yaşamın temel hedefi nedir?",
   "options": [
-   "Kaynakları hızla tüketmek",
-   "Yalnızca bugünü düşünmek",
-   "Atıkları artırmak",
+   "Kaynakları hızla tüketip ihtiyaçları anında karşılamak",
+   "Yalnızca bugünkü ihtiyaçları göz önünde bulundurmak",
+   "Atıkları artırıp kaynak kullanımını sınırsız yapmak",
    "Kaynakları gelecek nesilleri düşünerek kullanmak"
   ],
   "answer": 3,
@@ -351,9 +351,9 @@
   },
   "stem": "Bu artış neyi gösterir?",
   "options": [
-   "Çevrenin kirlendiğini",
+   "Çevrenin daha çok kirlendiğini",
    "Ayrıştırma bilincinin arttığını",
-   "Atığın azaldığını",
+   "Atık miktarının azaldığını",
    "Geri dönüşümün durduğunu"
   ],
   "answer": 1,
@@ -371,10 +371,10 @@
   },
   "stem": "Hangi çözüm en uygundur?",
   "options": [
-   "Daha çok çöp kutusu koymak",
-   "Atıkları yakmak",
+   "Daha çok çöp kutusu yerleştirmek",
+   "Atıkları yakarak yok etmek",
    "Yeniden kullanılabilir kaplar kullanmak",
-   "Atıkları gömmek"
+   "Atıkları gömerek ortadan kaldırmak"
   ],
   "answer": 2,
   "explanation": "Kaynağında azaltma en etkili çözümdür."
@@ -391,9 +391,9 @@
   },
   "stem": "Bu zararı azaltmak için ne yapılmalıdır?",
   "options": [
-   "Plastiği denize atmak",
-   "Plastiği gömmek",
-   "Plastiği yakmak",
+   "Plastiği denize atıp akıntıyla uzaklaştırmak",
+   "Plastiği toprağa gömüp gözden uzaklaştırmak",
+   "Plastiği açıkta yakıp ortadan kaldırmak",
    "Plastik kullanımını azaltıp geri dönüştürmek"
   ],
   "answer": 3,
@@ -412,9 +412,9 @@
   "stem": "Cam geri dönüşümünün avantajı nedir?",
   "options": [
    "Hammadde ve enerji tasarrufu sağlar",
-   "Hammaddeyi artırır",
-   "Enerjiyi artırır",
-   "Çevreyi kirletir"
+   "Hammadde ihtiyacını ve atığı artırır",
+   "Enerji tüketimini daha da yükseltir",
+   "Çevreyi daha çok kirletir"
   ],
   "answer": 0,
   "explanation": "Cam defalarca dönüştürülebilir."
@@ -511,10 +511,10 @@
   },
   "stem": "Bu bilgiye göre suyun nasıl kullanılması gerekir?",
   "options": [
-   "İsrafla",
+   "İsrafla ve sınırsız gibi",
    "Tasarruflu ve bilinçli",
-   "Sınırsız gibi",
-   "Yalnızca yazın"
+   "Yalnızca yaz aylarında bol bol",
+   "Hiç düşünmeden alıştığımız gibi"
   ],
   "answer": 1,
   "explanation": "Tatlı su kaynakları sınırlıdır."
@@ -551,9 +551,9 @@
   },
   "stem": "Atık yağ için en doğru davranış hangisidir?",
   "options": [
-   "Lavaboya dökmek",
-   "Toprağa dökmek",
-   "Denize dökmek",
+   "Lavaboya dökerek akıntıyla uzaklaştırmak",
+   "Bahçedeki toprağa dökerek emilmesini beklemek",
+   "Denize dökerek suyla seyrelmesini sağlamak",
    "Kapalı kapta biriktirip toplama noktasına vermek"
   ],
   "answer": 3,
@@ -791,9 +791,9 @@
   },
   "stem": "Hangi davranış sürdürülebilir yaşama en uygundur?",
   "options": [
-   "Ayakkabıyı atmak",
-   "Ayakkabıyı yakmak",
-   "Ayakkabıyı gömmek",
+   "Ayakkabıyı çöpe atmak",
+   "Ayakkabıyı yakıp yok etmek",
+   "Ayakkabıyı toprağa gömmek",
    "Ayakkabıyı ihtiyacı olana vermek"
   ],
   "answer": 3,

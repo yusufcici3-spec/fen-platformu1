@@ -12,9 +12,9 @@
   "stem": "Görülen odacıklar neyi temsil eder?",
   "options": [
    "Canlıların temel yapı birimi olan hücreleri",
-   "Kemikleri",
-   "Organları",
-   "Sistemleri"
+   "Vücudun en büyük destek yapıları olan kemikleri",
+   "Birlikte çalışan çok sayıda organı",
+   "Birden fazla sistemden oluşan bütün canlıyı"
   ],
   "answer": 0,
   "explanation": "Hücre, canlıların yapı ve görev birimidir."
@@ -351,10 +351,10 @@
   },
   "stem": "Eklemlerin görevi nedir?",
   "options": [
-   "Kan üretmek",
+   "Kan üretip vücuda dağıtmak",
    "Kemikleri birbirine bağlayıp hareket sağlamak",
-   "Besin depolamak",
-   "Isı üretmek"
+   "Besinleri depolayıp enerjiye çevirmek",
+   "Isı üretip vücut sıcaklığını sabit tutmak"
   ],
   "answer": 1,
   "explanation": "Eklemler kemikleri birleştirir ve hareketi sağlar."
@@ -451,10 +451,10 @@
   },
   "stem": "Bu durum kasların hangi özelliğini gösterir?",
   "options": [
-   "Aynı anda kasıldıklarını",
-   "Hiç çalışmadıklarını",
+   "Aynı anda kasılıp aynı anda gevşediklerini",
+   "Hiç çalışmayıp yalnızca destek olduklarını",
    "Zıt çalışan çiftler hâlinde görev yaptıklarını",
-   "Kemik olduklarını"
+   "Kemik gibi sert yapılar olduklarını"
   ],
   "answer": 2,
   "explanation": "Kaslar eşli çalışır."
@@ -471,9 +471,9 @@
   },
   "stem": "Bu besinlerin kemik sağlığına katkısı nedir?",
   "options": [
-   "Kemikleri zayıflatır",
-   "Kasları eritir",
-   "Eklemleri kilitler",
+   "Kemikleri zayıflatıp kırılganlığı artırır",
+   "Kasları eriterek güç kaybına yol açar",
+   "Eklemleri kilitleyerek hareketi engeller",
    "Kemiklerin gelişimini ve sağlamlığını destekler"
   ],
   "answer": 3,
@@ -511,10 +511,10 @@
   },
   "stem": "Bu durum neyi gösterir?",
   "options": [
-   "Sporun zararlı olduğunu",
+   "Sporun hareket sistemine zarar verdiğini",
    "Düzenli hareketin hareket sistemini güçlendirdiğini",
-   "Kasların hiç değişmediğini",
-   "Kemiklerin küçüldüğünü"
+   "Kasların egzersizle hiç değişmediğini",
+   "Kemiklerin egzersizle zamanla küçüldüğünü"
   ],
   "answer": 1,
   "explanation": "Düzenli egzersiz hareket sistemini güçlendirir."
@@ -553,8 +553,8 @@
   "options": [
    "Gerçek ölçüleri birebir göstermesi",
    "Hücrenin canlı olduğunu kanıtlaması",
-   "Hücre bölünmesini göstermesi",
-   "Hücrenin ana kısımlarının konumunu göstermesi"
+   "Hücre bölünmesini adım adım göstermesi",
+   "Ana kısımların konumunu göstermesi"
   ],
   "answer": 3,
   "explanation": "Model hücre kısımlarını ve yerlerini temsil eder."
@@ -591,10 +591,10 @@
   },
   "stem": "Bu durumun nedeni nedir?",
   "options": [
-   "Kemiklerin erimesi",
+   "Kemiklerin zamanla erimesi",
    "Hücrelerin çoğalarak yenilenmesi",
-   "Kasların küçülmesi",
-   "Çekirdeğin kaybolması"
+   "Kasların birden küçülmesi",
+   "Çekirdeğin hücreden kaybolması"
   ],
   "answer": 1,
   "explanation": "Hücreler çoğalarak yaraları onarır."

@@ -31,10 +31,10 @@
   },
   "stem": "Bu gruplamanın ölçütü nedir?",
   "options": [
-   "Sıcak ve soğuk olmaları",
+   "Sıcak ve soğuk olmaları ya da olmamaları",
    "Doğal ve yapay ışık kaynağı olmaları",
-   "Büyük ve küçük olmaları",
-   "Katı ve sıvı olmaları"
+   "Büyük ve küçük boyutlarda olmaları",
+   "Katı ve sıvı hâlde bulunmaları"
   ],
   "answer": 1,
   "explanation": "Birinci grup doğal, ikinci grup yapay ışık kaynaklarıdır."
@@ -231,9 +231,9 @@
   },
   "stem": "Bu gözlem hangi sonucu destekler?",
   "options": [
-   "Gölge küçülür",
-   "Gölge değişmez",
-   "Gölge kaybolur",
+   "Cisim uzaklaşınca gölge küçülür",
+   "Cisim uzaklaşsa da gölge aynı kalır",
+   "Cisim uzaklaşınca gölge tamamen kaybolur",
    "Cisim perdeden uzaklaşınca gölge büyür"
   ],
   "answer": 3,
@@ -332,9 +332,9 @@
   "stem": "Gölgenin şeklini ne belirler?",
   "options": [
    "Cismin şekli ve duruşu",
-   "Duvarın rengi",
+   "Duvarın rengi ve dokusu",
    "Elin sıcaklığı",
-   "Işığın sesi"
+   "Işığın sesi ve hızı"
   ],
   "answer": 0,
   "explanation": "Gölge cismin şeklini yansıtır."
@@ -391,9 +391,9 @@
   },
   "stem": "Cisimleri görebilmemiz için ne gerekir?",
   "options": [
-   "Gözümüzden ışık çıkması",
-   "Cismin ısınması",
-   "Cismin ses yapması",
+   "Gözümüzden çıkan ışığın cisme çarpması",
+   "Cismin ısınıp kendi ışığını yayması",
+   "Cismin ses çıkarması",
    "Cisimden yansıyan ışığın gözümüze ulaşması"
   ],
   "answer": 3,
@@ -412,9 +412,9 @@
   "stem": "Bu durumun nedeni nedir?",
   "options": [
    "Cisimlerden gözümüze ışık gelmemesi",
-   "Cisimlerin yok olması",
-   "Gözün çalışmaması",
-   "Cisimlerin küçülmesi"
+   "Cisimlerin tamamen yok olması",
+   "Gözün karanlıkta çalışmaması",
+   "Cisimlerin karanlıkta küçülmesi"
   ],
   "answer": 0,
   "explanation": "Işık olmadığında yansıyan ışık da yoktur."
@@ -492,9 +492,9 @@
   "stem": "Bu gözlem neyi gösterir?",
   "options": [
    "Kaynağın gücü gölgenin netliğini etkileyebilir",
-   "Gölge hiç değişmez",
-   "Gölge opak değil",
-   "Işık yayılmaz"
+   "Kaynak güçlense de gölge hiçbir şekilde değişmez",
+   "Gölge yalnızca opak olmayan cisimlerde oluşur",
+   "Işık güçlü kaynakta bile yayılmaz"
   ],
   "answer": 0,
   "explanation": "Daha güçlü kaynak daha belirgin gölge oluşturur."
@@ -511,10 +511,10 @@
   },
   "stem": "Bu durum hangi çıkarımı destekler?",
   "options": [
-   "Sesin ışıktan hızlı olduğunu",
+   "Sesin ışıktan daha hızlı olduğunu",
    "Işığın sesten daha hızlı yayıldığını",
-   "İkisinin aynı hızda olduğunu",
-   "Işığın yayılmadığını"
+   "İkisinin aynı hızda yayıldığını",
+   "Işığın hiç yayılmadığını"
   ],
   "answer": 1,
   "explanation": "Işık sesten çok daha hızlı yayılır."
@@ -531,10 +531,10 @@
   },
   "stem": "Bulutlu havada gölgenin silikleşmesinin nedeni nedir?",
   "options": [
-   "Cismin saydam olması",
-   "Güneş’in yok olması",
-   "Işığın bulutlar tarafından dağıtılması",
-   "Yerin ısınması"
+   "Cismin saydam hâle gelmesi",
+   "Güneş’in tamamen yok olması",
+   "Işığın bulutlarca dağıtılması",
+   "Yerin aşırı ısınması"
   ],
   "answer": 2,
   "explanation": "Bulutlar Güneş ışığını dağıtır."
@@ -751,10 +751,10 @@
   },
   "stem": "Perdenin gölge oluşumundaki rolü nedir?",
   "options": [
-   "Işık üretmesi",
-   "Işığı hızlandırması",
-   "Cismi küçültmesi",
-   "Gölgenin görüldüğü yüzey olmasıdır"
+   "Işık üretmesi ve gölgeyi kendisinin oluşturması",
+   "Işığı hızlandırıp yönünü değiştirmesi",
+   "Cismi küçültüp gölgeyi azaltması",
+   "Gölgenin görüldüğü yüzey olması"
   ],
   "answer": 3,
   "explanation": "Perde gölgenin görünmesini sağlar."
@@ -791,9 +791,9 @@
   },
   "stem": "Bu durumun nedeni nedir?",
   "options": [
-   "Cismin ikiye bölünmesi",
+   "Cismin kendiliğinden ikiye bölünmesi",
    "Perdenin ikiye ayrılması",
-   "Işığın kaybolması",
+   "Işığın tamamen kaybolması",
    "Her kaynağın ayrı gölge oluşturması"
   ],
   "answer": 3,

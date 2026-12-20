@@ -12,9 +12,9 @@
   "stem": "Bu model neyi göstermeye çalışmaktadır?",
   "options": [
    "Güneş’in Dünya’dan çok daha büyük olduğunu",
-   "Dünya’nın Güneş’ten büyük olduğunu",
+   "Dünya’nın Güneş’ten daha büyük olduğunu",
    "İkisinin eşit büyüklükte olduğunu",
-   "Güneş’in Ay’dan küçük olduğunu"
+   "Güneş’in Ay’dan daha küçük olduğunu"
   ],
   "answer": 0,
   "explanation": "Model, Güneş’in Dünya’dan çok daha büyük olduğunu gösterir."
@@ -71,10 +71,10 @@
   },
   "stem": "Ay’daki kraterlerin uzun süre korunmasının nedeni hangisidir?",
   "options": [
-   "Ay’ın Dünya’dan büyük olması",
-   "Ay’ın kendi ışığını üretmesi",
-   "Kraterlerin Güneş ışığıyla yenilenmesi",
-   "Ay’da yüzeyi aşındıracak su ve hava hareketinin bulunmaması"
+   "Ay’ın Dünya’dan daha büyük olması",
+   "Ay’ın kendi ışığını üretiyor olması",
+   "Kraterlerin Güneş ışığıyla sürekli yenilenmesi",
+   "Yüzeyi aşındıracak su ve hava olmaması"
   ],
   "answer": 3,
   "explanation": "Ay’da hava ve su olmadığı için yüzey aşınmaz, kraterler uzun süre kalır."
@@ -111,10 +111,10 @@
   },
   "stem": "Ay’ın hep aynı yüzünün görülmesinin nedeni nedir?",
   "options": [
-   "Ay’ın hiç dönmemesi",
+   "Ay’ın kendi çevresinde hiç dönmemesi",
    "Dönme ve dolanma sürelerinin yaklaşık eşit olması",
-   "Ay’ın bir yüzünün ışık üretmesi",
-   "Dünya’nın Ay çevresinde dolanması"
+   "Ay’ın bir yüzünün kendi ışığını üretmesi",
+   "Dünya’nın Ay çevresinde dolanıyor olması"
   ],
   "answer": 1,
   "explanation": "Ay bir tur dolanırken kendi çevresinde de bir tur döndüğü için aynı yüzü Dünya’ya bakar."
@@ -131,10 +131,10 @@
   },
   "stem": "Bu değişimin temel nedeni aşağıdakilerden hangisidir?",
   "options": [
-   "Ay’ın kendi ışığını azaltıp çoğaltması",
-   "Dünya’nın gölgesinin her gün Ay’ı kaplaması",
-   "Ay’ın Dünya çevresinde dolanırken aydınlık yüzünün Dünya’dan farklı görünmesi",
-   "Güneş’in boyutunun değişmesi"
+   "Ay’ın kendi ışığını zamanla azaltıp çoğaltması",
+   "Dünya’nın gölgesinin her gün Ay’ın farklı yerini kaplaması",
+   "Ay’ın dolanırken aydınlık yüzünün Dünya’dan farklı görünmesi",
+   "Güneş’in boyutunun gün gün değişmesi"
   ],
   "answer": 2,
   "explanation": "Ay’ın yarısı hep aydınlıktır; Dünya’dan görünen aydınlık kısım konumuna göre değişir."
@@ -153,7 +153,7 @@
   "options": [
    "Ay Dünya’nın gölgesine girmiştir",
    "Ay ışığını tamamen kaybetmiştir",
-   "Ay Güneş’in arkasına geçmiştir",
+   "Ay Güneş’in arkasına geçip saklanmıştır",
    "Ay’ın Dünya’ya bakan yüzü aydınlık değildir"
   ],
   "answer": 3,
@@ -212,9 +212,9 @@
   "stem": "Bu veriden hangi sonuca ulaşılabilir?",
   "options": [
    "Dolunay her hafta görülür",
-   "Dolunay yılda bir kez olur",
-   "Ay evreleri yaklaşık bir ay arayla tekrar eder",
-   "Evreler düzensiz tekrarlanır"
+   "Dolunay yılda yalnızca bir kez olur",
+   "Evreler yaklaşık bir ay arayla tekrar eder",
+   "Evreler düzensiz zamanlarda tekrarlanır"
   ],
   "answer": 2,
   "explanation": "Dolunaylar yaklaşık 30 gün arayla gerçekleşir; evreler döngüsel olarak tekrarlanır."
@@ -252,9 +252,9 @@
   "stem": "Mustafa’nın söylediği ifade hakkında ne söylenebilir?",
   "options": [
    "Yanlıştır; Ay Güneş’ten gelen ışığı yansıtır",
-   "Doğrudur; Ay bir yıldızdır",
+   "Doğrudur; Ay da Güneş gibi bir yıldızdır",
    "Doğrudur; Ay’ın içinden ışık çıkar",
-   "Yanlıştır; Ay Dünya’dan ışık alır"
+   "Yanlıştır; Ay ışığı Dünya’dan alır"
   ],
   "answer": 0,
   "explanation": "Ay kendi ışığını üretmez, Güneş ışığını yansıtarak parlak görünür."
@@ -311,10 +311,10 @@
   },
   "stem": "Tutulmaların her ay gerçekleşmemesinin nedeni nedir?",
   "options": [
-   "Ay’ın bazı aylarda dolanmaması",
+   "Ay’ın bazı aylarda hiç dolanmaması",
    "Güneş’in bazı aylarda ışık vermemesi",
-   "Dünya’nın bazı aylarda durması",
-   "Üç gök cisminin her zaman tam bir doğrultuya gelmemesi"
+   "Dünya’nın bazı aylarda durup beklemesi",
+   "Üç gök cisminin her zaman aynı doğrultuya gelmemesi"
   ],
   "answer": 3,
   "explanation": "Tutulma için Güneş, Dünya ve Ay’ın aynı doğrultuya gelmesi gerekir; bu her ay olmaz."
@@ -332,9 +332,9 @@
   "stem": "Bu modelin eksik yönü hangisidir?",
   "options": [
    "Gök cisimleri arasındaki gerçek uzaklıkları göstermemesi",
-   "Gök cisimlerinin şeklini göstermemesi",
-   "Ay’ın Dünya çevresinde olduğunu göstermemesi",
-   "Güneş’in en büyük olduğunu göstermemesi"
+   "Gök cisimlerinin küre şeklinde olduğunu göstermemesi",
+   "Ay’ın Dünya çevresinde dolandığını göstermemesi",
+   "Güneş’in en büyük cisim olduğunu göstermemesi"
   ],
   "answer": 0,
   "explanation": "Masa modelinde uzaklıklar ölçeğe uygun olmadığı için gerçek mesafeleri göstermez."
@@ -432,9 +432,9 @@
   "stem": "Ay’ın gündüz görülebilmesi hangi bilgiyi destekler?",
   "options": [
    "Ay’ın yalnızca geceleri var olduğunu",
-   "Ay’ın bazı evrelerde gündüz de görünebildiğini",
-   "Ay’ın Güneş’ten parlak olduğunu",
-   "Ay’ın ışık ürettiğini"
+   "Ay’ın bazı evrelerde gündüz de görülebildiğini",
+   "Ay’ın Güneş’ten çok daha parlak olduğunu",
+   "Ay’ın kendi ışığını ürettiğini"
   ],
   "answer": 1,
   "explanation": "Ay evresine göre gündüz de gökyüzünde görülebilir."
@@ -451,10 +451,10 @@
   },
   "stem": "Ay’ın yarısının aydınlık görünmesi hangi durumda olur?",
   "options": [
-   "Yeni ayda",
-   "Dolunayda",
-   "İlk dördün ve son dördün evrelerinde",
-   "Tutulma sırasında"
+   "Yeni ay evresinde",
+   "Dolunay evresinde",
+   "İlk ve son dördün evrelerinde",
+   "Tutulma olayı sırasında"
   ],
   "answer": 2,
   "explanation": "İlk ve son dördünde Dünya’dan Ay’ın yarım diski görülür."
@@ -472,7 +472,7 @@
   "stem": "Tabloya göre Ay ile ilgili hangisi doğrudur?",
   "options": [
    "Ay’da yağmur yağar",
-   "Ay’da bitkiler yetişir",
+   "Ay’da bitkiler kolayca yetişir",
    "Ay’da rüzgâr eser",
    "Ay’da hava olmadığı için ses yayılmaz"
   ],
@@ -771,9 +771,9 @@
   },
   "stem": "Bu iddia için ne söylenebilir?",
   "options": [
-   "Doğrudur; Ay hep gölgede kalır",
-   "Doğrudur; gölge her ay Ay’ı kaplar",
-   "Yanlıştır; evreler Güneş’in değişimiyle olur",
+   "Doğrudur; Ay’ın bir bölümü her ay mutlaka gölgede kalır",
+   "Doğrudur; Dünya’nın gölgesi her ay Ay’ı tamamen kaplar",
+   "Yanlıştır; evreler Güneş’in parlaklığının değişmesiyle oluşur",
    "Yanlıştır; evreler Ay’ın konumuna göre aydınlık yüzün farklı görünmesidir"
   ],
   "answer": 3,

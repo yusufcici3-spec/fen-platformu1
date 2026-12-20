@@ -31,10 +31,10 @@
   },
   "stem": "Pilin devredeki görevi nedir?",
   "options": [
-   "Işık yansıtmak",
+   "Işığı yansıtıp ortamı aydınlatmak",
    "Elektrik enerjisi sağlamak",
-   "Devreyi kesmek",
-   "Akımı yok etmek"
+   "Devreyi kesip akımı durdurmak",
+   "Akımı tamamen yok etmek"
   ],
   "answer": 1,
   "explanation": "Pil devreye enerji verir."
@@ -51,10 +51,10 @@
   },
   "stem": "Ampulün devredeki görevi nedir?",
   "options": [
-   "Elektrik üretmek",
-   "Devreyi açmak",
+   "Elektrik üretip devreye enerji vermek",
+   "Devreyi açıp kapamak",
    "Elektrik enerjisini ışığa dönüştürmek",
-   "Enerji depolamak"
+   "Elektrik enerjisini depolamak"
   ],
   "answer": 2,
   "explanation": "Ampul elektrik enerjisini ışığa çevirir."
@@ -92,9 +92,9 @@
   "stem": "Bu durumda ampul neden yanmaz?",
   "options": [
    "Devre tamamlanmadığı için akım geçmez",
-   "Pil bittiği için",
-   "Kablo olmadığı için",
-   "Ampul çok ısındığı için"
+   "Pil çok güçlü olduğu için akım geçmez",
+   "Kablo kullanılmadığı için akım geçmez",
+   "Ampul fazla ısındığı için akım geçmez"
   ],
   "answer": 0,
   "explanation": "Açık devrede akım dolaşamaz."
@@ -151,9 +151,9 @@
   },
   "stem": "Bu gözlemden ne çıkarılır?",
   "options": [
-   "Ampul sayısı parlaklığı artırır",
-   "Parlaklık hiç değişmez",
-   "Ampuller yanmaz",
+   "Ampul sayısı arttıkça parlaklık artar",
+   "Ampul sayısı arttıkça parlaklık hiç değişmez",
+   "Ampul sayısı arttıkça ampuller hiç yanmaz",
    "Ampul sayısı arttıkça parlaklık azalabilir"
   ],
   "answer": 3,
@@ -172,9 +172,9 @@
   "stem": "Devre şemasında sembol kullanmanın amacı nedir?",
   "options": [
    "Devreyi kolay ve ortak biçimde göstermek",
-   "Devreyi gizlemek",
-   "Ampulü parlak yapmak",
-   "Pilin ömrünü artırmak"
+   "Devreyi başkalarından gizlemek ve karıştırmak",
+   "Ampulü daha parlak yakmak",
+   "Pilin ömrünü uzatmak"
   ],
   "answer": 0,
   "explanation": "Semboller devreyi sade biçimde ifade eder."
@@ -211,10 +211,10 @@
   },
   "stem": "Metal çivi hakkında ne söylenir?",
   "options": [
-   "Yalıtkandır",
-   "Işık kaynağıdır",
+   "Elektriği geçirmeyen yalıtkandır",
+   "Işık yayan bir kaynaktır",
    "Elektriği ileten iletkendir",
-   "Pildir"
+   "Enerji üreten bir pildir"
   ],
   "answer": 2,
   "explanation": "Metaller iletkendir."
@@ -311,10 +311,10 @@
   },
   "stem": "İlk kontrol hangisi olmalıdır?",
   "options": [
-   "Odanın rengi",
-   "Pil kutusunun rengi",
-   "Ampulün markası",
-   "Bağlantı uçlarının sağlam olması"
+   "Odanın rengine ve aydınlığına bakmak",
+   "Pil kutusunun rengine ve markasına bakmak",
+   "Ampulün markasına ve fiyatına bakmak",
+   "Bağlantı uçlarının sağlam olmasına bakmak"
   ],
   "answer": 3,
   "explanation": "Gevşek bağlantı sık görülen arızadır."
@@ -353,8 +353,8 @@
   "options": [
    "Anahtarın kapalı olması",
    "Pilin enerjisinin azalmış olması",
-   "Kablonun plastik olması",
-   "Ampulün büyük olması"
+   "Kablonun plastikle kaplı olması",
+   "Ampulün çok büyük olması"
   ],
   "answer": 1,
   "explanation": "Zayıf pil sönük ışık verir."
@@ -371,10 +371,10 @@
   },
   "stem": "Neden tehlikelidir?",
   "options": [
-   "Su elektriği yalıtır",
-   "Priz ıslanmaz",
+   "Su elektriği yalıttığı için tehlike oluşturmaz",
+   "Priz ıslanınca elektrik tamamen kesilir",
    "Su elektriği ileterek çarpılma riski oluşturur",
-   "Elektrik görünmez"
+   "Elektrik görünmediği için her zaman zararsızdır"
   ],
   "answer": 2,
   "explanation": "Su iletken olduğundan çarpılma riski artar."
@@ -471,9 +471,9 @@
   },
   "stem": "Kauçuk eldiven neden giyilir?",
   "options": [
-   "Kauçuk iletken olduğu için",
-   "Eldiven süs olduğu için",
-   "Eldiven ışığı yansıttığı için",
+   "Kauçuk iletken olduğu için elektriği hızla geçirir",
+   "Eldiven yalnızca elleri sıcak tuttuğu için",
+   "Eldiven ışığı yansıttığı için gece görünürlük sağlar",
    "Kauçuk yalıtkan olduğu için akımın vücuda geçmesini önler"
   ],
   "answer": 3,
@@ -772,9 +772,9 @@
   "stem": "Testin amacı nedir?",
   "options": [
    "Hangi maddelerin iletken olduğunu belirlemek",
-   "Pilin gücünü artırmak",
-   "Kabloyu kısaltmak",
-   "Işığı yansıtmak"
+   "Pilin gücünü kalıcı olarak artırmak",
+   "Kabloyu kısaltıp ampulü parlatmak",
+   "Işığı yansıtan maddeleri ayırmak"
   ],
   "answer": 0,
   "explanation": "İletkenlik testi ampulün yanmasına bakılarak yapılır."

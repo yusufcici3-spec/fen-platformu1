@@ -12,9 +12,9 @@
   "stem": "Bu örnekler maddenin hangi özelliğini gösterir?",
   "options": [
    "Maddenin farklı hâllerde bulunabildiğini",
-   "Maddenin yalnızca katı olduğunu",
-   "Maddenin hiç değişmediğini",
-   "Maddenin yok olduğunu"
+   "Maddenin yalnızca katı hâlde olduğunu",
+   "Maddenin hiçbir zaman değişmediğini",
+   "Maddenin kendiliğinden yok olduğunu"
   ],
   "answer": 0,
   "explanation": "Madde katı, sıvı ve gaz hâlinde bulunur."
@@ -31,10 +31,10 @@
   },
   "stem": "Katıların belirli şekle sahip olmasının nedeni nedir?",
   "options": [
-   "Taneciklerin hiç olmaması",
+   "Taneciklerin hiç bulunmaması",
    "Taneciklerin sıkı dizilip yerlerinde titreşmesi",
-   "Taneciklerin çok uzak olması",
-   "Taneciklerin serbest dolaşması"
+   "Taneciklerin birbirinden çok uzak olması",
+   "Taneciklerin serbestçe her yere dolaşması"
   ],
   "answer": 1,
   "explanation": "Katı tanecikleri birbirine yakındır ve yer değiştirmez."
@@ -52,9 +52,9 @@
   "stem": "Sıvıların şekil alma özelliğinin nedeni nedir?",
   "options": [
    "Taneciklerinin hiç hareket etmemesi",
-   "Çok sıkı dizilmesi",
-   "Tanecikleri birbirinin üzerinden kayabilir",
-   "Yalnızca titreşmeleri"
+   "Taneciklerinin çok sıkı dizilmesi",
+   "Tanecikleri birbirinin üzerinden kayabilmesi",
+   "Taneciklerinin yalnızca titreşmesi"
   ],
   "answer": 2,
   "explanation": "Sıvı tanecikleri birbirinin üzerinde kayabilir."
@@ -72,7 +72,7 @@
   "stem": "Gazların kabı doldurmasının nedeni nedir?",
   "options": [
    "Taneciklerinin sıkı dizilmesi",
-   "Taneciklerinin hareketsiz olması",
+   "Taneciklerinin hiç hareket etmemesi",
    "Taneciklerinin birbirine yapışması",
    "Taneciklerinin her yöne hızlı hareket etmesi"
   ],
@@ -91,10 +91,10 @@
   },
   "stem": "Bu fark neden oluşur?",
   "options": [
-   "Gaz tanecikleri arası boşluk fazladır",
-   "Gaz tanecikleri daha ağırdır",
-   "Su taneciksizdir",
-   "Hava hiç madde değildir"
+   "Gaz taneciklerinin arasının geniş olması",
+   "Gaz tanecikleri sudan daha ağır olması",
+   "Suyun hiç tanecik içermemesi",
+   "Havanın bir madde olmaması"
   ],
   "answer": 0,
   "explanation": "Gazlarda taneciklerarası boşluk fazla olduğundan sıkışır."
@@ -191,9 +191,9 @@
   },
   "stem": "Bu durum neyi gösterir?",
   "options": [
-   "Sıvının tamamen kaybolduğunu",
+   "Sıvının sıcaklıkla tamamen kaybolduğunu",
    "Sıcaklıkla sıvının hacminin arttığını",
-   "Sıvının sabit kaldığını",
+   "Sıvının sıcaklıkla sabit kaldığını",
    "Sıcaklığın azaldığını"
   ],
   "answer": 1,
@@ -311,9 +311,9 @@
   },
   "stem": "Bu veri neyi gösterir?",
   "options": [
-   "Buzun sıcaklığı sürekli artar",
-   "Buz erimez",
-   "Termometre bozuktur",
+   "Buzun sıcaklığı hâl değişimi boyunca sürekli artar",
+   "Buz ısıtıldığı hâlde hiç erimez",
+   "Termometre bozuk olduğu için aynı değeri gösterir",
    "Hâl değişimi sırasında saf maddenin sıcaklığı sabit kalır"
   ],
   "answer": 3,
@@ -412,9 +412,9 @@
   "stem": "Saplar neden plastiktir?",
   "options": [
    "Plastik ısıyı zor ilettiği için elin yanmasını önler",
-   "Plastik ısıyı iyi ilettiği için",
-   "Plastik daha pahalı olduğu için",
-   "Plastik ışığı yansıttığı için"
+   "Plastik ısıyı çok iyi ilettiği için tencereyi çabuk ısıtır",
+   "Plastik metalden daha pahalı olduğu için tercih edilir",
+   "Plastik ışığı yansıttığı için tencere parlak görünür"
   ],
   "answer": 0,
   "explanation": "Plastik ısı yalıtkanıdır."
@@ -431,10 +431,10 @@
   },
   "stem": "Hangisi doğrudur?",
   "options": [
-   "Soğuk suyun tanecikleri daha hızlıdır",
+   "Soğuk suyun tanecikleri daha hızlı hareket eder",
    "Sıcak suyun tanecikleri daha hızlı hareket eder",
-   "Taneciklerin hızı değişmez",
-   "Taneciklerin hareketi durur"
+   "Taneciklerin hızı sıcaklıkla değişmez",
+   "Taneciklerin hareketi sıcakta durur"
   ],
   "answer": 1,
   "explanation": "Sıcaklık arttıkça taneciklerin hareketi hızlanır."
@@ -552,8 +552,8 @@
   "stem": "Bu durum katılar hakkında ne söyler?",
   "options": [
    "Kabın şeklini alırlar",
-   "Her yöne yayılırlar",
-   "Akışkandırlar",
+   "Her yöne yayılarak bütün hacmi doldurlar",
+   "Akışkan özellik gösterirler",
    "Belirli şekil ve hacme sahiptirler"
   ],
   "answer": 3,

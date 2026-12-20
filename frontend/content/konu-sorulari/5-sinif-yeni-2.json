@@ -12,9 +12,9 @@
   "stem": "Bu iki durumda uygulanan kuvvetlerin ortak özelliği nedir?",
   "options": [
    "İkisinde de cisme itme ya da çekme şeklinde kuvvet uygulanır",
-   "İkisinde de cismin kütlesi değişir",
-   "İkisinde de cisim hareket etmez",
-   "İkisi de yalnızca yer çekimidir"
+   "İkisinde de cismin kütlesi uygulanan kuvvetle değişir",
+   "İkisinde de cisim kuvvet uygulansa bile hareket etmez",
+   "İkisi de yalnızca yer çekimi kuvvetinden kaynaklanır"
   ],
   "answer": 0,
   "explanation": "Kuvvet, bir cisme uygulanan itme ya da çekmedir."
@@ -53,7 +53,7 @@
   "options": [
    "Cismin hacmini",
    "Cismin sıcaklığını",
-   "Cisme etki eden kuvvetin büyüklüğünü",
+   "Cisme etki eden kuvveti",
    "Cismin rengini"
   ],
   "answer": 2,
@@ -271,10 +271,10 @@
   },
   "stem": "Botun tabanının çizgili olmasının amacı nedir?",
   "options": [
-   "Sürtünmeyi azaltmak",
+   "Sürtünmeyi azaltarak kaymayı kolaylaştırmak",
    "Sürtünmeyi artırıp kaymayı azaltmak",
-   "Ağırlığı azaltmak",
-   "Hızı artırmak"
+   "Ağırlığı azaltarak hafif görünmek",
+   "Hızı artırarak daha çabuk ilerlemek"
   ],
   "answer": 1,
   "explanation": "Çizgili taban sürtünmeyi artırır."
@@ -471,9 +471,9 @@
   },
   "stem": "Bu deneyde ölçülen değişken hangisidir?",
   "options": [
-   "Yüzeyin cinsi",
-   "Cismin kütlesi",
-   "Dinamometrenin rengi",
+   "Yüzeyin cinsi ve pürüzlülüğü",
+   "Cismin kütlesi ve boyutları",
+   "Dinamometrenin rengi ve markası",
    "Hareket ettirmek için gereken kuvvet"
   ],
   "answer": 3,
@@ -793,7 +793,7 @@
   "options": [
    "Cismin kütlesinin azalması",
    "Cismin küçülmesi",
-   "Terazinin bozulması",
+   "Terazinin bozuk olması",
    "Ay’ın yer çekiminin daha az olması"
   ],
   "answer": 3,
