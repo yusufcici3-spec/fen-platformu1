@@ -1,0 +1,802 @@
+[
+ {
+  "id": 101,
+  "code": "FB.5.4",
+  "topic": "Işık kaynağı",
+  "scenario": "Bir öğrenci Güneş, ateş böceği, ay ve ayna için “kendi ışığını üretir mi?” tablosu hazırlıyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Tablo",
+   "content": "Güneş, ateş böceği: üretir · Ay, ayna: yansıtır"
+  },
+  "stem": "Aşağıdakilerden hangisi ışık kaynağıdır?",
+  "options": [
+   "Ateş böceği",
+   "Ay",
+   "Ayna",
+   "Beyaz duvar"
+  ],
+  "answer": 0,
+  "explanation": "Işık kaynakları kendi ışığını üretir; Ay ve ayna ışığı yansıtır."
+ },
+ {
+  "id": 102,
+  "code": "FB.5.4",
+  "topic": "Doğal ve yapay kaynak",
+  "scenario": "Bir kartta ışık kaynakları iki gruba ayrılıyor: Güneş, yıldız, şimşek / lamba, mum, el feneri.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Sınıflandırma",
+   "content": "Grup 1: Güneş, yıldız, şimşek · Grup 2: lamba, mum, fener"
+  },
+  "stem": "Bu gruplamanın ölçütü nedir?",
+  "options": [
+   "Sıcak ve soğuk olmaları",
+   "Doğal ve yapay ışık kaynağı olmaları",
+   "Büyük ve küçük olmaları",
+   "Katı ve sıvı olmaları"
+  ],
+  "answer": 1,
+  "explanation": "Birinci grup doğal, ikinci grup yapay ışık kaynaklarıdır."
+ },
+ {
+  "id": 103,
+  "code": "FB.5.4",
+  "topic": "Işığın yayılışı",
+  "scenario": "Karanlık bir odada el fenerinin ışığı duvarda dar bir ışık huzmesi oluşturuyor. Işık eğri çizgiler çizmiyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Fener ışığı",
+   "content": "Fener → düz çizgi → duvar"
+  },
+  "stem": "Bu gözlem ışığın hangi özelliğini gösterir?",
+  "options": [
+   "Eğrisel yayıldığını",
+   "Yayılmadığını",
+   "Doğrusal yayıldığını",
+   "Yalnızca yukarı yayıldığını"
+  ],
+  "answer": 2,
+  "explanation": "Işık homojen ortamda doğrusal yayılır."
+ },
+ {
+  "id": 104,
+  "code": "FB.5.4",
+  "topic": "Işın modeli",
+  "scenario": "Bir çizimde ışık kaynağından çıkan ışık oklarla gösteriliyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Işın çizimi",
+   "content": "Kaynak → oklar → perde"
+  },
+  "stem": "Okların kullanılmasının amacı nedir?",
+  "options": [
+   "Işığın rengini göstermek",
+   "Kaynağın sıcaklığını göstermek",
+   "Perdenin büyüklüğünü göstermek",
+   "Işığın yayılma yönünü göstermek"
+  ],
+  "answer": 3,
+  "explanation": "Işın modeli ışığın yönünü ve yolunu göstermek için kullanılır."
+ },
+ {
+  "id": 105,
+  "code": "FB.5.4",
+  "topic": "Saydam madde",
+  "scenario": "Cam bardağın arkasındaki cisim net biçimde görülüyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Bardak gözlemi",
+   "content": "Cam: arka plan net"
+  },
+  "stem": "Cam bardak hangi tür maddeye örnektir?",
+  "options": [
+   "Saydam madde",
+   "Opak madde",
+   "Yarı saydam madde",
+   "Işık kaynağı"
+  ],
+  "answer": 0,
+  "explanation": "Saydam maddeler ışığın çoğunu geçirir; arkası net görünür."
+ },
+ {
+  "id": 106,
+  "code": "FB.5.4",
+  "topic": "Yarı saydam madde",
+  "scenario": "Buzlu cam arkasındaki cisim bulanık görünüyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Buzlu cam",
+   "content": "Arka plan bulanık"
+  },
+  "stem": "Buzlu cam hangi tür maddedir?",
+  "options": [
+   "Saydam",
+   "Yarı saydam",
+   "Opak",
+   "Işık kaynağı"
+  ],
+  "answer": 1,
+  "explanation": "Yarı saydam maddeler ışığı kısmen geçirir."
+ },
+ {
+  "id": 107,
+  "code": "FB.5.4",
+  "topic": "Opak madde",
+  "scenario": "Karton kutunun arkasındaki cisim hiç görünmüyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Karton",
+   "content": "Arka plan görünmez"
+  },
+  "stem": "Karton için hangisi doğrudur?",
+  "options": [
+   "Işığı tamamen geçirir",
+   "Yarı saydamdır",
+   "Işığı geçirmez, opaktır",
+   "Işık üretir"
+  ],
+  "answer": 2,
+  "explanation": "Opak maddeler ışığı geçirmez."
+ },
+ {
+  "id": 108,
+  "code": "FB.5.4",
+  "topic": "Madde sınıflandırma",
+  "scenario": "Bir öğrenci cam, kâğıt peçete, tahta ve naylon torbayı test ediyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Test sonuçları",
+   "content": "Cam: net · Peçete: bulanık · Tahta: görünmez"
+  },
+  "stem": "Peçete hangi gruba girer?",
+  "options": [
+   "Saydam",
+   "Opak",
+   "Işık kaynağı",
+   "Yarı saydam"
+  ],
+  "answer": 3,
+  "explanation": "Peçetenin arkası bulanık görüldüğü için yarı saydamdır."
+ },
+ {
+  "id": 109,
+  "code": "FB.5.4",
+  "topic": "Gölge oluşumu",
+  "scenario": "Güneşli bir günde bir ağacın yerde gölgesi oluşuyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Ağaç gölgesi",
+   "content": "Güneş → ağaç → gölge"
+  },
+  "stem": "Gölge neden oluşur?",
+  "options": [
+   "Opak ağacın ışığı engellemesiyle",
+   "Ağacın ışık üretmesiyle",
+   "Işığın ağaçtan geçmesiyle",
+   "Havanın ışığı soğurmasıyla"
+  ],
+  "answer": 0,
+  "explanation": "Işık opak cisim tarafından engellenince gölge oluşur."
+ },
+ {
+  "id": 110,
+  "code": "FB.5.4",
+  "topic": "Gölge şartları",
+  "scenario": "Gölge oluşması için gerekli üç öğe sıralanıyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Şartlar",
+   "content": "Kaynak, engel, perde"
+  },
+  "stem": "Hangisi bu şartlardan biri değildir?",
+  "options": [
+   "Işık kaynağı",
+   "Rüzgâr",
+   "Opak engel",
+   "Perde"
+  ],
+  "answer": 1,
+  "explanation": "Rüzgâr gölge için gerekli değildir."
+ },
+ {
+  "id": 111,
+  "code": "FB.5.4",
+  "topic": "Gölge boyutu",
+  "scenario": "Bir öğrenci lambayı cisme yaklaştırdıkça perdedeki gölgenin büyüdüğünü görüyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Deney sonuçları",
+   "content": "Lamba uzak: küçük gölge · Lamba yakın: büyük gölge"
+  },
+  "stem": "Gölge neden büyümüştür?",
+  "options": [
+   "Cismin kütlesi arttı",
+   "Perdenin rengi değişti",
+   "Işık kaynağı cisme yaklaştı",
+   "Lamba daha sıcak oldu"
+  ],
+  "answer": 2,
+  "explanation": "Kaynak cisme yaklaşınca gölge büyür."
+ },
+ {
+  "id": 112,
+  "code": "FB.5.4",
+  "topic": "Cisim–perde uzaklığı",
+  "scenario": "Bir cisim perdeden uzaklaştırıldıkça gölge büyüyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Veri",
+   "content": "Cisim–perde: 10 cm → 20 cm · Gölge büyür"
+  },
+  "stem": "Bu gözlem hangi sonucu destekler?",
+  "options": [
+   "Gölge küçülür",
+   "Gölge değişmez",
+   "Gölge kaybolur",
+   "Cisim perdeden uzaklaşınca gölge büyür"
+  ],
+  "answer": 3,
+  "explanation": "Cisim perdeden uzaklaşırsa gölge büyür."
+ },
+ {
+  "id": 113,
+  "code": "FB.5.4",
+  "topic": "Gölge yönü",
+  "scenario": "Sabah ve akşam gölge uzunluğu ve yönü değişiyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Gün içi gölge",
+   "content": "Sabah: uzun, batıya · Öğle: kısa · Akşam: uzun, doğuya"
+  },
+  "stem": "Öğle vakti gölge neden kısadır?",
+  "options": [
+   "Güneş gökyüzünde en yüksektedir",
+   "Güneş yeryüzüne çok yakındır",
+   "Güneş daha az parlaktır",
+   "Cisim küçülmüştür"
+  ],
+  "answer": 0,
+  "explanation": "Güneş yüksekteyken gölge kısadır."
+ },
+ {
+  "id": 114,
+  "code": "FB.5.4",
+  "topic": "Gölge uzunluğu tablosu",
+  "scenario": "Bir çubuğun gölgesi gün boyunca ölçülüyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Ölçüm tablosu",
+   "content": "09:00: 80 cm · 12:00: 20 cm · 16:00: 70 cm"
+  },
+  "stem": "En kısa gölge hangi saatte görülür?",
+  "options": [
+   "09:00",
+   "12:00",
+   "16:00",
+   "Hepsi aynı"
+  ],
+  "answer": 1,
+  "explanation": "Güneş öğle saatlerinde en yüksektedir."
+ },
+ {
+  "id": 115,
+  "code": "FB.5.4",
+  "topic": "Kontrollü deney",
+  "scenario": "Gölge boyunun kaynak uzaklığına bağlı olduğu test edilecek.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Deney",
+   "content": "Değişen: kaynak uzaklığı"
+  },
+  "stem": "Hangisi sabit tutulmalıdır?",
+  "options": [
+   "Kaynağın uzaklığı",
+   "Gölge boyu",
+   "Cismin boyu",
+   "Ölçüm sonucu"
+  ],
+  "answer": 2,
+  "explanation": "Adil deneyde yalnızca bir değişken değiştirilir."
+ },
+ {
+  "id": 116,
+  "code": "FB.5.4",
+  "topic": "Bağımlı değişken",
+  "scenario": "Aynı deneyde gölgenin boyu ölçülüyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Deney",
+   "content": "Ölçülen: gölge boyu"
+  },
+  "stem": "Bu değişken nedir?",
+  "options": [
+   "Bağımsız değişken",
+   "Kontrol değişkeni",
+   "Işık kaynağı",
+   "Bağımlı değişken"
+  ],
+  "answer": 3,
+  "explanation": "Ölçülen değişkene bağımlı değişken denir."
+ },
+ {
+  "id": 117,
+  "code": "FB.5.4",
+  "topic": "Gölge şekli",
+  "scenario": "Elin parmaklarıyla duvarda hayvan gölgesi oynatılıyor. Gölgenin şekli elin duruşuna göre değişiyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "El gölgesi",
+   "content": "Farklı el duruşu: farklı gölge"
+  },
+  "stem": "Gölgenin şeklini ne belirler?",
+  "options": [
+   "Cismin şekli ve duruşu",
+   "Duvarın rengi",
+   "Elin sıcaklığı",
+   "Işığın sesi"
+  ],
+  "answer": 0,
+  "explanation": "Gölge cismin şeklini yansıtır."
+ },
+ {
+  "id": 118,
+  "code": "FB.5.4",
+  "topic": "Işığın yansıması",
+  "scenario": "Işık bir aynaya çarpıp yön değiştiriyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Ayna",
+   "content": "Işın → ayna → yansıyan ışın"
+  },
+  "stem": "Bu olaya ne ad verilir?",
+  "options": [
+   "Soğurulma",
+   "Yansıma",
+   "Kırılma",
+   "Gölge"
+  ],
+  "answer": 1,
+  "explanation": "Işığın yüzeye çarpıp geri dönmesine yansıma denir."
+ },
+ {
+  "id": 119,
+  "code": "FB.5.4",
+  "topic": "Düzgün yüzey",
+  "scenario": "Parlak, düz bir yüzey ışığı düzenli yansıtır.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Yüzey karşılaştırma",
+   "content": "Ayna: net görüntü · Buruşuk folyo: bulanık"
+  },
+  "stem": "Net görüntü hangi yüzeyde oluşur?",
+  "options": [
+   "Pürüzlü yüzeyde",
+   "Siyah kâğıtta",
+   "Düz ve parlak yüzeyde",
+   "Kumda"
+  ],
+  "answer": 2,
+  "explanation": "Düzgün yüzeyler ışığı düzgün yansıtır."
+ },
+ {
+  "id": 120,
+  "code": "FB.5.4",
+  "topic": "Ayna ve görme",
+  "scenario": "Bir cisim ışık kaynağı olmadığı hâlde görülüyorsa ışık o cisimden gözümüze ulaşmıştır.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Görme",
+   "content": "Kaynak → cisim → göz"
+  },
+  "stem": "Cisimleri görebilmemiz için ne gerekir?",
+  "options": [
+   "Gözümüzden ışık çıkması",
+   "Cismin ısınması",
+   "Cismin ses yapması",
+   "Cisimden yansıyan ışığın gözümüze ulaşması"
+  ],
+  "answer": 3,
+  "explanation": "Cisimler yansıyan ışıkla görülür."
+ },
+ {
+  "id": 121,
+  "code": "FB.5.4",
+  "topic": "Karanlıkta görme",
+  "scenario": "Tamamen karanlık bir odada hiçbir şey görülemiyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Karanlık oda",
+   "content": "Işık yok"
+  },
+  "stem": "Bu durumun nedeni nedir?",
+  "options": [
+   "Cisimlerden gözümüze ışık gelmemesi",
+   "Cisimlerin yok olması",
+   "Gözün çalışmaması",
+   "Cisimlerin küçülmesi"
+  ],
+  "answer": 0,
+  "explanation": "Işık olmadığında yansıyan ışık da yoktur."
+ },
+ {
+  "id": 122,
+  "code": "FB.5.4",
+  "topic": "Işık kirliliği",
+  "scenario": "Şehirlerde fazla aydınlatma yıldızların seçilmesini zorlaştırıyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Şehir gökyüzü",
+   "content": "Çok aydınlatma: az yıldız"
+  },
+  "stem": "Bu soruna ne ad verilir?",
+  "options": [
+   "Ses kirliliği",
+   "Işık kirliliği",
+   "Hava kirliliği",
+   "Su kirliliği"
+  ],
+  "answer": 1,
+  "explanation": "Gereksiz ve aşırı aydınlatma ışık kirliliğidir."
+ },
+ {
+  "id": 123,
+  "code": "FB.5.4",
+  "topic": "Işık kirliliğinin etkisi",
+  "scenario": "Işık kirliliği göçmen kuşların yönünü şaşırtabilir ve insan uykusunu etkileyebilir.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Etkiler",
+   "content": "Canlılar etkilenir"
+  },
+  "stem": "Işık kirliliğini azaltmak için ne yapılabilir?",
+  "options": [
+   "Daha çok lamba yakmak",
+   "Sokakları gün boyu aydınlatmak",
+   "Gereksiz lambaları kapatmak",
+   "Parlak reklamları artırmak"
+  ],
+  "answer": 2,
+  "explanation": "Gereksiz aydınlatmanın azaltılması ışık kirliliğini önler."
+ },
+ {
+  "id": 124,
+  "code": "FB.5.4",
+  "topic": "Tasarruf",
+  "scenario": "Bir okulda sınıflar boşken lambaların açık kaldığı görülüyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Okul",
+   "content": "Boş sınıfta lamba açık"
+  },
+  "stem": "Hangisi bu durumdaki doğru davranıştır?",
+  "options": [
+   "Işıkları açık bırakmak",
+   "Perdeleri kapatmak",
+   "Ek lamba takmak",
+   "Boş sınıfta ışığı kapatmak"
+  ],
+  "answer": 3,
+  "explanation": "Gereksiz aydınlatma enerji israfıdır."
+ },
+ {
+  "id": 125,
+  "code": "FB.5.4",
+  "topic": "Kaynak gücü",
+  "scenario": "Bir sınıfta ışık kaynağı, opak cisim ve perde ile deney yapılıyor. Işık kaynağı iki kat güçlendirildiğinde gölgenin netliği artıyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Deney",
+   "content": "Güçlü kaynak: net gölge"
+  },
+  "stem": "Bu gözlem neyi gösterir?",
+  "options": [
+   "Kaynağın gücü gölgenin netliğini etkileyebilir",
+   "Gölge hiç değişmez",
+   "Gölge opak değil",
+   "Işık yayılmaz"
+  ],
+  "answer": 0,
+  "explanation": "Daha güçlü kaynak daha belirgin gölge oluşturur."
+ },
+ {
+  "id": 126,
+  "code": "FB.5.4",
+  "topic": "Işığın hızlı yayılması",
+  "scenario": "Şimşek çaktığı anda parlama görülür, gök gürültüsü ise sonra duyulur.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Şimşek",
+   "content": "Işık önce, ses sonra"
+  },
+  "stem": "Bu durum hangi çıkarımı destekler?",
+  "options": [
+   "Sesin ışıktan hızlı olduğunu",
+   "Işığın sesten daha hızlı yayıldığını",
+   "İkisinin aynı hızda olduğunu",
+   "Işığın yayılmadığını"
+  ],
+  "answer": 1,
+  "explanation": "Işık sesten çok daha hızlı yayılır."
+ },
+ {
+  "id": 127,
+  "code": "FB.5.4",
+  "topic": "Gökyüzü gözlemi",
+  "scenario": "Gündüz Güneş ışığıyla gölgeler oluşurken, bulutlu havada gölgeler silikleşiyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Hava durumu",
+   "content": "Açık: belirgin gölge · Bulutlu: silik"
+  },
+  "stem": "Bulutlu havada gölgenin silikleşmesinin nedeni nedir?",
+  "options": [
+   "Cismin saydam olması",
+   "Güneş’in yok olması",
+   "Işığın bulutlar tarafından dağıtılması",
+   "Yerin ısınması"
+  ],
+  "answer": 2,
+  "explanation": "Bulutlar Güneş ışığını dağıtır."
+ },
+ {
+  "id": 128,
+  "code": "FB.5.4",
+  "topic": "Işık ifadeleri",
+  "scenario": "Işıkla ilgili üç ifade veriliyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "İfadeler",
+   "content": "I-II-III"
+  },
+  "stem": "I. Işık doğrusal yayılır.\nII. Işık boşlukta da yayılabilir.\nIII. Işık yalnızca katı maddelerde yayılır.\nHangileri doğrudur?",
+  "options": [
+   "Yalnız I",
+   "I ve II",
+   "II ve III",
+   "I, II ve III"
+  ],
+  "answer": 1,
+  "explanation": "Işık boşlukta da yayılır."
+ },
+ {
+  "id": 129,
+  "code": "FB.5.4",
+  "topic": "Madde ifadeleri",
+  "scenario": "Maddeler ve ışıkla ilgili üç ifade veriliyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "İfadeler",
+   "content": "I-II-III"
+  },
+  "stem": "I. Yarı saydam maddeler ışığı hiç geçirmez.\nII. Opak maddeler ışığı geçirmez.\nIII. Saydam maddeler ışığı geçirir.\nHangileri doğrudur?",
+  "options": [
+   "Yalnız I",
+   "I ve II",
+   "II ve III",
+   "I, II ve III"
+  ],
+  "answer": 2,
+  "explanation": "Yarı saydam maddeler ışığı kısmen geçirir."
+ },
+ {
+  "id": 130,
+  "code": "FB.5.4",
+  "topic": "Gölge ifadeleri",
+  "scenario": "Gölgeyle ilgili üç ifade veriliyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "İfadeler",
+   "content": "I-II-III"
+  },
+  "stem": "I. Gölge ışığın doğrusal yayılmasının sonucudur.\nII. Gölge için opak cisim gerekir.\nIII. Saydam cisimler koyu gölge oluşturur.\nHangileri doğrudur?",
+  "options": [
+   "Yalnız I",
+   "I ve II",
+   "II ve III",
+   "I, II ve III"
+  ],
+  "answer": 1,
+  "explanation": "Saydam cisimler koyu gölge oluşturmaz."
+ },
+ {
+  "id": 131,
+  "code": "FB.5.4",
+  "topic": "Gölge boyu ifadeleri",
+  "scenario": "Gölge boyutuyla ilgili üç ifade veriliyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "İfadeler",
+   "content": "I-II-III"
+  },
+  "stem": "I. Cismin rengi gölge boyutunu belirler.\nII. Cisim perdeden uzaklaşınca gölge büyür.\nIII. Kaynak cisme yaklaşınca gölge büyür.\nHangileri doğrudur?",
+  "options": [
+   "Yalnız I",
+   "I ve II",
+   "II ve III",
+   "I, II ve III"
+  ],
+  "answer": 2,
+  "explanation": "Cismin rengi gölge boyutunu etkilemez."
+ },
+ {
+  "id": 132,
+  "code": "FB.5.4",
+  "topic": "Yansıma ifadeleri",
+  "scenario": "Yansımayla ilgili üç ifade veriliyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "İfadeler",
+   "content": "I-II-III"
+  },
+  "stem": "I. Işık yüzeye çarpıp yön değiştirebilir.\nII. Aynada yansıma olur.\nIII. Yansıma yalnızca geceleri olur.\nHangileri doğrudur?",
+  "options": [
+   "Yalnız I",
+   "I ve II",
+   "II ve III",
+   "I, II ve III"
+  ],
+  "answer": 1,
+  "explanation": "Yansıma gündüz de olur."
+ },
+ {
+  "id": 133,
+  "code": "FB.5.4",
+  "topic": "Işık kaynağı ifadeleri",
+  "scenario": "Işık kaynaklarıyla ilgili üç ifade veriliyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "İfadeler",
+   "content": "I-II-III"
+  },
+  "stem": "I. Ay yapay ışık kaynağıdır.\nII. Lamba yapay ışık kaynağıdır.\nIII. Güneş doğal ışık kaynağıdır.\nHangileri doğrudur?",
+  "options": [
+   "Yalnız I",
+   "I ve II",
+   "II ve III",
+   "I, II ve III"
+  ],
+  "answer": 2,
+  "explanation": "Ay ışık kaynağı değildir."
+ },
+ {
+  "id": 134,
+  "code": "FB.5.4",
+  "topic": "Gün içi gölge",
+  "scenario": "Gölgeyle ilgili üç ifade veriliyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "İfadeler",
+   "content": "I-II-III"
+  },
+  "stem": "I. Sabah gölge uzundur.\nII. Öğle gölge kısadır.\nIII. Akşam gölge hiç oluşmaz.\nHangileri doğrudur?",
+  "options": [
+   "Yalnız I",
+   "I ve II",
+   "II ve III",
+   "I, II ve III"
+  ],
+  "answer": 1,
+  "explanation": "Akşam da gölge oluşur."
+ },
+ {
+  "id": 135,
+  "code": "FB.5.4",
+  "topic": "Işık kirliliği ifadeleri",
+  "scenario": "Işık kirliliğiyle ilgili üç ifade veriliyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "İfadeler",
+   "content": "I-II-III"
+  },
+  "stem": "I. Enerji tasarrufu sağlar.\nII. Gökyüzü gözlemini zorlaştırır.\nIII. Gereksiz aydınlatmayla artar.\nHangileri doğrudur?",
+  "options": [
+   "Yalnız I",
+   "I ve II",
+   "II ve III",
+   "I, II ve III"
+  ],
+  "answer": 2,
+  "explanation": "Işık kirliliği enerji israfına neden olur."
+ },
+ {
+  "id": 136,
+  "code": "FB.5.4",
+  "topic": "Deney ifadeleri",
+  "scenario": "Işık deneyiyle ilgili üç ifade veriliyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "İfadeler",
+   "content": "I-II-III"
+  },
+  "stem": "I. Yalnızca bir değişken değiştirilir.\nII. Ölçümler birkaç kez tekrarlanabilir.\nIII. Sonuçlar deneyden sonra değiştirilir.\nHangileri doğrudur?",
+  "options": [
+   "Yalnız I",
+   "I ve II",
+   "II ve III",
+   "I, II ve III"
+  ],
+  "answer": 1,
+  "explanation": "Sonuçlar değiştirilmez."
+ },
+ {
+  "id": 137,
+  "code": "FB.5.4",
+  "topic": "Görme ifadeleri",
+  "scenario": "Görmeyle ilgili üç ifade veriliyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "İfadeler",
+   "content": "I-II-III"
+  },
+  "stem": "I. Gözümüzden ışık çıkar.\nII. Işık kaynağını doğrudan görürüz.\nIII. Cisimler ışık yansıtarak görülür.\nHangileri doğrudur?",
+  "options": [
+   "Yalnız I",
+   "I ve II",
+   "II ve III",
+   "I, II ve III"
+  ],
+  "answer": 2,
+  "explanation": "Gözümüzden ışık çıkmaz."
+ },
+ {
+  "id": 138,
+  "code": "FB.5.4",
+  "topic": "Perde ve gölge",
+  "scenario": "Bir perde ile ışık kaynağı arasına yerleştirilen opak cismin gölgesi inceleniyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Perde",
+   "content": "Işık → cisim → perde"
+  },
+  "stem": "Perdenin gölge oluşumundaki rolü nedir?",
+  "options": [
+   "Işık üretmesi",
+   "Işığı hızlandırması",
+   "Cismi küçültmesi",
+   "Gölgenin görüldüğü yüzey olmasıdır"
+  ],
+  "answer": 3,
+  "explanation": "Perde gölgenin görünmesini sağlar."
+ },
+ {
+  "id": 139,
+  "code": "FB.5.4",
+  "topic": "Opak örnek",
+  "scenario": "Karanlık bir odada kitap ışığı geçirmiyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Kitap",
+   "content": "Kitap: ışığı geçirmez"
+  },
+  "stem": "Kitap hangi madde türüne örnektir?",
+  "options": [
+   "Opak",
+   "Saydam",
+   "Yarı saydam",
+   "Işık kaynağı"
+  ],
+  "answer": 0,
+  "explanation": "Kitap ışığı geçirmez."
+ },
+ {
+  "id": 140,
+  "code": "FB.5.4",
+  "topic": "Kaynak sayısı",
+  "scenario": "İki lamba aynı cisme yönlendirildiğinde perdede iki gölge oluşuyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "İki lamba",
+   "content": "İki kaynak: iki gölge"
+  },
+  "stem": "Bu durumun nedeni nedir?",
+  "options": [
+   "Cismin ikiye bölünmesi",
+   "Perdenin ikiye ayrılması",
+   "Işığın kaybolması",
+   "Her kaynağın ayrı gölge oluşturması"
+  ],
+  "answer": 3,
+  "explanation": "Her ışık kaynağı kendi gölgesini oluşturur."
+ }
+]

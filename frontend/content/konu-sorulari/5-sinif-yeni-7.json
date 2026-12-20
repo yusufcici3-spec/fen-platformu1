@@ -1,0 +1,802 @@
+[
+ {
+  "id": 101,
+  "code": "FB.5.7",
+  "topic": "Doğal kaynak",
+  "scenario": "Ağaç, su ve petrol doğadan elde edilen kaynaklardır.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Kaynaklar",
+   "content": "Ağaç · Su · Petrol"
+  },
+  "stem": "Bu maddeler ortak olarak neyi ifade eder?",
+  "options": [
+   "Doğal kaynakları",
+   "Yapay maddeleri",
+   "Atıkları",
+   "Elektronik cihazları"
+  ],
+  "answer": 0,
+  "explanation": "Doğadan elde edilen kaynaklara doğal kaynak denir."
+ },
+ {
+  "id": 102,
+  "code": "FB.5.7",
+  "topic": "Kaynak ve ürün",
+  "scenario": "Kâğıt ağaçlardan, plastik petrolden elde edilir.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Kaynak–ürün",
+   "content": "Ağaç → kâğıt · Petrol → plastik"
+  },
+  "stem": "Hangi eşleşme doğrudur?",
+  "options": [
+   "Su – plastik",
+   "Ağaç – kâğıt",
+   "Petrol – kâğıt",
+   "Taş – cam kâğıdı"
+  ],
+  "answer": 1,
+  "explanation": "Kâğıt ağaçtan üretilir."
+ },
+ {
+  "id": 103,
+  "code": "FB.5.7",
+  "topic": "Yenilenebilir enerji",
+  "scenario": "Rüzgâr türbinleri rüzgâr gücünden elektrik üretir.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Rüzgâr santrali",
+   "content": "Rüzgâr → türbin → elektrik"
+  },
+  "stem": "Rüzgâr enerjisinin avantajı nedir?",
+  "options": [
+   "Çok kirleticidir",
+   "Yakıt gerektirir",
+   "Tükenmez ve temizdir",
+   "Gece çalışmaz"
+  ],
+  "answer": 2,
+  "explanation": "Rüzgâr yenilenebilir enerji kaynağıdır."
+ },
+ {
+  "id": 104,
+  "code": "FB.5.7",
+  "topic": "Güneş enerjisi",
+  "scenario": "Bir evin çatısına güneş paneli takılıyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Güneş paneli",
+   "content": "Güneş → panel → elektrik"
+  },
+  "stem": "Panelin sağladığı fayda nedir?",
+  "options": [
+   "Yağmur yağdırmak",
+   "Rüzgâr üretmek",
+   "Su ısıtmayı engellemek",
+   "Güneşten elektrik elde etmek"
+  ],
+  "answer": 3,
+  "explanation": "Güneş enerjisi yenilenebilir bir kaynaktır."
+ },
+ {
+  "id": 105,
+  "code": "FB.5.7",
+  "topic": "Fosil yakıt",
+  "scenario": "Kömür, petrol ve doğal gaz milyonlarca yılda oluşur ve tükenir.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Fosil yakıtlar",
+   "content": "Kömür · Petrol · Doğal gaz"
+  },
+  "stem": "Fosil yakıtların dezavantajı nedir?",
+  "options": [
+   "Tükenmeleri ve hava kirliliği yapmaları",
+   "Çok ucuz olmaları",
+   "Sonsuz olmaları",
+   "Temiz olmaları"
+  ],
+  "answer": 0,
+  "explanation": "Fosil yakıtlar tükenir ve kirlilik yaratır."
+ },
+ {
+  "id": 106,
+  "code": "FB.5.7",
+  "topic": "Azaltma",
+  "scenario": "Bir aile market poşeti yerine bez torba kullanıyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Tüketim",
+   "content": "Poşet: tek kullanım · Bez torba: tekrar kullanım"
+  },
+  "stem": "Bu davranış hangi ilkeyi gösterir?",
+  "options": [
+   "Atma",
+   "Azaltma",
+   "Yakma",
+   "Gömme"
+  ],
+  "answer": 1,
+  "explanation": "Tek kullanımlıkları azaltmak atığı azaltır."
+ },
+ {
+  "id": 107,
+  "code": "FB.5.7",
+  "topic": "Yeniden kullanma",
+  "scenario": "Bir kavanoz boşaldıktan sonra kalemlik olarak kullanılıyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Kavanoz",
+   "content": "Kavanoz → kalemlik"
+  },
+  "stem": "Bu davranış hangi ilkeyi gösterir?",
+  "options": [
+   "Geri dönüşüm",
+   "Yakma",
+   "Yeniden kullanma",
+   "Atma"
+  ],
+  "answer": 2,
+  "explanation": "Atık gibi görünen eşya başka amaçla kullanılıyor."
+ },
+ {
+  "id": 108,
+  "code": "FB.5.7",
+  "topic": "Geri dönüşüm",
+  "scenario": "Atık kâğıtlar toplanarak fabrikada yeni kâğıda dönüştürülüyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Dönüşüm",
+   "content": "Atık kâğıt → yeni kâğıt"
+  },
+  "stem": "Bu işlemin faydası nedir?",
+  "options": [
+   "Atığı artırmak",
+   "Ağaç kesimini artırmak",
+   "Enerjiyi artırmak",
+   "Doğal kaynakları korumak"
+  ],
+  "answer": 3,
+  "explanation": "Geri dönüşüm kaynakları korur."
+ },
+ {
+  "id": 109,
+  "code": "FB.5.7",
+  "topic": "Atık ayırma",
+  "scenario": "Bir okulda mavi kutuya kâğıt, sarıya plastik, yeşile cam atılıyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Ayrı kutular",
+   "content": "Mavi: kâğıt · Sarı: plastik · Yeşil: cam"
+  },
+  "stem": "Atıkların ayrı toplanması neyi sağlar?",
+  "options": [
+   "Geri dönüşümü kolaylaştırır",
+   "Atık miktarını artırır",
+   "Kirliliği çoğaltır",
+   "Maliyeti artırır"
+  ],
+  "answer": 0,
+  "explanation": "Ayrıştırma geri dönüşümü kolaylaştırır."
+ },
+ {
+  "id": 110,
+  "code": "FB.5.7",
+  "topic": "Atık pil",
+  "scenario": "Pillerdeki zararlı maddeler toprağa karışabilir.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Atık pil",
+   "content": "Pil → toprak kirliliği riski"
+  },
+  "stem": "Atık piller nereye atılmalıdır?",
+  "options": [
+   "Çöp kutusuna",
+   "Özel atık pil kutusuna",
+   "Toprağa",
+   "Denize"
+  ],
+  "answer": 1,
+  "explanation": "Atık piller özel toplanmalıdır."
+ },
+ {
+  "id": 111,
+  "code": "FB.5.7",
+  "topic": "Kompost",
+  "scenario": "Meyve ve sebze artıkları toprağa karıştırılarak gübre elde ediliyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Kompost",
+   "content": "Organik atık → gübre"
+  },
+  "stem": "Kompostun faydası nedir?",
+  "options": [
+   "Plastiği çözer",
+   "Camı eritir",
+   "Organik atıkları gübreye dönüştürür",
+   "Metali parlatır"
+  ],
+  "answer": 2,
+  "explanation": "Organik atıklar kompostlanabilir."
+ },
+ {
+  "id": 112,
+  "code": "FB.5.7",
+  "topic": "Su tasarrufu",
+  "scenario": "Diş fırçalarken musluğu kapatmak su tasarrufu sağlar.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Su tüketimi",
+   "content": "Açık musluk: çok · Kapalı: az"
+  },
+  "stem": "Bu davranış ne sağlar?",
+  "options": [
+   "Suyu artırır",
+   "Suyu kirletir",
+   "Suyu ısıtır",
+   "Suyun israfını önler"
+  ],
+  "answer": 3,
+  "explanation": "Gereksiz su akışı önlenir."
+ },
+ {
+  "id": 113,
+  "code": "FB.5.7",
+  "topic": "Enerji tasarrufu",
+  "scenario": "LED ampuller daha az enerji tüketir.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Ampul karşılaştırma",
+   "content": "Eski ampul: yüksek · LED: düşük"
+  },
+  "stem": "LED kullanmanın faydası nedir?",
+  "options": [
+   "Elektrik tasarrufu sağlamak",
+   "Elektrik israfı",
+   "Daha çok kirlilik",
+   "Daha çok ısı"
+  ],
+  "answer": 0,
+  "explanation": "LED daha verimlidir."
+ },
+ {
+  "id": 114,
+  "code": "FB.5.7",
+  "topic": "Kâğıt tasarrufu",
+  "scenario": "Ödev kâğıtlarının iki yüzünü kullanmak daha az kâğıt harcar.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Kâğıt kullanımı",
+   "content": "Tek yüz: çok kâğıt · İki yüz: az"
+  },
+  "stem": "Bu davranışın çevreye katkısı nedir?",
+  "options": [
+   "Ağaç kesimini artırır",
+   "Ağaç kesimini azaltır",
+   "Su kirliliği yapar",
+   "Hava kirletir"
+  ],
+  "answer": 1,
+  "explanation": "Kâğıt tasarrufu ormanları korur."
+ },
+ {
+  "id": 115,
+  "code": "FB.5.7",
+  "topic": "Paylaşım",
+  "scenario": "Kullanılmayan kitapları arkadaşlara vermek atık oluşumunu azaltır.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Paylaşım",
+   "content": "Kitap → arkadaş"
+  },
+  "stem": "Bu davranış neyi destekler?",
+  "options": [
+   "Atık artışını",
+   "Ağaç kesimini",
+   "Yeniden kullanımı",
+   "Kirliliği"
+  ],
+  "answer": 2,
+  "explanation": "Paylaşım kaynakların uzun ömürlü kullanılmasını sağlar."
+ },
+ {
+  "id": 116,
+  "code": "FB.5.7",
+  "topic": "Sürdürülebilirlik",
+  "scenario": "Gelecek nesillere yeterli kaynak bırakmak için kaynaklar bilinçli kullanılır.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Kavram",
+   "content": "Bugün ve gelecek"
+  },
+  "stem": "Sürdürülebilir yaşamın temel hedefi nedir?",
+  "options": [
+   "Kaynakları hızla tüketmek",
+   "Yalnızca bugünü düşünmek",
+   "Atıkları artırmak",
+   "Kaynakları gelecek nesilleri düşünerek kullanmak"
+  ],
+  "answer": 3,
+  "explanation": "Sürdürülebilirlik gelecek nesilleri de dikkate alır."
+ },
+ {
+  "id": 117,
+  "code": "FB.5.7",
+  "topic": "Veri yorumu",
+  "scenario": "Bir okulda haftalık atık verisi tutuluyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Atık tablosu",
+   "content": "Kâğıt: 40 kg · Plastik: 25 kg · Cam: 10 kg"
+  },
+  "stem": "En çok hangi atık oluşmaktadır?",
+  "options": [
+   "Kâğıt",
+   "Plastik",
+   "Cam",
+   "Hepsi eşit"
+  ],
+  "answer": 0,
+  "explanation": "En büyük değer kâğıda aittir."
+ },
+ {
+  "id": 118,
+  "code": "FB.5.7",
+  "topic": "Veri yorumu 2",
+  "scenario": "Aynı okulda ay sonunda ayrı toplanan atık miktarı artmıştır.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Atık ayırma verisi",
+   "content": "1. ay: 20 kg · 2. ay: 35 kg"
+  },
+  "stem": "Bu artış neyi gösterir?",
+  "options": [
+   "Çevrenin kirlendiğini",
+   "Ayrıştırma bilincinin arttığını",
+   "Atığın azaldığını",
+   "Geri dönüşümün durduğunu"
+  ],
+  "answer": 1,
+  "explanation": "Ayrıştırılan atık artmıştır."
+ },
+ {
+  "id": 119,
+  "code": "FB.5.7",
+  "topic": "Çözüm önerisi",
+  "scenario": "Okulda kantin atıklarının çok olduğu fark ediliyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Sorun",
+   "content": "Tek kullanımlık atıklar"
+  },
+  "stem": "Hangi çözüm en uygundur?",
+  "options": [
+   "Daha çok çöp kutusu koymak",
+   "Atıkları yakmak",
+   "Yeniden kullanılabilir kaplar kullanmak",
+   "Atıkları gömmek"
+  ],
+  "answer": 2,
+  "explanation": "Kaynağında azaltma en etkili çözümdür."
+ },
+ {
+  "id": 120,
+  "code": "FB.5.7",
+  "topic": "Plastik atığı",
+  "scenario": "Denizdeki plastikler canlılara zarar verir.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Deniz kirliliği",
+   "content": "Plastik → deniz canlıları"
+  },
+  "stem": "Bu zararı azaltmak için ne yapılmalıdır?",
+  "options": [
+   "Plastiği denize atmak",
+   "Plastiği gömmek",
+   "Plastiği yakmak",
+   "Plastik kullanımını azaltıp geri dönüştürmek"
+  ],
+  "answer": 3,
+  "explanation": "Kaynağında azaltma ve geri dönüşüm önemlidir."
+ },
+ {
+  "id": 121,
+  "code": "FB.5.7",
+  "topic": "Cam geri dönüşümü",
+  "scenario": "Cam şişeler eritilerek yeni şişe yapılabilir.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Cam",
+   "content": "Eski şişe → yeni şişe"
+  },
+  "stem": "Cam geri dönüşümünün avantajı nedir?",
+  "options": [
+   "Hammadde ve enerji tasarrufu sağlar",
+   "Hammaddeyi artırır",
+   "Enerjiyi artırır",
+   "Çevreyi kirletir"
+  ],
+  "answer": 0,
+  "explanation": "Cam defalarca dönüştürülebilir."
+ },
+ {
+  "id": 122,
+  "code": "FB.5.7",
+  "topic": "Metal geri dönüşümü",
+  "scenario": "Alüminyum kutular toplanıp eritilerek yeniden kullanılıyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Metal",
+   "content": "Kutu → eritme → yeni ürün"
+  },
+  "stem": "Bu uygulama neyi korur?",
+  "options": [
+   "Hava kirliliğini",
+   "Maden kaynaklarını",
+   "Gürültüyü",
+   "Işığı"
+  ],
+  "answer": 1,
+  "explanation": "Geri dönüşüm doğal kaynakları korur."
+ },
+ {
+  "id": 123,
+  "code": "FB.5.7",
+  "topic": "Ağaç kesimi",
+  "scenario": "Ormanlar kesildikçe oksijen ve yaşam alanları azalıyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Orman",
+   "content": "Ağaç azalması"
+  },
+  "stem": "Bu durumu azaltmak için ne yapılabilir?",
+  "options": [
+   "Daha çok kâğıt kullanmak",
+   "Ormanı yakmak",
+   "Kâğıdı geri dönüştürmek",
+   "Ağacı israf etmek"
+  ],
+  "answer": 2,
+  "explanation": "Geri dönüşüm ağaç kesimini azaltır."
+ },
+ {
+  "id": 124,
+  "code": "FB.5.7",
+  "topic": "Bilinçli tüketim",
+  "scenario": "İhtiyaç olmayan eşyaları almamak atık oluşumunu azaltır.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Tüketim",
+   "content": "İhtiyaç mı, istek mi?"
+  },
+  "stem": "Bilinçli tüketici ne yapar?",
+  "options": [
+   "Her gördüğünü alır",
+   "Sürekli yeni ürün alır",
+   "Eşyayı hemen atar",
+   "İhtiyacı kadar satın alır"
+  ],
+  "answer": 3,
+  "explanation": "Bilinçli tüketim atığı azaltır."
+ },
+ {
+  "id": 125,
+  "code": "FB.5.7",
+  "topic": "Ev atığı",
+  "scenario": "Evde plastik, cam, kâğıt ve organik atıklar oluşur.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Ev atığı",
+   "content": "Kâğıt · Plastik · Cam · Organik"
+  },
+  "stem": "Organik atıklar için en uygun yöntem hangisidir?",
+  "options": [
+   "Kompost yapmak",
+   "Denize dökmek",
+   "Plastikle karıştırmak",
+   "Yakmak"
+  ],
+  "answer": 0,
+  "explanation": "Organik atıklar gübreye dönüşebilir."
+ },
+ {
+  "id": 126,
+  "code": "FB.5.7",
+  "topic": "Su kaynakları",
+  "scenario": "Dünya’daki suyun çok az bölümü içilebilir tatlı sudur. Barajlardaki su seviyesi kurak yıllarda düşüyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Su durumu",
+   "content": "Tatlı su: sınırlı"
+  },
+  "stem": "Bu bilgiye göre suyun nasıl kullanılması gerekir?",
+  "options": [
+   "İsrafla",
+   "Tasarruflu ve bilinçli",
+   "Sınırsız gibi",
+   "Yalnızca yazın"
+  ],
+  "answer": 1,
+  "explanation": "Tatlı su kaynakları sınırlıdır."
+ },
+ {
+  "id": 127,
+  "code": "FB.5.7",
+  "topic": "Enerji verimliliği",
+  "scenario": "Mağazada iki buzdolabı var: biri çok elektrik harcıyor, diğeri enerji tasarruflu etiketli.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Etiket",
+   "content": "Cihaz A: yüksek tüketim · Cihaz B: düşük tüketim"
+  },
+  "stem": "Çevre ve bütçe için hangisi daha uygundur?",
+  "options": [
+   "Yüksek tüketimli cihaz",
+   "İkisi de aynı",
+   "Enerji tasarruflu cihaz",
+   "Hiç cihaz almamak"
+  ],
+  "answer": 2,
+  "explanation": "Düşük tüketimli cihaz kaynakları korur."
+ },
+ {
+  "id": 128,
+  "code": "FB.5.7",
+  "topic": "Özel atık",
+  "scenario": "Kullanılmış yemeklik yağ lavaboya dökülürse borular tıkanır ve sular kirlenir.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Atık yağ",
+   "content": "Lavabo: yanlış · Toplama kabı: doğru"
+  },
+  "stem": "Atık yağ için en doğru davranış hangisidir?",
+  "options": [
+   "Lavaboya dökmek",
+   "Toprağa dökmek",
+   "Denize dökmek",
+   "Kapalı kapta biriktirip toplama noktasına vermek"
+  ],
+  "answer": 3,
+  "explanation": "Atık yağlar özel olarak toplanmalıdır."
+ },
+ {
+  "id": 129,
+  "code": "FB.5.7",
+  "topic": "Elektrik tüketim verisi",
+  "scenario": "Bir ailenin aylık elektrik tüketimi ölçülüyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Tüketim tablosu",
+   "content": "Ocak: 220 kWh · Şubat: 170 kWh · Mart: 150 kWh"
+  },
+  "stem": "Tabloya göre tüketim nasıl değişmiştir?",
+  "options": [
+   "Her ay azalmıştır",
+   "Her ay artmıştır",
+   "Hiç değişmemiştir",
+   "Önce azalıp sonra artmıştır"
+  ],
+  "answer": 0,
+  "explanation": "Değerler sırasıyla düşmüştür."
+ },
+ {
+  "id": 130,
+  "code": "FB.5.7",
+  "topic": "Doğal kaynak ifadeleri",
+  "scenario": "Doğal kaynaklarla ilgili üç ifade veriliyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "İfadeler",
+   "content": "I-II-III"
+  },
+  "stem": "I. Su doğal kaynaktır.\nII. Kömür doğal kaynaktır.\nIII. Plastik doğal kaynaktır.\nHangileri doğrudur?",
+  "options": [
+   "Yalnız I",
+   "I ve II",
+   "II ve III",
+   "I, II ve III"
+  ],
+  "answer": 1,
+  "explanation": "Plastik doğal kaynak değil, üründür."
+ },
+ {
+  "id": 131,
+  "code": "FB.5.7",
+  "topic": "Enerji kaynakları",
+  "scenario": "Enerji kaynaklarıyla ilgili üç ifade veriliyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "İfadeler",
+   "content": "I-II-III"
+  },
+  "stem": "I. Kömür yenilenebilir kaynaktır.\nII. Rüzgâr yenilenebilir kaynaktır.\nIII. Güneş yenilenebilir kaynaktır.\nHangileri doğrudur?",
+  "options": [
+   "Yalnız I",
+   "I ve II",
+   "II ve III",
+   "I, II ve III"
+  ],
+  "answer": 2,
+  "explanation": "Kömür tükenir; yenilenebilir değildir."
+ },
+ {
+  "id": 132,
+  "code": "FB.5.7",
+  "topic": "Geri dönüşüm ifadeleri",
+  "scenario": "Geri dönüşümle ilgili üç ifade veriliyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "İfadeler",
+   "content": "I-II-III"
+  },
+  "stem": "I. Doğal kaynakları korur.\nII. Atık miktarını azaltır.\nIII. Çevre kirliliğini artırır.\nHangileri doğrudur?",
+  "options": [
+   "Yalnız I",
+   "I ve II",
+   "II ve III",
+   "I, II ve III"
+  ],
+  "answer": 1,
+  "explanation": "Geri dönüşüm kirliliği azaltır."
+ },
+ {
+  "id": 133,
+  "code": "FB.5.7",
+  "topic": "Tasarruf ifadeleri",
+  "scenario": "Tasarrufla ilgili üç ifade veriliyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "İfadeler",
+   "content": "I-II-III"
+  },
+  "stem": "I. Işıkları sürekli açık tutmak tasarruftur.\nII. Gereksiz lambayı söndürmek enerji tasarrufudur.\nIII. Musluğu kapatmak su tasarrufudur.\nHangileri doğrudur?",
+  "options": [
+   "Yalnız I",
+   "I ve II",
+   "II ve III",
+   "I, II ve III"
+  ],
+  "answer": 2,
+  "explanation": "Işıkları açık tutmak israftır."
+ },
+ {
+  "id": 134,
+  "code": "FB.5.7",
+  "topic": "Atık ifadeleri",
+  "scenario": "Atıklarla ilgili üç ifade veriliyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "İfadeler",
+   "content": "I-II-III"
+  },
+  "stem": "I. Atıklar ayrı toplanmalıdır.\nII. Atık piller özel toplanmalıdır.\nIII. Tüm atıklar aynı kutuya atılmalıdır.\nHangileri doğrudur?",
+  "options": [
+   "Yalnız I",
+   "I ve II",
+   "II ve III",
+   "I, II ve III"
+  ],
+  "answer": 1,
+  "explanation": "Atıklar ayrıştırılmalıdır."
+ },
+ {
+  "id": 135,
+  "code": "FB.5.7",
+  "topic": "Azaltma ifadeleri",
+  "scenario": "Azaltmayla ilgili üç ifade veriliyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "İfadeler",
+   "content": "I-II-III"
+  },
+  "stem": "I. Çok alışveriş yapmak atığı azaltır.\nII. Bez torba kullanmak poşet tüketimini azaltır.\nIII. Tek kullanımlıkları azaltmak çevreye yararlıdır.\nHangileri doğrudur?",
+  "options": [
+   "Yalnız I",
+   "I ve II",
+   "II ve III",
+   "I, II ve III"
+  ],
+  "answer": 2,
+  "explanation": "Çok alışveriş atığı artırır."
+ },
+ {
+  "id": 136,
+  "code": "FB.5.7",
+  "topic": "Yeniden kullanım ifadeleri",
+  "scenario": "Yeniden kullanımla ilgili üç ifade veriliyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "İfadeler",
+   "content": "I-II-III"
+  },
+  "stem": "I. Eski kavanoz saklama kabı olabilir.\nII. Kullanılmış kâğıdın arka yüzü not için kullanılabilir.\nIII. Yeniden kullanım atığı artırır.\nHangileri doğrudur?",
+  "options": [
+   "Yalnız I",
+   "I ve II",
+   "II ve III",
+   "I, II ve III"
+  ],
+  "answer": 1,
+  "explanation": "Yeniden kullanım atığı azaltır."
+ },
+ {
+  "id": 137,
+  "code": "FB.5.7",
+  "topic": "Sürdürülebilirlik ifadeleri",
+  "scenario": "Sürdürülebilirlikle ilgili üç ifade veriliyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "İfadeler",
+   "content": "I-II-III"
+  },
+  "stem": "I. Kaynaklar sonsuzdur.\nII. Gelecek nesiller de kaynaklara ihtiyaç duyar.\nIII. Kaynaklar sınırlıdır.\nHangileri doğrudur?",
+  "options": [
+   "Yalnız I",
+   "I ve II",
+   "II ve III",
+   "I, II ve III"
+  ],
+  "answer": 2,
+  "explanation": "Kaynaklar sınırlıdır; I yanlıştır."
+ },
+ {
+  "id": 138,
+  "code": "FB.5.7",
+  "topic": "Kompost ifadeleri",
+  "scenario": "Kompostla ilgili üç ifade veriliyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "İfadeler",
+   "content": "I-II-III"
+  },
+  "stem": "I. Organik atıklardan yapılır.\nII. Toprağı besleyen gübre elde edilir.\nIII. Plastik atıklar da kompostlanır.\nHangileri doğrudur?",
+  "options": [
+   "Yalnız I",
+   "I ve II",
+   "II ve III",
+   "I, II ve III"
+  ],
+  "answer": 1,
+  "explanation": "Plastik kompostlanmaz."
+ },
+ {
+  "id": 139,
+  "code": "FB.5.7",
+  "topic": "Atık pil ifadeleri",
+  "scenario": "Atık pillerle ilgili üç ifade veriliyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "İfadeler",
+   "content": "I-II-III"
+  },
+  "stem": "I. Toprağa gömülmelidir.\nII. Özel kutulara atılmalıdır.\nIII. Zararlı maddeler içerir.\nHangileri doğrudur?",
+  "options": [
+   "Yalnız I",
+   "I ve II",
+   "II ve III",
+   "I, II ve III"
+  ],
+  "answer": 2,
+  "explanation": "Toprağa gömmek çevreye zarar verir."
+ },
+ {
+  "id": 140,
+  "code": "FB.5.7",
+  "topic": "Karar verme",
+  "scenario": "Bir öğrenci eski ayakkabısını atmak yerine ihtiyacı olan birine vermeyi düşünüyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Seçenekler",
+   "content": "Atmak · Vermek · Yakmak"
+  },
+  "stem": "Hangi davranış sürdürülebilir yaşama en uygundur?",
+  "options": [
+   "Ayakkabıyı atmak",
+   "Ayakkabıyı yakmak",
+   "Ayakkabıyı gömmek",
+   "Ayakkabıyı ihtiyacı olana vermek"
+  ],
+  "answer": 3,
+  "explanation": "Yeniden kullanım sürdürülebilirliği destekler."
+ }
+]

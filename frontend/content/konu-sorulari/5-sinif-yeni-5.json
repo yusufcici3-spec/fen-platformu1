@@ -1,0 +1,802 @@
+[
+ {
+  "id": 101,
+  "code": "FB.5.5",
+  "topic": "Maddenin hâlleri",
+  "scenario": "Bir öğrenci taş, su ve su buharını inceliyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Madde hâlleri",
+   "content": "Taş: katı · Su: sıvı · Buhar: gaz"
+  },
+  "stem": "Bu örnekler maddenin hangi özelliğini gösterir?",
+  "options": [
+   "Maddenin farklı hâllerde bulunabildiğini",
+   "Maddenin yalnızca katı olduğunu",
+   "Maddenin hiç değişmediğini",
+   "Maddenin yok olduğunu"
+  ],
+  "answer": 0,
+  "explanation": "Madde katı, sıvı ve gaz hâlinde bulunur."
+ },
+ {
+  "id": 102,
+  "code": "FB.5.5",
+  "topic": "Katı tanecikleri",
+  "scenario": "Bir buz küpünün tanecikleri sıkı dizilmiştir ve yerlerinde titreşir.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Tanecik modeli",
+   "content": "Katı: sıkı dizilim, titreşim"
+  },
+  "stem": "Katıların belirli şekle sahip olmasının nedeni nedir?",
+  "options": [
+   "Taneciklerin hiç olmaması",
+   "Taneciklerin sıkı dizilip yerlerinde titreşmesi",
+   "Taneciklerin çok uzak olması",
+   "Taneciklerin serbest dolaşması"
+  ],
+  "answer": 1,
+  "explanation": "Katı tanecikleri birbirine yakındır ve yer değiştirmez."
+ },
+ {
+  "id": 103,
+  "code": "FB.5.5",
+  "topic": "Sıvı tanecikleri",
+  "scenario": "Su bir bardaktan diğerine aktarılınca kabın şeklini alıyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Sıvı aktarımı",
+   "content": "Bardak A → Bardak B"
+  },
+  "stem": "Sıvıların şekil alma özelliğinin nedeni nedir?",
+  "options": [
+   "Taneciklerinin hiç hareket etmemesi",
+   "Çok sıkı dizilmesi",
+   "Tanecikleri birbirinin üzerinden kayabilir",
+   "Yalnızca titreşmeleri"
+  ],
+  "answer": 2,
+  "explanation": "Sıvı tanecikleri birbirinin üzerinde kayabilir."
+ },
+ {
+  "id": 104,
+  "code": "FB.5.5",
+  "topic": "Gaz tanecikleri",
+  "scenario": "Kapalı bir balondaki hava, balonun içini tamamen doldurur.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Balon",
+   "content": "Gaz: bütün hacmi doldurur"
+  },
+  "stem": "Gazların kabı doldurmasının nedeni nedir?",
+  "options": [
+   "Taneciklerinin sıkı dizilmesi",
+   "Taneciklerinin hareketsiz olması",
+   "Taneciklerinin birbirine yapışması",
+   "Taneciklerinin her yöne hızlı hareket etmesi"
+  ],
+  "answer": 3,
+  "explanation": "Gaz tanecikleri serbestçe hareket eder."
+ },
+ {
+  "id": 105,
+  "code": "FB.5.5",
+  "topic": "Gazların sıkıştırılması",
+  "scenario": "Bir şırıngadaki hava sıkıştırılabiliyor, su ise zor sıkıştırılıyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Şırınga deneyi",
+   "content": "Hava: sıkışır · Su: zor sıkışır"
+  },
+  "stem": "Bu fark neden oluşur?",
+  "options": [
+   "Gaz tanecikleri arası boşluk fazladır",
+   "Gaz tanecikleri daha ağırdır",
+   "Su taneciksizdir",
+   "Hava hiç madde değildir"
+  ],
+  "answer": 0,
+  "explanation": "Gazlarda taneciklerarası boşluk fazla olduğundan sıkışır."
+ },
+ {
+  "id": 106,
+  "code": "FB.5.5",
+  "topic": "Yayılma",
+  "scenario": "Mutfakta pişen yemeğin kokusu bir süre sonra odaya yayılıyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Koku yayılması",
+   "content": "Mutfak → salon"
+  },
+  "stem": "Bu olay taneciklerle nasıl açıklanır?",
+  "options": [
+   "Koku tanecikleri yok olur",
+   "Gaz tanecikleri hareket ederek yayılır",
+   "Odanın kokusu kendiliğinden oluşur",
+   "Hava tanecik içermez"
+  ],
+  "answer": 1,
+  "explanation": "Gaz tanecikleri sürekli hareket ettiği için yayılır."
+ },
+ {
+  "id": 107,
+  "code": "FB.5.5",
+  "topic": "Isı",
+  "scenario": "Soğuk süt bardağı sıcak elle tutulunca el soğuyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Isı akışı",
+   "content": "Sıcak el → soğuk bardak"
+  },
+  "stem": "Isı hangi yönde aktarılır?",
+  "options": [
+   "Soğuktan sıcağa",
+   "Her iki yöne eşit",
+   "Sıcaktan soğuğa",
+   "Hiç aktarılmaz"
+  ],
+  "answer": 2,
+  "explanation": "Isı sıcak cisimden soğuk cisme akar."
+ },
+ {
+  "id": 108,
+  "code": "FB.5.5",
+  "topic": "Isı ve sıcaklık",
+  "scenario": "Aynı sıcaklıktaki iki kovadan biri büyük, diğeri küçüktür.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Kova",
+   "content": "Aynı sıcaklık, farklı miktar"
+  },
+  "stem": "Hangisi doğrudur?",
+  "options": [
+   "Isıları eşittir",
+   "Büyük kovanın sıcaklığı daha azdır",
+   "Küçük kovanın sıcaklığı daha fazladır",
+   "Sıcaklıkları eşittir"
+  ],
+  "answer": 3,
+  "explanation": "Sıcaklık termometre ile ölçülür; ısı ise enerji aktarımıdır."
+ },
+ {
+  "id": 109,
+  "code": "FB.5.5",
+  "topic": "Sıcaklık ölçümü",
+  "scenario": "Bir öğrenci sıcak çayın sıcaklığını ölçmek istiyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Ölçüm",
+   "content": "Çay: ?"
+  },
+  "stem": "Hangi araç kullanılmalıdır?",
+  "options": [
+   "Termometre",
+   "Dinamometre",
+   "Cetvel",
+   "Pusula"
+  ],
+  "answer": 0,
+  "explanation": "Sıcaklık termometre ile ölçülür."
+ },
+ {
+  "id": 110,
+  "code": "FB.5.5",
+  "topic": "Termometre",
+  "scenario": "Termometredeki sıvı sıcaklık arttıkça yükseliyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Termometre",
+   "content": "Düşük: kısa · Yüksek: uzun"
+  },
+  "stem": "Bu durum neyi gösterir?",
+  "options": [
+   "Sıvının tamamen kaybolduğunu",
+   "Sıcaklıkla sıvının hacminin arttığını",
+   "Sıvının sabit kaldığını",
+   "Sıcaklığın azaldığını"
+  ],
+  "answer": 1,
+  "explanation": "Termometre sıvısı ısındıkça genleşir."
+ },
+ {
+  "id": 111,
+  "code": "FB.5.5",
+  "topic": "Erime",
+  "scenario": "Buz oda sıcaklığında bırakılınca suya dönüşüyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Erime",
+   "content": "Katı → sıvı"
+  },
+  "stem": "Buzun erimesi için gerekli koşul nedir?",
+  "options": [
+   "Isı kaybetmesi",
+   "Soğuması",
+   "Isı alması",
+   "Titreşmemesi"
+  ],
+  "answer": 2,
+  "explanation": "Erime sırasında madde ısı alır."
+ },
+ {
+  "id": 112,
+  "code": "FB.5.5",
+  "topic": "Donma",
+  "scenario": "Su derin dondurucuda buz oluyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Donma",
+   "content": "Sıvı → katı"
+  },
+  "stem": "Donma sırasında su ne yapar?",
+  "options": [
+   "Çevresinden ısı alır",
+   "Isınır",
+   "Buharlaşır",
+   "Çevresine ısı verir"
+  ],
+  "answer": 3,
+  "explanation": "Donmada madde ısı verir."
+ },
+ {
+  "id": 113,
+  "code": "FB.5.5",
+  "topic": "Buharlaşma",
+  "scenario": "Islak çamaşır güneşte kuruyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Kuruma",
+   "content": "Sıvı → gaz"
+  },
+  "stem": "Çamaşırın kurumasını hızlandıran etken hangisidir?",
+  "options": [
+   "Sıcaklığın artması",
+   "Işığın azalması",
+   "Rüzgârın kesilmesi",
+   "Çamaşırın ağırlaşması"
+  ],
+  "answer": 0,
+  "explanation": "Sıcaklık arttıkça buharlaşma hızlanır."
+ },
+ {
+  "id": 114,
+  "code": "FB.5.5",
+  "topic": "Yoğuşma",
+  "scenario": "Soğuk bir bardağın dış yüzeyinde su damlacıkları oluşuyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Soğuk bardak",
+   "content": "Gaz → sıvı"
+  },
+  "stem": "Damlacıkların kaynağı nedir?",
+  "options": [
+   "Bardağın içindeki su",
+   "Havadaki su buharı",
+   "Bardağın camı",
+   "Eriyen buz"
+  ],
+  "answer": 1,
+  "explanation": "Havadaki su buharı soğuk yüzeyde yoğuşur."
+ },
+ {
+  "id": 115,
+  "code": "FB.5.5",
+  "topic": "Hâl değişim yönü",
+  "scenario": "Bir öğrenci şemada okları çiziyor: Katı → Sıvı → Gaz.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Hâl değişim şeması",
+   "content": "Katı → Sıvı → Gaz"
+  },
+  "stem": "Bu yönde değişim sırasında madde ne yapar?",
+  "options": [
+   "Isı verir",
+   "Hiç etkilenmez",
+   "Isı alır",
+   "Kütlesini kaybeder"
+  ],
+  "answer": 2,
+  "explanation": "Isı alan maddeler katıdan gaza doğru değişir."
+ },
+ {
+  "id": 116,
+  "code": "FB.5.5",
+  "topic": "Erime sırasında sıcaklık",
+  "scenario": "Isıtılan buzun sıcaklığı erime boyunca 0 °C’de sabit kalıyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Isıtma tablosu",
+   "content": "0. dk: 0 °C · 5. dk: 0 °C · 10. dk: 0 °C"
+  },
+  "stem": "Bu veri neyi gösterir?",
+  "options": [
+   "Buzun sıcaklığı sürekli artar",
+   "Buz erimez",
+   "Termometre bozuktur",
+   "Hâl değişimi sırasında saf maddenin sıcaklığı sabit kalır"
+  ],
+  "answer": 3,
+  "explanation": "Isı hâl değişimi için kullanıldığından sıcaklık sabit kalır."
+ },
+ {
+  "id": 117,
+  "code": "FB.5.5",
+  "topic": "Maddenin korunumu",
+  "scenario": "Bir kapta buz tartılıyor, erimeden sonra kapalı kapta tekrar tartılıyor ve kütle değişmiyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Tartım",
+   "content": "Buz: 200 g · Su: 200 g"
+  },
+  "stem": "Bu sonuç neyi gösterir?",
+  "options": [
+   "Hâl değişiminde kütle korunur",
+   "Buzun yok olduğunu",
+   "Suyun daha ağır olduğunu",
+   "Terazinin hatalı olduğunu"
+  ],
+  "answer": 0,
+  "explanation": "Madde yok olmaz; kütle korunur."
+ },
+ {
+  "id": 118,
+  "code": "FB.5.5",
+  "topic": "Isı iletimi",
+  "scenario": "Metal bir kaşık sıcak çorbada bekletilince sapı da ısınıyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Kaşık",
+   "content": "Çorba → kaşık sapı"
+  },
+  "stem": "Bu olay neyi gösterir?",
+  "options": [
+   "Metalin ışık yaydığını",
+   "Metallerin ısıyı iyi ilettiğini",
+   "Metalin ısıyı hiç iletmediğini",
+   "Çorbanın soğuduğunu"
+  ],
+  "answer": 1,
+  "explanation": "Metaller iyi ısı iletkenidir."
+ },
+ {
+  "id": 119,
+  "code": "FB.5.5",
+  "topic": "Isı yalıtımı",
+  "scenario": "Termos içine konulan sıcak çay uzun süre sıcak kalır.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Termos",
+   "content": "İki cidar arası: boşluk"
+  },
+  "stem": "Termosun sıcaklığı koruması neyle açıklanır?",
+  "options": [
+   "Isı üretmesiyle",
+   "Isıyı hızlı iletmesiyle",
+   "Isı yalıtımı sağlamasıyla",
+   "Işığı yansıtmasıyla"
+  ],
+  "answer": 2,
+  "explanation": "Yalıtım ısı kaybını azaltır."
+ },
+ {
+  "id": 120,
+  "code": "FB.5.5",
+  "topic": "Yalıtım malzemesi",
+  "scenario": "Evlerde ısı kaybını azaltmak için duvarlara köpük levha kullanılıyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Ev yalıtımı",
+   "content": "Duvar + köpük"
+  },
+  "stem": "Bu uygulamanın faydası nedir?",
+  "options": [
+   "Isıyı artırır",
+   "Isıyı yok eder",
+   "Duvarı ağırlaştırır",
+   "Enerji tasarrufu sağlar"
+  ],
+  "answer": 3,
+  "explanation": "Yalıtım enerji kaybını azaltır."
+ },
+ {
+  "id": 121,
+  "code": "FB.5.5",
+  "topic": "İletken ve yalıtkan",
+  "scenario": "Tencerelerin sapları plastikten yapılır.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Tencere",
+   "content": "Gövde: metal · Sap: plastik"
+  },
+  "stem": "Saplar neden plastiktir?",
+  "options": [
+   "Plastik ısıyı zor ilettiği için elin yanmasını önler",
+   "Plastik ısıyı iyi ilettiği için",
+   "Plastik daha pahalı olduğu için",
+   "Plastik ışığı yansıttığı için"
+  ],
+  "answer": 0,
+  "explanation": "Plastik ısı yalıtkanıdır."
+ },
+ {
+  "id": 122,
+  "code": "FB.5.5",
+  "topic": "Sıcaklık ve tanecik hareketi",
+  "scenario": "Bir bardakta sıcak su ve soğuk su var; tanecikler arasındaki hareket farklıdır.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Tanecik modeli",
+   "content": "Sıcak: hızlı · Soğuk: yavaş"
+  },
+  "stem": "Hangisi doğrudur?",
+  "options": [
+   "Soğuk suyun tanecikleri daha hızlıdır",
+   "Sıcak suyun tanecikleri daha hızlı hareket eder",
+   "Taneciklerin hızı değişmez",
+   "Taneciklerin hareketi durur"
+  ],
+  "answer": 1,
+  "explanation": "Sıcaklık arttıkça taneciklerin hareketi hızlanır."
+ },
+ {
+  "id": 123,
+  "code": "FB.5.5",
+  "topic": "Karışımda ısı alışverişi",
+  "scenario": "Sıcak su soğuk suyla karıştırılıyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Karışım",
+   "content": "Sıcak su + soğuk su → ılık su"
+  },
+  "stem": "Bu olay nasıl açıklanır?",
+  "options": [
+   "Isı soğuk sudan sıcak suya aktarılır",
+   "Isı yok olur",
+   "Isı sıcak sudan soğuk suya aktarılır",
+   "Isı artar"
+  ],
+  "answer": 2,
+  "explanation": "Isı alışverişi sıcaklıklar eşitlenene kadar sürer."
+ },
+ {
+  "id": 124,
+  "code": "FB.5.5",
+  "topic": "Buz ve çevre",
+  "scenario": "Buz kalıbı mutfakta bırakılınca eriyor, dolapta erimiyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Buz kalıbı",
+   "content": "Mutfak: erir · Dolap: erimez"
+  },
+  "stem": "Neden mutfakta eriyor?",
+  "options": [
+   "Çevresine ısı verir",
+   "Çevresinden soğuk alır",
+   "Isı almaz",
+   "Çevresinden ısı alır"
+  ],
+  "answer": 3,
+  "explanation": "Mutfak daha sıcak olduğundan buz ısı alır."
+ },
+ {
+  "id": 125,
+  "code": "FB.5.5",
+  "topic": "Kaynama",
+  "scenario": "Çaydanlıkta ısıtılan suyun üzerinde buhar çıkıyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Çaydanlık",
+   "content": "Sıvı su → buhar"
+  },
+  "stem": "Suyun buharlaşması için ne gerekir?",
+  "options": [
+   "Su tarafından ısı alınması",
+   "Su tarafından ısı verilmesi",
+   "Suyun soğuması",
+   "Isının kesilmesi"
+  ],
+  "answer": 0,
+  "explanation": "Kaynayan su ısı alır ve buharlaşır."
+ },
+ {
+  "id": 126,
+  "code": "FB.5.5",
+  "topic": "Deney tasarımı",
+  "scenario": "Farklı kaplarda aynı miktarda su, aynı sıcaklıkta eşit süre bekletilerek hangi kapta daha fazla buharlaştığı inceleniyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Deney",
+   "content": "Kaplar: geniş, dar"
+  },
+  "stem": "Deneyde değiştirilen değişken hangisidir?",
+  "options": [
+   "Suyun miktarı",
+   "Kabın şekli",
+   "Başlangıç sıcaklığı",
+   "Bekleme süresi"
+  ],
+  "answer": 1,
+  "explanation": "Adil deneyde yalnızca bir değişken değiştirilir."
+ },
+ {
+  "id": 127,
+  "code": "FB.5.5",
+  "topic": "Sıvı hacmi",
+  "scenario": "100 mL su dar bir kaptan geniş bir kaba boşaltılıyor. Suyun yüksekliği azalıyor ama miktarı değişmiyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Ölçüm",
+   "content": "Dar kap: 100 mL · Geniş kap: 100 mL"
+  },
+  "stem": "Bu gözlem sıvıların hangi özelliğini gösterir?",
+  "options": [
+   "Belirli şekle sahip olduklarını",
+   "Hacimlerinin kabın şekline göre değiştiğini",
+   "Belirli hacme sahip olduklarını",
+   "Sıkıştırılabildiklerini"
+  ],
+  "answer": 2,
+  "explanation": "Sıvılar kabın şeklini alır ama hacimleri değişmez."
+ },
+ {
+  "id": 128,
+  "code": "FB.5.5",
+  "topic": "Katının şekli",
+  "scenario": "Bir taş farklı şekilli kaplara konuluyor ve şekli hiç değişmiyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Taş",
+   "content": "Kap A, kap B: taş aynı"
+  },
+  "stem": "Bu durum katılar hakkında ne söyler?",
+  "options": [
+   "Kabın şeklini alırlar",
+   "Her yöne yayılırlar",
+   "Akışkandırlar",
+   "Belirli şekil ve hacme sahiptirler"
+  ],
+  "answer": 3,
+  "explanation": "Katılar belirli şekil ve hacme sahiptir."
+ },
+ {
+  "id": 129,
+  "code": "FB.5.5",
+  "topic": "Çamaşır kuruması",
+  "scenario": "İki eşit ıslak mendil biri rüzgârlı, biri durgun ortamda asılıyor. Rüzgârlı olan daha çabuk kuruyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Kuruma deneyi",
+   "content": "Rüzgârlı: hızlı · Durgun: yavaş"
+  },
+  "stem": "Bu deneyde değiştirilen değişken hangisidir?",
+  "options": [
+   "Rüzgârın olup olmaması",
+   "Mendilin boyutu",
+   "Mendilin ıslaklığı",
+   "Başlangıç sıcaklığı"
+  ],
+  "answer": 0,
+  "explanation": "Adil deneyde yalnız rüzgâr değişkendir."
+ },
+ {
+  "id": 130,
+  "code": "FB.5.5",
+  "topic": "Hâl ifadeleri",
+  "scenario": "Maddenin hâlleriyle ilgili üç ifade veriliyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "İfadeler",
+   "content": "I-II-III"
+  },
+  "stem": "I. Katıların belirli şekli vardır.\nII. Sıvılar akışkandır.\nIII. Gazların belirli hacmi vardır.\nHangileri doğrudur?",
+  "options": [
+   "Yalnız I",
+   "I ve II",
+   "II ve III",
+   "I, II ve III"
+  ],
+  "answer": 1,
+  "explanation": "Gazlar bulundukları kabı doldurur; III yanlıştır."
+ },
+ {
+  "id": 131,
+  "code": "FB.5.5",
+  "topic": "Isı ifadeleri",
+  "scenario": "Isıyla ilgili üç ifade veriliyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "İfadeler",
+   "content": "I-II-III"
+  },
+  "stem": "I. Isı termometre ile ölçülür.\nII. Isı bir enerji aktarımıdır.\nIII. Isı sıcaktan soğuğa akar.\nHangileri doğrudur?",
+  "options": [
+   "Yalnız I",
+   "I ve II",
+   "II ve III",
+   "I, II ve III"
+  ],
+  "answer": 2,
+  "explanation": "Termometre sıcaklığı ölçer; I yanlıştır."
+ },
+ {
+  "id": 132,
+  "code": "FB.5.5",
+  "topic": "Hâl değişimi ifadeleri",
+  "scenario": "Hâl değişimleriyle ilgili üç ifade veriliyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "İfadeler",
+   "content": "I-II-III"
+  },
+  "stem": "I. Erime ısı alan bir olaydır.\nII. Donma ısı veren bir olaydır.\nIII. Yoğuşma ısı alan bir olaydır.\nHangileri doğrudur?",
+  "options": [
+   "Yalnız I",
+   "I ve II",
+   "II ve III",
+   "I, II ve III"
+  ],
+  "answer": 1,
+  "explanation": "Yoğuşma ısı verir; III yanlıştır."
+ },
+ {
+  "id": 133,
+  "code": "FB.5.5",
+  "topic": "Yalıtım ifadeleri",
+  "scenario": "Isı yalıtımıyla ilgili üç ifade veriliyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "İfadeler",
+   "content": "I-II-III"
+  },
+  "stem": "I. Isıyı tamamen yok eder.\nII. Enerji tasarrufu sağlar.\nIII. Isı kaybını azaltır.\nHangileri doğrudur?",
+  "options": [
+   "Yalnız I",
+   "I ve II",
+   "II ve III",
+   "I, II ve III"
+  ],
+  "answer": 2,
+  "explanation": "Yalıtım ısı akışını azaltır, tamamen yok etmez."
+ },
+ {
+  "id": 134,
+  "code": "FB.5.5",
+  "topic": "Tanecik ifadeleri",
+  "scenario": "Taneciklerle ilgili üç ifade veriliyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "İfadeler",
+   "content": "I-II-III"
+  },
+  "stem": "I. Maddeler taneciklidir.\nII. Gaz taneciklerinin arası geniştir.\nIII. Katı taneciklerinin hiç hareketi yoktur.\nHangileri doğrudur?",
+  "options": [
+   "Yalnız I",
+   "I ve II",
+   "II ve III",
+   "I, II ve III"
+  ],
+  "answer": 1,
+  "explanation": "Katı tanecikleri titreşir; III yanlıştır."
+ },
+ {
+  "id": 135,
+  "code": "FB.5.5",
+  "topic": "Yoğuşma ifadeleri",
+  "scenario": "Yoğuşmayla ilgili üç ifade veriliyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "İfadeler",
+   "content": "I-II-III"
+  },
+  "stem": "I. Buzun erimesidir.\nII. Soğuk yüzeyde oluşabilir.\nIII. Gazın sıvıya dönüşmesidir.\nHangileri doğrudur?",
+  "options": [
+   "Yalnız I",
+   "I ve II",
+   "II ve III",
+   "I, II ve III"
+  ],
+  "answer": 2,
+  "explanation": "Buzun erimesi katıdan sıvıya geçiştir."
+ },
+ {
+  "id": 136,
+  "code": "FB.5.5",
+  "topic": "Sıcaklık ifadeleri",
+  "scenario": "Sıcaklıkla ilgili üç ifade veriliyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "İfadeler",
+   "content": "I-II-III"
+  },
+  "stem": "I. Termometre ile ölçülür.\nII. Birimi °C’dir.\nIII. Isıyla aynı kavramdır.\nHangileri doğrudur?",
+  "options": [
+   "Yalnız I",
+   "I ve II",
+   "II ve III",
+   "I, II ve III"
+  ],
+  "answer": 1,
+  "explanation": "Isı ile sıcaklık farklıdır."
+ },
+ {
+  "id": 137,
+  "code": "FB.5.5",
+  "topic": "Maddenin korunumu ifadeleri",
+  "scenario": "Maddenin korunumuyla ilgili üç ifade veriliyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "İfadeler",
+   "content": "I-II-III"
+  },
+  "stem": "I. Erirken kütle artar.\nII. Kütle korunur.\nIII. Hâl değişiminde madde yok olmaz.\nHangileri doğrudur?",
+  "options": [
+   "Yalnız I",
+   "I ve II",
+   "II ve III",
+   "I, II ve III"
+  ],
+  "answer": 2,
+  "explanation": "Erirken kütle değişmez."
+ },
+ {
+  "id": 138,
+  "code": "FB.5.5",
+  "topic": "İletken ifadeleri",
+  "scenario": "İletkenlikle ilgili üç ifade veriliyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "İfadeler",
+   "content": "I-II-III"
+  },
+  "stem": "I. Metaller iyi ısı iletir.\nII. Tahta ısıyı zor iletir.\nIII. Plastik ısıyı en iyi iletir.\nHangileri doğrudur?",
+  "options": [
+   "Yalnız I",
+   "I ve II",
+   "II ve III",
+   "I, II ve III"
+  ],
+  "answer": 1,
+  "explanation": "Plastik ısı yalıtkanıdır."
+ },
+ {
+  "id": 139,
+  "code": "FB.5.5",
+  "topic": "Gaz ifadeleri",
+  "scenario": "Gazlarla ilgili üç ifade veriliyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "İfadeler",
+   "content": "I-II-III"
+  },
+  "stem": "I. Gazların kütlesi yoktur.\nII. Gaz tanecikleri serbest hareket eder.\nIII. Gazlar kolay sıkıştırılır.\nHangileri doğrudur?",
+  "options": [
+   "Yalnız I",
+   "I ve II",
+   "II ve III",
+   "I, II ve III"
+  ],
+  "answer": 2,
+  "explanation": "Gazların kütlesi vardır."
+ },
+ {
+  "id": 140,
+  "code": "FB.5.5",
+  "topic": "Karışım veri yorumu",
+  "scenario": "Isıtılan suyun sıcaklığı zamanla ölçülüyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Veri tablosu",
+   "content": "0 dk: 20 °C · 5 dk: 40 °C · 10 dk: 60 °C"
+  },
+  "stem": "Bu veriye göre hangisi doğrudur?",
+  "options": [
+   "Su soğumuştur",
+   "Sıcaklık sabittir",
+   "Su donmuştur",
+   "Su zamanla ısınmıştır"
+  ],
+  "answer": 3,
+  "explanation": "Sıcaklık zamanla artmıştır."
+ }
+]

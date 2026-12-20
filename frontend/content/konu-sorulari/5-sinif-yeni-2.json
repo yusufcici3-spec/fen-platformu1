@@ -1,0 +1,802 @@
+[
+ {
+  "id": 101,
+  "code": "FB.5.2",
+  "topic": "İtme ve çekme",
+  "scenario": "Bir market çalışanı hem arabayı itiyor hem de çekmeceyi kendine doğru çekiyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Kuvvet türleri",
+   "content": "Araba: itme · Çekmece: çekme"
+  },
+  "stem": "Bu iki durumda uygulanan kuvvetlerin ortak özelliği nedir?",
+  "options": [
+   "İkisinde de cisme itme ya da çekme şeklinde kuvvet uygulanır",
+   "İkisinde de cismin kütlesi değişir",
+   "İkisinde de cisim hareket etmez",
+   "İkisi de yalnızca yer çekimidir"
+  ],
+  "answer": 0,
+  "explanation": "Kuvvet, bir cisme uygulanan itme ya da çekmedir."
+ },
+ {
+  "id": 102,
+  "code": "FB.5.2",
+  "topic": "Kuvvetin birimi",
+  "scenario": "Bir öğrenci kuvveti ölçtüğü sonucu defterine “6 ... ” diye yazıyor ve birimi unutuyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Defter kaydı",
+   "content": "Ölçülen kuvvet: 6 ?"
+  },
+  "stem": "Kuvvetin birimi aşağıdakilerden hangisidir?",
+  "options": [
+   "Kilogram (kg)",
+   "Newton (N)",
+   "Metre (m)",
+   "Saniye (s)"
+  ],
+  "answer": 1,
+  "explanation": "Kuvvet Newton (N) ile ifade edilir. Kütle kg ile ölçülür."
+ },
+ {
+  "id": 103,
+  "code": "FB.5.2",
+  "topic": "Dinamometre okuma",
+  "scenario": "Bir dinamometreye asılan cisim yayı 3 birim aşağı çekiyor ve gösterge 3 N değerini gösteriyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Dinamometre okuması",
+   "content": "Ok işareti: 3 N"
+  },
+  "stem": "Dinamometrenin bu ölçümde gösterdiği değer neyi ifade eder?",
+  "options": [
+   "Cismin hacmini",
+   "Cismin sıcaklığını",
+   "Cisme etki eden kuvvetin büyüklüğünü",
+   "Cismin rengini"
+  ],
+  "answer": 2,
+  "explanation": "Dinamometre kuvvet ölçer."
+ },
+ {
+  "id": 104,
+  "code": "FB.5.2",
+  "topic": "Dinamometre yayı",
+  "scenario": "Bir dinamometreye ağırlık astıkça yayın uzadığı görülüyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Yay uzaması",
+   "content": "1 N: 2 cm · 2 N: 4 cm · 3 N: 6 cm"
+  },
+  "stem": "Bu verilere göre dinamometre hakkında hangi çıkarım yapılır?",
+  "options": [
+   "Kuvvet arttıkça yay kısalır",
+   "Yay uzaması kuvvetten bağımsızdır",
+   "Yay yalnızca 1 N’da uzar",
+   "Kuvvet arttıkça yay daha çok uzar"
+  ],
+  "answer": 3,
+  "explanation": "Veriler kuvvetle yay uzaması arasında doğru orantı olduğunu gösterir."
+ },
+ {
+  "id": 105,
+  "code": "FB.5.2",
+  "topic": "Kuvvetin hareket etkisi",
+  "scenario": "Bir futbolcu duran topa vuruyor ve top hareket etmeye başlıyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Top ve ayak",
+   "content": "Duran top → vurulunca hareket"
+  },
+  "stem": "Bu durumda kuvvetin hangi etkisi görülür?",
+  "options": [
+   "Duran cismi hareket ettirir",
+   "Cismi kırar",
+   "Cismin kütlesini değiştirir",
+   "Cismi eritir"
+  ],
+  "answer": 0,
+  "explanation": "Kuvvet duran cismi hareket ettirebilir."
+ },
+ {
+  "id": 106,
+  "code": "FB.5.2",
+  "topic": "Hareketi durdurma",
+  "scenario": "Bir kaleci hızla gelen topu tutarak durduruyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Kaleci ve top",
+   "content": "Hızlı top → durur"
+  },
+  "stem": "Bu olayda kuvvet neyi sağlamıştır?",
+  "options": [
+   "Topun kütlesinin artmasını",
+   "Hareketli cismin durmasını",
+   "Topun şeklinin yok olmasını",
+   "Topun ısınmasını"
+  ],
+  "answer": 1,
+  "explanation": "Kuvvet hareketli bir cismi durdurabilir."
+ },
+ {
+  "id": 107,
+  "code": "FB.5.2",
+  "topic": "Yön değiştirme",
+  "scenario": "Bir tenisçi karşıdan gelen topa raketle vuruyor ve top geri dönüyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Raket ve top",
+   "content": "Gelen top → raket → giden top"
+  },
+  "stem": "Raketin uyguladığı kuvvetin topa etkisi nedir?",
+  "options": [
+   "Topun kütlesini değiştirir",
+   "Topun rengini değiştirir",
+   "Topun yönünü değiştirir",
+   "Topu hareketsiz yapar"
+  ],
+  "answer": 2,
+  "explanation": "Kuvvet cismin hareket yönünü değiştirebilir."
+ },
+ {
+  "id": 108,
+  "code": "FB.5.2",
+  "topic": "Şekil değişimi",
+  "scenario": "Esra oyun hamurunu elleriyle sıkıyor. Hamurun şekli değişiyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Hamur",
+   "content": "Düz hamur → sıkılınca yassı"
+  },
+  "stem": "Bu durumda kuvvet cisme hangi etkiyi yapmıştır?",
+  "options": [
+   "Kütlesini artırmıştır",
+   "Isısını artırmıştır",
+   "Rengini değiştirmiştir",
+   "Şeklini değiştirmiştir"
+  ],
+  "answer": 3,
+  "explanation": "Kuvvet esnek cisimlerin şeklini değiştirebilir."
+ },
+ {
+  "id": 109,
+  "code": "FB.5.2",
+  "topic": "Esnek cisim",
+  "scenario": "Bir yaya kuvvet uygulanıp bırakıldığında yay eski hâline dönüyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Yay denemesi",
+   "content": "Çekilince uzar → bırakılınca eski hâl"
+  },
+  "stem": "Yayın eski hâline dönmesi aşağıdaki hangi özelliği gösterir?",
+  "options": [
+   "Esnek olduğunu",
+   "Sert olduğunu",
+   "Kırılgan olduğunu",
+   "Yoğun olduğunu"
+  ],
+  "answer": 0,
+  "explanation": "Esnek cisimler kuvvet kalkınca eski şekline döner."
+ },
+ {
+  "id": 110,
+  "code": "FB.5.2",
+  "topic": "Kütle ve ağırlık",
+  "scenario": "Bir öğrenci aynı çantayı terazi ve dinamometre ile ölçüyor. Terazi 3 kg, dinamometre 30 N gösteriyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Ölçüm tablosu",
+   "content": "Terazi: 3 kg · Dinamometre: 30 N"
+  },
+  "stem": "Bu ölçümlerle ilgili hangisi doğrudur?",
+  "options": [
+   "Terazi ağırlığı, dinamometre kütleyi ölçer",
+   "Terazi kütleyi, dinamometre ağırlığı ölçer",
+   "İkisi de kütleyi ölçer",
+   "İkisi de ağırlığı ölçer"
+  ],
+  "answer": 1,
+  "explanation": "Kütle terazi ile kg cinsinden, ağırlık dinamometre ile N cinsinden ölçülür."
+ },
+ {
+  "id": 111,
+  "code": "FB.5.2",
+  "topic": "Ağırlığın yönü",
+  "scenario": "Bir elma dalından kopup düşüyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Düşen elma",
+   "content": "Elma → yere doğru"
+  },
+  "stem": "Elmanın yere düşmesine neden olan kuvvetin yönü nasıldır?",
+  "options": [
+   "Yukarı doğrudur",
+   "Sağ yöndedir",
+   "Yeryüzüne doğrudur",
+   "Sol yöndedir"
+  ],
+  "answer": 2,
+  "explanation": "Ağırlık, cismin Dünya’ya doğru çekilmesidir; yönü yere doğrudur."
+ },
+ {
+  "id": 112,
+  "code": "FB.5.2",
+  "topic": "Ağırlık tanımı",
+  "scenario": "Bir fen defterinde şöyle yazıyor: “Dünya’nın cisimleri merkezine doğru çekme kuvvetidir.”",
+  "visual": {
+   "type": "concept-card",
+   "label": "Defter notu",
+   "content": "Tanım: yer çekimi etkisi"
+  },
+  "stem": "Bu tanım hangi kavrama aittir?",
+  "options": [
+   "Kütle",
+   "Sürtünme",
+   "Esneklik",
+   "Ağırlık"
+  ],
+  "answer": 3,
+  "explanation": "Ağırlık, yer çekiminin cisme uyguladığı kuvvettir."
+ },
+ {
+  "id": 113,
+  "code": "FB.5.2",
+  "topic": "Sürtünme",
+  "scenario": "Bir çocuk pürüzlü halıda kaydırağı iterken zorlanıyor, parkede ise kolay kayıyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Yüzey karşılaştırma",
+   "content": "Halı: zor · Parke: kolay"
+  },
+  "stem": "Hangi yüzeyde sürtünme daha fazladır?",
+  "options": [
+   "Halıda",
+   "Parkede",
+   "İkisinde eşit",
+   "Hiçbirinde yoktur"
+  ],
+  "answer": 0,
+  "explanation": "Pürüzlü yüzeyde sürtünme kuvveti daha büyüktür."
+ },
+ {
+  "id": 114,
+  "code": "FB.5.2",
+  "topic": "Sürtünmenin yararı",
+  "scenario": "Kışın yolda yürürken botların tabanı çizgili olduğunda kaymak azalır.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Bot tabanı",
+   "content": "Düz taban: kayar · Çizgili taban: tutunur"
+  },
+  "stem": "Botun tabanının çizgili olmasının amacı nedir?",
+  "options": [
+   "Sürtünmeyi azaltmak",
+   "Sürtünmeyi artırıp kaymayı azaltmak",
+   "Ağırlığı azaltmak",
+   "Hızı artırmak"
+  ],
+  "answer": 1,
+  "explanation": "Çizgili taban sürtünmeyi artırır."
+ },
+ {
+  "id": 115,
+  "code": "FB.5.2",
+  "topic": "Sürtünmeyi azaltma",
+  "scenario": "Bir bisiklet zincirine yağ sürülünce zincir daha rahat hareket ediyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Zincir bakımı",
+   "content": "Kuru zincir: zor · Yağlı zincir: kolay"
+  },
+  "stem": "Bu uygulamanın amacı nedir?",
+  "options": [
+   "Sürtünmeyi artırmak",
+   "Kütleyi artırmak",
+   "Sürtünmeyi azaltmak",
+   "Işığı yansıtmak"
+  ],
+  "answer": 2,
+  "explanation": "Yağlama sürtünmeyi azaltır."
+ },
+ {
+  "id": 116,
+  "code": "FB.5.2",
+  "topic": "Sürtünme kuvveti yönü",
+  "scenario": "Bir kutu sağa doğru itilirken yüzeyle temas ediyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Kutu",
+   "content": "İtme: sağa → Sürtünme: ?"
+  },
+  "stem": "Sürtünme kuvvetinin yönü nasıldır?",
+  "options": [
+   "Hareketle aynı yöndedir",
+   "Yukarı yöndedir",
+   "Yoktur",
+   "Hareketin tersi yöndedir"
+  ],
+  "answer": 3,
+  "explanation": "Sürtünme hareketi engelleyen yöndedir."
+ },
+ {
+  "id": 117,
+  "code": "FB.5.2",
+  "topic": "Hava direnci",
+  "scenario": "Aynı büyüklükte iki kâğıttan biri buruşturulup, biri açık hâlde düşürülüyor. Buruşuk kâğıt daha hızlı düşüyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Kâğıt deneyi",
+   "content": "Açık: yavaş · Buruşuk: hızlı"
+  },
+  "stem": "Açık kâğıdın yavaş düşmesinin nedeni nedir?",
+  "options": [
+   "Hava direncinin daha fazla olması",
+   "Kütlesinin daha fazla olması",
+   "Işığı yansıtması",
+   "Isınması"
+  ],
+  "answer": 0,
+  "explanation": "Yüzey alanı geniş cisimlerde hava direnci daha büyüktür."
+ },
+ {
+  "id": 118,
+  "code": "FB.5.2",
+  "topic": "Paraşüt",
+  "scenario": "Bir paraşütçü paraşütünü açtıktan sonra yavaşlıyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Paraşüt",
+   "content": "Kapalı: hızlı · Açık: yavaş"
+  },
+  "stem": "Paraşütün yavaşlatmasını sağlayan etken hangisidir?",
+  "options": [
+   "Kütle artması",
+   "Hava direncinin artması",
+   "Sürtünmenin yok olması",
+   "Işığın yansıması"
+  ],
+  "answer": 1,
+  "explanation": "Paraşüt hava direncini artırır."
+ },
+ {
+  "id": 119,
+  "code": "FB.5.2",
+  "topic": "Dengelenmiş kuvvetler",
+  "scenario": "Bir ipin iki ucundan iki çocuk eşit kuvvetle çekiyor ve ip hareket etmiyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "İp çekme",
+   "content": "Sol: 40 N · Sağ: 40 N"
+  },
+  "stem": "İpin hareket etmemesinin nedeni nedir?",
+  "options": [
+   "Kuvvetlerin olmaması",
+   "İpin ağır olması",
+   "Kuvvetlerin dengelenmesi",
+   "Sürtünmenin olmaması"
+  ],
+  "answer": 2,
+  "explanation": "Eşit ve zıt yönlü kuvvetler birbirini dengeler."
+ },
+ {
+  "id": 120,
+  "code": "FB.5.2",
+  "topic": "Dengelenmemiş kuvvetler",
+  "scenario": "İp çekme oyununda sağdaki takım 50 N, soldaki takım 30 N kuvvet uyguluyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "İp çekme",
+   "content": "Sağ: 50 N · Sol: 30 N"
+  },
+  "stem": "İp hangi yöne hareket eder?",
+  "options": [
+   "Sol takım yönüne",
+   "Hareket etmez",
+   "Yukarı yöne",
+   "Sağ takım yönüne"
+  ],
+  "answer": 3,
+  "explanation": "Büyük kuvvet yönünde hareket olur."
+ },
+ {
+  "id": 121,
+  "code": "FB.5.2",
+  "topic": "Net kuvvet",
+  "scenario": "Bir kutuya sağa 8 N, sola 3 N kuvvet uygulanıyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Kutu",
+   "content": "Sağ: 8 N · Sol: 3 N"
+  },
+  "stem": "Kutuya etki eden net kuvvet nedir?",
+  "options": [
+   "5 N sağa",
+   "11 N sağa",
+   "5 N sola",
+   "3 N sola"
+  ],
+  "answer": 0,
+  "explanation": "Zıt kuvvetler çıkarılır: 8 − 3 = 5 N, büyük kuvvet yönünde."
+ },
+ {
+  "id": 122,
+  "code": "FB.5.2",
+  "topic": "Aynı yönlü kuvvet",
+  "scenario": "İki arkadaş bir kutuyu aynı yönde itiyor: biri 4 N, diğeri 6 N.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Kutu",
+   "content": "4 N + 6 N → sağa"
+  },
+  "stem": "Kutuya etki eden toplam kuvvet nedir?",
+  "options": [
+   "2 N",
+   "10 N",
+   "24 N",
+   "5 N"
+  ],
+  "answer": 1,
+  "explanation": "Aynı yönlü kuvvetler toplanır."
+ },
+ {
+  "id": 123,
+  "code": "FB.5.2",
+  "topic": "Kontrollü deney",
+  "scenario": "Bir öğrenci farklı yüzeylerde aynı cismi çekerek sürtünmeyi karşılaştırıyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Deney düzeneği",
+   "content": "Yüzeyler: halı, tahta, cam"
+  },
+  "stem": "Deneyde sabit tutulması gereken değişken hangisidir?",
+  "options": [
+   "Yüzey cinsi",
+   "Sürtünme miktarı",
+   "Çekilen cismin kütlesi",
+   "Ölçülen kuvvet"
+  ],
+  "answer": 2,
+  "explanation": "Adil karşılaştırma için yalnızca yüzey değiştirilir."
+ },
+ {
+  "id": 124,
+  "code": "FB.5.2",
+  "topic": "Bağımlı değişken",
+  "scenario": "Aynı deneyde cismi hareket ettirmek için gereken kuvvet dinamometreyle ölçülüyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Deney",
+   "content": "Ölçülen: kuvvet (N)"
+  },
+  "stem": "Bu deneyde ölçülen değişken hangisidir?",
+  "options": [
+   "Yüzeyin cinsi",
+   "Cismin kütlesi",
+   "Dinamometrenin rengi",
+   "Hareket ettirmek için gereken kuvvet"
+  ],
+  "answer": 3,
+  "explanation": "Ölçülen değişkene bağımlı değişken denir."
+ },
+ {
+  "id": 125,
+  "code": "FB.5.2",
+  "topic": "Yüzey ve sürtünme tablosu",
+  "scenario": "Bir cisim üç yüzeyde çekilirken dinamometre farklı değerler gösteriyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Veri tablosu",
+   "content": "Cam: 1 N · Tahta: 3 N · Halı: 6 N"
+  },
+  "stem": "En fazla sürtünmeli yüzey hangisidir?",
+  "options": [
+   "Halı",
+   "Cam",
+   "Tahta",
+   "Hepsi eşit"
+  ],
+  "answer": 0,
+  "explanation": "Daha büyük kuvvet gerektiren yüzeyde sürtünme daha fazladır."
+ },
+ {
+  "id": 126,
+  "code": "FB.5.2",
+  "topic": "Sürtünmenin zararı",
+  "scenario": "Eski bir makinenin parçaları birbirine sürterek ısınıyor ve aşınıyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Makine",
+   "content": "Parçalar: sürtünme → ısınma, aşınma"
+  },
+  "stem": "Bu zararı azaltmak için ne yapılmalıdır?",
+  "options": [
+   "Parçalar kuru bırakılmalıdır",
+   "Parçalar yağlanmalıdır",
+   "Yüzeyler pürüzlendirilmelidir",
+   "Makine daha hızlı çalıştırılmalıdır"
+  ],
+  "answer": 1,
+  "explanation": "Yağlama sürtünmeyi azaltır."
+ },
+ {
+  "id": 127,
+  "code": "FB.5.2",
+  "topic": "Birim dönüşümü",
+  "scenario": "Terazide bir kitabın kütlesi 500 g ölçülüyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Kitap",
+   "content": "Kütle: 500 g"
+  },
+  "stem": "Bu ölçümle ilgili hangisi doğrudur?",
+  "options": [
+   "Ölçülen büyüklük ağırlıktır",
+   "Birim Newton’dur",
+   "Ölçülen büyüklük kütledir",
+   "Dinamometre kullanılmıştır"
+  ],
+  "answer": 2,
+  "explanation": "Terazi kütleyi ölçer."
+ },
+ {
+  "id": 128,
+  "code": "FB.5.2",
+  "topic": "Kütle değişmez",
+  "scenario": "Bir astronot Ay’a gidiyor. Yer çekimi Ay’da daha azdır.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Dünya ve Ay",
+   "content": "Dünya: yer çekimi fazla · Ay: az"
+  },
+  "stem": "Astronotun Ay’da hangi büyüklüğü azalır?",
+  "options": [
+   "Kütlesi",
+   "Boyu",
+   "Hacmi",
+   "Ağırlığı"
+  ],
+  "answer": 3,
+  "explanation": "Kütle değişmez; ağırlık yer çekimine bağlı olarak değişir."
+ },
+ {
+  "id": 129,
+  "code": "FB.5.2",
+  "topic": "Kuvvet ifadeleri",
+  "scenario": "Kuvvetle ilgili üç ifade veriliyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "İfadeler",
+   "content": "I-II-III"
+  },
+  "stem": "I. Kuvvet itme ya da çekmedir.\nII. Kuvvetin birimi Newton’dur.\nIII. Kuvvetin birimi kilogramdır.\nHangileri doğrudur?",
+  "options": [
+   "Yalnız I",
+   "I ve II",
+   "II ve III",
+   "I, II ve III"
+  ],
+  "answer": 1,
+  "explanation": "Kilogram kütle birimidir."
+ },
+ {
+  "id": 130,
+  "code": "FB.5.2",
+  "topic": "Kuvvetin etkileri",
+  "scenario": "Kuvvetin etkileriyle ilgili üç ifade veriliyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "İfadeler",
+   "content": "I-II-III"
+  },
+  "stem": "I. Kuvvet cisimlerin şeklini değiştiremez.\nII. Kuvvet hareketli cismi durdurabilir.\nIII. Kuvvet duran cismi hareket ettirebilir.\nHangileri doğrudur?",
+  "options": [
+   "Yalnız I",
+   "I ve II",
+   "II ve III",
+   "I, II ve III"
+  ],
+  "answer": 2,
+  "explanation": "Kuvvet esnek cisimlerin şeklini değiştirebilir."
+ },
+ {
+  "id": 131,
+  "code": "FB.5.2",
+  "topic": "Sürtünme ifadeleri",
+  "scenario": "Sürtünmeyle ilgili üç ifade veriliyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "İfadeler",
+   "content": "I-II-III"
+  },
+  "stem": "I. Sürtünme hareketi zorlaştırabilir.\nII. Sürtünme her yüzeyde eşittir.\nIII. Yağlama sürtünmeyi azaltabilir.\nHangileri doğrudur?",
+  "options": [
+   "Yalnız I",
+   "Yalnız III",
+   "I ve III",
+   "I, II ve III"
+  ],
+  "answer": 2,
+  "explanation": "Sürtünme yüzeye bağlıdır; II yanlıştır."
+ },
+ {
+  "id": 132,
+  "code": "FB.5.2",
+  "topic": "Dinamometre ifadeleri",
+  "scenario": "Dinamometreyle ilgili üç ifade veriliyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "İfadeler",
+   "content": "I-II-III"
+  },
+  "stem": "I. Kuvvet ölçer.\nII. İçinde yay bulunur.\nIII. Kütleyi doğrudan kg olarak gösterir.\nHangileri doğrudur?",
+  "options": [
+   "Yalnız I",
+   "I ve II",
+   "II ve III",
+   "I, II ve III"
+  ],
+  "answer": 1,
+  "explanation": "Dinamometre Newton cinsinden kuvvet ölçer."
+ },
+ {
+  "id": 133,
+  "code": "FB.5.2",
+  "topic": "Kütle-ağırlık ifadeleri",
+  "scenario": "Kütle ve ağırlıkla ilgili üç ifade veriliyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "İfadeler",
+   "content": "I-II-III"
+  },
+  "stem": "I. Kütle Newton ile ölçülür.\nII. Ağırlığın birimi Newton’dur.\nIII. Kütle bulunulan yere göre değişmez.\nHangileri doğrudur?",
+  "options": [
+   "Yalnız I",
+   "I ve II",
+   "II ve III",
+   "I, II ve III"
+  ],
+  "answer": 2,
+  "explanation": "Kütle kg ile ölçülür; I yanlıştır."
+ },
+ {
+  "id": 134,
+  "code": "FB.5.2",
+  "topic": "Hava direnci ifadeleri",
+  "scenario": "Hava direnciyle ilgili üç ifade veriliyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "İfadeler",
+   "content": "I-II-III"
+  },
+  "stem": "I. Hava direnci hareketi zorlaştırır.\nII. Yüzey alanı arttıkça hava direnci artabilir.\nIII. Hava direnci hava bulunan ortamda görülür.\nHangileri doğrudur?",
+  "options": [
+   "Yalnız I",
+   "I ve II",
+   "II ve III",
+   "I, II ve III"
+  ],
+  "answer": 3,
+  "explanation": "Üç ifade de doğrudur."
+ },
+ {
+  "id": 135,
+  "code": "FB.5.2",
+  "topic": "Net kuvvet ifadeleri",
+  "scenario": "Bir cisme etki eden kuvvetlerle ilgili üç ifade veriliyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "İfadeler",
+   "content": "I-II-III"
+  },
+  "stem": "I. Kuvvetler hiçbir zaman dengelenemez.\nII. Dengelenmemiş kuvvetler hareketi değiştirebilir.\nIII. Zıt yönlü eşit kuvvetler cismi dengede tutar.\nHangileri doğrudur?",
+  "options": [
+   "Yalnız I",
+   "I ve II",
+   "II ve III",
+   "I, II ve III"
+  ],
+  "answer": 2,
+  "explanation": "Kuvvetler dengelenebilir."
+ },
+ {
+  "id": 136,
+  "code": "FB.5.2",
+  "topic": "Deney ifadeleri",
+  "scenario": "Kontrollü bir deneyle ilgili üç ifade veriliyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "İfadeler",
+   "content": "I-II-III"
+  },
+  "stem": "I. Yalnızca bir değişken değiştirilmelidir.\nII. Diğer değişkenler sabit tutulmalıdır.\nIII. Birden çok değişken aynı anda değiştirilmelidir.\nHangileri doğrudur?",
+  "options": [
+   "Yalnız I",
+   "I ve II",
+   "II ve III",
+   "I, II ve III"
+  ],
+  "answer": 1,
+  "explanation": "Adil deneyde yalnızca bir değişken değiştirilir."
+ },
+ {
+  "id": 137,
+  "code": "FB.5.2",
+  "topic": "Ağırlık ifadeleri",
+  "scenario": "Ağırlıkla ilgili üç ifade veriliyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "İfadeler",
+   "content": "I-II-III"
+  },
+  "stem": "I. Ağırlık kg ile ölçülür.\nII. Ağırlık dinamometre ile ölçülür.\nIII. Ağırlık yeryüzüne doğrudur.\nHangileri doğrudur?",
+  "options": [
+   "Yalnız I",
+   "I ve II",
+   "II ve III",
+   "I, II ve III"
+  ],
+  "answer": 2,
+  "explanation": "Ağırlığın birimi N’dur; I yanlıştır."
+ },
+ {
+  "id": 138,
+  "code": "FB.5.2",
+  "topic": "Kuvvetin yönü",
+  "scenario": "Bir kapıyı açmak için çekiyor, kapatmak için itiyoruz.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Kapı",
+   "content": "Açmak: çekme · Kapatmak: itme"
+  },
+  "stem": "Bu gözlem kuvvetle ilgili neyi gösterir?",
+  "options": [
+   "Kuvvetin bir yönü vardır",
+   "Kuvvetin rengi vardır",
+   "Kuvvet hacimdir",
+   "Kuvvet yoktur"
+  ],
+  "answer": 0,
+  "explanation": "Kuvvet yönlü bir büyüklüktür."
+ },
+ {
+  "id": 139,
+  "code": "FB.5.2",
+  "topic": "Basit makine ilişkisi",
+  "scenario": "Bir bisiklet frenle durduruluyor; fren balataları jantlara sürtünür.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Bisiklet freni",
+   "content": "Fren → sürtünme → yavaşlama"
+  },
+  "stem": "Bu durumda sürtünmenin etkisi nedir?",
+  "options": [
+   "Hareketi yavaşlatır",
+   "Hareketi hızlandırır",
+   "Kütleyi artırır",
+   "Işık üretir"
+  ],
+  "answer": 0,
+  "explanation": "Sürtünme hareketi engeller; fren bu etkiden yararlanır."
+ },
+ {
+  "id": 140,
+  "code": "FB.5.2",
+  "topic": "Veri yorumu",
+  "scenario": "Bir cismin ağırlığı farklı gezegenlerde ölçülüyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Ağırlık tablosu",
+   "content": "Dünya: 10 N · Ay: yaklaşık 1,6 N"
+  },
+  "stem": "Tabloya göre cismin ağırlığı Ay’da neden daha azdır?",
+  "options": [
+   "Cismin kütlesinin azalması",
+   "Cismin küçülmesi",
+   "Terazinin bozulması",
+   "Ay’ın yer çekiminin daha az olması"
+  ],
+  "answer": 3,
+  "explanation": "Ağırlık, yer çekimi kuvveti ile ilgilidir."
+ }
+]

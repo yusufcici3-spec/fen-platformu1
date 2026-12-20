@@ -1,0 +1,802 @@
+[
+ {
+  "id": 101,
+  "code": "FB.5.3",
+  "topic": "Hücre tanımı",
+  "scenario": "Bir mikroskopta soğan zarı inceleniyor ve küçük odacıklar görülüyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Mikroskop görüntüsü",
+   "content": "Birbirine bitişik küçük odacıklar"
+  },
+  "stem": "Görülen odacıklar neyi temsil eder?",
+  "options": [
+   "Canlıların temel yapı birimi olan hücreleri",
+   "Kemikleri",
+   "Organları",
+   "Sistemleri"
+  ],
+  "answer": 0,
+  "explanation": "Hücre, canlıların yapı ve görev birimidir."
+ },
+ {
+  "id": 102,
+  "code": "FB.5.3",
+  "topic": "Hücre zarı",
+  "scenario": "Bir hücre modelinde dış sınır ince bir tabaka ile gösterilmiş. Bu tabaka maddelerin giriş çıkışını kontrol eder.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Hücre modeli",
+   "content": "Dış sınır: ince tabaka"
+  },
+  "stem": "Bu yapı hangisidir?",
+  "options": [
+   "Çekirdek",
+   "Hücre zarı",
+   "Sitoplazma",
+   "Koful"
+  ],
+  "answer": 1,
+  "explanation": "Hücre zarı hücreyi çevreler ve madde geçişini kontrol eder."
+ },
+ {
+  "id": 103,
+  "code": "FB.5.3",
+  "topic": "Çekirdek",
+  "scenario": "Bir hücre modelinde ortada yer alan yuvarlak yapı hücrenin yönetim merkezi olarak gösteriliyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Hücre modeli",
+   "content": "Orta yuvarlak yapı: yönetim merkezi"
+  },
+  "stem": "Bu yapı hangisidir?",
+  "options": [
+   "Kloroplast",
+   "Hücre duvarı",
+   "Çekirdek",
+   "Koful"
+  ],
+  "answer": 2,
+  "explanation": "Çekirdek hücrenin etkinliklerini yönetir."
+ },
+ {
+  "id": 104,
+  "code": "FB.5.3",
+  "topic": "Sitoplazma",
+  "scenario": "Hücre zarı ile çekirdek arasındaki jelatinimsi sıvı kısımda hücrenin birçok yapısı bulunur.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Hücre modeli",
+   "content": "Çekirdek çevresi: jel kıvamlı sıvı"
+  },
+  "stem": "Bu bölümün adı nedir?",
+  "options": [
+   "Hücre duvarı",
+   "Çekirdek",
+   "Doku",
+   "Sitoplazma"
+  ],
+  "answer": 3,
+  "explanation": "Sitoplazma hücrenin iç kısmını dolduran sıvıdır."
+ },
+ {
+  "id": 105,
+  "code": "FB.5.3",
+  "topic": "Hücre duvarı",
+  "scenario": "Bir bitki hücresi dışta kalın, sert bir yapıya sahip.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Bitki hücresi",
+   "content": "Hücre zarının dışında sert yapı"
+  },
+  "stem": "Bu yapı bitki hücresine ne kazandırır?",
+  "options": [
+   "Şekil ve destek",
+   "Rengini",
+   "Hareket yeteneğini",
+   "Işık üretimini"
+  ],
+  "answer": 0,
+  "explanation": "Hücre duvarı bitki hücrelerine şekil ve koruma sağlar."
+ },
+ {
+  "id": 106,
+  "code": "FB.5.3",
+  "topic": "Kloroplast",
+  "scenario": "Yeşil bitki hücrelerinde yeşil renkli küçük yapılar görülüyor. Bu yapılar besin üretiminde görev alır.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Yeşil yapılar",
+   "content": "Yeşil: klorofil içerir"
+  },
+  "stem": "Bu yapıların adı nedir?",
+  "options": [
+   "Çekirdek",
+   "Kloroplast",
+   "Koful",
+   "Hücre zarı"
+  ],
+  "answer": 1,
+  "explanation": "Kloroplast fotosentezle besin üretir."
+ },
+ {
+  "id": 107,
+  "code": "FB.5.3",
+  "topic": "Koful",
+  "scenario": "Bir bitki hücresinde büyük, boş görünen su dolu bir kesecik var.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Bitki hücresi",
+   "content": "Büyük keseciğin görevi: depolama"
+  },
+  "stem": "Bu yapının temel görevi nedir?",
+  "options": [
+   "Işık üretmek",
+   "Hücreyi yönetmek",
+   "Su ve besin depolamak",
+   "Hücre duvarı oluşturmak"
+  ],
+  "answer": 2,
+  "explanation": "Koful madde depolar."
+ },
+ {
+  "id": 108,
+  "code": "FB.5.3",
+  "topic": "Bitki-hayvan hücresi",
+  "scenario": "Bir öğrenci iki hücre çiziyor. Birinde hücre duvarı ve kloroplast var, diğerinde yok.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Hücre çizimleri",
+   "content": "Hücre A: duvar+kloroplast · Hücre B: yok"
+  },
+  "stem": "Hücre B için hangisi söylenebilir?",
+  "options": [
+   "Bitki hücresidir",
+   "Hücre değildir",
+   "Mantar sporudur",
+   "Hayvan hücresidir"
+  ],
+  "answer": 3,
+  "explanation": "Hücre duvarı ve kloroplast bitki hücresine özgüdür."
+ },
+ {
+  "id": 109,
+  "code": "FB.5.3",
+  "topic": "Ortak yapılar",
+  "scenario": "Bir öğrenci bitki ve hayvan hücresinde ortak olan yapıları arıyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Karşılaştırma",
+   "content": "Bitki: duvar, kloroplast · Hayvan: —"
+  },
+  "stem": "Hangisi her iki hücrede de bulunur?",
+  "options": [
+   "Hücre zarı",
+   "Hücre duvarı",
+   "Kloroplast",
+   "Büyük koful"
+  ],
+  "answer": 0,
+  "explanation": "Hücre zarı tüm hücrelerde vardır."
+ },
+ {
+  "id": 110,
+  "code": "FB.5.3",
+  "topic": "Hücreden organizmaya",
+  "scenario": "Kas hücreleri bir araya gelerek kas dokusunu oluşturur.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Organizasyon basamağı",
+   "content": "Hücre → ?"
+  },
+  "stem": "Hücrelerin bir araya gelmesiyle oluşan yapı hangisidir?",
+  "options": [
+   "Organ",
+   "Doku",
+   "Sistem",
+   "Organizma"
+  ],
+  "answer": 1,
+  "explanation": "Aynı görevi yapan hücreler dokuyu oluşturur."
+ },
+ {
+  "id": 111,
+  "code": "FB.5.3",
+  "topic": "Organ örneği",
+  "scenario": "Kalp, kas dokusu ve diğer dokulardan oluşur ve kanı pompalar.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Kalp",
+   "content": "Doku + doku → ?"
+  },
+  "stem": "Kalp hangi düzeyde bir yapıdır?",
+  "options": [
+   "Hücre",
+   "Doku",
+   "Organ",
+   "Sistem"
+  ],
+  "answer": 2,
+  "explanation": "Farklı dokuların birleşmesiyle organ oluşur."
+ },
+ {
+  "id": 112,
+  "code": "FB.5.3",
+  "topic": "Sistem",
+  "scenario": "Kalp, damarlar ve kan birlikte çalışarak maddeleri vücutta taşır.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Dolaşım",
+   "content": "Organlar birlikte çalışır"
+  },
+  "stem": "Bu yapıların birlikte oluşturduğu düzey hangisidir?",
+  "options": [
+   "Doku",
+   "Hücre",
+   "Organ",
+   "Sistem"
+  ],
+  "answer": 3,
+  "explanation": "Birlikte çalışan organlar sistemleri oluşturur."
+ },
+ {
+  "id": 113,
+  "code": "FB.5.3",
+  "topic": "Organizma",
+  "scenario": "İnsanın tüm sistemlerinin birlikte çalışmasıyla bir canlı oluşur.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Organizma",
+   "content": "Sistemler → ?"
+  },
+  "stem": "Bütün sistemlerin birleşmesiyle oluşan yapı nedir?",
+  "options": [
+   "Organizma",
+   "Doku",
+   "Organ",
+   "Hücre"
+  ],
+  "answer": 0,
+  "explanation": "Sistemler organizmayı oluşturur."
+ },
+ {
+  "id": 114,
+  "code": "FB.5.3",
+  "topic": "Organizasyon sırası",
+  "scenario": "Bir öğrenci organizasyon basamaklarını küçükten büyüğe yazıyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Sıralama",
+   "content": "Hücre … Organizma"
+  },
+  "stem": "Hangisi doğru sıralamadır?",
+  "options": [
+   "Doku – hücre – organ – sistem – organizma",
+   "Hücre – doku – organ – sistem – organizma",
+   "Organ – hücre – doku – sistem – organizma",
+   "Hücre – organ – doku – sistem – organizma"
+  ],
+  "answer": 1,
+  "explanation": "Küçükten büyüğe: hücre, doku, organ, sistem, organizma."
+ },
+ {
+  "id": 115,
+  "code": "FB.5.3",
+  "topic": "İskeletin görevi",
+  "scenario": "Kafatası beyni, kaburgalar akciğerleri ve kalbi korur.",
+  "visual": {
+   "type": "concept-card",
+   "label": "İskelet",
+   "content": "Kafatası: beyin · Kaburga: akciğer-kalp"
+  },
+  "stem": "Bu bilgiler iskeletin hangi görevini gösterir?",
+  "options": [
+   "Sindirim",
+   "Solunum",
+   "Koruma",
+   "Boşaltım"
+  ],
+  "answer": 2,
+  "explanation": "İskelet iç organları korur."
+ },
+ {
+  "id": 116,
+  "code": "FB.5.3",
+  "topic": "Destek",
+  "scenario": "Bir bina çatısını kolonlar taşıdığı gibi vücudumuzu da iskelet taşır.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Benzetme",
+   "content": "Kolon: bina · İskelet: vücut"
+  },
+  "stem": "Bu benzetme iskeletin hangi görevini anlatır?",
+  "options": [
+   "Besin üretmek",
+   "Işığı yansıtmak",
+   "Isı üretmek",
+   "Vücuda destek olmak"
+  ],
+  "answer": 3,
+  "explanation": "İskelet vücudu ayakta tutar."
+ },
+ {
+  "id": 117,
+  "code": "FB.5.3",
+  "topic": "Hareket",
+  "scenario": "Bacağını bükmek için kaslar kemiklere bağlanarak çalışır.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Hareket",
+   "content": "Kas + kemik + eklem"
+  },
+  "stem": "Hareketin oluşması için hangi yapılar birlikte çalışır?",
+  "options": [
+   "Kemik, kas ve eklem",
+   "Kemik ve kıkırdak",
+   "Cilt ve kıl",
+   "Akciğer ve kalp"
+  ],
+  "answer": 0,
+  "explanation": "Hareket sistemi iskelet ve kaslardan oluşur."
+ },
+ {
+  "id": 118,
+  "code": "FB.5.3",
+  "topic": "Eklem",
+  "scenario": "Dirsek ve diz bükülürken kemikler birbirine eklemlerle bağlıdır.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Eklem",
+   "content": "Kemikler arası bağlantı"
+  },
+  "stem": "Eklemlerin görevi nedir?",
+  "options": [
+   "Kan üretmek",
+   "Kemikleri birbirine bağlayıp hareket sağlamak",
+   "Besin depolamak",
+   "Isı üretmek"
+  ],
+  "answer": 1,
+  "explanation": "Eklemler kemikleri birleştirir ve hareketi sağlar."
+ },
+ {
+  "id": 119,
+  "code": "FB.5.3",
+  "topic": "Oynamaz eklem",
+  "scenario": "Kafatası kemikleri birbirine sıkıca bağlıdır ve hareket etmez.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Kafatası",
+   "content": "Birleşmiş kemikler: sabit"
+  },
+  "stem": "Bu tür eklem hangisidir?",
+  "options": [
+   "Oynar eklem",
+   "Yarı oynar eklem",
+   "Oynamaz eklem",
+   "Kas bağı"
+  ],
+  "answer": 2,
+  "explanation": "Kafatasında oynamaz eklem bulunur."
+ },
+ {
+  "id": 120,
+  "code": "FB.5.3",
+  "topic": "Oynar eklem",
+  "scenario": "Omuz ve kalçadaki eklemler geniş hareket olanağı sağlar.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Omuz",
+   "content": "Geniş hareket"
+  },
+  "stem": "Bu eklem türü hangisidir?",
+  "options": [
+   "Oynamaz eklem",
+   "Yarı oynar eklem",
+   "Kıkırdak",
+   "Oynar eklem"
+  ],
+  "answer": 3,
+  "explanation": "Omuz ve kalça oynar eklem örneğidir."
+ },
+ {
+  "id": 121,
+  "code": "FB.5.3",
+  "topic": "Kıkırdak",
+  "scenario": "Kulak kepçesi ve burun ucu esnek bir yapıya sahiptir.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Esnek yapı",
+   "content": "Kulak, burun"
+  },
+  "stem": "Bu yapıyı hangisi oluşturur?",
+  "options": [
+   "Kıkırdak",
+   "Kas",
+   "Deri",
+   "Kemik iliği"
+  ],
+  "answer": 0,
+  "explanation": "Kıkırdak kemiğe göre daha esnektir."
+ },
+ {
+  "id": 122,
+  "code": "FB.5.3",
+  "topic": "Kasların çalışması",
+  "scenario": "Biceps kası kasılınca kol yukarı doğru kalkar.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Kol hareketi",
+   "content": "Kasılma: kol bükülür"
+  },
+  "stem": "Kasların çalışma biçimi nasıldır?",
+  "options": [
+   "Sürekli uzayarak",
+   "Kasılıp gevşeyerek",
+   "Hiç değişmeden",
+   "Yalnızca titreşerek"
+  ],
+  "answer": 1,
+  "explanation": "Kaslar kasılma ve gevşeme ile çalışır."
+ },
+ {
+  "id": 123,
+  "code": "FB.5.3",
+  "topic": "Çift kas çalışması",
+  "scenario": "Kolu bükmek için biceps kasılırken triceps gevşer. Kolu uzatmak için tersi olur.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Kol kasları",
+   "content": "Biceps – Triceps"
+  },
+  "stem": "Bu durum kasların hangi özelliğini gösterir?",
+  "options": [
+   "Aynı anda kasıldıklarını",
+   "Hiç çalışmadıklarını",
+   "Zıt çalışan çiftler hâlinde görev yaptıklarını",
+   "Kemik olduklarını"
+  ],
+  "answer": 2,
+  "explanation": "Kaslar eşli çalışır."
+ },
+ {
+  "id": 124,
+  "code": "FB.5.3",
+  "topic": "Kemik sağlığı",
+  "scenario": "Süt ve süt ürünleri kalsiyum içerir. Düzenli tüketilmesi öneriliyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Beslenme",
+   "content": "Süt, peynir, yoğurt"
+  },
+  "stem": "Bu besinlerin kemik sağlığına katkısı nedir?",
+  "options": [
+   "Kemikleri zayıflatır",
+   "Kasları eritir",
+   "Eklemleri kilitler",
+   "Kemiklerin gelişimini ve sağlamlığını destekler"
+  ],
+  "answer": 3,
+  "explanation": "Kalsiyum kemik gelişimi için önemlidir."
+ },
+ {
+  "id": 125,
+  "code": "FB.5.3",
+  "topic": "Duruş sağlığı",
+  "scenario": "Ağır bir çantayı sürekli tek omuzda taşımak omurga eğriliğine yol açabilir.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Çanta taşıma",
+   "content": "Tek omuz: eğilme riski"
+  },
+  "stem": "Bu durumu önlemek için ne yapılmalıdır?",
+  "options": [
+   "Çantayı iki omuza dengeli taşımak",
+   "Çantayı daha ağır yapmak",
+   "Eğilerek yürümek",
+   "Çantayı hep aynı omuzda taşımak"
+  ],
+  "answer": 0,
+  "explanation": "Dengeli yük omurgayı korur."
+ },
+ {
+  "id": 126,
+  "code": "FB.5.3",
+  "topic": "Spor ve kas",
+  "scenario": "Düzenli yürüyüş yapan öğrencilerin kasları ve kemikleri güçleniyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Spor",
+   "content": "Düzenli hareket"
+  },
+  "stem": "Bu durum neyi gösterir?",
+  "options": [
+   "Sporun zararlı olduğunu",
+   "Düzenli hareketin hareket sistemini güçlendirdiğini",
+   "Kasların hiç değişmediğini",
+   "Kemiklerin küçüldüğünü"
+  ],
+  "answer": 1,
+  "explanation": "Düzenli egzersiz hareket sistemini güçlendirir."
+ },
+ {
+  "id": 127,
+  "code": "FB.5.3",
+  "topic": "Kemik türleri",
+  "scenario": "Uyluk kemiği uzun, el bileğindeki kemikler kısa ve kürek kemiği yassıdır.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Kemik şekilleri",
+   "content": "Uzun · Kısa · Yassı"
+  },
+  "stem": "Kemikler şekillerine göre nasıl sınıflandırılır?",
+  "options": [
+   "Büyük, orta ve küçük kemikler",
+   "Sert ve yumuşak kemikler",
+   "Uzun, kısa ve yassı kemikler",
+   "Kas ve kemikler"
+  ],
+  "answer": 2,
+  "explanation": "Kemikler şekillerine göre uzun, kısa ve yassı olarak gruplandırılır."
+ },
+ {
+  "id": 128,
+  "code": "FB.5.3",
+  "topic": "Model değerlendirme",
+  "scenario": "Bir öğrenci hücre modelini kil ile yapıyor. Çekirdeği küçük bir boncukla, sitoplazmayı jelle gösteriyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Hücre maketi",
+   "content": "Kil: zar · Jel: sitoplazma · Boncuk: çekirdek"
+  },
+  "stem": "Bu modelin güçlü yanı nedir?",
+  "options": [
+   "Gerçek ölçüleri birebir göstermesi",
+   "Hücrenin canlı olduğunu kanıtlaması",
+   "Hücre bölünmesini göstermesi",
+   "Hücrenin ana kısımlarının konumunu göstermesi"
+  ],
+  "answer": 3,
+  "explanation": "Model hücre kısımlarını ve yerlerini temsil eder."
+ },
+ {
+  "id": 129,
+  "code": "FB.5.3",
+  "topic": "Doku örneği",
+  "scenario": "Kemik hücreleri bir araya gelerek kemik dokusunu oluşturuyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Kemik dokusu",
+   "content": "Aynı hücreler → doku"
+  },
+  "stem": "Kemik dokusunun görevi nedir?",
+  "options": [
+   "Desteklemek ve korumak",
+   "Besin üretmek",
+   "Hücre duvarı oluşturmak",
+   "Işığı yansıtmak"
+  ],
+  "answer": 0,
+  "explanation": "Kemik dokusu vücuda destek olur."
+ },
+ {
+  "id": 130,
+  "code": "FB.5.3",
+  "topic": "Hücrenin görevi",
+  "scenario": "Canlılarda büyüme ve onarım hücrelerin çoğalmasıyla olur.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Yara iyileşmesi",
+   "content": "Yeni hücreler oluşur"
+  },
+  "stem": "Bu durumun nedeni nedir?",
+  "options": [
+   "Kemiklerin erimesi",
+   "Hücrelerin çoğalarak yenilenmesi",
+   "Kasların küçülmesi",
+   "Çekirdeğin kaybolması"
+  ],
+  "answer": 1,
+  "explanation": "Hücreler çoğalarak yaraları onarır."
+ },
+ {
+  "id": 131,
+  "code": "FB.5.3",
+  "topic": "Hücre ifadeleri",
+  "scenario": "Hücreyle ilgili üç ifade veriliyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "İfadeler",
+   "content": "I-II-III"
+  },
+  "stem": "I. Hücre canlıların yapı birimidir.\nII. Çekirdek hücreyi yönetir.\nIII. Tüm hücrelerde hücre duvarı vardır.\nHangileri doğrudur?",
+  "options": [
+   "Yalnız I",
+   "I ve II",
+   "II ve III",
+   "I, II ve III"
+  ],
+  "answer": 1,
+  "explanation": "Hücre duvarı yalnızca bitki hücrelerinde bulunur."
+ },
+ {
+  "id": 132,
+  "code": "FB.5.3",
+  "topic": "Bitki hücresi",
+  "scenario": "Bitki hücresiyle ilgili üç ifade veriliyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "İfadeler",
+   "content": "I-II-III"
+  },
+  "stem": "I. Hücre zarı bulunmaz.\nII. Kloroplast içerir.\nIII. Hücre duvarı bulunur.\nHangileri doğrudur?",
+  "options": [
+   "Yalnız I",
+   "I ve II",
+   "II ve III",
+   "I, II ve III"
+  ],
+  "answer": 2,
+  "explanation": "Bitki hücresinde hücre zarı da bulunur; I yanlıştır."
+ },
+ {
+  "id": 133,
+  "code": "FB.5.3",
+  "topic": "Hayvan hücresi",
+  "scenario": "Hayvan hücresiyle ilgili üç ifade veriliyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "İfadeler",
+   "content": "I-II-III"
+  },
+  "stem": "I. Hücre duvarı vardır.\nII. Hücre zarı vardır.\nIII. Kloroplast bulunmaz.\nHangileri doğrudur?",
+  "options": [
+   "Yalnız I",
+   "I ve II",
+   "II ve III",
+   "I, II ve III"
+  ],
+  "answer": 2,
+  "explanation": "Hayvan hücresinde hücre duvarı yoktur; I yanlıştır."
+ },
+ {
+  "id": 134,
+  "code": "FB.5.3",
+  "topic": "Organizasyon",
+  "scenario": "Organizasyon basamaklarıyla ilgili üç ifade veriliyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "İfadeler",
+   "content": "I-II-III"
+  },
+  "stem": "I. Hücreler dokuyu oluşturur.\nII. Dokular organı oluşturur.\nIII. Sistemler dokuyu oluşturur.\nHangileri doğrudur?",
+  "options": [
+   "Yalnız I",
+   "I ve II",
+   "II ve III",
+   "I, II ve III"
+  ],
+  "answer": 1,
+  "explanation": "Dokular sistemleri değil, organları oluşturur; III yanlıştır."
+ },
+ {
+  "id": 135,
+  "code": "FB.5.3",
+  "topic": "İskelet ifadeleri",
+  "scenario": "İskeletle ilgili üç ifade veriliyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "İfadeler",
+   "content": "I-II-III"
+  },
+  "stem": "I. İç organları korur.\nII. Vücuda şekil verir.\nIII. Kasla birlikte hareketi sağlar.\nHangileri doğrudur?",
+  "options": [
+   "Yalnız I",
+   "I ve II",
+   "II ve III",
+   "I, II ve III"
+  ],
+  "answer": 3,
+  "explanation": "Üç ifade de doğrudur."
+ },
+ {
+  "id": 136,
+  "code": "FB.5.3",
+  "topic": "Kas ifadeleri",
+  "scenario": "Kaslarla ilgili üç ifade veriliyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "İfadeler",
+   "content": "I-II-III"
+  },
+  "stem": "I. Kaslar iskeletin parçasıdır.\nII. Kaslar kasılıp gevşer.\nIII. Kaslar kemikleri hareket ettirir.\nHangileri doğrudur?",
+  "options": [
+   "Yalnız I",
+   "I ve II",
+   "II ve III",
+   "I, II ve III"
+  ],
+  "answer": 2,
+  "explanation": "Kaslar iskeletin parçası değildir; I yanlıştır."
+ },
+ {
+  "id": 137,
+  "code": "FB.5.3",
+  "topic": "Eklem ifadeleri",
+  "scenario": "Eklemlerle ilgili üç ifade veriliyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "İfadeler",
+   "content": "I-II-III"
+  },
+  "stem": "I. Oynar eklemde hareket yoktur.\nII. Eklemler kemikleri birbirine bağlar.\nIII. Oynamaz eklem kafatasında bulunur.\nHangileri doğrudur?",
+  "options": [
+   "Yalnız I",
+   "I ve II",
+   "II ve III",
+   "I, II ve III"
+  ],
+  "answer": 2,
+  "explanation": "Oynar eklemde hareket vardır; I yanlıştır."
+ },
+ {
+  "id": 138,
+  "code": "FB.5.3",
+  "topic": "Sağlık ifadeleri",
+  "scenario": "Hareket sistemi sağlığıyla ilgili üç ifade veriliyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "İfadeler",
+   "content": "I-II-III"
+  },
+  "stem": "I. Hareketsiz kalmak kasları güçlendirir.\nII. Dengeli beslenmek kemik gelişimine katkı sağlar.\nIII. Doğru oturmak omurga sağlığını korur.\nHangileri doğrudur?",
+  "options": [
+   "Yalnız I",
+   "I ve II",
+   "II ve III",
+   "I, II ve III"
+  ],
+  "answer": 2,
+  "explanation": "Hareketsizlik kasları zayıflatır."
+ },
+ {
+  "id": 139,
+  "code": "FB.5.3",
+  "topic": "Çekirdek ifadeleri",
+  "scenario": "Çekirdekle ilgili üç ifade veriliyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "İfadeler",
+   "content": "I-II-III"
+  },
+  "stem": "I. Hücrenin yönetim merkezidir.\nII. Hücre zarının dışında yer alır.\nIII. Hücrenin içinde bulunur.\nHangileri doğrudur?",
+  "options": [
+   "Yalnız I",
+   "Yalnız III",
+   "I ve III",
+   "I, II ve III"
+  ],
+  "answer": 2,
+  "explanation": "Çekirdek hücre zarının içindedir; II yanlıştır."
+ },
+ {
+  "id": 140,
+  "code": "FB.5.3",
+  "topic": "Kloroplast ifadeleri",
+  "scenario": "Kloroplastla ilgili üç ifade veriliyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "İfadeler",
+   "content": "I-II-III"
+  },
+  "stem": "I. Yeşil renklidir.\nII. Besin üretimine katkı sağlar.\nIII. Hayvan hücresinde bulunur.\nHangileri doğrudur?",
+  "options": [
+   "Yalnız I",
+   "I ve II",
+   "II ve III",
+   "I, II ve III"
+  ],
+  "answer": 1,
+  "explanation": "Hayvan hücresinde kloroplast yoktur."
+ }
+]

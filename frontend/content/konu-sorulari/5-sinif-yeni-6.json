@@ -1,0 +1,802 @@
+[
+ {
+  "id": 101,
+  "code": "FB.5.6",
+  "topic": "Basit devre",
+  "scenario": "Bir öğrenci pil, ampul, anahtar ve kablolarla bir devre kuruyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Devre",
+   "content": "Pil – anahtar – ampul – kablo"
+  },
+  "stem": "Ampulün yanması için devrenin nasıl olması gerekir?",
+  "options": [
+   "Kapalı ve tam olması",
+   "Açık olması",
+   "Kopuk olması",
+   "Anahtarsız olması"
+  ],
+  "answer": 0,
+  "explanation": "Ampulün yanması için akımın dolaşabileceği kapalı bir devre gerekir."
+ },
+ {
+  "id": 102,
+  "code": "FB.5.6",
+  "topic": "Devre elemanları",
+  "scenario": "Basit bir devrede pil, ampul, anahtar ve bağlantı kabloları kullanılır.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Eleman listesi",
+   "content": "Pil, ampul, anahtar, kablo"
+  },
+  "stem": "Pilin devredeki görevi nedir?",
+  "options": [
+   "Işık yansıtmak",
+   "Elektrik enerjisi sağlamak",
+   "Devreyi kesmek",
+   "Akımı yok etmek"
+  ],
+  "answer": 1,
+  "explanation": "Pil devreye enerji verir."
+ },
+ {
+  "id": 103,
+  "code": "FB.5.6",
+  "topic": "Ampulün görevi",
+  "scenario": "Devrede ampul ışık veriyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Ampul",
+   "content": "Elektrik → ışık"
+  },
+  "stem": "Ampulün devredeki görevi nedir?",
+  "options": [
+   "Elektrik üretmek",
+   "Devreyi açmak",
+   "Elektrik enerjisini ışığa dönüştürmek",
+   "Enerji depolamak"
+  ],
+  "answer": 2,
+  "explanation": "Ampul elektrik enerjisini ışığa çevirir."
+ },
+ {
+  "id": 104,
+  "code": "FB.5.6",
+  "topic": "Anahtarın görevi",
+  "scenario": "Bir devrede anahtar açıkken ampul yanmıyor, kapatılınca yanıyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Anahtar",
+   "content": "Açık: yanmaz · Kapalı: yanar"
+  },
+  "stem": "Anahtarın görevi nedir?",
+  "options": [
+   "Enerji üretmek",
+   "Işık vermek",
+   "Pili şarj etmek",
+   "Devreyi açıp kapamak"
+  ],
+  "answer": 3,
+  "explanation": "Anahtar devreyi açar ve kapatır."
+ },
+ {
+  "id": 105,
+  "code": "FB.5.6",
+  "topic": "Açık anahtar",
+  "scenario": "Anahtar açık konumdayken devre kesiktir.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Devre durumu",
+   "content": "Anahtar açık"
+  },
+  "stem": "Bu durumda ampul neden yanmaz?",
+  "options": [
+   "Devre tamamlanmadığı için akım geçmez",
+   "Pil bittiği için",
+   "Kablo olmadığı için",
+   "Ampul çok ısındığı için"
+  ],
+  "answer": 0,
+  "explanation": "Açık devrede akım dolaşamaz."
+ },
+ {
+  "id": 106,
+  "code": "FB.5.6",
+  "topic": "Pil kutupları",
+  "scenario": "Pilin bir ucu artı (+), diğer ucu eksi (–) ile işaretlidir.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Pil",
+   "content": "+ ve – uç"
+  },
+  "stem": "Pilin iki ucuna ne ad verilir?",
+  "options": [
+   "Anahtar",
+   "Kutup",
+   "Direnç",
+   "Gövde"
+  ],
+  "answer": 1,
+  "explanation": "Pilin uçlarına kutup denir."
+ },
+ {
+  "id": 107,
+  "code": "FB.5.6",
+  "topic": "Pil sayısı",
+  "scenario": "Bir devreye ikinci pil seri eklenince ampul daha parlak yanıyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Parlaklık",
+   "content": "1 pil: sönük · 2 pil: parlak"
+  },
+  "stem": "Bu durum neyi gösterir?",
+  "options": [
+   "Pil sayısı arttıkça parlaklık azalır",
+   "Pil sayısı etkisizdir",
+   "Pil sayısı arttıkça ampul parlaklığı artar",
+   "Ampul söner"
+  ],
+  "answer": 2,
+  "explanation": "Daha fazla pil ampule daha fazla enerji sağlar."
+ },
+ {
+  "id": 108,
+  "code": "FB.5.6",
+  "topic": "Ampul sayısı",
+  "scenario": "Aynı pille bir ampul yerine iki ampul seri bağlanınca ampuller daha sönük yanıyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Seri ampul",
+   "content": "1 ampul: parlak · 2 ampul: sönük"
+  },
+  "stem": "Bu gözlemden ne çıkarılır?",
+  "options": [
+   "Ampul sayısı parlaklığı artırır",
+   "Parlaklık hiç değişmez",
+   "Ampuller yanmaz",
+   "Ampul sayısı arttıkça parlaklık azalabilir"
+  ],
+  "answer": 3,
+  "explanation": "Aynı enerji daha fazla ampule paylaşılır."
+ },
+ {
+  "id": 109,
+  "code": "FB.5.6",
+  "topic": "Devre şeması",
+  "scenario": "Bir öğrenci devreyi çizmek için semboller kullanıyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Şema",
+   "content": "Pil · Anahtar · Ampul sembolleri"
+  },
+  "stem": "Devre şemasında sembol kullanmanın amacı nedir?",
+  "options": [
+   "Devreyi kolay ve ortak biçimde göstermek",
+   "Devreyi gizlemek",
+   "Ampulü parlak yapmak",
+   "Pilin ömrünü artırmak"
+  ],
+  "answer": 0,
+  "explanation": "Semboller devreyi sade biçimde ifade eder."
+ },
+ {
+  "id": 110,
+  "code": "FB.5.6",
+  "topic": "Şemada anahtar",
+  "scenario": "Devre şemasında anahtar açık gösterilmiştir.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Şema yorumu",
+   "content": "Pil – açık anahtar – ampul"
+  },
+  "stem": "Bu devrede ampul yanar mı?",
+  "options": [
+   "Yanar, çünkü pil vardır",
+   "Yanmaz, çünkü devre açıktır",
+   "Yanar, çünkü ampul vardır",
+   "Yanmaz, çünkü ampul yoktur"
+  ],
+  "answer": 1,
+  "explanation": "Açık anahtar devreyi keser."
+ },
+ {
+  "id": 111,
+  "code": "FB.5.6",
+  "topic": "İletken madde",
+  "scenario": "Bir öğrenci devreye farklı cisimler bağlıyor. Metal çivi bağlanınca ampul yanıyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Test",
+   "content": "Metal çivi: yanar"
+  },
+  "stem": "Metal çivi hakkında ne söylenir?",
+  "options": [
+   "Yalıtkandır",
+   "Işık kaynağıdır",
+   "Elektriği ileten iletkendir",
+   "Pildir"
+  ],
+  "answer": 2,
+  "explanation": "Metaller iletkendir."
+ },
+ {
+  "id": 112,
+  "code": "FB.5.6",
+  "topic": "Yalıtkan madde",
+  "scenario": "Plastik çubuk devreye bağlanınca ampul yanmıyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Test",
+   "content": "Plastik: yanmaz"
+  },
+  "stem": "Plastik çubuk için hangisi doğrudur?",
+  "options": [
+   "İletkendir",
+   "Pildir",
+   "Anahtardır",
+   "Yalıtkandır"
+  ],
+  "answer": 3,
+  "explanation": "Plastik elektriği iletmez."
+ },
+ {
+  "id": 113,
+  "code": "FB.5.6",
+  "topic": "Kablo kaplaması",
+  "scenario": "Elektrik kablolarının dışı plastikle kaplıdır.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Kablo",
+   "content": "İç: bakır · Dış: plastik"
+  },
+  "stem": "Dış kaplamanın görevi nedir?",
+  "options": [
+   "Elektrik çarpmasını önlemek",
+   "Akımı artırmak",
+   "Kabloyu parlak yapmak",
+   "Pil üretmek"
+  ],
+  "answer": 0,
+  "explanation": "Plastik yalıtkan olduğundan güvenlik sağlar."
+ },
+ {
+  "id": 114,
+  "code": "FB.5.6",
+  "topic": "İletken kablo",
+  "scenario": "Kablonun iç kısmı bakırdır.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Kablo",
+   "content": "Bakır tel"
+  },
+  "stem": "Bakırın seçilme nedeni nedir?",
+  "options": [
+   "Elektriği yalıtması",
+   "Elektriği iyi iletmesi",
+   "Ağır olması",
+   "Işık yapması"
+  ],
+  "answer": 1,
+  "explanation": "Bakır iyi bir iletkendir."
+ },
+ {
+  "id": 115,
+  "code": "FB.5.6",
+  "topic": "Devre arızası",
+  "scenario": "Devrede ampul yanmıyor. Bir kablonun ucu çıkmış.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Arıza",
+   "content": "Kablo ucu bağlantısız"
+  },
+  "stem": "Ampulün yanmaması neden olmuştur?",
+  "options": [
+   "Pilin fazla olması",
+   "Anahtarın kapalı olması",
+   "Devrenin kopuk olması",
+   "Ampulün parlak olması"
+  ],
+  "answer": 2,
+  "explanation": "Kopuk devrede akım geçmez."
+ },
+ {
+  "id": 116,
+  "code": "FB.5.6",
+  "topic": "Arıza bulma",
+  "scenario": "Ampul yanmayan devrede önce hangi kontrol yapılır?",
+  "visual": {
+   "type": "concept-card",
+   "label": "Kontrol sırası",
+   "content": "Bağlantı · Pil · Ampul"
+  },
+  "stem": "İlk kontrol hangisi olmalıdır?",
+  "options": [
+   "Odanın rengi",
+   "Pil kutusunun rengi",
+   "Ampulün markası",
+   "Bağlantı uçlarının sağlam olması"
+  ],
+  "answer": 3,
+  "explanation": "Gevşek bağlantı sık görülen arızadır."
+ },
+ {
+  "id": 117,
+  "code": "FB.5.6",
+  "topic": "Seri devrede kopukluk",
+  "scenario": "Seri bağlı iki ampulden biri çıkarılırsa diğeri de sönüyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Seri devre",
+   "content": "Ampul çıkarıldı → devre açıldı"
+  },
+  "stem": "Neden?",
+  "options": [
+   "Devre kesildiği için",
+   "Pil bittiği için",
+   "Kablo uzadığı için",
+   "Işık azaldığı için"
+  ],
+  "answer": 0,
+  "explanation": "Seri devrede tek yol vardır."
+ },
+ {
+  "id": 118,
+  "code": "FB.5.6",
+  "topic": "Pil bitmesi",
+  "scenario": "Devre tam olmasına rağmen ampul çok sönük yanıyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Durum",
+   "content": "Bağlantı tam, ışık zayıf"
+  },
+  "stem": "Olası neden hangisidir?",
+  "options": [
+   "Anahtarın kapalı olması",
+   "Pilin enerjisinin azalmış olması",
+   "Kablonun plastik olması",
+   "Ampulün büyük olması"
+  ],
+  "answer": 1,
+  "explanation": "Zayıf pil sönük ışık verir."
+ },
+ {
+  "id": 119,
+  "code": "FB.5.6",
+  "topic": "Elektrik güvenliği",
+  "scenario": "Islak elle prize dokunmak tehlikelidir.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Uyarı",
+   "content": "Su + elektrik = tehlike"
+  },
+  "stem": "Neden tehlikelidir?",
+  "options": [
+   "Su elektriği yalıtır",
+   "Priz ıslanmaz",
+   "Su elektriği ileterek çarpılma riski oluşturur",
+   "Elektrik görünmez"
+  ],
+  "answer": 2,
+  "explanation": "Su iletken olduğundan çarpılma riski artar."
+ },
+ {
+  "id": 120,
+  "code": "FB.5.6",
+  "topic": "Priz güvenliği",
+  "scenario": "Küçük çocukların prizlere cisim sokması tehlikelidir.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Priz",
+   "content": "Koruyucu kapak"
+  },
+  "stem": "Prize koruyucu kapak takmanın amacı nedir?",
+  "options": [
+   "Elektriği artırmak",
+   "Işığı yaymak",
+   "Enerjiyi depolamak",
+   "Kazaları önlemek"
+  ],
+  "answer": 3,
+  "explanation": "Kapak çocukları korur."
+ },
+ {
+  "id": 121,
+  "code": "FB.5.6",
+  "topic": "Kontrollü deney",
+  "scenario": "Pil sayısının parlaklığa etkisi inceleniyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Deney",
+   "content": "Değişen: pil sayısı"
+  },
+  "stem": "Sabit tutulması gereken değişken hangisidir?",
+  "options": [
+   "Ampulün türü",
+   "Pil sayısı",
+   "Parlaklık",
+   "Işık miktarı sonucu"
+  ],
+  "answer": 0,
+  "explanation": "Adil deneyde ampul aynı olmalıdır."
+ },
+ {
+  "id": 122,
+  "code": "FB.5.6",
+  "topic": "Bağımlı değişken",
+  "scenario": "Aynı deneyde ampulün parlaklığı gözleniyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Deney",
+   "content": "Gözlenen: parlaklık"
+  },
+  "stem": "Parlaklık hangi değişkendir?",
+  "options": [
+   "Bağımsız değişken",
+   "Bağımlı değişken",
+   "Sabit değişken",
+   "Kontrol grubu"
+  ],
+  "answer": 1,
+  "explanation": "Sonuç olarak gözlenen değişken bağımlıdır."
+ },
+ {
+  "id": 123,
+  "code": "FB.5.6",
+  "topic": "İletken tablosu",
+  "scenario": "Bir tabloda cisimlerin ampulü yakıp yakmadığı kaydediliyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Veri tablosu",
+   "content": "Bakır tel: yanar · Cam: yanmaz · Çelik: yanar"
+  },
+  "stem": "Hangileri iletkendir?",
+  "options": [
+   "Yalnız cam",
+   "Cam ve bakır",
+   "Bakır tel ve çelik",
+   "Cam ve çelik"
+  ],
+  "answer": 2,
+  "explanation": "Ampulü yaktıkları için iletkendir."
+ },
+ {
+  "id": 124,
+  "code": "FB.5.6",
+  "topic": "Yalıtkan örnek",
+  "scenario": "Elektrikçi çalışırken kauçuk eldiven giyiyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Eldiven",
+   "content": "Kauçuk"
+  },
+  "stem": "Kauçuk eldiven neden giyilir?",
+  "options": [
+   "Kauçuk iletken olduğu için",
+   "Eldiven süs olduğu için",
+   "Eldiven ışığı yansıttığı için",
+   "Kauçuk yalıtkan olduğu için akımın vücuda geçmesini önler"
+  ],
+  "answer": 3,
+  "explanation": "Yalıtkan malzeme koruma sağlar."
+ },
+ {
+  "id": 125,
+  "code": "FB.5.6",
+  "topic": "Evde enerji",
+  "scenario": "Kullanılmayan cihazların fişten çekilmesi öneriliyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Tasarruf",
+   "content": "Fişi çek"
+  },
+  "stem": "Bunun nedeni nedir?",
+  "options": [
+   "Enerji tasarrufu ve güvenlik",
+   "Cihazları hızlandırmak",
+   "Işığı artırmak",
+   "Pil üretmek"
+  ],
+  "answer": 0,
+  "explanation": "Gereksiz tüketimi önler."
+ },
+ {
+  "id": 126,
+  "code": "FB.5.6",
+  "topic": "Pil ömrü",
+  "scenario": "Uzun süre açık kalan fener pili bitiyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Fener",
+   "content": "Sürekli açık: pil biter"
+  },
+  "stem": "Pilin ömrünü uzatmak için ne yapılmalıdır?",
+  "options": [
+   "Sürekli açık bırakmak",
+   "Kullanılmadığında kapatmak",
+   "Pili ısıtmak",
+   "Ampulü büyütmek"
+  ],
+  "answer": 1,
+  "explanation": "Gereksiz kullanımdan kaçınılmalıdır."
+ },
+ {
+  "id": 127,
+  "code": "FB.5.6",
+  "topic": "Sembol okuma",
+  "scenario": "Bir devre şemasında yan yana bir uzun, bir kısa çizgi bulunuyor. Uzun çizgi artı, kısa çizgi eksi kutbu gösteriyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Şema sembolü",
+   "content": "Uzun çizgi (+) · Kısa çizgi (–)"
+  },
+  "stem": "Bu sembol hangi devre elemanını gösterir?",
+  "options": [
+   "Ampulü",
+   "Anahtarı",
+   "Pili",
+   "Kabloyu"
+  ],
+  "answer": 2,
+  "explanation": "Uzun ve kısa çizgi çifti pil sembolüdür."
+ },
+ {
+  "id": 128,
+  "code": "FB.5.6",
+  "topic": "Parlaklığı artırma",
+  "scenario": "Bir öğrenci ampulünü daha parlak yakmak istiyor. Elinde bir pil daha var.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Seçenekler",
+   "content": "Pil ekle · Ampul ekle · Anahtarı aç"
+  },
+  "stem": "Ampulün parlaklığını artırmak için ne yapılmalıdır?",
+  "options": [
+   "Devreye ikinci bir ampul eklemek",
+   "Anahtarı açık bırakmak",
+   "Kabloyu uzatmak",
+   "Devreye seri ikinci bir pil eklemek"
+  ],
+  "answer": 3,
+  "explanation": "Pil sayısı arttıkça ampul daha parlak yanar."
+ },
+ {
+  "id": 129,
+  "code": "FB.5.6",
+  "topic": "Devre ifadeleri",
+  "scenario": "Devreyle ilgili üç ifade veriliyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "İfadeler",
+   "content": "I-II-III"
+  },
+  "stem": "I. Kapalı devrede akım geçer.\nII. Pil enerji sağlar.\nIII. Açık devrede ampul yanar.\nHangileri doğrudur?",
+  "options": [
+   "Yalnız I",
+   "I ve II",
+   "II ve III",
+   "I, II ve III"
+  ],
+  "answer": 1,
+  "explanation": "Açık devrede ampul yanmaz."
+ },
+ {
+  "id": 130,
+  "code": "FB.5.6",
+  "topic": "İletken ifadeleri",
+  "scenario": "İletkenlerle ilgili üç ifade veriliyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "İfadeler",
+   "content": "I-II-III"
+  },
+  "stem": "I. Plastik iletkendir.\nII. Bakır iyi bir iletkendir.\nIII. Metaller iletkendir.\nHangileri doğrudur?",
+  "options": [
+   "Yalnız I",
+   "I ve II",
+   "II ve III",
+   "I, II ve III"
+  ],
+  "answer": 2,
+  "explanation": "Plastik yalıtkandır."
+ },
+ {
+  "id": 131,
+  "code": "FB.5.6",
+  "topic": "Yalıtkan ifadeleri",
+  "scenario": "Yalıtkanlarla ilgili üç ifade veriliyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "İfadeler",
+   "content": "I-II-III"
+  },
+  "stem": "I. Kauçuk yalıtkandır.\nII. Cam yalıtkandır.\nIII. Çelik yalıtkandır.\nHangileri doğrudur?",
+  "options": [
+   "Yalnız I",
+   "I ve II",
+   "II ve III",
+   "I, II ve III"
+  ],
+  "answer": 1,
+  "explanation": "Çelik iletkendir."
+ },
+ {
+  "id": 132,
+  "code": "FB.5.6",
+  "topic": "Parlaklık ifadeleri",
+  "scenario": "Ampul parlaklığıyla ilgili üç ifade veriliyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "İfadeler",
+   "content": "I-II-III"
+  },
+  "stem": "I. Parlaklık devreye bağlı değildir.\nII. Seri ampul sayısı arttıkça parlaklık azalabilir.\nIII. Pil sayısı arttıkça parlaklık artabilir.\nHangileri doğrudur?",
+  "options": [
+   "Yalnız I",
+   "I ve II",
+   "II ve III",
+   "I, II ve III"
+  ],
+  "answer": 2,
+  "explanation": "Parlaklık devre düzenine bağlıdır."
+ },
+ {
+  "id": 133,
+  "code": "FB.5.6",
+  "topic": "Güvenlik ifadeleri",
+  "scenario": "Elektrik güvenliğiyle ilgili üç ifade veriliyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "İfadeler",
+   "content": "I-II-III"
+  },
+  "stem": "I. Islak elle prize dokunulmaz.\nII. Hasarlı kablo kullanılmaz.\nIII. Prize metal cisim sokulur.\nHangileri doğrudur?",
+  "options": [
+   "Yalnız I",
+   "I ve II",
+   "II ve III",
+   "I, II ve III"
+  ],
+  "answer": 1,
+  "explanation": "Prize cisim sokmak tehlikelidir."
+ },
+ {
+  "id": 134,
+  "code": "FB.5.6",
+  "topic": "Anahtar ifadeleri",
+  "scenario": "Anahtarla ilgili üç ifade veriliyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "İfadeler",
+   "content": "I-II-III"
+  },
+  "stem": "I. Kapalıyken akım geçmez.\nII. Açıkken akım geçmez.\nIII. Devreyi açıp kapar.\nHangileri doğrudur?",
+  "options": [
+   "Yalnız I",
+   "I ve II",
+   "II ve III",
+   "I, II ve III"
+  ],
+  "answer": 2,
+  "explanation": "Kapalıyken akım geçer."
+ },
+ {
+  "id": 135,
+  "code": "FB.5.6",
+  "topic": "Pil ifadeleri",
+  "scenario": "Pille ilgili üç ifade veriliyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "İfadeler",
+   "content": "I-II-III"
+  },
+  "stem": "I. Pilin iki kutbu vardır.\nII. Pil enerji kaynağıdır.\nIII. Pil bittikten sonra çöpe atılır.\nHangileri doğrudur?",
+  "options": [
+   "Yalnız I",
+   "I ve II",
+   "II ve III",
+   "I, II ve III"
+  ],
+  "answer": 1,
+  "explanation": "Atık piller özel toplama kutularına atılmalıdır."
+ },
+ {
+  "id": 136,
+  "code": "FB.5.6",
+  "topic": "Arıza ifadeleri",
+  "scenario": "Devre arızalarıyla ilgili üç ifade veriliyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "İfadeler",
+   "content": "I-II-III"
+  },
+  "stem": "I. Arıza yalnızca ampulde olur.\nII. Gevşek bağlantı ampulü söndürebilir.\nIII. Kopuk kablo devreyi açar.\nHangileri doğrudur?",
+  "options": [
+   "Yalnız I",
+   "I ve II",
+   "II ve III",
+   "I, II ve III"
+  ],
+  "answer": 2,
+  "explanation": "Arıza farklı elemanlarda olabilir."
+ },
+ {
+  "id": 137,
+  "code": "FB.5.6",
+  "topic": "Şema ifadeleri",
+  "scenario": "Devre şemasıyla ilgili üç ifade veriliyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "İfadeler",
+   "content": "I-II-III"
+  },
+  "stem": "I. Semboller kullanılır.\nII. Devreyi sadeleştirir.\nIII. Gerçek ölçüleri gösterir.\nHangileri doğrudur?",
+  "options": [
+   "Yalnız I",
+   "I ve II",
+   "II ve III",
+   "I, II ve III"
+  ],
+  "answer": 1,
+  "explanation": "Şema gerçek ölçüyü göstermez."
+ },
+ {
+  "id": 138,
+  "code": "FB.5.6",
+  "topic": "Enerji dönüşümü",
+  "scenario": "Ampul ve pille ilgili üç ifade veriliyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "İfadeler",
+   "content": "I-II-III"
+  },
+  "stem": "I. Ampul enerji üretir.\nII. Ampulde elektrik enerjisi ışığa dönüşür.\nIII. Pilde kimyasal enerji vardır.\nHangileri doğrudur?",
+  "options": [
+   "Yalnız I",
+   "I ve II",
+   "II ve III",
+   "I, II ve III"
+  ],
+  "answer": 2,
+  "explanation": "Ampul enerji üretmez, dönüştürür."
+ },
+ {
+  "id": 139,
+  "code": "FB.5.6",
+  "topic": "Kontrol deneyi",
+  "scenario": "Üç cisim devreye bağlanarak iletkenlik test ediliyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Test",
+   "content": "Tel, tahta, bakır"
+  },
+  "stem": "Testin amacı nedir?",
+  "options": [
+   "Hangi maddelerin iletken olduğunu belirlemek",
+   "Pilin gücünü artırmak",
+   "Kabloyu kısaltmak",
+   "Işığı yansıtmak"
+  ],
+  "answer": 0,
+  "explanation": "İletkenlik testi ampulün yanmasına bakılarak yapılır."
+ },
+ {
+  "id": 140,
+  "code": "FB.5.6",
+  "topic": "Basit devre sırası",
+  "scenario": "Bir devrede elemanlar bir halka oluşturacak şekilde bağlanır.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Devre halkası",
+   "content": "Pil → anahtar → ampul → pil"
+  },
+  "stem": "Bu düzenin adı nedir?",
+  "options": [
+   "Açık devre",
+   "Kısa devre",
+   "Kopuk devre",
+   "Kapalı devre"
+  ],
+  "answer": 3,
+  "explanation": "Halkayı tamamlayan devre kapalı devredir."
+ }
+]

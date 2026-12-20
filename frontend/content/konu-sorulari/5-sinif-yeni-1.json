@@ -1,0 +1,802 @@
+[
+ {
+  "id": 101,
+  "code": "FB.5.1",
+  "topic": "Güneş’in büyüklüğü",
+  "scenario": "Bir öğretmen Güneş’i futbol topu, Dünya’yı ise aynı ölçekte bir bezelye tanesi ile gösteren bir model hazırlıyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Ölçekli model",
+   "content": "Güneş: futbol topu · Dünya: bezelye tanesi"
+  },
+  "stem": "Bu model neyi göstermeye çalışmaktadır?",
+  "options": [
+   "Güneş’in Dünya’dan çok daha büyük olduğunu",
+   "Dünya’nın Güneş’ten büyük olduğunu",
+   "İkisinin eşit büyüklükte olduğunu",
+   "Güneş’in Ay’dan küçük olduğunu"
+  ],
+  "answer": 0,
+  "explanation": "Model, Güneş’in Dünya’dan çok daha büyük olduğunu gösterir."
+ },
+ {
+  "id": 102,
+  "code": "FB.5.1",
+  "topic": "Işık kaynağı",
+  "scenario": "Ayşe gece gökyüzünde Ay ve yıldızları izliyor. Ay’ın parladığını ama bir ışık kaynağı olmadığını öğreniyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Işık kaynağı mı?",
+   "content": "Güneş: kendi ışığını üretir · Ay: ışığı yansıtır"
+  },
+  "stem": "Güneş’i Ay’dan ayıran özellik hangisidir?",
+  "options": [
+   "Dünya etrafında dolanması",
+   "Kendi ışığını üretmesi",
+   "Yüzeyinde kraterler bulunması",
+   "Küre biçiminde olması"
+  ],
+  "answer": 1,
+  "explanation": "Güneş bir yıldızdır, kendi ışığını üretir. Ay yalnızca Güneş ışığını yansıtır."
+ },
+ {
+  "id": 103,
+  "code": "FB.5.1",
+  "topic": "Ay’ın yüzeyi",
+  "scenario": "Bir teleskop gözleminde Ay’ın yüzeyinde çukurlar, dağlar ve düz bölgeler görülüyor. Ay’da su ve hava yoktur.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Ay yüzeyi gözlemi",
+   "content": "Çukurlar · Dağlar · Düz bölgeler"
+  },
+  "stem": "Ay’ın yüzeyinde görülen çukurlara ne ad verilir?",
+  "options": [
+   "Vadi",
+   "Gölet",
+   "Krater",
+   "Delta"
+  ],
+  "answer": 2,
+  "explanation": "Ay yüzeyindeki çukurlara krater denir. Göktaşlarının çarpmasıyla oluşurlar."
+ },
+ {
+  "id": 104,
+  "code": "FB.5.1",
+  "topic": "Kraterlerin korunması",
+  "scenario": "Dünya’da yağmur ve rüzgâr yer şekillerini aşındırır. Ay’daki kraterlerse milyonlarca yıldır neredeyse aynı görünür.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Dünya ve Ay",
+   "content": "Dünya: hava, su, rüzgâr var · Ay: hava ve su yok"
+  },
+  "stem": "Ay’daki kraterlerin uzun süre korunmasının nedeni hangisidir?",
+  "options": [
+   "Ay’ın Dünya’dan büyük olması",
+   "Ay’ın kendi ışığını üretmesi",
+   "Kraterlerin Güneş ışığıyla yenilenmesi",
+   "Ay’da yüzeyi aşındıracak su ve hava hareketinin bulunmaması"
+  ],
+  "answer": 3,
+  "explanation": "Ay’da hava ve su olmadığı için yüzey aşınmaz, kraterler uzun süre kalır."
+ },
+ {
+  "id": 105,
+  "code": "FB.5.1",
+  "topic": "Dönme ve dolanma",
+  "scenario": "Eylül Ay’ın hareketlerini bir modelle gösteriyor. Ay modeli hem kendi çevresinde dönüyor hem Dünya modelinin çevresinde dolanıyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Ay’ın iki hareketi",
+   "content": "Kendi ekseni etrafında dönme + Dünya etrafında dolanma"
+  },
+  "stem": "Aşağıdakilerden hangisi Ay’ın Dünya etrafındaki hareketini ifade eder?",
+  "options": [
+   "Dolanma",
+   "Dönme",
+   "Yansıma",
+   "Titreşim"
+  ],
+  "answer": 0,
+  "explanation": "Bir cismin başka bir cismin çevresindeki hareketine dolanma denir."
+ },
+ {
+  "id": 106,
+  "code": "FB.5.1",
+  "topic": "Ay’ın aynı yüzü",
+  "scenario": "Dünya’dan bakıldığında Ay’ın hep aynı yüzü görülür. Ay’ın kendi çevresinde bir tur dönme süresi ile Dünya çevresinde bir tur dolanma süresi yaklaşık aynıdır.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Süre karşılaştırması",
+   "content": "Dönme süresi ≈ Dolanma süresi"
+  },
+  "stem": "Ay’ın hep aynı yüzünün görülmesinin nedeni nedir?",
+  "options": [
+   "Ay’ın hiç dönmemesi",
+   "Dönme ve dolanma sürelerinin yaklaşık eşit olması",
+   "Ay’ın bir yüzünün ışık üretmesi",
+   "Dünya’nın Ay çevresinde dolanması"
+  ],
+  "answer": 1,
+  "explanation": "Ay bir tur dolanırken kendi çevresinde de bir tur döndüğü için aynı yüzü Dünya’ya bakar."
+ },
+ {
+  "id": 107,
+  "code": "FB.5.1",
+  "topic": "Ay’ın evreleri",
+  "scenario": "Bir öğrenci her akşam Ay’ın görünüşünü çiziyor. Yaklaşık bir ay boyunca Ay’ın aydınlık kısmının değiştiğini fark ediyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Gözlem çizelgesi",
+   "content": "1. hafta: yarım · 2. hafta: tam · 3. hafta: yarım · 4. hafta: görünmez"
+  },
+  "stem": "Bu değişimin temel nedeni aşağıdakilerden hangisidir?",
+  "options": [
+   "Ay’ın kendi ışığını azaltıp çoğaltması",
+   "Dünya’nın gölgesinin her gün Ay’ı kaplaması",
+   "Ay’ın Dünya çevresinde dolanırken aydınlık yüzünün Dünya’dan farklı görünmesi",
+   "Güneş’in boyutunun değişmesi"
+  ],
+  "answer": 2,
+  "explanation": "Ay’ın yarısı hep aydınlıktır; Dünya’dan görünen aydınlık kısım konumuna göre değişir."
+ },
+ {
+  "id": 108,
+  "code": "FB.5.1",
+  "topic": "Yeni ay",
+  "scenario": "Cansu bir akşam gökyüzüne bakıyor ancak Ay’ı hiç göremiyor. Takvimde o günün yeni ay olduğunu görüyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Yeni ay konumu",
+   "content": "Güneş – Ay – Dünya"
+  },
+  "stem": "Yeni ay evresinde Ay neden görülmez?",
+  "options": [
+   "Ay Dünya’nın gölgesine girmiştir",
+   "Ay ışığını tamamen kaybetmiştir",
+   "Ay Güneş’in arkasına geçmiştir",
+   "Ay’ın Dünya’ya bakan yüzü aydınlık değildir"
+  ],
+  "answer": 3,
+  "explanation": "Yeni ayda Ay, Güneş ile Dünya arasındadır; aydınlık yüzü Güneş’e, karanlık yüzü Dünya’ya bakar."
+ },
+ {
+  "id": 109,
+  "code": "FB.5.1",
+  "topic": "Dolunay",
+  "scenario": "Bir fotoğrafçı gece Ay’ı tamamen yuvarlak ve parlak görüyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Dolunay konumu",
+   "content": "Güneş – Dünya – Ay"
+  },
+  "stem": "Bu evrede Ay’ın konumu için aşağıdakilerden hangisi doğrudur?",
+  "options": [
+   "Dünya, Güneş ile Ay arasındadır",
+   "Ay, Güneş ile Dünya arasındadır",
+   "Ay Dünya’nın tam üstünde durur",
+   "Ay Güneş’in önüne geçmiştir"
+  ],
+  "answer": 0,
+  "explanation": "Dolunayda Dünya’dan bakıldığında Ay’ın aydınlık yüzünün tamamı görünür."
+ },
+ {
+  "id": 110,
+  "code": "FB.5.1",
+  "topic": "Evre sıralaması",
+  "scenario": "Bir öğrenci Ay’ın ana evrelerini sıraya diziyor: Yeni ay, ilk dördün, dolunay, son dördün.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Evre dizisi",
+   "content": "Yeni ay → İlk dördün → Dolunay → Son dördün"
+  },
+  "stem": "Bu dizinin ardından Ay hangi evreye döner?",
+  "options": [
+   "İlk dördün",
+   "Yeni ay",
+   "Dolunay",
+   "Son dördün"
+  ],
+  "answer": 1,
+  "explanation": "Ay evreleri döngüseldir; son dördünden sonra tekrar yeni ay başlar."
+ },
+ {
+  "id": 111,
+  "code": "FB.5.1",
+  "topic": "Evre döngüsü",
+  "scenario": "Bir takvimde dolunay günleri işaretlenmiş: 5 Mart, 4 Nisan, 4 Mayıs.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Dolunay takvimi",
+   "content": "5 Mart · 4 Nisan · 4 Mayıs"
+  },
+  "stem": "Bu veriden hangi sonuca ulaşılabilir?",
+  "options": [
+   "Dolunay her hafta görülür",
+   "Dolunay yılda bir kez olur",
+   "Ay evreleri yaklaşık bir ay arayla tekrar eder",
+   "Evreler düzensiz tekrarlanır"
+  ],
+  "answer": 2,
+  "explanation": "Dolunaylar yaklaşık 30 gün arayla gerçekleşir; evreler döngüsel olarak tekrarlanır."
+ },
+ {
+  "id": 112,
+  "code": "FB.5.1",
+  "topic": "Ara evreler",
+  "scenario": "Bir öğrenci ilk dördün ile dolunay arasında Ay’ın yarıdan büyük ama tam olmayan bir hâlini görüyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Ay’ın evresi",
+   "content": "Aydınlık kısım yarıdan büyük, dolunaya yakın"
+  },
+  "stem": "Bu evre hangi gruba girer?",
+  "options": [
+   "Ana evre",
+   "Tutulma evresi",
+   "Güneş evresi",
+   "Ara evre (şişkin ay)"
+  ],
+  "answer": 3,
+  "explanation": "Ana evreler arasında kalan görünümler ara evrelerdir."
+ },
+ {
+  "id": 113,
+  "code": "FB.5.1",
+  "topic": "Ay’ın ışığı",
+  "scenario": "Mustafa Ay’ın parlak göründüğünü belirtiyor ve Ay’ın bir lamba gibi ışık yaydığını söylüyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Mustafa’nın iddiası",
+   "content": "“Ay kendi ışığını üretir.”"
+  },
+  "stem": "Mustafa’nın söylediği ifade hakkında ne söylenebilir?",
+  "options": [
+   "Yanlıştır; Ay Güneş’ten gelen ışığı yansıtır",
+   "Doğrudur; Ay bir yıldızdır",
+   "Doğrudur; Ay’ın içinden ışık çıkar",
+   "Yanlıştır; Ay Dünya’dan ışık alır"
+  ],
+  "answer": 0,
+  "explanation": "Ay kendi ışığını üretmez, Güneş ışığını yansıtarak parlak görünür."
+ },
+ {
+  "id": 114,
+  "code": "FB.5.1",
+  "topic": "Güneş tutulması",
+  "scenario": "Bir haberde Güneş’in bir süre kısmen karardığı anlatılıyor. Bu olay yeni ay evresinde gerçekleşiyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Güneş tutulması",
+   "content": "Güneş – Ay – Dünya (aynı doğrultuda)"
+  },
+  "stem": "Bu olay sırasında Ay’ın konumu nasıldır?",
+  "options": [
+   "Dünya, Güneş ile Ay arasındadır",
+   "Ay, Güneş ile Dünya arasındadır",
+   "Güneş, Ay ile Dünya arasındadır",
+   "Ay, Dünya’nın arkasındadır"
+  ],
+  "answer": 1,
+  "explanation": "Güneş tutulmasında Ay’ın gölgesi Dünya’nın bir bölümüne düşer."
+ },
+ {
+  "id": 115,
+  "code": "FB.5.1",
+  "topic": "Ay tutulması",
+  "scenario": "Bir gökbilimci dolunay sırasında Ay’ın kısa süre kararıp kızıla döndüğünü gözlemliyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Ay tutulması",
+   "content": "Güneş – Dünya – Ay (aynı doğrultuda)"
+  },
+  "stem": "Bu olay nasıl açıklanır?",
+  "options": [
+   "Ay’ın Güneş’in önüne geçmesiyle",
+   "Ay’ın ışığını kaybetmesiyle",
+   "Ay’ın Dünya’nın gölgesine girmesiyle",
+   "Güneş’in ışığını azaltmasıyla"
+  ],
+  "answer": 2,
+  "explanation": "Ay tutulması, Dünya’nın gölgesinin Ay’a düşmesiyle olur."
+ },
+ {
+  "id": 116,
+  "code": "FB.5.1",
+  "topic": "Tutulma sıklığı",
+  "scenario": "Eda her ay dolunay ve yeni ay olduğunu biliyor ancak tutulmaların her ay olmadığını öğreniyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Gözlem",
+   "content": "Her ay: dolunay ve yeni ay · Tutulma: bazı aylarda"
+  },
+  "stem": "Tutulmaların her ay gerçekleşmemesinin nedeni nedir?",
+  "options": [
+   "Ay’ın bazı aylarda dolanmaması",
+   "Güneş’in bazı aylarda ışık vermemesi",
+   "Dünya’nın bazı aylarda durması",
+   "Üç gök cisminin her zaman tam bir doğrultuya gelmemesi"
+  ],
+  "answer": 3,
+  "explanation": "Tutulma için Güneş, Dünya ve Ay’ın aynı doğrultuya gelmesi gerekir; bu her ay olmaz."
+ },
+ {
+  "id": 117,
+  "code": "FB.5.1",
+  "topic": "Modelin sınırlılığı",
+  "scenario": "Bir model hazırlanırken Güneş, Dünya ve Ay’ı gösteren üç top aynı masaya konuluyor; toplar birbirine yakın duruyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Masa modeli",
+   "content": "Toplar arası mesafe: 30 cm"
+  },
+  "stem": "Bu modelin eksik yönü hangisidir?",
+  "options": [
+   "Gök cisimleri arasındaki gerçek uzaklıkları göstermemesi",
+   "Gök cisimlerinin şeklini göstermemesi",
+   "Ay’ın Dünya çevresinde olduğunu göstermemesi",
+   "Güneş’in en büyük olduğunu göstermemesi"
+  ],
+  "answer": 0,
+  "explanation": "Masa modelinde uzaklıklar ölçeğe uygun olmadığı için gerçek mesafeleri göstermez."
+ },
+ {
+  "id": 118,
+  "code": "FB.5.1",
+  "topic": "Model değerlendirme",
+  "scenario": "Dört öğrenci Güneş, Dünya ve Ay modeli yapıyor. Her model farklı özellikleri gösteriyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Model karşılaştırma",
+   "content": "Ali: boyutlar · Banu: dolanma · Can: evreler · Deniz: ışık"
+  },
+  "stem": "Ay’ın evrelerini açıklamak için hangi öğrencinin modeli en uygundur?",
+  "options": [
+   "Ali’nin modeli",
+   "Can’ın modeli",
+   "Banu’nun modeli",
+   "Deniz’in modeli"
+  ],
+  "answer": 1,
+  "explanation": "Evreleri açıklamak için Güneş ışığının Ay’ı aydınlatması ve Ay’ın konumu gösterilmelidir."
+ },
+ {
+  "id": 119,
+  "code": "FB.5.1",
+  "topic": "Güneş’in dönmesi",
+  "scenario": "Gökbilimciler Güneş yüzeyindeki koyu lekelerin yaklaşık iki haftada bir yönden diğerine geçtiğini kaydediyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Leke gözlemi",
+   "content": "Leke: sol kenar → sağ kenar"
+  },
+  "stem": "Bu gözlem hangi sonuca götürür?",
+  "options": [
+   "Güneş Dünya çevresinde dolanır",
+   "Güneş küçülür",
+   "Güneş kendi ekseni etrafında döner",
+   "Lekeler Ay’ın gölgesidir"
+  ],
+  "answer": 2,
+  "explanation": "Lekelerin yer değiştirmesi Güneş’in dönmesini gösterir."
+ },
+ {
+  "id": 120,
+  "code": "FB.5.1",
+  "topic": "Uzaklık ve görünüm",
+  "scenario": "Güneş ve Ay gökyüzünde yaklaşık aynı boyutta görünür; ancak Güneş Ay’dan çok daha büyüktür.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Görünür büyüklük",
+   "content": "Güneş: çok büyük ama çok uzak · Ay: küçük ama yakın"
+  },
+  "stem": "Güneş ve Ay’ın gökyüzünde benzer boyutta görünmesinin nedeni nedir?",
+  "options": [
+   "Güneş’in Ay’dan küçük olması",
+   "Ay’ın Güneş’ten parlak olması",
+   "Güneş’in Ay çevresinde dolanması",
+   "Güneş’in Ay’dan çok daha uzakta olması"
+  ],
+  "answer": 3,
+  "explanation": "Uzaktaki cisimler daha küçük görünür; Güneş büyük ama çok uzaktır."
+ },
+ {
+  "id": 121,
+  "code": "FB.5.1",
+  "topic": "Dünya’nın uydusu",
+  "scenario": "Bilgi kartında şöyle yazıyor: “Bir gezegenin çevresinde dolanan doğal gök cismi.”",
+  "visual": {
+   "type": "concept-card",
+   "label": "Bilgi kartı",
+   "content": "Gezegen çevresinde dolanır"
+  },
+  "stem": "Bu tanıma uyan gök cismi hangisidir?",
+  "options": [
+   "Ay",
+   "Güneş",
+   "Yıldız",
+   "Samanyolu"
+  ],
+  "answer": 0,
+  "explanation": "Ay, Dünya’nın doğal uydusudur."
+ },
+ {
+  "id": 122,
+  "code": "FB.5.1",
+  "topic": "Gece-gündüz ve Ay",
+  "scenario": "Bir öğrenci hem Güneş’i hem Ay’ı gündüz gökyüzünde görebileceğini fark ediyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Gündüz gözlemi",
+   "content": "Gündüz: Güneş ve soluk Ay"
+  },
+  "stem": "Ay’ın gündüz görülebilmesi hangi bilgiyi destekler?",
+  "options": [
+   "Ay’ın yalnızca geceleri var olduğunu",
+   "Ay’ın bazı evrelerde gündüz de görünebildiğini",
+   "Ay’ın Güneş’ten parlak olduğunu",
+   "Ay’ın ışık ürettiğini"
+  ],
+  "answer": 1,
+  "explanation": "Ay evresine göre gündüz de gökyüzünde görülebilir."
+ },
+ {
+  "id": 123,
+  "code": "FB.5.1",
+  "topic": "İlk dördün",
+  "scenario": "Bir öğrenci Ay’ın sağ yarısının aydınlık göründüğü akşam bir çizim yapıyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Ay çizimi",
+   "content": "Aydınlık: yarım disk"
+  },
+  "stem": "Ay’ın yarısının aydınlık görünmesi hangi durumda olur?",
+  "options": [
+   "Yeni ayda",
+   "Dolunayda",
+   "İlk dördün ve son dördün evrelerinde",
+   "Tutulma sırasında"
+  ],
+  "answer": 2,
+  "explanation": "İlk ve son dördünde Dünya’dan Ay’ın yarım diski görülür."
+ },
+ {
+  "id": 124,
+  "code": "FB.5.1",
+  "topic": "Ay ve Dünya karşılaştırma",
+  "scenario": "Bir tabloda Dünya ve Ay’ın özellikleri karşılaştırılıyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Karşılaştırma tablosu",
+   "content": "Dünya: hava var · Ay: hava yok"
+  },
+  "stem": "Tabloya göre Ay ile ilgili hangisi doğrudur?",
+  "options": [
+   "Ay’da yağmur yağar",
+   "Ay’da bitkiler yetişir",
+   "Ay’da rüzgâr eser",
+   "Ay’da hava olmadığı için ses yayılmaz"
+  ],
+  "answer": 3,
+  "explanation": "Ay’da atmosfer yoktur."
+ },
+ {
+  "id": 125,
+  "code": "FB.5.1",
+  "topic": "Gök cisimleri",
+  "scenario": "Bir öğrenci Güneş, Dünya ve Ay ile ilgili üç ifade yazıyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "İfadeler",
+   "content": "I-II-III"
+  },
+  "stem": "I. Güneş bir yıldızdır.\nII. Ay, Dünya’nın uydusudur.\nIII. Dünya, Ay’ın uydusudur.\nHangileri doğrudur?",
+  "options": [
+   "Yalnız I",
+   "I ve II",
+   "II ve III",
+   "I, II ve III"
+  ],
+  "answer": 1,
+  "explanation": "Dünya Ay’ın uydusu değildir; Ay Dünya’nın uydusudur."
+ },
+ {
+  "id": 126,
+  "code": "FB.5.1",
+  "topic": "Evre ifadeleri",
+  "scenario": "Bir öğretmen Ay evreleriyle ilgili üç ifade veriyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "İfadeler",
+   "content": "I-II-III"
+  },
+  "stem": "I. Dolunayda Ay’ın aydınlık yüzü Dünya’dan görünmez.\nII. Yeni ayda Ay görünmez.\nIII. Ay evreleri yaklaşık bir ayda tekrar eder.\nHangileri doğrudur?",
+  "options": [
+   "Yalnız I",
+   "I ve II",
+   "II ve III",
+   "I, II ve III"
+  ],
+  "answer": 2,
+  "explanation": "Dolunayda aydınlık yüz görünür; I yanlıştır. II ve III doğrudur."
+ },
+ {
+  "id": 127,
+  "code": "FB.5.1",
+  "topic": "Tutulma ifadeleri",
+  "scenario": "Tutulmalarla ilgili üç ifade veriliyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "İfadeler",
+   "content": "I-II-III"
+  },
+  "stem": "I. Güneş tutulması dolunayda olur.\nII. Ay tutulması dolunayda olur.\nIII. Tutulma için üç gök cisminin aynı doğrultuya gelmesi gerekir.\nHangileri doğrudur?",
+  "options": [
+   "Yalnız I",
+   "I ve II",
+   "II ve III",
+   "I, II ve III"
+  ],
+  "answer": 2,
+  "explanation": "Güneş tutulması yeni ayda olur; I yanlıştır."
+ },
+ {
+  "id": 128,
+  "code": "FB.5.1",
+  "topic": "Ay hareketleri",
+  "scenario": "Ay’ın hareketleriyle ilgili üç ifade veriliyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "İfadeler",
+   "content": "I-II-III"
+  },
+  "stem": "I. Ay Dünya çevresinde dolanır.\nII. Ay Dünya çevresinde dolanırken kendi çevresinde hiç dönmez.\nIII. Ay’ın Dünya çevresinde bir tur dolanması yaklaşık bir ay sürer.\nHangileri doğrudur?",
+  "options": [
+   "Yalnız II",
+   "I ve II",
+   "I ve III",
+   "II ve III"
+  ],
+  "answer": 2,
+  "explanation": "Ay hem döner hem dolanır; II yanlıştır."
+ },
+ {
+  "id": 129,
+  "code": "FB.5.1",
+  "topic": "Ay yüzeyi",
+  "scenario": "Ay yüzeyiyle ilgili üç ifade veriliyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "İfadeler",
+   "content": "I-II-III"
+  },
+  "stem": "I. Ay’da bitkiler yetişir.\nII. Ay’da atmosfer yoktur.\nIII. Ay yüzeyinde kraterler vardır.\nHangileri doğrudur?",
+  "options": [
+   "Yalnız II",
+   "I ve II",
+   "I ve III",
+   "II ve III"
+  ],
+  "answer": 3,
+  "explanation": "Ay’da bitki yetişmez; II ve III doğrudur."
+ },
+ {
+  "id": 130,
+  "code": "FB.5.1",
+  "topic": "Model ifadeleri",
+  "scenario": "Bir öğrenci üç topla Güneş-Dünya-Ay modeli yapıyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "İfadeler",
+   "content": "I-II-III"
+  },
+  "stem": "I. Dünya Güneş’ten büyüktür.\nII. Ay en küçük topla gösterilir.\nIII. Güneş en büyük topla gösterilir.\nHangileri doğrudur?",
+  "options": [
+   "Yalnız I",
+   "I ve II",
+   "II ve III",
+   "I, II ve III"
+  ],
+  "answer": 2,
+  "explanation": "Dünya Güneş’ten küçüktür; I yanlıştır."
+ },
+ {
+  "id": 131,
+  "code": "FB.5.1",
+  "topic": "Dolunay ifadeleri",
+  "scenario": "Dolunayla ilgili üç ifade veriliyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "İfadeler",
+   "content": "I-II-III"
+  },
+  "stem": "I. Dünya, Güneş ile Ay arasındadır.\nII. Ay’ın aydınlık yüzü Dünya’ya bakar.\nIII. Ay kendi ışığını üretir.\nHangileri doğrudur?",
+  "options": [
+   "Yalnız I",
+   "I ve II",
+   "II ve III",
+   "I, II ve III"
+  ],
+  "answer": 1,
+  "explanation": "Ay ışık üretmez; III yanlıştır."
+ },
+ {
+  "id": 132,
+  "code": "FB.5.1",
+  "topic": "Yeni ay ifadeleri",
+  "scenario": "Yeni ayla ilgili üç ifade veriliyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "İfadeler",
+   "content": "I-II-III"
+  },
+  "stem": "I. Ay tamamen aydınlık görünür.\nII. Aydınlık yüz Güneş’e bakar.\nIII. Ay, Güneş ile Dünya arasındadır.\nHangileri doğrudur?",
+  "options": [
+   "Yalnız I",
+   "I ve II",
+   "II ve III",
+   "I, II ve III"
+  ],
+  "answer": 2,
+  "explanation": "Yeni ayda Ay görünmez; I yanlıştır."
+ },
+ {
+  "id": 133,
+  "code": "FB.5.1",
+  "topic": "Güneş ifadeleri",
+  "scenario": "Güneş ile ilgili üç ifade veriliyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "İfadeler",
+   "content": "I-II-III"
+  },
+  "stem": "I. Dünya çevresinde dolanır.\nII. Kendi ışığını üretir.\nIII. Yüzeyinde lekeler görülür.\nHangileri doğrudur?",
+  "options": [
+   "Yalnız I",
+   "I ve II",
+   "II ve III",
+   "I, II ve III"
+  ],
+  "answer": 2,
+  "explanation": "Güneş Dünya çevresinde dolanmaz; I yanlıştır."
+ },
+ {
+  "id": 134,
+  "code": "FB.5.1",
+  "topic": "Evre dizisi",
+  "scenario": "Ay evrelerini sıralayan öğrenci şu dizi üzerinde çalışıyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Sıralama",
+   "content": "I. Yeni ay II. İlk dördün III. Dolunay IV. Son dördün"
+  },
+  "stem": "Bu evrelerden hangisi Ay’ın tamamen aydınlık göründüğü evredir?",
+  "options": [
+   "III",
+   "I",
+   "II",
+   "IV"
+  ],
+  "answer": 0,
+  "explanation": "Dolunayda Ay’ın tamamı aydınlık görünür."
+ },
+ {
+  "id": 135,
+  "code": "FB.5.1",
+  "topic": "Ay’ın hareketi",
+  "scenario": "Öğrenciler Ay’ı her akşam aynı saatte izliyor ve konumunun değiştiğini kaydediyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Gözlem tablosu",
+   "content": "1. gün: batıda · 2. gün: biraz doğuda"
+  },
+  "stem": "Ay’ın konumunun değişmesinin nedeni nedir?",
+  "options": [
+   "Ay’ın Dünya çevresinde dolanması",
+   "Ay’ın Güneş çevresinde dönmesi",
+   "Dünya’nın durması",
+   "Ay’ın kendi ışığını değiştirmesi"
+  ],
+  "answer": 0,
+  "explanation": "Ay Dünya çevresinde dolandığı için gökyüzündeki konumu her gün değişir."
+ },
+ {
+  "id": 136,
+  "code": "FB.5.1",
+  "topic": "Ay’ın boyutu",
+  "scenario": "Bir kartta Ay’ın Dünya’dan çok daha küçük olduğu yazıyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Büyüklük kartı",
+   "content": "Dünya > Ay"
+  },
+  "stem": "Bu bilgiye göre ölçekli bir modelde Dünya ve Ay nasıl gösterilmelidir?",
+  "options": [
+   "Ay daha büyük, Dünya daha küçük",
+   "Her ikisi aynı büyüklükte",
+   "Ay Güneş kadar büyük",
+   "Dünya daha büyük, Ay daha küçük"
+  ],
+  "answer": 3,
+  "explanation": "Ay Dünya’dan daha küçüktür."
+ },
+ {
+  "id": 137,
+  "code": "FB.5.1",
+  "topic": "Güneş enerjisi",
+  "scenario": "Bir sınıfta Güneş’ten gelen enerjinin Dünya’da ısı ve ışık sağladığı anlatılıyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Enerji akışı",
+   "content": "Güneş → Işık ve ısı → Dünya"
+  },
+  "stem": "Güneş’in Dünya için önemini en iyi hangisi açıklar?",
+  "options": [
+   "Dünya’ya ışık ve ısı sağlaması",
+   "Dünya’nın uydusu olması",
+   "Dünya’yı gölgelemesi",
+   "Ay’ın evrelerini yok etmesi"
+  ],
+  "answer": 0,
+  "explanation": "Güneş Dünya’ya ışık ve ısı verir."
+ },
+ {
+  "id": 138,
+  "code": "FB.5.1",
+  "topic": "Gözlem yorumu",
+  "scenario": "Bir öğrenci üç gece boyunca Ay’ın aydınlık kısmının her gece biraz büyüdüğünü gözlüyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Gözlem",
+   "content": "1. gece: ince · 2. gece: biraz geniş · 3. gece: daha geniş"
+  },
+  "stem": "Bu gözlem Ay’ın hangi evre grubuna doğru ilerlediğini gösterir?",
+  "options": [
+   "Dolunaydan yeni aya doğru",
+   "Yeni aydan ilk dördüne doğru",
+   "Son dördünden yeni aya doğru",
+   "Tutulmadan dolunaya doğru"
+  ],
+  "answer": 1,
+  "explanation": "Aydınlık kısmın büyümesi yeni aydan dolunaya doğru ilerlediğini gösterir."
+ },
+ {
+  "id": 139,
+  "code": "FB.5.1",
+  "topic": "Kavram yanılgısı",
+  "scenario": "Bir öğrenci “Ay’ın evreleri Dünya’nın gölgesinden olur” diyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Öğrenci iddiası",
+   "content": "Evre = Dünya’nın gölgesi"
+  },
+  "stem": "Bu iddia için ne söylenebilir?",
+  "options": [
+   "Doğrudur; Ay hep gölgede kalır",
+   "Doğrudur; gölge her ay Ay’ı kaplar",
+   "Yanlıştır; evreler Güneş’in değişimiyle olur",
+   "Yanlıştır; evreler Ay’ın konumuna göre aydınlık yüzün farklı görünmesidir"
+  ],
+  "answer": 3,
+  "explanation": "Evreler Dünya’nın gölgesi değildir; Ay tutulması ise ayrı bir olaydır."
+ },
+ {
+  "id": 140,
+  "code": "FB.5.1",
+  "topic": "Gün batımı sonrası Ay",
+  "scenario": "Mehmet akşam gökyüzünde incecik bir Ay görüyor ve birkaç gün sonra yarım Ay görüyor.",
+  "visual": {
+   "type": "concept-card",
+   "label": "Ay gözlemi",
+   "content": "İnce hilal → yarım Ay"
+  },
+  "stem": "Mehmet’in gözlediği bu değişim hangi sürecin parçasıdır?",
+  "options": [
+   "Ay’ın evre döngüsünün",
+   "Güneş tutulmasının",
+   "Ay tutulmasının",
+   "Gezegenlerin dolanmasının"
+  ],
+  "answer": 0,
+  "explanation": "Ay evreleri aydınlık kısmın zamanla değişmesiyle oluşur."
+ }
+]
