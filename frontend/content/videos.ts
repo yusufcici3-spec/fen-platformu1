@@ -151,4 +151,13 @@ export const videos = [
     poster: "/videolar/5-sinif-3-unite-canlilarin-yapisi.jpg",
     link: { href: "/sinif/5/canlilarin-yapisina-yolculuk", label: "Konu anlatımını aç" },
   },
+  {
+    id: "5-sinif-4-unite",
+    grade: "5. SINIF · 4. ÜNİTE",
+    title: "Işığın Dünyası",
+    description: "5. sınıf 4. ünite: ışık kaynakları, ışığın doğrusal yayılması, cisimleri görme, saydam-yarı saydam-opak maddeler, gölgenin oluşumu ve boyutu, gün içinde gölge ve kısa soru turu.",
+    src: "/videolar/5-sinif-4-unite-isigin-dunyasi.mp4",
+    poster: "/videolar/5-sinif-4-unite-isigin-dunyasi.jpg",
+    link: { href: "/sinif/5/isigin-dunyasi", label: "Konu anlatımını aç" },
+  },
 ];

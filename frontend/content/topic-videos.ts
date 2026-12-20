@@ -7,6 +7,7 @@ export const TOPIC_VIDEOS: Record<string, { videoId: string; note?: string }> = 
   "5/canlilarin-yapisina-yolculuk/hucreden-organizmaya": { videoId: "5-sinif-3-unite", note: "Bu konu videoda 2:46'da başlar." },
   "5/canlilarin-yapisina-yolculuk/destek-ve-hareket-sistemi": { videoId: "5-sinif-3-unite", note: "Bu konu videoda 4:17'de başlar." },
   "5/canlilarin-yapisina-yolculuk/destek-ve-hareket-sistemi-sagligi": { videoId: "5-sinif-3-unite", note: "Bu konu videoda 6:56'da başlar." },
+  "5/isigin-dunyasi": { videoId: "5-sinif-4-unite" },
   "6/gunes-sistemi-ve-tutulmalar": { videoId: "6-sinif-1-unite" },
   "6/kuvvetin-etkisinde-hareket": { videoId: "6-sinif-2-unite" },
   "6/canlilarda-sistemler": { videoId: "6-sinif-3-unite" },
