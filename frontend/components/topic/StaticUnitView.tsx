@@ -48,6 +48,17 @@ export async function StaticUnitView({ level: LEVEL, unitSlug: UNIT_SLUG }: { le
           )}
         </div>
 
+        {LEVEL === 5 && (
+          <div className="mt-6 rounded-3xl border-2 border-beaker/40 bg-beaker/10 p-6 shadow-lg">
+            <p className="text-sm font-bold uppercase tracking-wider text-beaker">5. Sınıf • Ünite soru bankası</p>
+            <h2 className="mt-2 text-2xl font-extrabold text-lab-ink dark:text-lab-paper">Bu üniteden 40 soru çöz</h2>
+            <p className="mt-2 text-sm text-lab-inkMuted dark:text-lab-paper/70">Maarif Modeli kazanımlarına uygun 40 yeni nesil soruyla öğrendiklerini pekiştir.</p>
+            <Link href={`/sinif/5/${UNIT_SLUG}/soru-coz`} className="mt-5 inline-flex w-full items-center justify-center gap-2 rounded-xl bg-beaker px-6 py-4 text-base font-extrabold text-white shadow-md transition hover:bg-beaker-dark sm:w-auto">
+              📝 40 Yeni Nesil Soruya Başla <span aria-hidden="true">→</span>
+            </Link>
+          </div>
+        )}
+
         <div className="mt-6 rounded-card border border-lab-paperLine bg-white p-6 dark:border-white/10 dark:bg-lab-inkSoft">
           <h2 className="flex items-center gap-2 font-display text-lg font-semibold">
             <span>🎯</span> Bu ünitenin öğrenme çıktıları

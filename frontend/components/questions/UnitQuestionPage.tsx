@@ -31,7 +31,7 @@ export default function UnitQuestionPage({unitSlug}:{unitSlug:string}){
  const bank=banks.find(x=>x.slug.trim().toLocaleLowerCase('tr-TR')===normalizedSlug);
  const [index,setIndex]=useState(0),[selected,setSelected]=useState<Record<number,number>>({}),[done,setDone]=useState(false);
  if(!bank)return <main className="p-10">Soru seti bulunamadı.</main>;
- const questions=[...bank.questions.slice(0,15),...(extraBanks[bank.unit-1] ?? []),...(yeniBanks[bank.unit-1] ?? [])], q=questions[index], total=questions.length;
+ const questions=[...(yeniBanks[bank.unit-1] ?? [])], q=questions[index], total=questions.length;
  const counts={correct:questions.filter((item,i)=>selected[i]===item.answer).length,wrong:questions.filter((item,i)=>selected[i]!==undefined&&selected[i]!==item.answer).length,blank:questions.filter((_,i)=>selected[i]===undefined).length};
  const choose=(i:number)=>setSelected(a=>({...a,[index]:i}));
  const move=(n:number)=>setIndex(v=>Math.max(0,Math.min(total-1,v+n)));
