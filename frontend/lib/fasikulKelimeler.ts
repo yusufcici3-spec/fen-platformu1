@@ -12,4 +12,8 @@ export const FASIKUL_KELIMELERI: Record<string, KelimeGrubu[]> = {
     { baslik: "Solunum", sayfa: 6, kelimeler: ["solunum", "akciğer", "alveol", "diyafram", "bronş", "soluk borusu", "yutak", "burun"] },
     { baslik: "Boşaltım", sayfa: 8, kelimeler: ["böbrek", "üreter", "idrar kesesi", "üretra", "idrar", "boşaltım"] },
   ],
+  "Sindirim ve Dolaşım Sistemi Çalışma Kâğıdı.pdf": [
+    { baslik: "Sindirim", sayfa: 2, kelimeler: ["sindirim", "amilaz", "mide", "ince", "kalın", "enzim", "dışkı"] },
+    { baslik: "Dolaşım", sayfa: 4, kelimeler: ["kas", "akciğer atardamarı", "kılcal damar", "alyuvar", "akyuvar", "kan pulcukları", "plazma", "atardamar"] },
+  ],
 };

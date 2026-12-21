@@ -11,6 +11,7 @@ export type SonEklenen = {
 };
 
 export const SON_EKLENENLER: SonEklenen[] = [
+  { id: "fas-7-sindirim-dolasim", title: "7. Sınıf Sindirim ve Dolaşım Sistemi Çalışma Kâğıdı", type: "PDF", label: "Fasikül", createdAt: "2026-12-21", href: "/fasikuller?sinif=7", classLevel: 7 },
   { id: "deneme-7-sistemler", title: "7. Sınıf Sindirim–Solunum–Dolaşım Denemesi (20 görselli soru)", type: "Deneme", label: "Deneme", createdAt: "2026-12-19", href: "/denemeler/yeni-nesil/7-sinif-sindirim-solunum-dolasim-deneme", classLevel: 7 },
   { id: "deneme-6-bursluluk", title: "6. Sınıf Bursluluk Denemesi: 1–5. Üniteler (20 görselli soru)", type: "Deneme", label: "Deneme", createdAt: "2026-12-19", href: "/denemeler/yeni-nesil/6-sinif-bursluluk-1-5-unite-gorselli-deneme", classLevel: 6 },
   { id: "deneme-5-bursluluk", title: "5. Sınıf Bursluluk Denemesi: 1–5. Üniteler (20 görselli ve öncüllü soru)", type: "Deneme", label: "Deneme", createdAt: "2026-12-19", href: "/denemeler/yeni-nesil/5-sinif-bursluluk-1-5-unite-gorselli-oncullu-deneme", classLevel: 5 },
