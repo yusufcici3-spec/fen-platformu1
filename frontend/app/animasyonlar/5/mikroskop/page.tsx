@@ -108,7 +108,7 @@ export default function MikroskopAnimasyonuPage() {
           <div className={styles.miniQuiz}><strong>🧠 Kendini dene</strong><p>{sampleId === 'onion' || sampleId === 'rose' ? 'Bitki hücrelerinin köşeli görünmesini sağlayan yapı nedir?' : sampleId === 'cheek' ? 'Hayvan hücresinde hücre duvarı var mıdır?' : sampleId === 'pond' ? 'Gölet suyunda mikroskobik canlılar bulunabilir mi?' : 'Küf mantar mıdır, bitki midir?'}</p><details><summary>Cevabı gör</summary><p>{sampleId === 'onion' || sampleId === 'rose' ? 'Hücre duvarları hücreye belirgin sınırlar ve köşeli bir görünüm kazandırır.' : sampleId === 'cheek' ? 'Hayır. Hayvan hücrelerinde hücre duvarı bulunmaz.' : sampleId === 'pond' ? 'Evet, gölet suyunda mikroskobik canlılar bulunabilir.' : 'Küf, mantarlar grubundadır.'}</p></details></div>
         </aside>
       </section>
-      <footer className={styles.footer}>Fen Platformu • 5. sınıf fen bilimleri • Soğan zarı fotoğrafı: Logan Rickert, CC BY 2.0 (Wikimedia Commons).</footer>
+      <footer className={styles.footer}>Fen Platformu • 5. sınıf fen bilimleri • Kendi mikroskop gözleminizden alınan fotoğraf.</footer>
     </main>
   );
 }
