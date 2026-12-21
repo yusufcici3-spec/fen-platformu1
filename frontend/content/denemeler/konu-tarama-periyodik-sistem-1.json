@@ -1,0 +1,196 @@
+{
+  "id": "konu-tarama-periyodik-sistem-1",
+  "slug": "konu-tarama-periyodik-sistem-1",
+  "title": "Periyodik Sistem Konu Tarama Testi 1",
+  "category": "konu-tarama",
+  "topic": "Periyodik Sistem",
+  "description": "8. sınıf Periyodik Sistem ünitesinden 10 görselli ve yorum gerektiren soru.",
+  "classLevel": 8,
+  "durationMin": 15,
+  "units": [
+    "Periyodik Sistem"
+  ],
+  "source": "Kullanıcı tarafından hazırlanan periyodik sistem etkinlik sayfası.",
+  "questions": [
+    {
+      "no": 1,
+      "unit": "Periyodik Sistem",
+      "outcome": "Periyodik sistemin tarihçesi",
+      "skill": "Bilgi",
+      "scenario": "",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Aşağıda verilen sıralamalardan hangisi periyodik tablo tarihçesine uygundur?",
+      "options": [
+        "Tellürik sarmal → Üçlüler kanunu → Oktav kanunu → Atom numarasına göre sıralama",
+        "Üçlüler kanunu → Oktav kanunu → Tellürik sarmal → Artan atom ağırlığına göre sıralama → Proton sayısına göre sıralama",
+        "Oktav kanunu → Tellürik sarmal → Proton sayısına göre sıralama → Atom ağırlığına göre sıralama",
+        "Oktav kanunu → Proton sayısına göre sıralama → Atom ağırlığına göre sıralama"
+      ],
+      "answer": 1,
+      "explanation": "Elementleri sıralama çalışmaları üçlüler, oktavlar gibi denemelerle başlamış, Mendeleyev elementleri artan atom ağırlığına göre dizmiş, en son Moseley proton sayısına (atom numarasına) göre sıralamıştır. Seçenekler arasında önce atom ağırlığına, sonra proton sayısına geçen ve Üçlüler kanunuyla başlayan tek sıralama B'dir; modern tablo proton sayısına göre sıralamayla tamamlanır."
+    },
+    {
+      "no": 2,
+      "unit": "Periyodik Sistem",
+      "outcome": "Metal, yarı metal ve ametal sınıflandırması",
+      "skill": "Tablo yorumlama",
+      "scenario": "Aşağıda periyodik cetvelin ilk 20 elementi verilmiştir. İlk 20 element içinde aralıksız sıralanan ve aynı periyotta olan 3 element peş peşe hangi sınıflarda olabilir?\n\nI – Ametal – Metal – Ametal\nII – Metal – Yarı metal – Ametal\nIII – Metal – Metal – Ametal",
+      "image": "/denemeler/konu-tarama-periyodik-sistem/q02.jpg",
+      "imageAlt": "Periyodik sistem 2. soru görseli",
+      "stem": "Buna göre verilen sınıf dizilimlerinden hangileri mümkündür?",
+      "options": [
+        "Yalnız II",
+        "Yalnız III",
+        "II ve III",
+        "I ve III"
+      ],
+      "answer": 0,
+      "explanation": "Bir periyotta soldan sağa önce metaller, sonra yarı metaller, en sonda ametaller gelir. Bu yüzden ametalin ortada metal olduğu dizilim (I) olamaz. Metal – Metal – Ametal (III) de olamaz, çünkü iki metalden sonra yarı metal gelir (Li-Be-B, Na-Mg-Al, Mg-Al-Si). Be-B-C ve Al-Si-P ise Metal – Yarı metal – Ametal dizilimini verir (II). Yalnız II mümkündür."
+    },
+    {
+      "no": 3,
+      "unit": "Periyodik Sistem",
+      "outcome": "Grup ve periyot",
+      "skill": "Şekil yorumlama",
+      "scenario": "A, B ve C elementleriyle ilgili özellikler aşağıda verilmiştir:\n• A elementi B elementinden daha fazla katmana sahiptir.\n• C elementi ile B elementi aynı gruptadır.\n• A ile C elementi aynı periyottadır.",
+      "image": "/denemeler/konu-tarama-periyodik-sistem/q03.jpg",
+      "imageAlt": "Periyodik sistem 3. soru görseli",
+      "stem": "Buna göre periyodik tabloda bu elementler nasıl görülür?",
+      "options": [
+        "A şeklindeki yerleşim",
+        "B şeklindeki yerleşim",
+        "C şeklindeki yerleşim",
+        "D şeklindeki yerleşim"
+      ],
+      "answer": 2,
+      "explanation": "A'nın katman sayısı B'den fazla olduğu için A, B'nin altındaki bir periyottadır. C, B ile aynı grupta (aynı sütun) olduğundan B'nin tam altındadır. A ile C aynı periyotta (aynı satır) olmalıdır. Bu üç koşulu birlikte sağlayan yerleşim C şıkkındaki şekildir."
+    },
+    {
+      "no": 4,
+      "unit": "Periyodik Sistem",
+      "outcome": "Metal, yarı metal ve ametal özellikleri",
+      "skill": "Özelliklerden element belirleme",
+      "scenario": "K, L, M ve N elementleriyle ilgili bilgiler verilmiştir.\n• K: Işığı ve elektriği iyi iletir.\n• L: Doğada tek atomlu gaz hâlinde bulunur.\n• M: Kırılgandır.\n• N: Işığı ve elektriği iyi iletmez.",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Yukarıda bilgileri verilen elementler hangisi olabilir?",
+      "options": [
+        "K-Bor, L-Lityum, M-Oksijen, N-Azot",
+        "K-Lityum, L-Hidrojen, M-Flor, N-Bor",
+        "K-Berilyum, L-Neon, M-Klor, N-Silisyum",
+        "K-Potasyum, L-Argon, M-Oksijen, N-Lityum"
+      ],
+      "answer": 2,
+      "explanation": "Işığı ve elektriği iyi ileten K bir metaldir. Doğada tek atomlu gaz olarak bulunan L bir soy gazdır (He, Ne, Ar). A'da L lityum (metal), B'de L hidrojen (iki atomlu gaz), D'de ise N lityum (metal, elektriği iyi iletir) olduğu için bu seçenekler olamaz. K'nin metal (Berilyum), L'nin soy gaz (Neon) olduğu ve M ile N'nin ametal/yarı metal özellikli elementler olduğu seçenek C'dir."
+    },
+    {
+      "no": 5,
+      "unit": "Periyodik Sistem",
+      "outcome": "Grup ve periyot",
+      "skill": "Şekil yorumlama",
+      "scenario": "Aşağıdaki periyodik cetvel bölümünde oklarla gösterilen yönlerle ilgili olarak,",
+      "image": "/denemeler/konu-tarama-periyodik-sistem/q05.jpg",
+      "imageAlt": "Periyodik sistem 5. soru görseli",
+      "stem": "periyodik cetvelle ilgili aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "Soldan sağa gidildikçe periyot sayısı artar.",
+        "Yukarıdan aşağıya doğru gidildikçe grup numarası değişmez.",
+        "Soldan sağa gidildikçe ametallik azalır.",
+        "Soldan sağa gidildikçe grup numarası sabit kalır."
+      ],
+      "answer": 1,
+      "explanation": "Soldan sağa giderken aynı periyotta ilerlenir: periyot sayısı sabit kalır, grup numarası artar, ametallik artar. Yukarıdan aşağıya giderken aynı grupta (aynı sütunda) kalınır, bu yüzden grup numarası değişmez. Doğru ifade B'dir."
+    },
+    {
+      "no": 6,
+      "unit": "Periyodik Sistem",
+      "outcome": "Metal, yarı metal ve ametal sınıflandırması",
+      "skill": "Şekil yorumlama",
+      "scenario": "Periyodik cetvelde harflendirilmiş elementlerle ilgili aşağıdaki bilgiler verilmiştir.",
+      "image": "/denemeler/konu-tarama-periyodik-sistem/q06.jpg",
+      "imageAlt": "Periyodik sistem 6. soru görseli",
+      "stem": "Buna göre aşağıdaki bilgilerden hangisi yanlıştır?\n\nI – A ve B aynı element sınıfındadır.\nII – C ve D ametaldir.\nIII – B ve E'nin katman sayısı aynıdır.\nIV – D'nin atom numarası en fazladır.",
+      "options": [
+        "II ve IV",
+        "I, III ve IV",
+        "I ve III",
+        "II ve III"
+      ],
+      "answer": 2,
+      "explanation": "Şekle göre A = Li (metal), B = B (yarı metal), E = Al, C = Cl, D = Ar. I: Metal ile yarı metal aynı sınıfta değildir, yanlış. II: Cl ve Ar ametal özellikli elementlerdir, doğru. III: B 2. periyotta, E 3. periyottadır, katman sayıları farklıdır, yanlış. IV: Ar'nin atom numarası 18'dir ve harflendirilmiş elementlerin en büyüğüdür, doğru. Yanlış olanlar I ve III'tür."
+    },
+    {
+      "no": 7,
+      "unit": "Periyodik Sistem",
+      "outcome": "Grup ve periyottan atom numarası bulma",
+      "skill": "Hesaplama",
+      "scenario": "Aşağıda bazı elementlere ait bilgiler verilmiştir.\n• X: 2. periyot, 1A grubundadır.\n• Y: 3. periyot, 7A grubundadır.\n• Z: 3. periyot, 2A grubundadır.",
+      "image": "/denemeler/konu-tarama-periyodik-sistem/q07.jpg",
+      "imageAlt": "Periyodik sistem 7. soru görseli",
+      "stem": "Buna göre X, Y ve Z elementlerinin atom numaraları hangi seçenekte doğru verilmiştir?",
+      "options": [
+        "X: 3, Y: 9, Z: 12",
+        "X: 3, Y: 17, Z: 12",
+        "X: 11, Y: 17, Z: 12",
+        "X: 11, Y: 9, Z: 20"
+      ],
+      "answer": 1,
+      "explanation": "Tabloya göre X, 2. periyot 1A grubundaki Li'dir (atom numarası 3). Y, 3. periyot 7A grubundaki Cl'dir (17). Z, 3. periyot 2A grubundaki Mg'dir (12). Doğru seçenek B'dir."
+    },
+    {
+      "no": 8,
+      "unit": "Periyodik Sistem",
+      "outcome": "Elektron dizilimi, grup ve periyot",
+      "skill": "Çıkarım yapma",
+      "scenario": "Aşağıda bazı elementlerin katman elektron dizilimleri verilmiştir.\n• K: 2, 8, 1\n• L: 2, 6\n• M: 2, 8, 2\n• N: 2, 8, 7",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Buna göre bu elementlerle ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+      "options": [
+        "K ve M aynı periyottadır.",
+        "L ve N aynı periyottadır.",
+        "N, 7A grubundadır.",
+        "M, 2A grubundadır."
+      ],
+      "answer": 1,
+      "explanation": "Katman sayısı periyodu, son katmandaki elektron sayısı grubu verir. K: 3. periyot 1A, L: 2. periyot 6A, M: 3. periyot 2A, N: 3. periyot 7A. L'nin 2, N'nin 3 katmanı olduğundan aynı periyotta değillerdir. Bu yüzden yanlış ifade B'dir."
+    },
+    {
+      "no": 9,
+      "unit": "Periyodik Sistem",
+      "outcome": "Periyodik sistemin genel özellikleri",
+      "skill": "Bilgi",
+      "scenario": "",
+      "image": "",
+      "imageAlt": "",
+      "stem": "Aşağıdaki ifadelerden hangisi yanlıştır?",
+      "options": [
+        "Elementler artan atom numaralarına göre sıralanmıştır.",
+        "Yatay sıralara grup, dikey sıralara periyot denir.",
+        "Aynı gruptaki elementlerin kimyasal özellikleri benzerdir.",
+        "Periyot numarası, elementin katman sayısını verir."
+      ],
+      "answer": 1,
+      "explanation": "Periyodik sistemde yatay sıralara periyot, dikey sütunlara grup denir. B şıkkındaki ifade bunun tersini söylediği için yanlıştır. Diğer ifadeler doğrudur: modern tablo atom numarasına göre sıralıdır, aynı gruptaki elementlerin kimyasal özellikleri benzerdir ve periyot numarası katman sayısına eşittir."
+    },
+    {
+      "no": 10,
+      "unit": "Periyodik Sistem",
+      "outcome": "Grup, periyot ve element sınıfları",
+      "skill": "Şekil yorumlama",
+      "scenario": "Aşağıda periyodik cetvelde yerleri gösterilen X, Y, Z ve T elementleri verilmiştir.",
+      "image": "/denemeler/konu-tarama-periyodik-sistem/q10.jpg",
+      "imageAlt": "Periyodik sistem 10. soru görseli",
+      "stem": "Buna göre bu elementlerle ilgili aşağıdaki yargılardan hangisi doğrudur?",
+      "options": [
+        "X ve Y aynı periyottadır.",
+        "Z ve T aynı gruptadır.",
+        "Y, metal; T ise ametaldir.",
+        "X'in katman sayısı, Z'den fazladır."
+      ],
+      "answer": 2,
+      "explanation": "Şekle göre X = Li (2. periyot, 1A), Y = K (4. periyot, 1A), Z = B (2. periyot, 3A), T = Ar (3. periyot, 8A). X ve Y farklı periyottadır (A yanlış). Z ve T farklı gruptadır (B yanlış). Y (potasyum) metaldir, T (argon) ametal özellikli bir soy gazdır (C doğru). X ve Z aynı periyotta olduğundan katman sayıları eşittir (D yanlış)."
+    }
+  ]
+}
