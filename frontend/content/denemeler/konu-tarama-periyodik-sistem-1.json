@@ -71,7 +71,7 @@
       "unit": "Periyodik Sistem",
       "outcome": "Metal, yarı metal ve ametal özellikleri",
       "skill": "Özelliklerden element belirleme",
-      "scenario": "K, L, M ve N elementleriyle ilgili bilgiler verilmiştir.\n• K: Işığı ve elektriği iyi iletir.\n• L: Doğada tek atomlu gaz hâlinde bulunur.\n• M: Kırılgandır.\n• N: Işığı ve elektriği iyi iletmez.",
+      "scenario": "K, L, M ve N elementleriyle ilgili bilgiler verilmiştir.\n• K: Isıyı ve elektriği iyi iletir.\n• L: Doğada tek atomlu gaz hâlinde bulunur.\n• M: Kırılgandır.\n• N: Isıyı ve elektriği iyi iletmez.",
       "image": "",
       "imageAlt": "",
       "stem": "Yukarıda bilgileri verilen elementler hangisi olabilir?",
@@ -82,7 +82,7 @@
         "K-Potasyum, L-Argon, M-Oksijen, N-Lityum"
       ],
       "answer": 2,
-      "explanation": "Işığı ve elektriği iyi ileten K bir metaldir. Doğada tek atomlu gaz olarak bulunan L bir soy gazdır (He, Ne, Ar). A'da L lityum (metal), B'de L hidrojen (iki atomlu gaz), D'de ise N lityum (metal, elektriği iyi iletir) olduğu için bu seçenekler olamaz. K'nin metal (Berilyum), L'nin soy gaz (Neon) olduğu ve M ile N'nin ametal/yarı metal özellikli elementler olduğu seçenek C'dir."
+      "explanation": "Isıyı ve elektriği iyi ileten K bir metaldir. Doğada tek atomlu gaz olarak bulunan L bir soy gazdır (He, Ne, Ar). A'da L lityum (metal), B'de L hidrojen (iki atomlu gaz), D'de ise N lityum (metal, elektriği iyi iletir) olduğu için bu seçenekler olamaz. K'nin metal (Berilyum), L'nin soy gaz (Neon) olduğu ve M ile N'nin ametal/yarı metal özellikli elementler olduğu seçenek C'dir."
     },
     {
       "no": 5,
