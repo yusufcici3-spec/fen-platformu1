@@ -28,3 +28,45 @@
 /* Kullanıcının sağladığı soğan zarı mikroskop fotoğrafı */
 .specimen.onion{background-image:url("/onion-microscope.jpg");background-size:cover;background-position:center;background-repeat:no-repeat}
 .specimen.onion .onionCell{display:none}
+
+
+/* Tablet ve telefonlarda bilgi kartının düzenli, tam genişlikte akışı */
+@media (min-width:681px) and (max-width:1050px) {
+  .infoPanel {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+    grid-auto-flow: row;
+    align-items: start;
+    row-gap: 12px;
+  }
+  .infoPanel .discovery,
+  .infoPanel .miniQuiz {
+    grid-column: 1 / -1;
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    margin: 0;
+  }
+  .infoPanel .discovery { grid-row: 4; }
+  .infoPanel .miniQuiz { grid-row: 5; }
+}
+@media (max-width:680px) {
+  .infoPanel {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+  .infoPanel .infoIcon,
+  .infoPanel .eyebrow,
+  .infoPanel h2,
+  .infoPanel > p,
+  .infoPanel .discovery,
+  .infoPanel .miniQuiz {
+    grid-column: auto;
+    grid-row: auto;
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    margin: 0;
+  }
+}
