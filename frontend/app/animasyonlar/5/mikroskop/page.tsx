@@ -12,7 +12,7 @@ const MicroscopeScene = dynamic(() => import('./MicroscopeScene'), {
 
 type Sample = { id: string; name: string; emoji: string; title: string; description: string; hint: string; color: string };
 const samples: Sample[] = [
-  { id: 'onion', name: 'Soğan zarı', emoji: '🧅', title: 'Soğan zarı hücreleri', description: 'Soğan zarındaki uzun, tuğla dizisi gibi sıralanmış bitki hücrelerini incele. Hücre duvarları ve boyalı örnekte çekirdekler seçilebilir.', hint: 'Soğan zarı hücreleri bitki hücresidir. Belirgin hücre duvarları hücrelere köşeli ve düzenli bir görünüm verir.', color: '#d9b4f2' },
+  { id: 'onion', name: 'Soğan zarı', emoji: '🧅', title: 'Soğan zarı hücreleri', description: 'Soğan zarının gerçek mikroskop görüntüsünü incele. Uzun, tuğla dizisi gibi sıralanmış hücreleri ve belirgin hücre duvarlarını gözlemle.', hint: 'Soğan zarı hücreleri bitki hücresidir. Belirgin hücre duvarları hücrelere köşeli ve düzenli bir görünüm verir.', color: '#d9b4f2' },
   { id: 'rose', name: 'Gül yaprağı', emoji: '🌹', title: 'Gül yaprağı hücreleri', description: 'Gül taç yaprağının epidermisindeki birbirine bitişik, çokgen biçimli bitki hücrelerini gözlemle.', hint: 'Hücre duvarları bitki hücrelerinin sınırlarını belirginleştirir. Gül yaprağındaki hücreler de köşeli/poligonal görünebilir.', color: '#e9a0b8' },
   { id: 'cheek', name: 'Yanak hücresi', emoji: '🔬', title: 'Yanak epitel hücreleri', description: 'Hayvan hücrelerini temsil eden yassı, yuvarlağa yakın ve düzensiz şekilli hücreleri; ortalarındaki çekirdekleri incele.', hint: 'Hayvan hücrelerinde hücre duvarı bulunmaz. Bu nedenle hücre sınırları bitki hücrelerindeki gibi köşeli ve düzenli değildir.', color: '#9bc9ef' },
   { id: 'pond', name: 'Gölet suyu', emoji: '💧', title: 'Gölet suyundaki canlılar', description: 'Gölet suyunda bulunabilen tek hücreli canlıları ve algleri temsil eden farklı şekilleri gözlemle.', hint: 'Gölet suyunda farklı mikroskobik canlılar bulunabilir. Ekrandaki canlılar öğretim amaçlı temsili çizimlerdir.', color: '#78d5d1' },
@@ -99,7 +99,7 @@ export default function MikroskopAnimasyonuPage() {
             <label className={styles.control}><span><b>🎯 Odak</b><strong>{focus < 40 ? 'Yakın' : focus > 70 ? 'Uzak' : 'Netlik'}</strong></span><input aria-label="Odak ayarı" type="range" min="10" max="100" value={focus} onChange={(e) => setFocus(Number(e.target.value))} /><span className={styles.rangeEnds}><small>Odakla</small><small>Netleştir</small></span></label>
           </div>
           <div className={styles.actions}><button type="button" className={styles.primary} onClick={() => setRunning(!running)}>{running ? 'Ⅱ Hareketi durdur' : '▶ Hareketi başlat'}</button><button type="button" className={styles.secondary} onClick={() => setShowLabels(!showLabels)}>{showLabels ? 'Etiketleri gizle' : 'Etiketleri göster'}</button></div>
-          <p className={styles.disclaimer}>Eğitim simülasyonudur; gerçek mikroskop fotoğrafı veya ölçekli bilimsel görüntü değildir.</p>
+          <p className={styles.disclaimer}>Soğan zarı görüntüsü gerçek mikroskop fotoğrafıdır; diğer örnekler öğretim amaçlı temsili modellerdir.</p>
         </section>
 
         <aside className={styles.infoPanel}>
@@ -108,7 +108,7 @@ export default function MikroskopAnimasyonuPage() {
           <div className={styles.miniQuiz}><strong>🧠 Kendini dene</strong><p>{sampleId === 'onion' || sampleId === 'rose' ? 'Bitki hücrelerinin köşeli görünmesini sağlayan yapı nedir?' : sampleId === 'cheek' ? 'Hayvan hücresinde hücre duvarı var mıdır?' : sampleId === 'pond' ? 'Gölet suyunda mikroskobik canlılar bulunabilir mi?' : 'Küf mantar mıdır, bitki midir?'}</p><details><summary>Cevabı gör</summary><p>{sampleId === 'onion' || sampleId === 'rose' ? 'Hücre duvarları hücreye belirgin sınırlar ve köşeli bir görünüm kazandırır.' : sampleId === 'cheek' ? 'Hayır. Hayvan hücrelerinde hücre duvarı bulunmaz.' : sampleId === 'pond' ? 'Evet, gölet suyunda mikroskobik canlılar bulunabilir.' : 'Küf, mantarlar grubundadır.'}</p></details></div>
         </aside>
       </section>
-      <footer className={styles.footer}>Fen Platformu • 5. sınıf fen bilimleri • Merak et, gözlemle, öğren!</footer>
+      <footer className={styles.footer}>Fen Platformu • 5. sınıf fen bilimleri • Soğan zarı fotoğrafı: Logan Rickert, CC BY 2.0 (Wikimedia Commons).</footer>
     </main>
   );
 }
