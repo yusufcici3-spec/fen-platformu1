@@ -1,22 +1,24 @@
 'use client';
 
-import { useMemo, useState } from 'react';
+import { useState } from 'react';
 import Link from 'next/link';
 import dynamic from 'next/dynamic';
 import styles from './page.module.css';
+import SpecimenView, { UM_PER_UNIT, ZOOM_SCALE, type SpecimenId } from './SpecimenView';
 
 const MicroscopeScene = dynamic(() => import('./MicroscopeScene'), {
   ssr: false,
   loading: () => <div className={styles.sceneLoading}>Mikroskop hazırlanıyor…</div>,
 });
 
-type Sample = { id: string; name: string; emoji: string; title: string; description: string; hint: string; color: string };
+type Sample = { id: SpecimenId; name: string; emoji: string; title: string; description: string; hint: string; color: string; shape?: { label: string; text: string; round: boolean } };
 const samples: Sample[] = [
-  { id: 'onion', name: 'Soğan zarı', emoji: '🧅', title: 'Soğan zarı hücreleri', description: 'Soğan zarının gerçek mikroskop görüntüsünü incele. Uzun, tuğla dizisi gibi sıralanmış hücreleri ve belirgin hücre duvarlarını gözlemle.', hint: 'Soğan zarı hücreleri bitki hücresidir. Belirgin hücre duvarları hücrelere köşeli ve düzenli bir görünüm verir.', color: '#d9b4f2' },
-  { id: 'rose', name: 'Gül yaprağı', emoji: '🌹', title: 'Gül yaprağı hücreleri', description: 'Gül taç yaprağının epidermisindeki birbirine bitişik, çokgen biçimli bitki hücrelerini gözlemle.', hint: 'Hücre duvarları bitki hücrelerinin sınırlarını belirginleştirir. Gül yaprağındaki hücreler de köşeli/poligonal görünebilir.', color: '#e9a0b8' },
-  { id: 'cheek', name: 'Yanak hücresi', emoji: '🔬', title: 'Yanak epitel hücreleri', description: 'Hayvan hücrelerini temsil eden yassı, yuvarlağa yakın ve düzensiz şekilli hücreleri; ortalarındaki çekirdekleri incele.', hint: 'Hayvan hücrelerinde hücre duvarı bulunmaz. Bu nedenle hücre sınırları bitki hücrelerindeki gibi köşeli ve düzenli değildir.', color: '#9bc9ef' },
-  { id: 'pond', name: 'Gölet suyu', emoji: '💧', title: 'Gölet suyundaki canlılar', description: 'Gölet suyunda bulunabilen tek hücreli canlıları ve algleri temsil eden farklı şekilleri gözlemle.', hint: 'Gölet suyunda farklı mikroskobik canlılar bulunabilir. Ekrandaki canlılar öğretim amaçlı temsili çizimlerdir.', color: '#78d5d1' },
-  { id: 'mold', name: 'Küflü ekmek', emoji: '🍞', title: 'Ekmek küfü', description: 'Küf mantarlarının ipliksi hiflerini ve uçlarında oluşan spor yapılarını incele.', hint: 'Küf mantarları hif adı verilen ipliksi yapılardan oluşur. Gerçek küflü ekmeği koklama veya çıplak elle tutma.', color: '#a7c76a' },
+  { id: 'onion', name: 'Soğan zarı', emoji: '🧅', title: 'Soğan zarı hücreleri', description: 'Soğan zarının gerçek mikroskop görüntüsünü incele. Uzun, tuğla dizisi gibi sıralanmış hücreleri ve belirgin hücre duvarlarını gözlemle.', hint: 'Soğan zarı hücreleri bitki hücresidir. Belirgin hücre duvarları hücrelere köşeli ve düzenli bir görünüm verir.', color: '#d9b4f2', shape: { label: 'KÖŞELİ', text: 'Hücre duvarı olduğu için hücreler köşeli görünür.', round: false } },
+  { id: 'rose', name: 'Gül yaprağı', emoji: '🌹', title: 'Gül yaprağı hücreleri', description: 'Gül taç yaprağının üst derisi: pembe-kırmızı pigmentle dolu, birbirine bitişik, köşeli (çokgen) bitki hücreleri.', hint: 'Hücre duvarları bitki hücrelerinin sınırlarını belirginleştirir. Gül yaprağındaki hücreler de köşeli/poligonal görünebilir.', color: '#e9a0b8', shape: { label: 'KÖŞELİ', text: 'Bitki hücresinde hücre duvarı vardır, hücreler köşeli görünür.', round: false } },
+  { id: 'cheek', name: 'Yanak hücresi', emoji: '🔬', title: 'Yanak epitel hücreleri', description: 'Metilen mavisiyle boyanmış, yuvarlak hayvan hücreleri. Her hücrenin ortasında koyu mavi bir çekirdek var.', hint: 'Hayvan hücrelerinde hücre duvarı bulunmaz. Bu nedenle hücre sınırları bitki hücrelerindeki gibi köşeli ve düzenli değildir.', color: '#9bc9ef', shape: { label: 'YUVARLAK', text: 'Hücre duvarı olmadığı için hücreler yuvarlak görünür.', round: true } },
+  { id: 'pond', name: 'Gölet suyu', emoji: '💧', title: 'Gölet suyundaki canlılar', description: 'Hareket eden mikroskobik canlılar: terliksi hayvan (paramesyum), öglena, amip, volvoks, yosun ipliği ve diyatomlar.', hint: 'Gölet suyunda farklı mikroskobik canlılar bulunabilir. Ekrandaki canlılar öğretim amaçlı temsili çizimlerdir.', color: '#78d5d1' },
+  { id: 'mold', name: 'Küflü ekmek', emoji: '🍞', title: 'Ekmek küfü', description: 'İnce, dallanan iplikler (hifler) ve uçlarında koyu renkli, yuvarlak spor keseleri görüyorsun.', hint: 'Küf mantarları hif adı verilen ipliksi yapılardan oluşur. Gerçek küflü ekmeği koklama veya çıplak elle tutma.', color: '#a7c76a' },
+  { id: 'salt', name: 'Tuz kristalleri', emoji: '🧂', title: 'Tuz kristalleri', description: 'Küp şeklinde, düz yüzeyli ve keskin köşeli şeffaf kristaller. İç içe görünen kare, küpün arka yüzüdür.', hint: 'Kristallerin şekli, maddenin taneciklerinin düzenli dizilişinden gelir. Tuz kristali bir canlı değildir, hücresi yoktur.', color: '#b9d7ef' },
 ];
 
 export default function MikroskopAnimasyonuPage() {
@@ -30,14 +32,12 @@ export default function MikroskopAnimasyonuPage() {
   const [arrived, setArrived] = useState(false);
   const stepBack = () => { setArrived(false); setLooking(false); };
   const sample = samples.find((s) => s.id === sampleId) ?? samples[0];
-  const shapes = useMemo(() => Array.from({ length: 46 }, (_, i) => ({
-    x: (i * 37 + 11) % 94 + 3,
-    y: (i * 61 + 17) % 94 + 3,
-    size: 3 + ((i * 13) % 8),
-    rotate: (i * 29) % 180,
-    delay: (i % 9) * -0.7,
-  })), [sampleId]);
-
+  const scale = (() => {
+    const um = UM_PER_UNIT[sample.id];
+    const z = ZOOM_SCALE[zoom - 1] ?? 1;
+    const bar = [10, 20, 50, 100, 200, 500, 1000].filter((b) => (b / um) * z / 10 <= 26).pop() ?? 10;
+    return { um: bar, pct: (bar / um) * z / 10 };
+  })();
   return (
     <main className={styles.page}>
       <header className={styles.header}>
@@ -75,19 +75,13 @@ export default function MikroskopAnimasyonuPage() {
             <div className={`${styles.eyeOverlay} ${arrived ? styles.eyeOn : ''}`} aria-hidden={!arrived}>
               <div className={styles.eyeWrap}>
           <div className={styles.microscopeView}  style={{ ['--sample-color' as string]: sample.color, ['--light' as string]: `${light}%`, ['--focus' as string]: `${(100-focus)/18}px` }}>
-            <div className={`${styles.specimen} ${styles[sampleId]}`} style={{ transform: `scale(${0.78 + zoom * 0.25})`, filter: `blur(${Math.max(0, Math.abs(focus - 55) / 14)}px)` }}>
-              {shapes.map((shape, i) => <span key={`${sampleId}-${i}`} className={`${styles.particle} ${running ? styles.moving : ''}`} style={{ left: `${shape.x}%`, top: `${shape.y}%`, width: `${shape.size * (0.65 + zoom * 0.24)}px`, height: `${shape.size * (0.65 + zoom * 0.24)}px`, transform: `rotate(${shape.rotate}deg)`, animationDelay: `${shape.delay}s` }} />)}
-              {sampleId === 'onion' && Array.from({ length: 28 }, (_, i) => <span key={`onion-cell-${i}`} className={styles.onionCell} style={{ left: `${(i % 7) * 14 + 2}%`, top: `${Math.floor(i / 7) * 24 + 2}%`, transform: `rotate(${(i % 5) - 2}deg)` }}><i /></span>)}
-              {sampleId === 'rose' && Array.from({ length: 18 }, (_, i) => <span key={`rose-cell-${i}`} className={styles.roseCell} style={{ left: `${(i % 6) * 16 + 2}%`, top: `${Math.floor(i / 6) * 30 + 4}%`, transform: `rotate(${(i * 11) % 18 - 9}deg)` }}><i /></span>)}
-              {sampleId === 'cheek' && Array.from({ length: 15 }, (_, i) => <span key={`cheek-cell-${i}`} className={styles.cheekCell} style={{ left: `${(i * 29) % 82 + 4}%`, top: `${(i * 43) % 82 + 4}%`, width: `${13 + (i % 4) * 2}%`, height: `${10 + (i % 3) * 3}%`, transform: `rotate(${(i * 17) % 40 - 20}deg)` }}><i /></span>)}
-              {sampleId === 'pond' && Array.from({ length: 12 }, (_, i) => <span key={`microbe-${i}`} className={styles.microbe} style={{ left: `${(i * 31) % 84 + 4}%`, top: `${(i * 47) % 84 + 4}%`, transform: `rotate(${i * 31}deg)` }}><i /></span>)}
-              {sampleId === 'mold' && Array.from({ length: 7 }, (_, i) => <span key={`mold-${i}`} className={styles.hypha} style={{ left: `${8 + i * 13}%`, top: `${20 + (i % 3) * 22}%`, transform: `rotate(${i * 27}deg)` }}><i /></span>)}
-              {sampleId === 'leaf' && Array.from({ length: 7 }, (_, i) => <span key={`stoma-${i}`} className={styles.stoma} style={{ left: `${12 + (i % 3) * 29}%`, top: `${12 + Math.floor(i / 3) * 34}%`, transform: `rotate(${i * 21}deg)` }} />)}
-
-            </div>
+            {sampleId === 'onion'
+              ? <div className={`${styles.specimen} ${styles.onion}`} style={{ transform: `scale(${0.78 + zoom * 0.25})`, filter: `blur(${Math.max(0, Math.abs(focus - 55) / 14)}px)` }} />
+              : <SpecimenView id={sample.id} zoom={zoom} focus={focus} light={light} running={running} />}
             <div className={styles.viewVignette} />
             {showLabels && <div className={styles.viewLabel}>{sample.title}<small>{zoom * 100}× model büyütme</small></div>}
-            <div className={styles.scaleMark}>└──── 100 µm (temsili)</div>
+            {sampleId !== 'onion' && <div className={styles.dragHint}>✋ Sürükle: preparatı kaydır</div>}
+            {sampleId !== 'onion' && <div className={styles.scaleMark}><i style={{ width: `${scale.pct}%` }} />{scale.um} µm</div>}
           </div>
               </div>
               <button type="button" className={styles.backButton} onClick={stepBack}>← Masaya dön</button>
@@ -99,13 +93,14 @@ export default function MikroskopAnimasyonuPage() {
             <label className={styles.control}><span><b>🎯 Odak</b><strong>{focus < 40 ? 'Yakın' : focus > 70 ? 'Uzak' : 'Netlik'}</strong></span><input aria-label="Odak ayarı" type="range" min="10" max="100" value={focus} onChange={(e) => setFocus(Number(e.target.value))} /><span className={styles.rangeEnds}><small>Odakla</small><small>Netleştir</small></span></label>
           </div>
           <div className={styles.actions}><button type="button" className={styles.primary} onClick={() => setRunning(!running)}>{running ? 'Ⅱ Hareketi durdur' : '▶ Hareketi başlat'}</button><button type="button" className={styles.secondary} onClick={() => setShowLabels(!showLabels)}>{showLabels ? 'Etiketleri gizle' : 'Etiketleri göster'}</button></div>
-          <p className={styles.disclaimer}>Soğan zarı görüntüsü gerçek mikroskop fotoğrafıdır; diğer örnekler öğretim amaçlı temsili modellerdir.</p>
+          <p className={styles.disclaimer}>Soğan zarı görüntüsü gerçek mikroskop fotoğrafıdır; diğer örnekler gerçek mikroskop görüntülerine benzetilmiş bilgisayar çizimleridir.</p>
         </section>
 
         <aside className={styles.infoPanel}>
           <div className={styles.infoIcon}>{sample.emoji}</div><div className={styles.eyebrow}>SEÇİLİ PREPARAT</div><h2>{sample.title}</h2><p>{sample.description}</p>
+          {sample.shape && <div className={`${styles.shapeTag} ${sample.shape.round ? styles.shapeRound : styles.shapeAngular}`}><b>{sample.shape.round ? '⚪' : '⬛'} {sample.shape.label}</b><span>{sample.shape.text}</span></div>}
           <div className={styles.discovery}><strong>🔍 Neye dikkat etmelisin?</strong><p>{sample.hint}</p></div>
-          <div className={styles.miniQuiz}><strong>🧠 Kendini dene</strong><p>{sampleId === 'onion' || sampleId === 'rose' ? 'Bitki hücrelerinin köşeli görünmesini sağlayan yapı nedir?' : sampleId === 'cheek' ? 'Hayvan hücresinde hücre duvarı var mıdır?' : sampleId === 'pond' ? 'Gölet suyunda mikroskobik canlılar bulunabilir mi?' : 'Küf mantar mıdır, bitki midir?'}</p><details><summary>Cevabı gör</summary><p>{sampleId === 'onion' || sampleId === 'rose' ? 'Hücre duvarları hücreye belirgin sınırlar ve köşeli bir görünüm kazandırır.' : sampleId === 'cheek' ? 'Hayır. Hayvan hücrelerinde hücre duvarı bulunmaz.' : sampleId === 'pond' ? 'Evet, gölet suyunda mikroskobik canlılar bulunabilir.' : 'Küf, mantarlar grubundadır.'}</p></details></div>
+          <div className={styles.miniQuiz}><strong>🧠 Kendini dene</strong><p>{sampleId === 'onion' || sampleId === 'rose' ? 'Bitki hücrelerinin köşeli görünmesini sağlayan yapı nedir?' : sampleId === 'cheek' ? 'Hayvan hücresinde hücre duvarı var mıdır?' : sampleId === 'salt' ? 'Tuz kristallerinin belirgin geometrik şekli neyi gösterir?' : sampleId === 'pond' ? 'Gölet suyunda mikroskobik canlılar bulunabilir mi?' : 'Küf mantar mıdır, bitki midir?'}</p><details><summary>Cevabı gör</summary><p>{sampleId === 'onion' || sampleId === 'rose' ? 'Hücre duvarları hücreye belirgin sınırlar ve köşeli bir görünüm kazandırır.' : sampleId === 'cheek' ? 'Hayır. Hayvan hücrelerinde hücre duvarı bulunmaz.' : sampleId === 'salt' ? 'Taneciklerin düzenli bir yapı oluşturduğunu.' : sampleId === 'pond' ? 'Evet, gölet suyunda mikroskobik canlılar bulunabilir.' : 'Küf, mantarlar grubundadır.'}</p></details></div>
         </aside>
       </section>
       <footer className={styles.footer}>Fen Platformu • 5. sınıf fen bilimleri • Kendi mikroskop gözleminizden alınan fotoğraf.</footer>
