@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kimyasal Tepkimeler Animasyonu</title>
+<meta name="claude:search" content="Kimyasal tepkimeleri moleküllerle gösteren etkileşimli ders animasyonu. Öğrenci bir tepkime seçip animasyonu oynatır; sonunda kütle-zaman grafiği, atom sayısı grafiği ve kütlenin korunumu tablosu oluşur.">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,sans-serif;background:linear-gradient(180deg,#e3f2ff,#f7fbff);color:#14304a;padding:14px}
+main{max-width:720px;margin:auto}
+h1{font-size:1.35rem;text-align:center;margin:4px 0 12px}
+h2{font-size:1rem;margin-bottom:6px}
+.card{background:#fff;border-radius:16px;box-shadow:0 4px 16px #2a6fb41f;padding:12px;margin-bottom:12px}
+.tabs,.ctr{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-bottom:10px}
+button{border:0;border-radius:999px;padding:10px 16px;font:600 .9rem system-ui;background:#fff;color:#1565c0;box-shadow:0 2px 6px #0002;cursor:pointer}
+button.on,.ctr button.p{background:#1565c0;color:#fff}
+.eq{text-align:center;font-weight:700;font-size:1.15rem}
+.stage{text-align:center;font-size:.92rem;color:#456;min-height:2.6em;margin:6px 0}
+svg{width:100%;height:auto;display:block}
+input[type=range]{width:100%;margin:8px 0}
+.legend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:.82rem;margin-top:6px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:4px;vertical-align:-1px}
+#graphs{display:none}
+#graphs.show{display:block;animation:in .7s ease}
+@keyframes in{from{opacity:0;transform:translateY(20px)}}
+#hint{text-align:center;font-size:.85rem;color:#678;margin-bottom:12px}
+html,body{background:transparent}
+.note{text-align:center;font-size:.82rem;color:#b26a00}
+body.dark{color:#e6eef7}
+body.dark .card,body.dark button{background:#1b2a3d;color:#e6eef7}
+body.dark button.on,body.dark .ctr button.p{background:#1565c0}
+body.dark .stage,body.dark #hint{color:#b7c7d9}
+body.dark .card svg{background:#eef5fc;border-radius:10px;color:#14304a}
+body.dark svg text:not([fill]){fill:#14304a}
+table{width:100%;border-collapse:collapse;text-align:center;font-size:.9rem}
+td,th{border-bottom:1px solid #dde8f3;padding:6px}
+</style>
+</head>
+<body>
+<main>
+<div class="tabs" id="tabs"></div>
+<div class="card">
+  <div class="eq" id="eq"></div>
+  <div class="note" id="note"></div>
+  <div class="stage" id="stage"></div>
+  <svg id="sim" viewBox="0 0 360 300" role="img" aria-label="Tepkime animasyonu"></svg>
+  <input type="range" id="bar" min="0" max="1000" value="0" aria-label="Animasyon zamanı">
+  <div class="ctr">
+    <button class="p" id="play">▶ Başlat</button>
+    <button id="reset">↺ Baştan</button>
+    <button id="slow">🐢 Yavaş</button>
+  </div>
+  <div class="legend" id="atoms"></div>
+</div>
+<div id="hint">📊 Grafikler animasyon bitince oluşacak.</div>
+<div id="graphs">
+  <div class="card"><h2>Kütle – Zaman Grafiği</h2><svg id="line" viewBox="0 0 360 230"></svg><div class="legend" id="lineLg"></div></div>
+  <div class="card"><h2>Atom Sayıları: Önce ve Sonra</h2><svg id="cols" viewBox="0 0 360 200"></svg>
+    <div class="legend"><span><i style="background:#90caf9"></i>Tepkimeden önce</span><span><i style="background:#1565c0"></i>Tepkimeden sonra</span></div></div>
+  <div class="card"><h2>Sonuç: Kütlenin Korunumu</h2><table id="tbl"></table><p id="res" style="margin-top:8px;font-size:.92rem"></p></div>
+</div>
+</main>
+<script>
+const EL={H:{ad:'Hidrojen',c:'#eef3f8',t:'#234',r:13},O:{ad:'Oksijen',c:'#e53935',t:'#fff',r:19},C:{ad:'Karbon',c:'#455a64',t:'#fff',r:20},N:{ad:'Azot',c:'#3f51b5',t:'#fff',r:19},Cl:{ad:'Klor',c:'#2e7d32',t:'#fff',r:21}};
+// Molekül: [atom, dx, dy]; bağ: [i, j, bağ sayısı]
+const M={
+ H2:{a:[['H',-14,0],['H',14,0]],b:[[0,1,1]]},
+ O2:{a:[['O',-19,0],['O',19,0]],b:[[0,1,2]]},
+ N2:{a:[['N',-19,0],['N',19,0]],b:[[0,1,3]]},
+ Cl2:{a:[['Cl',-21,0],['Cl',21,0]],b:[[0,1,1]]},
+ HCl:{a:[['H',-17,0],['Cl',17,0]],b:[[0,1,1]]},
+ CO:{a:[['C',-20,0],['O',19,0]],b:[[0,1,3]]},
+ C:{a:[['C',0,0]],b:[]},
+ H2O:{a:[['O',0,-6],['H',-24,14],['H',24,14]],b:[[0,1,1],[0,2,1]]},
+ CH4:{a:[['C',0,0],['H',-28,-22],['H',28,-22],['H',-28,22],['H',28,22]],b:[[0,1,1],[0,2,1],[0,3,1],[0,4,1]]},
+ CO2:{a:[['C',0,0],['O',-42,0],['O',42,0]],b:[[0,1,2],[0,2,2]]},
+ NH3:{a:[['N',0,-4],['H',-26,12],['H',26,12],['H',0,27]],b:[[0,1,1],[0,2,1],[0,3,1]]}
+};
+const R=[
+ {ad:'Su oluşumu',eq:'2H₂ + O₂ → 2H₂O',
+  in:[['H2',80,70],['H2',80,230],['O2',270,150]],out:[['H2O',100,150],['H2O',260,150]],
+  m:[['H₂',4,0,'#78909c'],['O₂',32,0,'#e53935'],['H₂O',0,36,'#1e88e5']]},
+ {ad:'Metanın yanması',eq:'CH₄ + 2O₂ → CO₂ + 2H₂O',
+  in:[['CH4',80,150],['O2',270,70],['O2',270,230]],out:[['CO2',180,65],['H2O',95,220],['H2O',265,220]],
+  m:[['CH₄',16,0,'#455a64'],['O₂',64,0,'#e53935'],['CO₂',0,44,'#8e24aa'],['H₂O',0,36,'#1e88e5']]},
+ {ad:'Amonyak oluşumu',eq:'N₂ + 3H₂ → 2NH₃',
+  in:[['N2',95,150],['H2',270,60],['H2',270,150],['H2',270,240]],out:[['NH3',95,140],['NH3',265,140]],
+  m:[['N₂',28,0,'#3f51b5'],['H₂',6,0,'#78909c'],['NH₃',0,34,'#00897b']]},
+ {ad:'Karbonun yanması',eq:'C + O₂ → CO₂',
+  in:[['C',90,150],['O2',270,150]],out:[['CO2',180,150]],
+  m:[['C',12,0,'#455a64'],['O₂',32,0,'#e53935'],['CO₂',0,44,'#8e24aa']]},
+ {ad:'Hidrojen klorür oluşumu',eq:'H₂ + Cl₂ → 2HCl',
+  in:[['H2',90,150],['Cl2',270,150]],out:[['HCl',100,150],['HCl',260,150]],
+  m:[['H₂',2,0,'#78909c'],['Cl₂',71,0,'#2e7d32'],['HCl',0,73,'#00897b']]},
+ {ad:'Suyun ayrışması',eq:'2H₂O → 2H₂ + O₂',note:'Bu tepkime elektrik enerjisiyle gerçekleşir (elektroliz).',
+  in:[['H2O',100,150],['H2O',260,150]],out:[['H2',80,70],['H2',80,230],['O2',270,150]],
+  m:[['H₂O',36,0,'#1e88e5'],['H₂',0,4,'#78909c'],['O₂',0,32,'#e53935']]},
+ {ad:'Karbon monoksidin yanması',eq:'2CO + O₂ → 2CO₂',
+  in:[['CO',80,80],['CO',80,220],['O2',270,150]],out:[['CO2',180,80],['CO2',180,220]],
+  m:[['CO',56,0,'#6d4c41'],['O₂',32,0,'#e53935'],['CO₂',0,44+44,'#8e24aa']]}
+];
+const $=id=>document.getElementById(id);
+let cur,atoms,bondsIn,bondsOut,p=0,run=false,speed=1,last=0,shown=false,anim=0;
+
+function build(list){
+  const at=[],bd=[];
+  for(const [n,x,y] of list){const s=at.length;
+    M[n].a.forEach(([e,dx,dy])=>at.push({e,x:x+dx,y:y+dy}));
+    M[n].b.forEach(([i,j,k])=>bd.push([s+i,s+j,k]));}
+  return [at,bd];
+}
+function load(i){
+  cur=R[i];
+  const [a,bi]=build(cur.in),[b,bo]=build(cur.out),used=new Set();
+  // Her ürün atomunu aynı cins, en yakın tepken atomuyla eşleştir
+  const map=b.map(t=>{let best=-1,d=1e9;a.forEach((s,k)=>{const q=Math.hypot(s.x-t.x,s.y-t.y);if(s.e===t.e&&!used.has(k)&&q<d){d=q;best=k}});used.add(best);return best});
+  atoms=a.map((s,k)=>{const t=b[map.indexOf(k)];return{e:s.e,s,t,f:{x:180+(s.x-180)*.55+(k%2?18:-18),y:150+(s.y-150)*.75+(k%3-1)*22}}});
+  bondsIn=bi;bondsOut=bo.map(([i,j,k])=>[map[i],map[j],k]);
+  $('eq').textContent=cur.eq;
+  $('note').textContent=cur.note||'';
+  [...$('tabs').children].forEach((x,k)=>x.classList.toggle('on',k===i));
+  $('atoms').innerHTML=[...new Set(a.map(x=>x.e))].map(e=>`<span><i style="background:${EL[e].c};border:1px solid #789;border-radius:50%"></i>${e}: ${EL[e].ad}</span>`).join('');
+  reset();
+}
+const ease=x=>{x=Math.min(1,Math.max(0,x));return x*x*(3-2*x)};
+const mix=(a,b,k)=>({x:a.x+(b.x-a.x)*k,y:a.y+(b.y-a.y)*k});
+function draw(){
+  const k1=ease((p-.25)/.3),k2=ease((p-.62)/.28),wob=Math.sin(p*60)*2;
+  const pos=atoms.map((a,i)=>{const q=p<.6?mix(a.s,a.f,k1):mix(a.f,a.t,k2);
+    const w=p>0&&p<1?wob*(i%2?1:-1):0;return{x:q.x+w,y:q.y-w}});
+  const lines=(list,op,dash)=>op<=0?'':list.map(([i,j,n])=>{const A=pos[i],B=pos[j],l=Math.hypot(B.x-A.x,B.y-A.y)||1,nx=-(B.y-A.y)/l,ny=(B.x-A.x)/l;
+    return Array.from({length:n},(_,m)=>{const o=(m-(n-1)/2)*7;return`<line x1="${A.x+nx*o}" y1="${A.y+ny*o}" x2="${B.x+nx*o}" y2="${B.y+ny*o}" stroke="#37516b" stroke-width="3.5" opacity="${op}" ${dash?'stroke-dasharray="5 5"':''}/>`}).join('')}).join('');
+  const spark=p>.34&&p<.56?`<circle cx="180" cy="150" r="${30+(p-.34)*550}" fill="#ffca28" opacity="${.35*Math.sin((p-.34)/.22*Math.PI)}"/>`:'';
+  $('sim').innerHTML=spark+lines(bondsIn,1-ease((p-.3)/.15),p>.3)+lines(bondsOut,ease((p-.72)/.2),p<.85)+
+    atoms.map((a,i)=>{const E=EL[a.e],q=pos[i];return`<circle cx="${q.x}" cy="${q.y}" r="${E.r}" fill="${E.c}" stroke="#37516b" stroke-width="1.5"/><text x="${q.x}" y="${q.y+5}" text-anchor="middle" font-size="14" font-weight="700" fill="${E.t}">${a.e}</text>`}).join('');
+  $('stage').textContent=p<.25?'1) Tepkenler: moleküller tepkimeye girmeye hazır.':p<.55?'2) Tepkenlerin atomları arasındaki bağlar kopuyor.':p<.85?'3) Atomlar yeniden düzenleniyor, yeni bağlar kuruluyor.':'4) Ürünler oluştu. Atom sayısı ve cinsi değişmedi!';
+  $('bar').value=p*1000;
+  if(p>=1&&!shown){shown=true;showGraphs()}
+  if(p<1&&shown){shown=false;cancelAnimationFrame(anim);$('graphs').className='';$('hint').style.display=''}
+}
+function showGraphs(){
+  $('graphs').className='show';$('hint').style.display='none';
+  const total=cur.m.reduce((s,m)=>s+m[1],0),max=Math.ceil(total*1.15/10)*10;
+  const X=t=>42+t*300,Y=v=>190-v/max*175;
+  const series=[...cur.m.map(([n,a,b,c])=>({n,c,f:t=>a+(b-a)*ease(t)})),{n:'Toplam kütle',c:'#f9a825',f:()=>total}];
+  let grid='';for(let i=0;i<=4;i++){const v=max*i/4;grid+=`<line x1="42" x2="342" y1="${Y(v)}" y2="${Y(v)}" stroke="#e1eaf3"/><text x="36" y="${Y(v)+4}" text-anchor="end" font-size="11">${+v.toFixed(1)}</text>`}
+  $('lineLg').innerHTML=series.map(s=>`<span><i style="background:${s.c}"></i>${s.n}</span>`).join('');
+  const t0=performance.now();
+  (function step(now){
+    const k=Math.min(1,Math.max(0,(now-t0)/2200));
+    $('line').innerHTML=grid+`<path d="M42 10V190H346" fill="none" stroke="#456"/><text x="6" y="10" font-size="11">g</text><text x="342" y="208" text-anchor="end" font-size="11">Zaman →</text>`+
+      series.map(s=>{let d='';for(let i=0;i<=60;i++){const t=i/60*k;d+=(i?'L':'M')+X(t)+' '+Y(s.f(t))}return`<path d="${d}" fill="none" stroke="${s.c}" stroke-width="3"/><circle cx="${X(k)}" cy="${Y(s.f(k))}" r="4" fill="${s.c}"/>`}).join('');
+    const els=[...new Set(atoms.map(a=>a.e))],cnt=els.map(e=>atoms.filter(a=>a.e===e).length),top=Math.max(...cnt),w=300/els.length;
+    $('cols').innerHTML=`<line x1="30" x2="340" y1="170" y2="170" stroke="#456"/>`+els.map((e,i)=>{const h=cnt[i]/top*135*ease(k),x=40+i*w+w/2;
+      return[['#90caf9',-32],['#1565c0',2]].map(([c,o])=>`<rect x="${x+o}" y="${170-h}" width="30" height="${h}" rx="4" fill="${c}"/><text x="${x+o+15}" y="${164-h}" text-anchor="middle" font-size="13" font-weight="700">${cnt[i]}</text>`).join('')+`<text x="${x}" y="190" text-anchor="middle" font-size="13">${EL[e].ad}</text>`}).join('');
+    if(k<1)anim=requestAnimationFrame(step);
+  })(t0);
+  $('tbl').innerHTML='<tr><th>Madde</th><th>Başlangıç (g)</th><th>Son (g)</th></tr>'+cur.m.map(([n,a,b])=>`<tr><td>${n}</td><td>${a}</td><td>${b}</td></tr>`).join('')+`<tr><th>Toplam</th><th>${total}</th><th>${total}</th></tr>`;
+  $('res').innerHTML=`✅ Girenlerin toplam kütlesi (<b>${total} g</b>) = ürünlerin toplam kütlesi (<b>${total} g</b>). Atomlar yok olmaz, yeni atom oluşmaz; yalnızca aralarındaki bağlar değişir.`;
+}
+function reset(){run=false;p=0;$('play').textContent='▶ Başlat';draw()}
+function loop(now){
+  if(!run)return;
+  p=Math.min(1,p+Math.min(50,now-last)/9000*speed);last=now;draw();
+  if(p>=1){run=false;$('play').textContent='▶ Tekrar';setTimeout(()=>$('graphs').scrollIntoView({behavior:'smooth'}),600);return}
+  requestAnimationFrame(loop);
+}
+$('play').onclick=()=>{if(run){run=false;$('play').textContent='▶ Devam';return}if(p>=1)p=0;run=true;$('play').textContent='⏸ Duraklat';last=performance.now();requestAnimationFrame(loop)};
+$('reset').onclick=reset;
+$('slow').onclick=e=>{speed=speed===1?.4:1;e.target.classList.toggle('on')};
+$('bar').oninput=e=>{run=false;$('play').textContent='▶ Devam';p=e.target.value/1000;draw()};
+R.forEach((r,i)=>{const b=document.createElement('button');b.textContent=r.ad;b.onclick=()=>load(i);$('tabs').appendChild(b)});
+load(0);
+// Site çerçevesiyle yükseklik ve tema eşitlemesi
+const send=d=>parent!==window&&parent.postMessage(d,'*');
+addEventListener('message',e=>{if(e.data?.type==='html-anim-theme')document.body.classList.toggle('dark',e.data.theme==='dark')});
+new ResizeObserver(()=>send({type:'html-anim-height',height:document.body.offsetHeight+4})).observe(document.body);
+send({type:'html-anim-ready'});
+</script>
+</body>
+</html>
