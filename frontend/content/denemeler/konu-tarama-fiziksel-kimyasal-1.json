@@ -162,8 +162,8 @@
    "outcome": "F.8.4.2.1",
    "skill": "Karşı örnek",
    "scenario": "\"Eski hâline döndürülemeyen her değişim kimyasaldır.\"",
-   "image": "/denemeler/konu-tarama-fiziksel-kimyasal/q09.jpg",
-   "imageAlt": "9. soru görseli",
+   "image": "",
+   "imageAlt": "",
    "stem": "Bu ifadenin yanlış olduğunu hangi örnek gösterir?",
    "options": [
     "Mumun eritilmesi",
@@ -288,8 +288,8 @@
    "outcome": "F.8.4.2.1",
    "skill": "Kavrama",
    "scenario": "",
-   "image": "/denemeler/konu-tarama-fiziksel-kimyasal/q16.jpg",
-   "imageAlt": "16. soru görseli",
+   "image": "",
+   "imageAlt": "",
    "stem": "Hangi olayda fiziksel ve kimyasal değişim birlikte gerçekleşir?",
    "options": [
     "Mumun yanması",
@@ -306,8 +306,8 @@
    "outcome": "F.8.4.2.1",
    "skill": "Karşı örnek",
    "scenario": "Ayşe, \"Isı alışverişi olan her olay kimyasal değişimdir.\" diyor.",
-   "image": "/denemeler/konu-tarama-fiziksel-kimyasal/q17.jpg",
-   "imageAlt": "17. soru görseli",
+   "image": "",
+   "imageAlt": "",
    "stem": "Hangi örnek bu düşüncenin yanlış olduğunu gösterir?",
    "options": [
     "Doğal gazın yanarken ısı vermesi",
