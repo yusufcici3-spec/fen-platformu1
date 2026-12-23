@@ -1,0 +1,376 @@
+{
+ "id": "konu-tarama-fiziksel-kimyasal-1",
+ "slug": "konu-tarama-fiziksel-kimyasal-1",
+ "title": "Fiziksel ve Kimyasal Değişimler Konu Tarama Testi 1",
+ "category": "konu-tarama",
+ "topic": "Fiziksel ve Kimyasal Değişimler",
+ "description": "8. sınıf Fiziksel ve Kimyasal Değişimler konusundan 20 görselli ve yorum gerektiren soru.",
+ "classLevel": 8,
+ "durationMin": 40,
+ "units": [
+  "Fiziksel ve Kimyasal Değişimler"
+ ],
+ "source": "Kullanıcının PDF'i.",
+ "questions": [
+  {
+   "no": 1,
+   "unit": "Fiziksel ve Kimyasal Değişimler",
+   "outcome": "F.8.4.2.1",
+   "skill": "Olay sınıflandırma",
+   "scenario": "Yanan bir mumda şu olaylar gözleniyor:\nI. Katı mum eriyor.\nII. Fitil yanıyor.\nIII. Aşağı akan sıvı mum donuyor.",
+   "image": "/denemeler/konu-tarama-fiziksel-kimyasal/q01.jpg",
+   "imageAlt": "1. soru görseli",
+   "stem": "Hangileri kimyasal değişimdir?",
+   "options": [
+    "Yalnız I",
+    "I ve III",
+    "Yalnız II",
+    "II ve III"
+   ],
+   "answer": 2,
+   "explanation": "Yanma yeni maddeler oluşturur; erime ve donma yalnızca hâl değişimidir."
+  },
+  {
+   "no": 2,
+   "unit": "Fiziksel ve Kimyasal Değişimler",
+   "outcome": "F.8.4.2.1",
+   "skill": "Tablo yorumlama",
+   "scenario": "Elif küp şekerlere sırasıyla tablodaki işlemleri yapıyor.",
+   "image": "/denemeler/konu-tarama-fiziksel-kimyasal/q02.jpg",
+   "imageAlt": "2. soru görseli",
+   "stem": "Şekerin kimliği hangi adım veya adımlarda değişmiştir?",
+   "options": [
+    "Yalnız 2",
+    "Yalnız 3",
+    "1 ve 3",
+    "2 ve 3"
+   ],
+   "answer": 1,
+   "explanation": "Toz hâline getirme ve çözme fizikseldir. Kararıncaya kadar ısıtma şekeri başka maddelere dönüştürür."
+  },
+  {
+   "no": 3,
+   "unit": "Fiziksel ve Kimyasal Değişimler",
+   "outcome": "F.8.4.2.1",
+   "skill": "Eleştirel düşünme",
+   "scenario": "Kerem, \"Bir maddenin rengi değişiyorsa kesinlikle kimyasal değişim olmuştur.\" diyor.",
+   "image": "/denemeler/konu-tarama-fiziksel-kimyasal/q03.jpg",
+   "imageAlt": "3. soru görseli",
+   "stem": "Hangi gözlem bu iddiayı çürütür?",
+   "options": [
+    "Kesilen elmanın kararması",
+    "Bakır kabın zamanla yeşillenmesi",
+    "Ekmeğin kızarırken kahverengileşmesi",
+    "Suya damlatılan mürekkebin suyu maviye boyaması"
+   ],
+   "answer": 3,
+   "explanation": "Mürekkep suya karışınca renk değişir ama yeni madde oluşmaz."
+  },
+  {
+   "no": 4,
+   "unit": "Fiziksel ve Kimyasal Değişimler",
+   "outcome": "F.8.4.2.1",
+   "skill": "Kanıt değerlendirme",
+   "scenario": "Aşağıdaki olayların hepsinde kabarcık çıkıyor.",
+   "image": "/denemeler/konu-tarama-fiziksel-kimyasal/q04.jpg",
+   "imageAlt": "4. soru görseli",
+   "stem": "Hangisinde kabarcıklar yeni bir madde oluştuğunu gösterir?",
+   "options": [
+    "Karbonatın üzerine sirke dökülmesi",
+    "Gazoz şişesinin kapağının açılması",
+    "Suyun kaynaması",
+    "Suya batırılan süngerin sıkılması"
+   ],
+   "answer": 0,
+   "explanation": "Sirke ile karbonat tepkimeye girip yeni bir gaz oluşturur; diğerlerinde zaten var olan gaz veya buhar çıkar."
+  },
+  {
+   "no": 5,
+   "unit": "Fiziksel ve Kimyasal Değişimler",
+   "outcome": "F.8.4.2.1",
+   "skill": "Süreç analizi",
+   "scenario": "Ekmek yapımının aşamaları:\nI. Un ve suyun yoğrulması\nII. Hamurun mayalanması\nIII. Hamura şekil verilmesi\nIV. Hamurun pişmesi",
+   "image": "/denemeler/konu-tarama-fiziksel-kimyasal/q05.jpg",
+   "imageAlt": "5. soru görseli",
+   "stem": "Hangileri kimyasal değişimdir?",
+   "options": [
+    "I ve II",
+    "II ve IV",
+    "III ve IV",
+    "II, III ve IV"
+   ],
+   "answer": 1,
+   "explanation": "Mayalanma ve pişme sırasında yeni maddeler oluşur."
+  },
+  {
+   "no": 6,
+   "unit": "Fiziksel ve Kimyasal Değişimler",
+   "outcome": "F.8.4.2.1",
+   "skill": "Tanecik modeli",
+   "scenario": "Bir buz parçası ısıtılıp önce suya, sonra su buharına dönüştürülüyor. Buhar soğutulunca yeniden su elde ediliyor.",
+   "image": "/denemeler/konu-tarama-fiziksel-kimyasal/q06.jpg",
+   "imageAlt": "6. soru görseli",
+   "stem": "Bu süreçle ilgili hangisi doğrudur?",
+   "options": [
+    "Her hâl değişiminde yeni bir madde oluşmuştur.",
+    "Tanecikler büyüyüp küçülmüştür.",
+    "Tanecikler arası uzaklık değişmiş, taneciklerin yapısı aynı kalmıştır.",
+    "Erime fiziksel, buharlaşma kimyasal değişimdir."
+   ],
+   "answer": 2,
+   "explanation": "Hâl değişimi fizikseldir: tanecikler aynı kalır, aralarındaki uzaklık değişir."
+  },
+  {
+   "no": 7,
+   "unit": "Fiziksel ve Kimyasal Değişimler",
+   "outcome": "F.8.4.2.1",
+   "skill": "Model yorumlama",
+   "scenario": "K ve L kaplarındaki değişimler modellenmiştir (● ve ○ farklı atomlardır).\n\nK kabı  Önce: ●●  ●●  ○○  ○○\nK kabı  Sonra: ●○  ●○  ●○  ●○\n\nL kabı  Önce: birbirinden uzak ●● tanecikleri\nL kabı  Sonra: birbirine yakın ●● tanecikleri",
+   "image": "",
+   "imageAlt": "",
+   "stem": "K ve L'deki değişimlerin türü sırasıyla hangisidir?",
+   "options": [
+    "Kimyasal, fiziksel",
+    "Fiziksel, kimyasal",
+    "Kimyasal, kimyasal",
+    "Fiziksel, fiziksel"
+   ],
+   "answer": 0,
+   "explanation": "K'de yeni moleküller oluşmuş, L'de aynı moleküller yalnızca birbirine yaklaşmıştır."
+  },
+  {
+   "no": 8,
+   "unit": "Fiziksel ve Kimyasal Değişimler",
+   "outcome": "F.8.4.2.1",
+   "skill": "Deney yorumlama",
+   "scenario": "Demir tozu ile kükürt karıştırılınca demir mıknatısla ayrılabiliyor. Karışım kuvvetlice ısıtılınca oluşan siyah katıdan demir mıknatısla ayrılamıyor.",
+   "image": "/denemeler/konu-tarama-fiziksel-kimyasal/q08.jpg",
+   "imageAlt": "8. soru görseli",
+   "stem": "Buna göre hangisi söylenemez?",
+   "options": [
+    "Karıştırma sırasında fiziksel değişim olmuştur.",
+    "Isıtma sırasında kimyasal değişim olmuştur.",
+    "Siyah katının özellikleri başlangıç maddelerinden farklıdır.",
+    "Isıtma sonunda demir ve kükürt kendi özelliklerini korumuştur."
+   ],
+   "answer": 3,
+   "explanation": "Yeni bir madde oluştuğu için demir ve kükürt kendi özelliklerini koruyamaz."
+  },
+  {
+   "no": 9,
+   "unit": "Fiziksel ve Kimyasal Değişimler",
+   "outcome": "F.8.4.2.1",
+   "skill": "Karşı örnek",
+   "scenario": "\"Eski hâline döndürülemeyen her değişim kimyasaldır.\"",
+   "image": "/denemeler/konu-tarama-fiziksel-kimyasal/q09.jpg",
+   "imageAlt": "9. soru görseli",
+   "stem": "Bu ifadenin yanlış olduğunu hangi örnek gösterir?",
+   "options": [
+    "Mumun eritilmesi",
+    "Sütün ekşimesi",
+    "Kâğıdın çok küçük parçalara kesilmesi",
+    "Suyun dondurulması"
+   ],
+   "answer": 2,
+   "explanation": "Kesilen kâğıt eski hâline dönmez ama yine kâğıttır."
+  },
+  {
+   "no": 10,
+   "unit": "Fiziksel ve Kimyasal Değişimler",
+   "outcome": "F.8.4.2.1",
+   "skill": "Tablo yorumlama",
+   "scenario": "Bir Venn şemasında K yalnız fiziksel değişime, L yalnız kimyasal değişime, M ise her ikisine ait özelliktir.",
+   "image": "/denemeler/konu-tarama-fiziksel-kimyasal/q10.jpg",
+   "imageAlt": "10. soru görseli",
+   "stem": "Hangi eşleştirme doğrudur?",
+   "options": [
+    "A satırı",
+    "B satırı",
+    "C satırı",
+    "D satırı"
+   ],
+   "answer": 1,
+   "explanation": "Fizikselde tanecik yapısı korunur, kimyasalda yeni madde oluşur, görünüm ikisinde de değişebilir."
+  },
+  {
+   "no": 11,
+   "unit": "Fiziksel ve Kimyasal Değişimler",
+   "outcome": "F.8.4.2.1",
+   "skill": "Deney yorumlama",
+   "scenario": "Bir elma iki dilime ayrılıyor. Yalnız birine limon suyu sürülüyor. Bir süre sonra limonsuz dilim kararırken diğerinde belirgin kararma olmuyor.",
+   "image": "/denemeler/konu-tarama-fiziksel-kimyasal/q11.jpg",
+   "imageAlt": "11. soru görseli",
+   "stem": "Hangi yorum doğrudur?",
+   "options": [
+    "Kesme işlemi kimyasal, kararma fiziksel değişimdir.",
+    "Limon suyu sürülen elmanın hiçbir özelliği değişemez.",
+    "Kararma, elmanın yalnızca su kaybetmesidir.",
+    "Kararma kimyasal değişimdir ve limon suyu bunu yavaşlatmıştır."
+   ],
+   "answer": 3,
+   "explanation": "Kararma yeni maddeler oluşturan bir tepkimedir; limon suyu bunu yavaşlatır."
+  },
+  {
+   "no": 12,
+   "unit": "Fiziksel ve Kimyasal Değişimler",
+   "outcome": "F.8.4.2.1",
+   "skill": "Karşılaştırma",
+   "scenario": "K düzeneğinde suya elektrik akımı verilince hidrojen ve oksijen gazları toplanıyor. L düzeneğinde su kaynatılınca su buharı oluşuyor.",
+   "image": "/denemeler/konu-tarama-fiziksel-kimyasal/q12.jpg",
+   "imageAlt": "12. soru görseli",
+   "stem": "Hangisi doğrudur?",
+   "options": [
+    "K'de yeni maddeler oluşmuş, L'de su molekülleri korunmuştur.",
+    "İkisinde de gaz çıktığı için ikisi de kimyasaldır.",
+    "İkisinde de su molekülleri parçalanmıştır.",
+    "L'de yeni madde oluşmuş, K'de yalnız hâl değişmiştir."
+   ],
+   "answer": 0,
+   "explanation": "Elektroliz suyu yeni maddelere ayırır; kaynama yalnızca hâl değişimidir."
+  },
+  {
+   "no": 13,
+   "unit": "Fiziksel ve Kimyasal Değişimler",
+   "outcome": "F.8.4.2.1",
+   "skill": "Olay sınıflandırma",
+   "scenario": "Bir gezide şu olaylar not ediliyor:\nI. Kaya çatlağındaki suyun donup kayayı parçalaması\nII. Bahçe kapısının paslanması\nIII. Yaprağın fotosentez yapması\nIV. Yaprakta çiy oluşması",
+   "image": "/denemeler/konu-tarama-fiziksel-kimyasal/q13.jpg",
+   "imageAlt": "13. soru görseli",
+   "stem": "Hangileri kimyasal değişimdir?",
+   "options": [
+    "I ve II",
+    "I ve IV",
+    "II ve III",
+    "III ve IV"
+   ],
+   "answer": 2,
+   "explanation": "Paslanma ve fotosentezde yeni maddeler oluşur."
+  },
+  {
+   "no": 14,
+   "unit": "Fiziksel ve Kimyasal Değişimler",
+   "outcome": "F.8.4.2.1",
+   "skill": "Hata bulma",
+   "scenario": "Öğrencilerin yaptığı sınıflandırmalar tabloda verilmiştir.",
+   "image": "/denemeler/konu-tarama-fiziksel-kimyasal/q14.jpg",
+   "imageAlt": "14. soru görseli",
+   "stem": "Hangi öğrenci hata yapmıştır?",
+   "options": [
+    "Ada",
+    "Bora",
+    "Cem",
+    "Defne"
+   ],
+   "answer": 1,
+   "explanation": "Yoğurttan ayran yapmak su katıp karıştırmaktır; fizikseldir."
+  },
+  {
+   "no": 15,
+   "unit": "Fiziksel ve Kimyasal Değişimler",
+   "outcome": "F.8.4.2.1",
+   "skill": "Deney yorumlama",
+   "scenario": "X tozu suda çözünüyor. Su buharlaştırılınca yine X elde ediliyor. Y tozu suya atılınca gaz çıkıyor. Su buharlaştırılınca Y'den farklı bir madde kalıyor.\nI. X'in çözünmesi fiziksel değişimdir.\nII. Y'de kimyasal değişim oluşmuştur.\nIII. Bütün çözünme olayları kimyasaldır.",
+   "image": "/denemeler/konu-tarama-fiziksel-kimyasal/q15.jpg",
+   "imageAlt": "15. soru görseli",
+   "stem": "Buna göre hangileri söylenebilir?",
+   "options": [
+    "Yalnız I",
+    "Yalnız II",
+    "I ve III",
+    "I ve II"
+   ],
+   "answer": 3,
+   "explanation": "X aynen geri kazanılır, Y ise başka maddeye dönüşür. Her çözünme kimyasal değildir."
+  },
+  {
+   "no": 16,
+   "unit": "Fiziksel ve Kimyasal Değişimler",
+   "outcome": "F.8.4.2.1",
+   "skill": "Kavrama",
+   "scenario": "",
+   "image": "/denemeler/konu-tarama-fiziksel-kimyasal/q16.jpg",
+   "imageAlt": "16. soru görseli",
+   "stem": "Hangi olayda fiziksel ve kimyasal değişim birlikte gerçekleşir?",
+   "options": [
+    "Mumun yanması",
+    "Çaya atılan şekerin çözünmesi",
+    "Buzun erimesi",
+    "Camın buğulanması"
+   ],
+   "answer": 0,
+   "explanation": "Mum yanarken hem erir (fiziksel) hem yanar (kimyasal)."
+  },
+  {
+   "no": 17,
+   "unit": "Fiziksel ve Kimyasal Değişimler",
+   "outcome": "F.8.4.2.1",
+   "skill": "Karşı örnek",
+   "scenario": "Ayşe, \"Isı alışverişi olan her olay kimyasal değişimdir.\" diyor.",
+   "image": "/denemeler/konu-tarama-fiziksel-kimyasal/q17.jpg",
+   "imageAlt": "17. soru görseli",
+   "stem": "Hangi örnek bu düşüncenin yanlış olduğunu gösterir?",
+   "options": [
+    "Doğal gazın yanarken ısı vermesi",
+    "Sönmemiş kirecin suyla tepkimeye girip ısınması",
+    "Su buharının yoğunlaşırken ısı vermesi",
+    "Besinlerin solunumda enerji açığa çıkarması"
+   ],
+   "answer": 2,
+   "explanation": "Yoğunlaşma ısı verir ama fiziksel bir hâl değişimidir."
+  },
+  {
+   "no": 18,
+   "unit": "Fiziksel ve Kimyasal Değişimler",
+   "outcome": "F.8.4.2.1",
+   "skill": "Deney tasarımı",
+   "scenario": "Özdeş demir çivilerle üç düzenek kuruluyor.",
+   "image": "/denemeler/konu-tarama-fiziksel-kimyasal/q18.svg",
+   "imageAlt": "18. soru görseli",
+   "stem": "Birkaç gün sonra hangi çivilerde kimyasal değişim gözlenmesi beklenir?",
+   "options": [
+    "Yalnız K",
+    "Yalnız L",
+    "K ve M",
+    "L ve M"
+   ],
+   "answer": 1,
+   "explanation": "Paslanma için su ve oksijen birlikte gerekir; bu yalnız L'de vardır."
+  },
+  {
+   "no": 19,
+   "unit": "Fiziksel ve Kimyasal Değişimler",
+   "outcome": "F.8.4.2.1",
+   "skill": "Süreç analizi",
+   "scenario": "Bir atölyede sırasıyla zeytin sıkılıyor, yağ süzülüyor, yağdan sabun üretiliyor ve sabun kalıplara kesiliyor. (F: fiziksel, K: kimyasal)",
+   "image": "/denemeler/konu-tarama-fiziksel-kimyasal/q19.jpg",
+   "imageAlt": "19. soru görseli",
+   "stem": "Değişimlerin sırası hangisidir?",
+   "options": [
+    "F, F, K, F",
+    "F, K, K, F",
+    "K, F, K, F",
+    "F, F, K, K"
+   ],
+   "answer": 0,
+   "explanation": "Yalnız sabun üretiminde yeni madde oluşur."
+  },
+  {
+   "no": 20,
+   "unit": "Fiziksel ve Kimyasal Değişimler",
+   "outcome": "F.8.4.2.1",
+   "skill": "Akış şeması",
+   "scenario": "Bir akış şemasında \"Yeni madde oluştu mu?\" sorusuna \"Hayır\" denilen olaylar X kutusuna, \"Evet\" denilenler Y kutusuna yazılıyor.",
+   "image": "/denemeler/konu-tarama-fiziksel-kimyasal/q20.jpg",
+   "imageAlt": "20. soru görseli",
+   "stem": "Hangi yerleştirme doğrudur?",
+   "options": [
+    "A satırı",
+    "B satırı",
+    "C satırı",
+    "D satırı"
+   ],
+   "answer": 3,
+   "explanation": "Tuzun çözünmesi fiziksel, yumurtanın çürümesi kimyasaldır."
+  }
+ ]
+}

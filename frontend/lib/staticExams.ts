@@ -1,3 +1,4 @@
+import examFizKim1 from "@/content/denemeler/konu-tarama-fiziksel-kimyasal-1.json";
 import examMevsimDna from "@/content/denemeler/8-sinif-yeni-nesil-mevsim-dna.json";
 import examLgs2 from "@/content/denemeler/8-sinif-lgs-denemesi-2.json";
 import examIlkUcUnite from "@/content/denemeler/8-sinif-ilk-3-unite-genel-deneme.json";
@@ -58,6 +59,7 @@ const ACTIVE_EXAMS: StaticExam[] = [
   examSiviBasinci1 as unknown as StaticExam,
   examAcikHava1 as unknown as StaticExam,
   examPeriyodik1 as unknown as StaticExam,
+  examFizKim1 as unknown as StaticExam,
   examMevsimDna as unknown as StaticExam,
   examIlkUcUnite as unknown as StaticExam,
   examLgs2 as unknown as StaticExam,
