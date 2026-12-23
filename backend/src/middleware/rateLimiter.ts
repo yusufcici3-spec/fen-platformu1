@@ -8,7 +8,7 @@ export const generalLimiter = rateLimit({
   standardHeaders: true,
   legacyHeaders: false,
   // Test cevapları soru başına istek attığı için kendi sınırını kullanır.
-  skip: (req) => req.path === "/analiz/test-sonucu",
+  skip: (req) => req.path === "/analiz/test-sonucu" || req.path.startsWith("/online-deneme/"),
   message: {
     success: false,
     message: "Çok fazla istek gönderdiniz. Lütfen daha sonra tekrar deneyin.",

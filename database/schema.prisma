@@ -1118,3 +1118,17 @@ model StaticAttempt {
   @@unique([userId, questionKey])
   @@map("static_attempts")
 }
+
+/// Saatli online deneme katılımları (tablo ilk istekte otomatik oluşturulur).
+model OnlineExamEntry {
+  id        String   @id
+  examId    String   @map("exam_id")
+  name      String
+  nameKey   String   @map("name_key")
+  tokenHash String   @unique @map("token_hash")
+  answers   Json     @default("{}")
+  createdAt DateTime @default(now()) @map("created_at")
+
+  @@unique([examId, nameKey], map: "online_exam_entries_exam_name")
+  @@map("online_exam_entries")
+}

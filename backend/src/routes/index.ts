@@ -45,6 +45,7 @@ import parentRoutes from "./parent.routes";
 import parentLinkRoutes from "./parentLink.routes";
 import { ensureParentLinkSchemaMiddleware } from "../utils/ensureParentLinkSchema";
 import assistantRoutes from "./assistant.routes";
+import onlineExamRoutes from "../onlineExam/routes";
 
 const router = Router();
 
@@ -94,5 +95,6 @@ router.use(["/veli", "/veli-baglantilarim"], ensureParentLinkSchemaMiddleware);
 router.use("/veli", parentRoutes);
 router.use("/veli-baglantilarim", parentLinkRoutes);
 router.use("/asistan", assistantRoutes);
+router.use("/online-deneme", onlineExamRoutes);
 
 export default router;

@@ -1,0 +1,352 @@
+"use client";
+
+import { FormEvent, useCallback, useEffect, useRef, useState } from "react";
+import { apiFetch } from "@/lib/api";
+import { useAuth } from "@/context/AuthContext";
+
+interface Row { rank: number; name: string; correct: number; wrong: number; net: number; me?: boolean; blank?: number; }
+interface Result {
+  correct: number; wrong: number; blank: number; net: number;
+  questions: { image: string; answer: string; given: string | null; topic: string; code: string }[];
+  topics: { code: string; topic: string; correct: number; total: number }[];
+}
+interface State {
+  title: string; start: number; end: number; rankingAt: number; now: number;
+  name?: string;
+  questions?: string[];
+  answers?: Record<string, string>;
+  result?: Result;
+  ranking?: { total: number; myRank: number; list: Row[] };
+}
+
+const CHOICES = ["A", "B", "C", "D"];
+const card = "rounded-card border border-lab-paperLine bg-white p-5 dark:border-white/10 dark:bg-lab-inkSoft";
+const primary = "rounded-full bg-beaker px-6 py-3 font-semibold text-white hover:bg-beaker-dark disabled:opacity-50";
+
+const clock = (ms: number) => {
+  const s = Math.max(0, Math.ceil(ms / 1000));
+  const days = Math.floor(s / 86400);
+  const two = (n: number) => String(n).padStart(2, "0");
+  const time = `${two(Math.floor(s / 3600) % 24)}:${two(Math.floor(s / 60) % 60)}:${two(s % 60)}`;
+  return days > 0 ? `${days} gün ${time}` : time;
+};
+const when = (t: number) =>
+  new Date(t).toLocaleString("tr-TR", { timeZone: "Europe/Istanbul", day: "numeric", month: "long", weekday: "long", hour: "2-digit", minute: "2-digit" });
+const hour = (t: number) => new Date(t).toLocaleTimeString("tr-TR", { timeZone: "Europe/Istanbul", hour: "2-digit", minute: "2-digit" });
+
+export function OnlineExam({ slug }: { slug: string }) {
+  const tokenKey = `online-deneme-${slug}`;
+  const [state, setState] = useState<State | null>(null);
+  const [error, setError] = useState("");
+  const [offset, setOffset] = useState(0);
+  const [tick, setTick] = useState(Date.now());
+  const [answers, setAnswers] = useState<Record<string, string>>({});
+  const [unsaved, setUnsaved] = useState<Record<string, string>>({});
+  const loadedPhase = useRef("");
+  const queue = useRef<Promise<unknown>>(Promise.resolve());
+
+  const headers = useCallback((): Record<string, string> => {
+    let token: string | null = null;
+    try { token = window.localStorage.getItem(tokenKey); } catch {}
+    return token ? { "X-Exam-Token": token } : {};
+  }, [tokenKey]);
+
+  const load = useCallback(async () => {
+    try {
+      const res = await apiFetch<State>(`/online-deneme/${slug}`, { headers: headers() });
+      const data = res.data as State;
+      setOffset(data.now - Date.now());
+      setState(data);
+      if (data.answers) setAnswers((local) => ({ ...data.answers, ...local }));
+      setError("");
+      return true;
+    } catch (e) {
+      setError(e instanceof Error ? e.message : "Bağlantı kurulamadı.");
+      return false;
+    }
+  }, [slug, headers]);
+
+  useEffect(() => { load(); }, [load]);
+  useEffect(() => {
+    const id = window.setInterval(() => setTick(Date.now()), 500);
+    return () => window.clearInterval(id);
+  }, []);
+
+  const now = tick + offset;
+  const phase = !state ? "" : now < state.start ? "before" : now < state.end ? "during" : now < state.rankingAt ? "after" : "ranking";
+
+  // Aşama değişince (başlama, bitiş, sıralama) sayfa kendini yeniler. Küçük rastgele gecikme yükü dağıtır.
+  useEffect(() => {
+    if (!phase) return;
+    if (!loadedPhase.current) { loadedPhase.current = phase; return; }
+    if (loadedPhase.current === phase) return;
+    let timer = 0;
+    const attempt = async () => {
+      if (await load()) loadedPhase.current = phase;
+      else timer = window.setTimeout(attempt, 4000);
+    };
+    timer = window.setTimeout(attempt, 1000 + Math.random() * 2500);
+    return () => window.clearTimeout(timer);
+  }, [phase, load]);
+
+  const save = useCallback((index: string, choice: string) => {
+    // Sırayla gönderilir; son seçim her zaman en son kaydedilir.
+    queue.current = queue.current.then(async () => {
+      try {
+        await apiFetch(`/online-deneme/${slug}/cevap`, {
+          method: "POST", headers: headers(), body: JSON.stringify({ index: Number(index), choice }),
+        });
+        setUnsaved((u) => { if (u[index] !== choice) return u; const next = { ...u }; delete next[index]; return next; });
+      } catch {}
+    });
+  }, [slug, headers]);
+
+  useEffect(() => {
+    if (phase !== "during" || Object.keys(unsaved).length === 0) return;
+    const id = window.setTimeout(() => Object.entries(unsaved).forEach(([i, c]) => save(i, c)), 5000);
+    return () => window.clearTimeout(id);
+  }, [unsaved, phase, save, tick]);
+
+  function choose(index: number, letter: string) {
+    const choice = answers[index] === letter ? "" : letter;
+    setAnswers((a) => ({ ...a, [index]: choice }));
+    setUnsaved((u) => ({ ...u, [index]: choice }));
+    save(String(index), choice);
+  }
+
+  if (!state) {
+    return (
+      <div className="mx-auto max-w-xl px-4 py-16 text-center">
+        <p>{error || "Yükleniyor…"}</p>
+        {error && <button className={`${primary} mt-4`} onClick={load}>Tekrar dene</button>}
+      </div>
+    );
+  }
+
+  const answeredCount = Object.values(answers).filter(Boolean).length;
+
+  return (
+    <div className="mx-auto max-w-3xl space-y-5 px-4 py-8">
+      <style>{`@media print { header, footer, nav, .no-print { display: none !important; } .print-block { break-inside: avoid; } body { background: #fff !important; color: #000 !important; } }`}</style>
+      <div>
+        <h1 className="font-display text-2xl font-bold">{state.title}</h1>
+        <p className="mt-1 text-sm text-lab-inkMuted dark:text-lab-paper/60">
+          {when(state.start)} · {Math.round((state.end - state.start) / 60000)} dakika
+          {state.name ? ` · ${state.name}` : ""}
+        </p>
+      </div>
+      {error && <p className="rounded-card border border-red-300 bg-red-50 p-3 text-sm text-red-700">{error}</p>}
+
+      {!state.name && (phase === "before" || phase === "during") && (
+        <JoinForm slug={slug} tokenKey={tokenKey} onJoined={load} />
+      )}
+      {!state.name && (phase === "after" || phase === "ranking") && (
+        <div className={card}>Sınav sona erdi. Sınava girdiysen sonucunu, katıldığın telefondan veya bilgisayardan görebilirsin.</div>
+      )}
+
+      {phase === "before" && (
+        <div className={`${card} text-center`}>
+          <p className="text-sm">Sınavın başlamasına kalan süre</p>
+          <p className="mt-2 font-mono text-3xl font-bold text-beaker">{clock(state.start - now)}</p>
+          {state.name && <p className="mt-3 text-sm">Kaydın alındı. Saati gelince sorular bu sayfada kendiliğinden açılır.</p>}
+        </div>
+      )}
+
+      {phase === "during" && state.name && !state.questions && <div className={card}>Sorular yükleniyor…</div>}
+
+      {phase === "during" && state.questions && (
+        <>
+          <div className="sticky top-16 z-30 flex items-center justify-between rounded-full bg-lab-ink px-5 py-3 text-white shadow-lg">
+            <span className="text-sm">{answeredCount}/{state.questions.length} işaretlendi</span>
+            <span className="font-mono text-xl font-bold">{clock(state.end - now)}</span>
+          </div>
+          {Object.keys(unsaved).length > 0 && (
+            <p className="text-center text-xs text-amber-600">Cevabın kaydediliyor… İnternet bağlantını kontrol et.</p>
+          )}
+          {state.questions.map((image, i) => (
+            <div key={i} className={card}>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src={image} alt={`Soru ${i + 1}`} className="w-full rounded-lg bg-white" />
+              <div className="mt-3 grid grid-cols-4 gap-2">
+                {CHOICES.map((letter) => (
+                  <button
+                    key={letter}
+                    onClick={() => choose(i, letter)}
+                    aria-pressed={answers[i] === letter}
+                    className={`rounded-xl border-2 py-3 text-lg font-bold ${answers[i] === letter ? "border-beaker bg-beaker text-white" : "border-lab-paperLine dark:border-white/20"}`}
+                  >
+                    {letter}
+                  </button>
+                ))}
+              </div>
+            </div>
+          ))}
+          <p className="text-center text-sm">Cevapların her işaretlemede kaydedilir; süre bitene kadar değiştirebilirsin.</p>
+        </>
+      )}
+
+      {state.result && (
+        <>
+          <div className={`${card} print-block`}>
+            <h2 className="font-display text-xl font-bold">Sınav Karnesi{state.name ? ` – ${state.name}` : ""}</h2>
+            <div className="mt-3 grid grid-cols-4 gap-2 text-center">
+              {([["Doğru", state.result.correct], ["Yanlış", state.result.wrong], ["Boş", state.result.blank], ["Net", state.result.net]] as const).map(([label, value]) => (
+                <div key={label} className="rounded-xl border border-lab-paperLine p-3 dark:border-white/20">
+                  <p className="text-2xl font-bold text-beaker">{value}</p>
+                  <p className="text-xs">{label}</p>
+                </div>
+              ))}
+            </div>
+            {state.ranking ? (
+              <p className="mt-3 text-center font-semibold">{state.ranking.total} kişi arasında {state.ranking.myRank}. oldun.</p>
+            ) : (
+              <p className="mt-3 text-center text-sm">Sıralama saat {hour(state.rankingAt)}&apos;de açılacak.</p>
+            )}
+          </div>
+
+          <div className={`${card} print-block`}>
+            <h3 className="font-display text-lg font-bold">Kazanım durumu</h3>
+            <table className="mt-2 w-full text-sm">
+              <tbody>
+                {state.result.topics.map((t) => (
+                  <tr key={t.topic} className="border-t border-lab-paperLine dark:border-white/10">
+                    <td className="py-2 pr-2">{t.topic}{t.code !== "-" && <span className="block text-xs opacity-60">{t.code}</span>}</td>
+                    <td className="whitespace-nowrap py-2 pr-2">{t.correct}/{t.total}</td>
+                    <td className={`py-2 font-semibold ${t.correct === t.total ? "text-green-600" : "text-red-600"}`}>
+                      {t.correct === t.total ? "Tamam" : t.correct / t.total >= 0.5 ? "Pekiştir" : "Tekrar et"}
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+            <button className={`${primary} no-print mt-4 w-full`} onClick={() => window.print()}>Karnemi yazdır / PDF kaydet</button>
+          </div>
+
+          <h3 className="font-display text-lg font-bold">Sorular ve cevapların</h3>
+          {state.result.questions.map((q, i) => (
+            <div key={i} className={`${card} print-block`}>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src={q.image} alt={`Soru ${i + 1}`} className="w-full rounded-lg bg-white" />
+              <p className={`mt-2 font-semibold ${q.given === q.answer ? "text-green-600" : "text-red-600"}`}>
+                {i + 1}. soru: {q.given === null ? "Boş" : q.given === q.answer ? "Doğru" : "Yanlış"} · Senin cevabın: {q.given ?? "–"} · Doğru cevap: {q.answer}
+              </p>
+              {q.given !== q.answer && <p className="text-sm">Tekrar et: {q.topic}</p>}
+            </div>
+          ))}
+        </>
+      )}
+
+      {state.ranking && (
+        <div className={`${card} no-print`}>
+          <h3 className="font-display text-lg font-bold">Genel sıralama ({state.ranking.total} kişi)</h3>
+          <RankingTable rows={state.ranking.list} />
+        </div>
+      )}
+
+      {slug === "prova" && state.name && (phase === "after" || phase === "ranking") && (
+        <button
+          className={`${primary} no-print w-full`}
+          onClick={() => { try { window.localStorage.removeItem(tokenKey); } catch {} window.location.reload(); }}
+        >
+          Provayı yeniden dene
+        </button>
+      )}
+
+      <AdminResults slug={slug} />
+    </div>
+  );
+}
+
+function RankingTable({ rows }: { rows: Row[] }) {
+  return (
+    <table className="mt-2 w-full text-sm">
+      <thead>
+        <tr className="text-left"><th className="py-1">Sıra</th><th>Ad</th><th>D</th><th>Y</th><th>Net</th></tr>
+      </thead>
+      <tbody>
+        {rows.map((r, i) => (
+          <tr key={i} className={`border-t border-lab-paperLine dark:border-white/10 ${r.me ? "bg-beaker/15 font-bold" : ""}`}>
+            <td className="py-1.5">{r.rank}</td><td>{r.name}</td><td>{r.correct}</td><td>{r.wrong}</td><td>{r.net}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  );
+}
+
+function JoinForm({ slug, tokenKey, onJoined }: { slug: string; tokenKey: string; onJoined: () => void }) {
+  const [name, setName] = useState("");
+  const [suggestion, setSuggestion] = useState("");
+  const [message, setMessage] = useState("");
+  const [busy, setBusy] = useState(false);
+
+  async function join(value: string) {
+    setBusy(true);
+    setMessage("");
+    try {
+      const res = await apiFetch<{ taken: boolean; suggestion?: string; token?: string }>(`/online-deneme/${slug}/katil`, {
+        method: "POST", body: JSON.stringify({ name: value }),
+      });
+      if (res.data?.taken) {
+        setSuggestion(res.data.suggestion ?? "");
+      } else if (res.data?.token) {
+        try { window.localStorage.setItem(tokenKey, res.data.token); } catch {
+          setMessage("Tarayıcın kayıt tutmuyor. Gizli sekme kullanma ve tekrar dene.");
+          return;
+        }
+        onJoined();
+      }
+    } catch (e) {
+      setMessage(e instanceof Error ? e.message : "Katılım alınamadı.");
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  return (
+    <form className={card} onSubmit={(e: FormEvent) => { e.preventDefault(); join(name); }}>
+      <label className="block font-semibold" htmlFor="ad">Adın ve soyadın</label>
+      <input
+        id="ad" value={name} maxLength={40} autoComplete="name"
+        onChange={(e) => { setName(e.target.value); setSuggestion(""); }}
+        className="mt-2 w-full rounded-xl border border-lab-paperLine bg-white px-4 py-3 text-black"
+      />
+      {message && <p className="mt-2 text-sm text-red-600">{message}</p>}
+      {suggestion ? (
+        <div className="mt-3 rounded-xl border border-amber-400 bg-amber-50 p-3 text-sm text-amber-900">
+          <p>Bu isimle biri zaten katılmış. Adın <b>{suggestion}</b> olarak kaydedilecek.</p>
+          <button type="button" disabled={busy} className={`${primary} mt-2`} onClick={() => join(suggestion)}>Tamam, katıl</button>
+        </div>
+      ) : (
+        <button disabled={busy || !name.trim()} className={`${primary} mt-3 w-full`}>Sınava katıl</button>
+      )}
+      <p className="mt-2 text-xs opacity-70">Sınav boyunca aynı cihazı ve tarayıcıyı kullan.</p>
+    </form>
+  );
+}
+
+/** Yalnızca yönetici hesabıyla giriş yapılmışsa görünür. */
+function AdminResults({ slug }: { slug: string }) {
+  const { user, accessToken } = useAuth();
+  const [rows, setRows] = useState<Row[] | null>(null);
+  const [message, setMessage] = useState("");
+  if (user?.role !== "ADMIN") return null;
+
+  async function show() {
+    try {
+      const res = await apiFetch<{ list: Row[] }>(`/online-deneme/${slug}/yonetici`, { token: accessToken });
+      setRows(res.data?.list ?? []);
+      setMessage("");
+    } catch (e) {
+      setMessage(e instanceof Error ? e.message : "Liste alınamadı.");
+    }
+  }
+
+  return (
+    <div className={`${card} no-print`}>
+      <button className={primary} onClick={show}>Yönetici: tam adlarla sonuçlar</button>
+      {message && <p className="mt-2 text-sm text-red-600">{message}</p>}
+      {rows && (rows.length ? <RankingTable rows={rows} /> : <p className="mt-2 text-sm">Henüz katılan yok.</p>)}
+    </div>
+  );
+}
