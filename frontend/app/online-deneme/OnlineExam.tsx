@@ -187,52 +187,56 @@ export function OnlineExam({ slug }: { slug: string }) {
 
       {state.result && (
         <>
-          <div className={`${card} print-block`}>
-            <h2 className="font-display text-xl font-bold">Sınav Karnesi{state.name ? ` – ${state.name}` : ""}</h2>
-            <div className="mt-3 grid grid-cols-4 gap-2 text-center">
-              {([["Doğru", state.result.correct], ["Yanlış", state.result.wrong], ["Boş", state.result.blank], ["Net", state.result.net]] as const).map(([label, value]) => (
-                <div key={label} className="rounded-xl border border-lab-paperLine p-3 dark:border-white/20">
-                  <p className="text-2xl font-bold text-beaker">{value}</p>
-                  <p className="text-xs">{label}</p>
+          <section className="mx-auto w-full max-w-[430px] overflow-hidden rounded-[28px] border border-slate-200 bg-white text-slate-900 shadow-xl print-block">
+            <header className="relative overflow-hidden bg-[#10264b] px-5 pb-5 pt-6 text-white">
+              <div className="absolute -right-10 -top-12 h-40 w-40 rounded-full bg-blue-400/15" />
+              <div className="relative flex items-center justify-between gap-3">
+                <div><p className="text-[11px] font-bold uppercase tracking-[.22em] text-sky-200">fenvebilimkulübü</p><h2 className="mt-2 text-xl font-black leading-tight">LGS FEN BİLİMLERİ</h2><p className="mt-1 text-sm font-medium text-sky-100">Online Deneme Sonuç Karnesi</p></div>
+                <div className="rounded-2xl border border-white/20 bg-white/10 px-3 py-2 text-center"><span className="block text-2xl">🎓</span><span className="text-xs font-bold">8. Sınıf</span></div>
+              </div>
+            </header>
+            <div className="space-y-3 bg-slate-50 p-4">
+              <div className="grid grid-cols-2 gap-2 rounded-2xl border border-slate-200 bg-white p-3 text-sm">
+                <div><p className="text-[11px] text-slate-500">Öğrenci</p><p className="font-bold">{state.name || "Öğrenci"}</p></div>
+                <div><p className="text-[11px] text-slate-500">Sınav tarihi</p><p className="font-bold">{when(state.start)}</p></div>
+                <div><p className="text-[11px] text-slate-500">Soru sayısı</p><p className="font-bold">{state.result.correct + state.result.wrong + state.result.blank} soru</p></div>
+                <div><p className="text-[11px] text-slate-500">Sınav süresi</p><p className="font-bold">{Math.round((state.end - state.start) / 60000)} dakika</p></div>
+              </div>
+              <div className="rounded-2xl border border-blue-100 bg-white p-4">
+                <p className="text-center text-xs font-bold uppercase tracking-wider text-slate-500">Net puanın</p>
+                <div className="mt-1 text-center text-5xl font-black tracking-tight text-emerald-600">{state.result.net}<span className="text-xl text-slate-500"> / {state.result.questions.length}</span></div>
+                <div className="mt-4 grid grid-cols-3 gap-2 text-center">
+                  <div className="rounded-xl bg-emerald-50 p-2"><p className="text-xl font-black text-emerald-700">{state.result.correct}</p><p className="text-xs font-semibold text-emerald-800">Doğru</p></div>
+                  <div className="rounded-xl bg-rose-50 p-2"><p className="text-xl font-black text-rose-700">{state.result.wrong}</p><p className="text-xs font-semibold text-rose-800">Yanlış</p></div>
+                  <div className="rounded-xl bg-slate-100 p-2"><p className="text-xl font-black text-slate-700">{state.result.blank}</p><p className="text-xs font-semibold text-slate-700">Boş</p></div>
                 </div>
-              ))}
+                <div className="mt-3"><div className="mb-1 flex justify-between text-xs font-semibold"><span>Başarı yüzdesi</span><span>{Math.round(state.result.correct / Math.max(1, state.result.questions.length) * 100)}%</span></div><div className="h-3 overflow-hidden rounded-full bg-slate-200"><div className="h-full rounded-full bg-emerald-500" style={{ width: \`\${Math.round(state.result.correct / Math.max(1, state.result.questions.length) * 100)}%\` }} /></div></div>
+              </div>
+              <div className="rounded-2xl border border-blue-100 bg-white p-4">
+                <h3 className="font-extrabold text-[#10264b]">Genel sıralama</h3>
+                {state.ranking ? <div className="mt-2 flex items-center justify-between rounded-xl bg-amber-50 px-3 py-3"><div><p className="text-xs text-slate-600">{state.ranking.total} kişi arasında</p><p className="text-2xl font-black text-amber-700">{state.ranking.myRank}. sıra</p></div><span className="text-4xl">🏆</span></div> : <p className="mt-2 rounded-xl bg-slate-100 p-3 text-sm text-slate-600">Sıralama saat {hour(state.rankingAt)}'de açılacak.</p>}
+              </div>
+              <div className="rounded-2xl border border-blue-100 bg-white p-4">
+                <h3 className="font-extrabold text-[#10264b]">Konu başarı analizi</h3>
+                <div className="mt-3 space-y-3">
+                  {state.result.topics.map((t) => { const percent = Math.round(t.correct / Math.max(1, t.total) * 100); return <div key={t.topic}><div className="mb-1 flex items-center justify-between gap-2 text-xs"><span className="font-semibold">{t.topic}</span><span className="font-bold">{percent}%</span></div><div className="h-2.5 overflow-hidden rounded-full bg-slate-200"><div className={\`h-full rounded-full \${percent >= 70 ? "bg-emerald-500" : percent >= 50 ? "bg-amber-400" : "bg-rose-500"}\`} style={{ width: \`\${percent}%\` }} /></div></div>; })}
+                </div>
+              </div>
+              <div className="rounded-2xl border border-emerald-200 bg-emerald-50 p-4">
+                <h3 className="font-extrabold text-emerald-900">Değerlendirme ve öneriler</h3>
+                <p className="mt-2 text-sm leading-relaxed text-emerald-950">{state.result.topics.filter((t) => t.correct === t.total).length > 0 ? \`\${state.result.topics.filter((t) => t.correct === t.total).map((t) => t.topic).join(", ")} konularında tüm soruları doğru yanıtladın.\` : "Henüz tüm soruları doğru yanıtladığın bir konu yok; düzenli tekrar ve soru çözümüyle gelişebilirsin."}</p>
+                {state.result.topics.filter((t) => t.correct < t.total).length > 0 && <p className="mt-2 text-sm leading-relaxed text-emerald-950">Tekrar etmeni önerdiğimiz konular: {state.result.topics.filter((t) => t.correct < t.total).map((t) => t.topic).join(", ")}.</p>}
+              </div>
+              <p className="pb-1 text-center text-[10px] font-medium tracking-wide text-slate-500">Başarı, düzenli çalışma ve tekrar ile gelişir. · fenvebilimkulübü.com</p>
             </div>
-            {state.ranking ? (
-              <p className="mt-3 text-center font-semibold">{state.ranking.total} kişi arasında {state.ranking.myRank}. oldun.</p>
-            ) : (
-              <p className="mt-3 text-center text-sm">Sıralama saat {hour(state.rankingAt)}&apos;de açılacak.</p>
-            )}
+          </section>
+          <div className="mx-auto w-full max-w-[430px] rounded-2xl border border-lab-paperLine bg-white p-4 text-lab-ink dark:border-white/10 dark:bg-lab-inkSoft dark:text-lab-paper print-block">
+            <h3 className="font-display text-lg font-bold">Kazanım ve ünite detayları</h3>
+            <table className="mt-2 w-full text-sm"><tbody>{state.result.topics.map((t) => <tr key={t.topic} className="border-t border-lab-paperLine dark:border-white/10"><td className="py-2 pr-2">{t.topic}{t.code !== "-" && <span className="block text-xs opacity-60">{t.code}</span>}</td><td className="whitespace-nowrap py-2 pr-2">{t.correct}/{t.total}</td><td className={\`py-2 text-right font-semibold \${t.correct === t.total ? "text-green-600" : "text-amber-600"}\`}>{t.correct === t.total ? "Tamam" : t.correct / t.total >= 0.5 ? "Pekiştir" : "Tekrar et"}</td></tr>)}</tbody></table>
+            <button className={\`\${primary} no-print mt-4 w-full\`} onClick={() => window.print()}>Karnemi yazdır / PDF kaydet</button>
           </div>
-
-          <div className={`${card} print-block`}>
-            <h3 className="font-display text-lg font-bold">Kazanım durumu</h3>
-            <table className="mt-2 w-full text-sm">
-              <tbody>
-                {state.result.topics.map((t) => (
-                  <tr key={t.topic} className="border-t border-lab-paperLine dark:border-white/10">
-                    <td className="py-2 pr-2">{t.topic}{t.code !== "-" && <span className="block text-xs opacity-60">{t.code}</span>}</td>
-                    <td className="whitespace-nowrap py-2 pr-2">{t.correct}/{t.total}</td>
-                    <td className={`py-2 font-semibold ${t.correct === t.total ? "text-green-600" : "text-red-600"}`}>
-                      {t.correct === t.total ? "Tamam" : t.correct / t.total >= 0.5 ? "Pekiştir" : "Tekrar et"}
-                    </td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-            <button className={`${primary} no-print mt-4 w-full`} onClick={() => window.print()}>Karnemi yazdır / PDF kaydet</button>
-          </div>
-
           <h3 className="font-display text-lg font-bold">Sorular ve cevapların</h3>
-          {state.result.questions.map((q, i) => (
-            <div key={i} className={`${card} print-block`}>
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={q.image} alt={`Soru ${i + 1}`} className="w-full rounded-lg bg-white" />
-              <p className={`mt-2 font-semibold ${q.given === q.answer ? "text-green-600" : "text-red-600"}`}>
-                {i + 1}. soru: {q.given === null ? "Boş" : q.given === q.answer ? "Doğru" : "Yanlış"} · Senin cevabın: {q.given ?? "–"} · Doğru cevap: {q.answer}
-              </p>
-              {q.given !== q.answer && <p className="text-sm">Tekrar et: {q.topic}</p>}
-            </div>
-          ))}
+          {state.result.questions.map((q, i) => <div key={i} className={\`\${card} print-block\`}><img src={q.image} alt={\`Soru \${i + 1}\`} className="w-full rounded-lg bg-white" /><p className={\`mt-2 font-semibold \${q.given === q.answer ? "text-green-600" : "text-red-600"}\`}>{i + 1}. soru: {q.given === null ? "Boş" : q.given === q.answer ? "Doğru" : "Yanlış"} · Senin cevabın: {q.given ?? "–"} · Doğru cevap: {q.answer}</p>{q.given !== q.answer && <p className="text-sm">Tekrar et: {q.topic}</p>}</div>)}
         </>
       )}
 
