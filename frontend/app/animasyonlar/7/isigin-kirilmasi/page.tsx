@@ -3,10 +3,11 @@
 import { useMemo, useState } from "react";
 import Link from "next/link";
 
-type Medium = "su" | "cam";
+type Medium = "su" | "cam" | "buz" | "yag";
 type Direction = "azdan-coga" | "cogdan-aza";
 
-const refractiveIndex: Record<Medium, number> = { su: 1.33, cam: 1.5 };
+const refractiveIndex: Record<Medium, number> = { su: 1.33, buz: 1.31, yag: 1.47, cam: 1.5 };
+const mediumNames: Record<Medium, string> = { su: "Su", buz: "Buz", yag: "Yağ", cam: "Cam" };
 
 export default function IsiginKirilmasiPage() {
   const [medium, setMedium] = useState<Medium>("su");
@@ -23,8 +24,8 @@ export default function IsiginKirilmasiPage() {
     const refracted = Math.asin(sinOut) * (180 / Math.PI);
     return {
       n1, n2, refracted: Math.round(refracted),
-      top: direction === "azdan-coga" ? "HAVA" : medium === "su" ? "SU" : "CAM",
-      bottom: direction === "azdan-coga" ? medium === "su" ? "SU" : "CAM" : "HAVA",
+      top: direction === "azdan-coga" ? "HAVA" : mediumNames[medium].toLocaleUpperCase("tr-TR"),
+      bottom: direction === "azdan-coga" ? mediumNames[medium].toLocaleUpperCase("tr-TR") : "HAVA",
       rule: direction === "azdan-coga" ? "Normale yaklaşır" : "Normalden uzaklaşır",
       bendsToward: direction === "azdan-coga",
     };
@@ -38,7 +39,7 @@ export default function IsiginKirilmasiPage() {
   const endY = 250 + Math.cos(rad2) * 170;
 
   const saveRecord = () => setRecords((old) => [...old, {
-    medium: medium === "su" ? "Su" : "Cam",
+    medium: mediumNames[medium],
     direction: direction === "azdan-coga" ? "Az yoğundan çok yoğuna" : "Çok yoğundan az yoğuna",
     incident: angle,
     refracted: values.refracted,
@@ -122,6 +123,8 @@ export default function IsiginKirilmasiPage() {
               <span className="refraction-label">1. İkinci ortamı seç</span>
               <div className="refraction-options">
                 <button className={medium === "su" ? "active" : ""} onClick={() => setMedium("su")}>💧 Su</button>
+                <button className={medium === "buz" ? "active" : ""} onClick={() => setMedium("buz")}>🧊 Buz</button>
+                <button className={medium === "yag" ? "active" : ""} onClick={() => setMedium("yag")}>🫒 Yağ</button>
                 <button className={medium === "cam" ? "active" : ""} onClick={() => setMedium("cam")}>🔷 Cam</button>
               </div>
             </div>
