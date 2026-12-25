@@ -20,8 +20,8 @@ header p{margin:4px 0 0;font-size:.85rem;color:#9db9e6}
 
 /* ---- halka ---- */
 .ring{position:relative;width:var(--ring);aspect-ratio:1;margin:0 auto}
-.b{position:absolute;width:10.6%;aspect-ratio:1;margin:-5.3% 0 0 -5.3%;border-radius:50%;display:grid;place-items:center;
-  font-weight:800;font-size:calc(var(--ring)*.05);color:#fff;text-shadow:0 1px 2px #0006;
+.b{position:absolute;width:6.2%;aspect-ratio:1;margin:-3.1% 0 0 -3.1%;border-radius:50%;display:grid;place-items:center;
+  font-weight:800;font-size:calc(var(--ring)*.032);color:#fff;text-shadow:0 1px 2px #0006;
   background:radial-gradient(circle at 35% 28%,#d3ecff 0%,#3b95ff 30%,#0b4fc2 100%);
   box-shadow:0 0 0 2px #cfe6ff55,0 4px 14px #0008,0 0 16px #2b7fff66;transition:background .35s,box-shadow .35s,transform .25s}
 .b.ok{background:radial-gradient(circle at 35% 28%,#d9ffe2 0%,#2ecf62 32%,#0b7d36 100%);box-shadow:0 0 0 2px #c9ffd9aa,0 0 18px #2ecf6299}
@@ -113,7 +113,7 @@ html.embedded .review{max-height:340px}
 <div class="app">
   <header>
     <h1>7. Sınıf Fen Bilimleri · Passafenola</h1>
-    <p>7 ÜNİTE · ÜNİTE SEÇEREK OYNA</p>
+    <p>7 ÜNİTE · HER ÜNİTEDE 30 SORU</p>
   </header>
 
   <main class="stage">
@@ -156,9 +156,9 @@ html.embedded .review{max-height:340px}
   <div class="modal">
     <h2>🎯 Passafenola'ya hoş geldin!</h2>
     <p>Her harf için bir soru gelir; cevap o harfle başlar. Doğru bilirsen harf yeşil, yanlışsa kırmızı olur. Pas geçtiğin sorular tur sonunda tekrar sorulur.</p>
-    <p><b>Oynamak istediğin üniteleri seç:</b></p>
+    <p><b>Oynamak istediğin üniteyi seç:</b></p>
     <div class="opts" id="unitOpts" style="max-width:620px;margin:12px auto"></div>
-    <p style="font-size:.85rem">Birden fazla ünite seçebilir veya tümünü işaretleyebilirsin.</p>
+    <p style="font-size:.85rem">Her turda seçtiğin üniteden 30 soru sorulur.</p>
     <p style="margin-top:14px">Süreni seç:</p>
     <div class="opts" id="opts">
       <label><input type="radio" name="t" value="300"><span>5 dk</span></label>
@@ -188,73 +188,17 @@ html.embedded .review{max-height:340px}
 // Ünite 1: Uzay Araştırmaları (uzay teknolojileri, gözlem araçları, yıldızların yaşamı; yıldız, takımyıldız, galaksi, evren)
 // Ünite 2: Kuvvet, İş ve Enerji İlişkisi / Enerji Dönüşümleri (iş, kinetik ve potansiyel enerji, joule, ısı)
 const UNITS = {
-  1:"1. Ünite · Güneş Sistemi ve Ötesi",
-  2:"2. Ünite · Hücre ve Bölünmeler",
-  3:"3. Ünite · Kuvvet ve Enerji",
-  4:"4. Ünite · Saf Madde ve Karışımlar",
-  5:"5. Ünite · Işığın Madde ile Etkileşimi",
-  6:"6. Ünite · Canlılarda Üreme, Büyüme ve Gelişme",
-  7:"7. Ünite · Elektrik Devreleri"
+  1:"1. Ünite · Uzay Çağı",
+  2:"2. Ünite · Kuvvet ve Enerjiyi Keşfedelim",
+  3:"3. Ünite · Vücudumuzdaki Sistemler",
+  4:"4. Ünite · Işığın Kırılması ve Mercekler",
+  5:"5. Ünite · Maddenin Doğasına Yolculuk",
+  6:"6. Ünite · Elektriklenme",
+  7:"7. Ünite · Sürdürülebilir Yaşam ve Enerji"
 };
-let Q = [
-{l:"A",unit:1,a:"Astronot",alt:[],q:"Uzay araçlarıyla uzaya giden, özel eğitim almış kişiye ne denir?",note:"Astronotlar uzay görevleri için özel eğitim alır."},
-{l:"B",unit:1,a:"Bulutsu",alt:["Nebula"],q:"Yıldızların oluştuğu gaz ve toz bulutlarına ne denir?",note:"Bulutsular yıldız oluşum bölgeleridir."},
-{l:"C",unit:1,a:"Çekim",alt:["Kütle çekimi"],q:"Gezegenleri Güneş çevresinde, uyduları gezegen çevresinde tutan kuvvet nedir?",note:"Kütle çekimi gök cisimlerinin hareketinde etkilidir."},
-{l:"D",unit:1,a:"Dürbün",alt:[],q:"Uzak gök cisimlerini daha yakından gözlemlemek için kullanılan iki mercekli araca ne denir?",note:"Dürbün gözlem araçlarından biridir."},
-{l:"E",unit:1,a:"Evren",alt:[],q:"Galaksileri, yıldızları ve tüm gök cisimlerini kapsayan bütünün adı nedir?",note:"Evren, var olan tüm uzay ve maddeyi kapsar."},
-{l:"F",unit:1,a:"Galaksi",alt:["Gök ada"],q:"Milyarlarca yıldızdan oluşan dev yıldız topluluğuna ne denir? Cevap G harfiyle başlar.",note:"Samanyolu bir galaksidir."},
-{l:"G",unit:1,a:"Gözlemevi",alt:["Rasathane"],q:"Gök cisimlerinin teleskoplarla düzenli olarak incelendiği merkeze ne denir?",note:"Gözlemevleri ışık kirliliğinin az olduğu yerlere kurulur."},
+let Q = [];
+let ALL_QUESTIONS = Q;
 
-{l:"A",unit:2,a:"Ana hücre",alt:["Ana hücre"],q:"Mitoz bölünme sonucunda oluşan hücrelerin kaynaklandığı başlangıç hücresine ne denir?",note:"Mitozda ana hücreden iki yeni hücre oluşur."},
-{l:"B",unit:2,a:"Büyüme",alt:[],q:"Canlılarda hücre sayısının ve/veya hücre hacminin artmasına ne denir?",note:"Çok hücreli canlılarda büyümede mitoz etkilidir."},
-{l:"C",unit:2,a:"Çekirdek",alt:[],q:"Hücrenin yönetim merkezi olan ve kalıtsal bilgiyi taşıyan yapı nedir?",note:"Çekirdekte DNA bulunur."},
-{l:"D",unit:2,a:"DNA",alt:["Deoksiribonükleik asit"],q:"Kalıtsal bilgiyi taşıyan molekülün kısa adı nedir?",note:"DNA genleri, genler kalıtsal özellikleri belirler."},
-{l:"E",unit:2,a:"Eşeyli üreme",alt:[],q:"Dişi ve erkek üreme hücrelerinin birleşmesiyle gerçekleşen üreme çeşidi nedir?",note:"Eşeyli üreme kalıtsal çeşitlilik sağlar."},
-{l:"F",unit:2,a:"Farklılaşma",alt:["Hücre farklılaşması"],q:"Hücrelerin belirli görevleri yapmak üzere yapı ve işlev bakımından özelleşmesine ne denir?",note:"Farklılaşma ile doku ve organlar oluşur."},
-{l:"G",unit:2,a:"Gen",alt:["Genler"],q:"DNA üzerinde belirli bir özelliğin kalıtsal bilgisini taşıyan bölüme ne denir?",note:"Genler DNA'nın görev birimleridir."},
-
-{l:"A",unit:3,a:"Ağırlık",alt:[],q:"Bir cisme etki eden yer çekimi kuvvetine ne denir?",note:"Ağırlık dinamometre ile ölçülür."},
-{l:"B",unit:3,a:"Bileşke kuvvet",alt:["Net kuvvet"],q:"Bir cisme etki eden kuvvetlerin yaptığı toplam etkiye ne denir?",note:"Aynı yönlü kuvvetler toplanır, zıt yönlüler çıkarılır."},
-{l:"C",unit:3,a:"Cisim",alt:[],q:"Kuvvetin etkileyebildiği madde parçasına genel olarak ne denir?",note:"Kuvvet cismin hızını, yönünü veya şeklini değiştirebilir."},
-{l:"D",unit:3,a:"Dinamometre",alt:[],q:"Kuvveti ölçmek için kullanılan yaylı ölçüm aracının adı nedir?",note:"Kuvvetin birimi Newton'dur."},
-{l:"E",unit:3,a:"Enerji",alt:[],q:"İş yapabilme yeteneğine ne denir?",note:"Enerji farklı türlerde bulunur ve dönüşebilir."},
-{l:"F",unit:3,a:"Fiziksel iş",alt:["İş"],q:"Kuvvet uygulanan cisim kuvvet doğrultusunda yer değiştirirse fiziksel olarak ne yapılmış olur?",note:"Yer değiştirme yoksa fiziksel anlamda iş yapılmaz."},
-{l:"G",unit:3,a:"Güç",alt:[],q:"Birim zamanda yapılan iş miktarına ne denir?",note:"Gücün SI birimi watt'tır."},
-
-{l:"A",unit:4,a:"Alaşım",alt:[],q:"En az biri metal olan elementlerin karıştırılmasıyla elde edilen homojen karışıma ne denir?",note:"Pirinç ve bronz alaşımlara örnektir."},
-{l:"B",unit:4,a:"Bileşik",alt:[],q:"Farklı element atomlarının belirli oranlarda kimyasal bağla birleşmesiyle oluşan saf madde nedir?",note:"Su ve sofra tuzu bileşiktir."},
-{l:"C",unit:4,a:"Çözelti",alt:[],q:"Çözücü ve çözünen maddeden oluşan homojen karışıma ne denir?",note:"Tuzlu su bir çözeltidir."},
-{l:"D",unit:4,a:"Damıtma",alt:[],q:"Sıvı karışımların kaynama noktası farkından yararlanılarak ayrılmasına ne denir?",note:"Damıtma sıvıların ayrılmasında kullanılır."},
-{l:"E",unit:4,a:"Element",alt:[],q:"Aynı tür atomlardan oluşan saf maddeye ne denir?",note:"Demir, oksijen ve altın elementtir."},
-{l:"F",unit:4,a:"Filtrasyon",alt:["Süzme"],q:"Katı-sıvı heterojen karışımların süzgeç yardımıyla ayrılması işlemine ne denir?",note:"Kumlu su süzme ile ayrılabilir."},
-{l:"G",unit:4,a:"Geri dönüşüm",alt:[],q:"Atıkların işlenerek yeniden ham madde veya ürüne dönüştürülmesine ne denir?",note:"Geri dönüşüm kaynakların korunmasına katkı sağlar."},
-
-{l:"A",unit:5,a:"Ayna",alt:[],q:"Işığı düzgün biçimde yansıtan parlak yüzeye ne denir?",note:"Düz, çukur ve tümsek ayna çeşitleri vardır."},
-{l:"B",unit:5,a:"Beyaz ışık",alt:[],q:"Gökkuşağındaki renklerin tamamını içeren ışığa ne denir?",note:"Beyaz ışık prizmadan geçince renklere ayrılabilir."},
-{l:"C",unit:5,a:"Cisim",alt:[],q:"Işığın üzerine düşerek yansımasına veya soğurulmasına neden olan nesneye ne denir?",note:"Cisimler ışığı farklı oranlarda yansıtır ve soğurur."},
-{l:"D",unit:5,a:"Dağılma",alt:["Işığın dağılması"],q:"Işığın pürüzlü yüzeylerden farklı yönlere yansımasına ne denir?",note:"Pürüzlü yüzeylerde dağınık yansıma gerçekleşir."},
-{l:"E",unit:5,a:"Emilme",alt:["Soğurulma"],q:"Işık enerjisinin madde tarafından tutulmasına ne denir?",note:"Koyu renkli yüzeyler genellikle daha fazla ışık soğurur."},
-{l:"F",unit:5,a:"Frekans",alt:[],q:"Işık dalgalarının bir saniyedeki titreşim sayısına ne denir?",note:"Işığın rengi frekansıyla ilişkilidir."},
-{l:"G",unit:5,a:"Gölge",alt:[],q:"Işığın opak bir cisim tarafından engellenmesiyle oluşan karanlık bölgeye ne denir?",note:"Işık doğrusal yayıldığı için gölge oluşur."},
-
-{l:"A",unit:6,a:"Amip",alt:[],q:"Bölünerek çoğalan tek hücreli canlılardan biri hangisidir?",note:"Amip eşeysiz üreme ile çoğalabilir."},
-{l:"B",unit:6,a:"Başkalaşım",alt:["Metamorfoz"],q:"Bazı canlıların gelişirken larvadan ergine belirgin biçimde değişmesine ne denir?",note:"Kelebek ve kurbağada başkalaşım görülür."},
-{l:"C",unit:6,a:"Çimlenme",alt:[],q:"Uygun koşullarda tohumdan yeni bitkinin gelişmeye başlamasına ne denir?",note:"Çimlenme için su, uygun sıcaklık ve oksijen gerekir."},
-{l:"D",unit:6,a:"Döllenme",alt:[],q:"Dişi ve erkek üreme hücrelerinin birleşmesine ne denir?",note:"Döllenme sonucunda zigot oluşur."},
-{l:"E",unit:6,a:"Embriyo",alt:[],q:"Döllenmeden sonra gelişmeye başlayan canlı taslağına ne denir?",note:"Embriyo gelişerek yeni bireyi oluşturur."},
-{l:"F",unit:6,a:"Fetüs",alt:[],q:"İnsanda embriyonik gelişimin ilerleyen döneminde, organ taslakları belirginleşmiş gelişim evresine ne denir?",note:"Fetüs dönemi doğuma kadar devam eder."},
-{l:"G",unit:6,a:"Gamet",alt:["Üreme hücresi"],q:"Döllenmeye katılan sperm veya yumurta gibi üreme hücrelerine ne denir?",note:"Gametler mayoz bölünme ile oluşur."},
-
-{l:"A",unit:7,a:"Ampermetre",alt:["Amper metre"],q:"Elektrik devresinde akım şiddetini ölçen ölçü aleti nedir?",note:"Ampermetre devreye seri bağlanır."},
-{l:"B",unit:7,a:"Batarya",alt:[],q:"Birden fazla pilin bir araya gelmesiyle oluşan enerji kaynağına ne denir?",note:"Bataryalar elektrik enerjisi sağlar."},
-{l:"C",unit:7,a:"Cihaz",alt:["Elektrik elemanı"],q:"Pil, ampul ve anahtar gibi elektrik devresinde kullanılan her bir parçaya genel olarak ne denir?",note:"Kapalı devrede elektrik akımı oluşabilir."},
-{l:"D",unit:7,a:"Devre",alt:["Elektrik devresi"],q:"Elektrik akımının dolaşabildiği kapalı iletken yolun kısa adı nedir?",note:"Açık devrede akım geçmez."},
-{l:"E",unit:7,a:"Elektrik akımı",alt:["Akım"],q:"Elektrik yüklerinin iletken içindeki düzenli hareketine ne denir?",note:"Akım ampermetre ile ölçülür."},
-{l:"F",unit:7,a:"Filaman",alt:[],q:"Ampulün ışık veren, üzerinden akım geçtiğinde ısınan ince tel kısmına ne denir?",note:"Günümüzde LED ampuller de yaygın olarak kullanılır."},
-{l:"G",unit:7,a:"Gerilim",alt:["Potansiyel fark"],q:"Elektrik yüklerini hareket ettiren enerji farkına ne denir?",note:"Gerilim voltmetre ile ölçülür."}
-];
-
-const ALL_QUESTIONS = Q;
 const $ = id => document.getElementById(id);
 let N = Q.length;
 const MAX_HINTS = 3;
@@ -461,9 +405,9 @@ function finish(reason) {
   $("ans").disabled = true;
   render();
   const msgs = c.ok === N ? "Muhteşem! Passafenola şampiyonusun! 🏆"
-    : c.ok >= 17 ? "Harika bir performans! 🌟"
-    : c.ok >= 12 ? "Çok iyi gidiyorsun, biraz daha tekrarla! 👏"
-    : c.ok >= 7 ? "Fena değil! Konuları tekrar edip yeniden dene. 💪"
+    : c.ok >= 24 ? "Harika bir performans! 🌟"
+    : c.ok >= 18 ? "Çok iyi gidiyorsun, biraz daha tekrarla! 👏"
+    : c.ok >= 12 ? "Fena değil! Konuları tekrar edip yeniden dene. 💪"
     : "Başlangıç için güzel! Konu tekrarı yapıp tekrar dene. 📚";
   $("endTitle").textContent = reason === "time" ? "⏰ Süre doldu!" : "🎉 Oyun bitti!";
   $("endScore").textContent = c.ok + " / " + N;
@@ -480,7 +424,7 @@ function finish(reason) {
     if (c.ok > prev) localStorage.setItem(key, String(c.ok));
   } catch (e) {}
   sfx.end();
-  if (c.ok >= 15) confetti();
+  if (c.ok >= 20) confetti();
   setTimeout(() => $("ovEnd").classList.add("show"), 600);
 }
 
@@ -501,7 +445,7 @@ function showBest() {
     const sel = document.querySelector("input[name=t]:checked").value;
     const chosen = [...document.querySelectorAll("#unitOpts input:checked")].map(x=>Number(x.value)).join("-");
     const b = localStorage.getItem("passafenola7_best_" + sel + "_" + chosen);
-    $("best").textContent = b !== null ? "Bu tarayıcıdaki en iyi sonucun: " + b + " / " + N : "";
+    $("best").textContent = b !== null ? "Bu tarayıcıdaki en iyi sonucun: " + b + " / 30" : "";
   } catch (e) { $("best").textContent = ""; }
 }
 
@@ -527,9 +471,30 @@ $("bRestart").onclick = () => {
 };
 document.querySelectorAll("input[name=t]").forEach(r => r.addEventListener("change", showBest));
 
-// ilk durum
-document.getElementById("unitOpts").innerHTML = Object.entries(UNITS).map(([id,name]) => '<label><input type="checkbox" value="'+id+'" checked><span>'+name+'</span></label>').join("");
-limit = 480; resetGame(); buildBubbles(); $("ans").disabled = true; $("panel").classList.add("blur"); showQuestion(); showBest();
+// Soru havuzu: her ünite için 30 soru (toplam 210).
+fetch("/animasyonlar/passafenola7-bank.json")
+  .then(response => {
+    if (!response.ok) throw new Error("Soru havuzu yüklenemedi.");
+    return response.json();
+  })
+  .then(data => {
+    ALL_QUESTIONS = data;
+    Q = data;
+    N = Q.length;
+    document.getElementById("unitOpts").innerHTML = Object.entries(UNITS).map(([id,name], index) =>
+      '<label><input type="radio" name="unit" value="'+id+'" '+(index===0?'checked':'')+'><span>'+name+'</span></label>'
+    ).join("");
+    limit = 480;
+    resetGame();
+    $("ans").disabled = true;
+    $("panel").classList.add("blur");
+    $("rest").textContent = "Kalan: 30";
+    showBest();
+  })
+  .catch(() => {
+    $("best").textContent = "Soru havuzu yüklenemedi. Sayfayı yenileyerek tekrar dene.";
+    $("bBegin").disabled = true;
+  });
 
 // ---------- site içine gömülü kullanım (iframe) ----------
 (function () {
