@@ -496,12 +496,12 @@
     "note": "Akciğerlerde oksijen ve karbondioksit alışverişi olur."
   },
   {
-    "l": "B",
+    "l": "K",
     "unit": 3,
-    "a": "Besin",
-    "alt": [],
-    "q": "Canlının enerji ve yapım-onarım ihtiyacını karşılayan maddelere genel olarak ne denir?",
-    "note": "Besinler vücuda gerekli maddeleri sağlar."
+    "a": "Kan bağışı",
+    "q": "İhtiyaç duyan kişilere verilmek üzere gönüllü olarak kan verme işlemine ne denir?",
+    "note": "Kan bağışı toplumsal dayanışmanın önemli bir örneğidir.",
+    "alt": []
   },
   {
     "l": "B",
@@ -536,12 +536,12 @@
     "note": "Enzimler kimyasal sindirimde görev yapar."
   },
   {
-    "l": "F",
+    "l": "K",
     "unit": 3,
-    "a": "Farenks",
-    "alt": [],
-    "q": "Ağız ve burun boşluğunun yemek borusu ve soluk borusuna açıldığı ortak bölge nedir?",
-    "note": "Farenks, yutak olarak da adlandırılır."
+    "a": "Kızılay",
+    "q": "Ülkemizde kan bağışı çalışmalarında önemli görev üstlenen kurum hangisidir?",
+    "note": "Türk Kızılay kan bağışı organizasyonlarında görev alır.",
+    "alt": []
   },
   {
     "l": "G",
@@ -552,12 +552,12 @@
     "note": "Gırtlakta ses telleri bulunur."
   },
   {
-    "l": "H",
+    "l": "U",
     "unit": 3,
-    "a": "Hücre",
-    "alt": [],
-    "q": "Canlıların yapı ve görev bakımından en küçük temel birimi nedir?",
-    "note": "Hücreler dokuları oluşturur."
+    "a": "Uyku düzeni",
+    "q": "Dolaşım ve diğer vücut sistemlerinin sağlığını destekleyen günlük yaşam alışkanlıklarından biri nedir?",
+    "note": "Düzenli uyku sağlıklı yaşamın bir parçasıdır.",
+    "alt": []
   },
   {
     "l": "İ",
@@ -610,10 +610,10 @@
   {
     "l": "N",
     "unit": 3,
-    "a": "Nefes",
-    "alt": [],
-    "q": "Solunum sırasında havanın akciğerlere alınıp verilmesi sürecine günlük dilde ne denir?",
-    "note": "Nefes alıp verme gaz alışverişine yardımcı olur."
+    "a": "Nabız",
+    "q": "Kalbin bir dakikadaki atım sayısına ne denir?",
+    "note": "Nabız dolaşım sistemi hakkında bilgi verir.",
+    "alt": []
   },
   {
     "l": "O",
@@ -632,12 +632,12 @@
     "note": "Pankreas hem sindirim hem hormon görevi üstlenir."
   },
   {
-    "l": "R",
+    "l": "M",
     "unit": 3,
-    "a": "Rektum",
-    "alt": [],
-    "q": "Kalın bağırsağın dışkının geçici olarak biriktiği son bölümü nedir?",
-    "note": "Rektum, anüsten önce yer alır."
+    "a": "Mesane",
+    "q": "Böbreklerde oluşan idrarın geçici olarak depolandığı organ nedir?",
+    "note": "Mesane idrar kesesi olarak da adlandırılır.",
+    "alt": []
   },
   {
     "l": "S",
@@ -688,12 +688,12 @@
     "note": "Üretra idrar kesesinden dışarı açılır."
   },
   {
-    "l": "V",
+    "l": "O",
     "unit": 3,
-    "a": "Villus",
-    "alt": [],
-    "q": "İnce bağırsakta emilim yüzeyini artıran parmak benzeri çıkıntılara ne denir?",
-    "note": "Villuslar emilimi kolaylaştırır."
+    "a": "Organ bağışı",
+    "q": "Bir kişinin organlarının nakil amacıyla kullanılmasına izin vermesi hangi gönüllü dayanışma davranışıdır?",
+    "note": "Organ bağışı ihtiyacı olan kişilere umut olabilir.",
+    "alt": []
   },
   {
     "l": "Y",
@@ -712,12 +712,12 @@
     "note": "Yutak hem sindirim hem solunum yolunda ortaktır."
   },
   {
-    "l": "Z",
+    "l": "Y",
     "unit": 3,
-    "a": "Zar",
-    "alt": [],
-    "q": "Hücreyi dış ortamdan ayıran ve madde alışverişini düzenleyen yapı nedir?",
-    "note": "Hücre zarı seçici geçirgendir."
+    "a": "Yeşilay",
+    "q": "Bağımlılıkla mücadele ve sağlıklı yaşam farkındalığı çalışmaları yapan kuruluş hangisidir?",
+    "note": "Yeşilay bağımlılık konusunda toplumsal farkındalık oluşturur.",
+    "alt": []
   },
   {
     "l": "A",
@@ -1048,12 +1048,12 @@
     "note": "Karışımlar fiziksel yöntemlerle ayrılabilir."
   },
   {
-    "l": "K",
+    "l": "D",
     "unit": 5,
-    "a": "Kütle",
-    "alt": [],
-    "q": "Bir maddenin sahip olduğu madde miktarına ne denir?",
-    "note": "Kütle maddenin ayırt edici olmayan ortak özelliğidir."
+    "a": "Demokritos",
+    "q": "Maddenin çok küçük ve bölünemez taneciklerden oluştuğu fikrini ortaya atan Antik Çağ düşünürü kimdir?",
+    "note": "Demokritos atom fikrinin ilk temsilcilerindendir.",
+    "alt": []
   },
   {
     "l": "M",
@@ -1072,12 +1072,12 @@
     "note": "Nötron elektrik yükü taşımaz."
   },
   {
-    "l": "O",
+    "l": "D",
     "unit": 5,
-    "a": "Oksijen",
-    "alt": [],
-    "q": "Havada bulunan ve solunum için gerekli olan element nedir?",
-    "note": "Oksijenin sembolü O'dur."
+    "a": "Dalton",
+    "q": "Atomları içi dolu küreler olarak modelleyen bilim insanı kimdir?",
+    "note": "Dalton atom modeli katı küre modeli olarak bilinir.",
+    "alt": []
   },
   {
     "l": "P",
@@ -1114,18 +1114,18 @@
   {
     "l": "T",
     "unit": 5,
-    "a": "Tortu",
-    "alt": [],
-    "q": "Bir sıvı içinde çözünmeyip dibe çöken katı maddeye ne denir?",
-    "note": "Tortu çöktürme ve süzme ile ayrılabilir."
+    "a": "Thomson",
+    "q": "Atomda negatif yüklü elektronların bulunduğunu gösteren ve üzümlü kek modelini öneren bilim insanı kimdir?",
+    "note": "Thomson atom modelinde elektronlar pozitif yük içinde dağılmıştır.",
+    "alt": []
   },
   {
-    "l": "U",
+    "l": "R",
     "unit": 5,
-    "a": "Uçucu madde",
-    "alt": [],
-    "q": "Kolay buharlaşabilen maddeler için kullanılan sıfat nedir?",
-    "note": "Uçuculuk, buharlaşma eğilimiyle ilişkilidir."
+    "a": "Rutherford",
+    "q": "Atomun merkezinde küçük ve pozitif yüklü bir çekirdek bulunduğunu ortaya koyan bilim insanı kimdir?",
+    "note": "Rutherford atom modelinde atomun büyük kısmı boşluktur.",
+    "alt": []
   },
   {
     "l": "Y",
@@ -1136,12 +1136,12 @@
     "note": "Yoğunluk kütlenin hacme oranıdır."
   },
   {
-    "l": "Z",
+    "l": "B",
     "unit": 5,
-    "a": "Zeytinyağı",
-    "alt": [],
-    "q": "Su ile karışmayan ve yoğunluğu sudan küçük olan sıvı örneği nedir?",
-    "note": "Zeytinyağı su üzerinde tabaka oluşturur."
+    "a": "Bohr",
+    "q": "Elektronların belirli enerji düzeylerinde bulunduğunu açıklayan atom modelini geliştiren bilim insanı kimdir?",
+    "note": "Bohr modeli elektronların enerji düzeylerini açıklar.",
+    "alt": []
   },
   {
     "l": "B",
