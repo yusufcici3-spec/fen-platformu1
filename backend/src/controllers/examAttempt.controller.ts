@@ -154,6 +154,7 @@ export const getExamResult = catchAsync(async (req: Request, res: Response) => {
         },
       },
       answers: true,
+      user: { select: { firstName: true, lastName: true } },
     },
   });
 
@@ -162,7 +163,23 @@ export const getExamResult = catchAsync(async (req: Request, res: Response) => {
     throw new ApiError(403, "Bu sonucu görüntüleme yetkiniz yok.");
   }
 
-  return sendSuccess(res, result, "Deneme sonucu.");
+  // Sıralamayı aynı denemeyi tamamlayan öğrenciler arasında hesapla.
+  const rankedResults = await prisma.studentExamResult.findMany({
+    where: { examId: result.examId, finishedAt: { not: null } },
+    orderBy: [
+      { totalScore: "desc" },
+      { successPercent: "desc" },
+      { finishedAt: "asc" },
+    ],
+    select: { id: true },
+  });
+  const rank = rankedResults.findIndex((item) => item.id === result.id) + 1;
+
+  return sendSuccess(res, {
+    ...result,
+    rank: rank > 0 ? rank : null,
+    participantCount: rankedResults.length,
+  }, "Deneme sonucu.");
 });
 
 /** Giriş yapmış kullanıcının geçmiş deneme sonuçlarını listeler. */
