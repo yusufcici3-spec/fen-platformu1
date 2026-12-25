@@ -241,14 +241,34 @@ export async function buildAnalysisReport(userId: string) {
     where: { id: userId },
     select: { currentStreak: true },
   });
-  const streakScore = Math.min(100, (user?.currentStreak ?? 0) * 5);
-  const volumeScore = Math.min(100, totalAnswered * 2);
-  const developmentScore = Math.round(
-    successPercent * 0.4 +
-      examPerformance.averageSuccess * 0.25 +
-      streakScore * 0.2 +
-      volumeScore * 0.15,
-  );
+  const streakScore = Math.min(100, (user?.currentStreak ?? 0) * 10);
+  // Her çözülen soru hacim puanına 1 puan, her tamamlanan konu 10 puan katkı sağlar.
+  const volumeScore = Math.min(100, totalAnswered);
+  const topicCompletionScore = Math.min(100, completedTopics * 10);
+
+  // Deneme henüz çözülmediyse bu ölçüt sıfır kabul edilmez; kalan ağırlıklar
+  // mevcut veriler arasında yeniden dağıtılır.
+  const scoreParts = [
+    { score: successPercent, weight: 40 },
+    { score: volumeScore, weight: 20 },
+    { score: topicCompletionScore, weight: 15 },
+    { score: streakScore, weight: 10 },
+    ...(examPerformance.totalExams > 0
+      ? [{ score: examPerformance.averageSuccess, weight: 15 }]
+      : []),
+  ];
+  const hasAnyProgress =
+    totalAnswered > 0 ||
+    examPerformance.totalExams > 0 ||
+    completedTopics > 0 ||
+    studyLogs.length > 0;
+  const totalWeight = scoreParts.reduce((sum, part) => sum + part.weight, 0);
+  const developmentScore = hasAnyProgress
+    ? Math.round(
+        scoreParts.reduce((sum, part) => sum + part.score * part.weight, 0) /
+          totalWeight,
+      )
+    : null;
 
   return {
     totalAnswered,
