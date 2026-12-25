@@ -1,0 +1,1682 @@
+[
+  {
+    "l": "A",
+    "unit": 1,
+    "a": "Astronot",
+    "alt": [],
+    "q": "Uzay görevlerine katılmak için özel eğitim alan kişiye ne denir?",
+    "note": "Astronotlar uzay araçlarıyla görev yapar."
+  },
+  {
+    "l": "A",
+    "unit": 1,
+    "a": "Ay",
+    "alt": [],
+    "q": "Dünya'nın doğal uydusunun adı nedir?",
+    "note": "Ay, Dünya'nın doğal uydusudur."
+  },
+  {
+    "l": "B",
+    "unit": 1,
+    "a": "Bulutsu",
+    "alt": [],
+    "q": "Yıldızların oluşabildiği gaz ve toz bulutlarına ne denir?",
+    "note": "Yıldız oluşum bölgeleri bulutsu olarak adlandırılır."
+  },
+  {
+    "l": "B",
+    "unit": 1,
+    "a": "Beyaz cüce",
+    "alt": [],
+    "q": "Küçük kütleli yıldızların yaşamlarının sonunda kalabilen sıcak ve yoğun kalıntı nedir?",
+    "note": "Beyaz cüce, küçük kütleli yıldızların olası son evresidir."
+  },
+  {
+    "l": "D",
+    "unit": 1,
+    "a": "Dünya",
+    "alt": [],
+    "q": "Üzerinde yaşadığımız gezegenin adı nedir?",
+    "note": "Dünya, Güneş Sistemi'ndeki gezegenlerden biridir."
+  },
+  {
+    "l": "E",
+    "unit": 1,
+    "a": "Evren",
+    "alt": [],
+    "q": "Galaksiler, yıldızlar ve tüm gök cisimlerini kapsayan bütüne ne denir?",
+    "note": "Evren, tüm uzay ve içindeki gök cisimlerini kapsar."
+  },
+  {
+    "l": "G",
+    "unit": 1,
+    "a": "Galaksi",
+    "alt": [],
+    "q": "Milyarlarca yıldız, gaz ve tozdan oluşan büyük gök adasına ne denir?",
+    "note": "Samanyolu bir galaksidir."
+  },
+  {
+    "l": "G",
+    "unit": 1,
+    "a": "Gözlemevi",
+    "alt": [],
+    "q": "Gök cisimlerinin düzenli olarak gözlemlendiği merkeze ne denir?",
+    "note": "Gözlemevleri gökyüzü araştırmaları için kullanılır."
+  },
+  {
+    "l": "H",
+    "unit": 1,
+    "a": "Hubble",
+    "alt": [],
+    "q": "Dünya yörüngesinde görev yapan ünlü uzay teleskobunun adı nedir?",
+    "note": "Hubble Uzay Teleskobu uzaydan gözlem yapar."
+  },
+  {
+    "l": "I",
+    "unit": 1,
+    "a": "Işık yılı",
+    "alt": [],
+    "q": "Işığın bir yılda aldığı yolu ifade eden uzaklık birimi nedir?",
+    "note": "Işık yılı zaman değil, uzaklık birimidir."
+  },
+  {
+    "l": "J",
+    "unit": 1,
+    "a": "Jüpiter",
+    "alt": [],
+    "q": "Güneş Sistemi'nin en büyük gezegeni hangisidir?",
+    "note": "Jüpiter gaz devidir."
+  },
+  {
+    "l": "K",
+    "unit": 1,
+    "a": "Kara delik",
+    "alt": [],
+    "q": "Çekim kuvveti çok güçlü olduğu için ışığın bile kaçamadığı gök cismi nedir?",
+    "note": "Kara delikler çok büyük kütleli yıldızların evrimiyle oluşabilir."
+  },
+  {
+    "l": "K",
+    "unit": 1,
+    "a": "Kuyruklu yıldız",
+    "alt": [],
+    "q": "Güneş'e yaklaştığında çevresinde parlak gaz ve toz kuyruğu oluşabilen gök cismi nedir?",
+    "note": "Kuyruklu yıldızlar buz, toz ve kayaç içerir."
+  },
+  {
+    "l": "K",
+    "unit": 1,
+    "a": "Kozmonot",
+    "alt": [],
+    "q": "Rusya'nın uzay yolcuları için kullandığı adlandırma nedir?",
+    "note": "Kozmonot, uzay yolcusu anlamında kullanılır."
+  },
+  {
+    "l": "K",
+    "unit": 1,
+    "a": "Kırmızı dev",
+    "alt": [],
+    "q": "Güneş benzeri küçük kütleli yıldızların yaşamlarının ilerleyen evresinde genişleyerek aldığı ad nedir?",
+    "note": "Kırmızı dev evresinde yıldızın boyutu büyür."
+  },
+  {
+    "l": "K",
+    "unit": 1,
+    "a": "Kırmızı süperdev",
+    "alt": [],
+    "q": "Büyük kütleli yıldızların yaşamlarının sonlarına doğru ulaşabildiği geniş yıldız evresi nedir?",
+    "note": "Kırmızı süperdev, büyük kütleli yıldızlarla ilişkilidir."
+  },
+  {
+    "l": "M",
+    "unit": 1,
+    "a": "Meteor",
+    "alt": [],
+    "q": "Uzaydan gelen bir parçacığın atmosfere girerken oluşturduğu ışıklı olaya ne denir?",
+    "note": "Meteor, atmosferde görülen ışık olayıdır."
+  },
+  {
+    "l": "N",
+    "unit": 1,
+    "a": "Nötron yıldızı",
+    "alt": [],
+    "q": "Büyük kütleli yıldızın süpernova sonrasında kalabilen çok yoğun kalıntılarından biri nedir?",
+    "note": "Nötron yıldızları çok yoğun gök cisimleridir."
+  },
+  {
+    "l": "Ö",
+    "unit": 1,
+    "a": "Önyıldız",
+    "alt": [],
+    "q": "Bulutsudaki gaz ve tozun kütle çekimiyle sıkışması sonucunda oluşan yıldız öncesi evre nedir?",
+    "note": "Önyıldız, yıldız oluşum sürecinin bir aşamasıdır."
+  },
+  {
+    "l": "Ö",
+    "unit": 1,
+    "a": "Ötegezegen",
+    "alt": [],
+    "q": "Güneş Sistemi dışında başka bir yıldızın çevresinde dolanan gezegene ne denir?",
+    "note": "Ötegezegenler başka yıldız sistemlerinde bulunur."
+  },
+  {
+    "l": "R",
+    "unit": 1,
+    "a": "Roket",
+    "alt": [],
+    "q": "Uzay araçlarını uzaya taşıyan fırlatma aracına ne denir?",
+    "note": "Roketler uzay araçlarının fırlatılmasında kullanılır."
+  },
+  {
+    "l": "S",
+    "unit": 1,
+    "a": "Samanyolu",
+    "alt": [],
+    "q": "Güneş Sistemi'nin içinde bulunduğu galaksinin adı nedir?",
+    "note": "Samanyolu bir sarmal galaksidir."
+  },
+  {
+    "l": "T",
+    "unit": 1,
+    "a": "Teleskop",
+    "alt": [],
+    "q": "Uzak gök cisimlerinden gelen ışığı toplayarak gözlem yapmayı sağlayan araca ne denir?",
+    "note": "Teleskoplar gök cisimlerini incelemeyi sağlar."
+  },
+  {
+    "l": "T",
+    "unit": 1,
+    "a": "Taykonot",
+    "alt": [],
+    "q": "Çin'in uzay yolcuları için kullandığı adlandırma nedir?",
+    "note": "Taykonot, Çinli uzay yolcuları için kullanılan addır."
+  },
+  {
+    "l": "U",
+    "unit": 1,
+    "a": "Uzay sondası",
+    "alt": [],
+    "q": "Üzerinde insan bulunmadan uzayı veya gök cisimlerini incelemek için gönderilen araca ne denir?",
+    "note": "Uzay sondaları veri toplar."
+  },
+  {
+    "l": "U",
+    "unit": 1,
+    "a": "Uzay istasyonu",
+    "alt": [],
+    "q": "Astronotların uzayda uzun süre yaşayabildiği ve araştırma yapabildiği yapıya ne denir?",
+    "note": "Uzay istasyonları yörüngede görev yapar."
+  },
+  {
+    "l": "U",
+    "unit": 1,
+    "a": "Uzay mekiği",
+    "alt": [],
+    "q": "Tekrar kullanılabilecek biçimde tasarlanmış, insan ve yük taşıyan eski uzay aracı türü nedir?",
+    "note": "Uzay mekikleri tekrar kullanılmak üzere tasarlanmıştır."
+  },
+  {
+    "l": "Y",
+    "unit": 1,
+    "a": "Yapay uydu",
+    "alt": [],
+    "q": "İnsanlar tarafından üretilip bir gök cisminin yörüngesine yerleştirilen araca ne denir?",
+    "note": "Yapay uydular haberleşme ve gözlemde kullanılır."
+  },
+  {
+    "l": "Y",
+    "unit": 1,
+    "a": "Yıldız",
+    "alt": [],
+    "q": "Kendi enerjisini üreten ve ışık yayan sıcak gaz küresine ne denir?",
+    "note": "Güneş bir yıldızdır."
+  },
+  {
+    "l": "Y",
+    "unit": 1,
+    "a": "Yörünge",
+    "alt": [],
+    "q": "Bir gök cisminin başka bir gök cismi çevresinde izlediği yola ne denir?",
+    "note": "Gezegenler Güneş çevresinde yörüngelerde dolanır."
+  },
+  {
+    "l": "A",
+    "unit": 2,
+    "a": "Ağırlık",
+    "alt": [],
+    "q": "Bir cisme etki eden yer çekimi kuvvetine ne denir?",
+    "note": "Ağırlık bir kuvvettir ve birimi Newton'dur."
+  },
+  {
+    "l": "B",
+    "unit": 2,
+    "a": "Bileşke kuvvet",
+    "alt": [],
+    "q": "Bir cisme etki eden kuvvetlerin yaptığı toplam etkiye ne denir?",
+    "note": "Bileşke kuvvet, kuvvetlerin birlikte etkisini gösterir."
+  },
+  {
+    "l": "C",
+    "unit": 2,
+    "a": "Cisim",
+    "alt": [],
+    "q": "Kuvvetin hareketini veya şeklini değiştirebildiği nesneye genel olarak ne denir?",
+    "note": "Kuvvet cisimlerin hareketini ve şeklini değiştirebilir."
+  },
+  {
+    "l": "D",
+    "unit": 2,
+    "a": "Denge",
+    "alt": [],
+    "q": "Bir cisme etki eden bileşke kuvvet sıfır olduğunda cisim hangi durumdadır?",
+    "note": "Dengelenmiş kuvvetlerde bileşke kuvvet sıfırdır."
+  },
+  {
+    "l": "E",
+    "unit": 2,
+    "a": "Enerji",
+    "alt": [],
+    "q": "İş yapabilme yeteneğine ne denir?",
+    "note": "Enerji farklı türlerde bulunabilir."
+  },
+  {
+    "l": "E",
+    "unit": 2,
+    "a": "Esneklik potansiyel enerjisi",
+    "alt": [],
+    "q": "Sıkıştırılmış veya gerilmiş yay gibi esnek cisimlerde depolanan enerji nedir?",
+    "note": "Esnek cisimler enerji depolayabilir."
+  },
+  {
+    "l": "F",
+    "unit": 2,
+    "a": "Fiziksel iş",
+    "alt": [],
+    "q": "Kuvvet etkisindeki cisim kuvvet doğrultusunda yer değiştirirse fiziksel olarak ne yapılır?",
+    "note": "Fiziksel iş kuvvet ve yer değiştirmeye bağlıdır."
+  },
+  {
+    "l": "G",
+    "unit": 2,
+    "a": "Güç",
+    "alt": [],
+    "q": "Birim zamanda yapılan iş miktarına ne denir?",
+    "note": "Gücün birimi watt'tır."
+  },
+  {
+    "l": "H",
+    "unit": 2,
+    "a": "Hareket",
+    "alt": [],
+    "q": "Bir cismin seçilen referans noktasına göre konumunun değişmesine ne denir?",
+    "note": "Hareket, konum değişimidir."
+  },
+  {
+    "l": "İ",
+    "unit": 2,
+    "a": "İş",
+    "alt": [],
+    "q": "Fiziksel anlamda, kuvvet ile kuvvet doğrultusundaki yer değiştirmenin ilişkili olduğu kavram nedir?",
+    "note": "Fiziksel işte kuvvet ve yer değiştirme birlikte değerlendirilir."
+  },
+  {
+    "l": "J",
+    "unit": 2,
+    "a": "Joule",
+    "alt": [],
+    "q": "İş ve enerji için kullanılan SI birimi nedir?",
+    "note": "Joule, J sembolüyle gösterilir."
+  },
+  {
+    "l": "K",
+    "unit": 2,
+    "a": "Kinetik enerji",
+    "alt": [],
+    "q": "Hareketli cisimlerin sahip olduğu enerji türü nedir?",
+    "note": "Kinetik enerji cismin hareketinden kaynaklanır."
+  },
+  {
+    "l": "K",
+    "unit": 2,
+    "a": "Kütle",
+    "alt": [],
+    "q": "Bir cismin sahip olduğu madde miktarına ne denir?",
+    "note": "Kütle eşit kollu teraziyle ölçülebilir."
+  },
+  {
+    "l": "M",
+    "unit": 2,
+    "a": "Mekanik enerji",
+    "alt": [],
+    "q": "Kinetik enerji ile potansiyel enerjinin toplamına ne denir?",
+    "note": "Mekanik enerji bu iki enerji türünün toplamıdır."
+  },
+  {
+    "l": "N",
+    "unit": 2,
+    "a": "Newton",
+    "alt": [],
+    "q": "Kuvvetin SI birimi nedir?",
+    "note": "Kuvvet Newton birimiyle ölçülür."
+  },
+  {
+    "l": "N",
+    "unit": 2,
+    "a": "Net kuvvet",
+    "alt": [],
+    "q": "Bir cisme etki eden kuvvetlerin vektörel toplamına ne denir?",
+    "note": "Net kuvvet, bileşke kuvvet olarak da adlandırılır."
+  },
+  {
+    "l": "P",
+    "unit": 2,
+    "a": "Potansiyel enerji",
+    "alt": [],
+    "q": "Cismin konumu veya şekli nedeniyle sahip olduğu depolanmış enerjiye ne denir?",
+    "note": "Çekim ve esneklik potansiyel enerji türleridir."
+  },
+  {
+    "l": "S",
+    "unit": 2,
+    "a": "Sürtünme",
+    "alt": [],
+    "q": "Temas eden yüzeyler arasında harekete karşı koyan kuvvete ne denir?",
+    "note": "Sürtünme kuvveti hareketi zorlaştırabilir."
+  },
+  {
+    "l": "Y",
+    "unit": 2,
+    "a": "Yer değiştirme",
+    "alt": [],
+    "q": "Bir cismin başlangıç konumundan son konumuna yönlü uzaklığına ne denir?",
+    "note": "Yer değiştirme yönü olan bir büyüklüktür."
+  },
+  {
+    "l": "Y",
+    "unit": 2,
+    "a": "Yay",
+    "alt": [],
+    "q": "Esnetildiğinde veya sıkıştırıldığında eski hâline dönmeye çalışan esnek cisim nedir?",
+    "note": "Yayda esneklik potansiyel enerjisi depolanabilir."
+  },
+  {
+    "l": "Ç",
+    "unit": 2,
+    "a": "Çekim potansiyel enerjisi",
+    "alt": [],
+    "q": "Bir cismin yerden yüksekliği nedeniyle sahip olduğu enerji türü nedir?",
+    "note": "Yükseklik ve kütle arttıkça çekim potansiyel enerjisi artar."
+  },
+  {
+    "l": "D",
+    "unit": 2,
+    "a": "Dönüşüm",
+    "alt": [],
+    "q": "Enerjinin bir türden başka bir türe geçmesine ne denir?",
+    "note": "Enerji farklı türlere dönüşebilir."
+  },
+  {
+    "l": "H",
+    "unit": 2,
+    "a": "Hız",
+    "alt": [],
+    "q": "Bir cismin birim zamandaki yer değiştirmesini ifade eden büyüklük nedir?",
+    "note": "Hız yönlü bir büyüklüktür."
+  },
+  {
+    "l": "Y",
+    "unit": 2,
+    "a": "Yükseklik",
+    "alt": [],
+    "q": "Bir cismin referans düzeyine göre konumu, çekim potansiyel enerjisini etkileyen hangi değişkendir?",
+    "note": "Yükseklik arttıkça çekim potansiyel enerjisi artar."
+  },
+  {
+    "l": "Z",
+    "unit": 2,
+    "a": "Zaman",
+    "alt": [],
+    "q": "Gücün hesaplanmasında yapılan işin yanında kullanılan büyüklük nedir?",
+    "note": "Güç, işin zamana oranıdır."
+  },
+  {
+    "l": "I",
+    "unit": 2,
+    "a": "Isı",
+    "alt": [],
+    "q": "Sıcaklık farkı nedeniyle aktarılan enerjiye ne denir?",
+    "note": "Isı bir enerji aktarımıdır."
+  },
+  {
+    "l": "K",
+    "unit": 2,
+    "a": "Kuvvet",
+    "alt": [],
+    "q": "Cisimlerin hareketini, yönünü veya şeklini değiştirebilen etkiye ne denir?",
+    "note": "Kuvvetin birimi Newton'dur."
+  },
+  {
+    "l": "K",
+    "unit": 2,
+    "a": "Kütle çekimi",
+    "alt": [],
+    "q": "Kütleli cisimlerin birbirini çekmesine neden olan etkileşim nedir?",
+    "note": "Kütle çekimi gezegenlerin hareketinde etkilidir."
+  },
+  {
+    "l": "S",
+    "unit": 2,
+    "a": "Sarkaç",
+    "alt": [],
+    "q": "Bir ip ucuna bağlı ağırlığın ileri geri salındığı düzeneğe ne denir?",
+    "note": "Sarkaçta enerji türleri birbirine dönüşür."
+  },
+  {
+    "l": "V",
+    "unit": 2,
+    "a": "Verim",
+    "alt": [],
+    "q": "Alınan yararlı enerjinin verilen toplam enerjiye oranını ifade eden kavram nedir?",
+    "note": "Enerji dönüşümlerinde enerjinin bir kısmı çevreye aktarılabilir."
+  },
+  {
+    "l": "A",
+    "unit": 3,
+    "a": "Ağız",
+    "alt": [],
+    "q": "Besinlerin sindirim sistemine alındığı ilk organ hangisidir?",
+    "note": "Ağızda çiğneme ve tükürükle sindirim başlar."
+  },
+  {
+    "l": "A",
+    "unit": 3,
+    "a": "Akciğer",
+    "alt": [],
+    "q": "Solunum sisteminde gaz alışverişinin gerçekleştiği temel organ nedir?",
+    "note": "Akciğerlerde oksijen ve karbondioksit alışverişi olur."
+  },
+  {
+    "l": "B",
+    "unit": 3,
+    "a": "Besin",
+    "alt": [],
+    "q": "Canlının enerji ve yapım-onarım ihtiyacını karşılayan maddelere genel olarak ne denir?",
+    "note": "Besinler vücuda gerekli maddeleri sağlar."
+  },
+  {
+    "l": "B",
+    "unit": 3,
+    "a": "Böbrek",
+    "alt": [],
+    "q": "Kandaki atık maddelerin süzülerek idrarın oluştuğu organ nedir?",
+    "note": "Böbrekler boşaltım sisteminin temel organlarıdır."
+  },
+  {
+    "l": "D",
+    "unit": 3,
+    "a": "Damar",
+    "alt": [],
+    "q": "Kanı vücudun farklı bölgelerine taşıyan boru biçimindeki yapılara ne denir?",
+    "note": "Atardamar, toplardamar ve kılcal damar çeşitleri vardır."
+  },
+  {
+    "l": "D",
+    "unit": 3,
+    "a": "Dolaşım",
+    "alt": [],
+    "q": "Kanı kalp ve damarlar aracılığıyla vücuda taşıyan sistemin adı nedir?",
+    "note": "Dolaşım sistemi madde taşınmasını sağlar."
+  },
+  {
+    "l": "E",
+    "unit": 3,
+    "a": "Enzim",
+    "alt": [],
+    "q": "Sindirim tepkimelerini hızlandıran biyolojik katalizörlere ne denir?",
+    "note": "Enzimler kimyasal sindirimde görev yapar."
+  },
+  {
+    "l": "F",
+    "unit": 3,
+    "a": "Farenks",
+    "alt": [],
+    "q": "Ağız ve burun boşluğunun yemek borusu ve soluk borusuna açıldığı ortak bölge nedir?",
+    "note": "Farenks, yutak olarak da adlandırılır."
+  },
+  {
+    "l": "G",
+    "unit": 3,
+    "a": "Gırtlak",
+    "alt": [],
+    "q": "Soluk borusunun başlangıcında bulunan ve ses oluşumunda görev alan yapı nedir?",
+    "note": "Gırtlakta ses telleri bulunur."
+  },
+  {
+    "l": "H",
+    "unit": 3,
+    "a": "Hücre",
+    "alt": [],
+    "q": "Canlıların yapı ve görev bakımından en küçük temel birimi nedir?",
+    "note": "Hücreler dokuları oluşturur."
+  },
+  {
+    "l": "İ",
+    "unit": 3,
+    "a": "İnce bağırsak",
+    "alt": [],
+    "q": "Sindirilmiş besinlerin büyük bölümünün emildiği sindirim organı hangisidir?",
+    "note": "İnce bağırsakta villuslar emilimi artırır."
+  },
+  {
+    "l": "K",
+    "unit": 3,
+    "a": "Kalın bağırsak",
+    "alt": [],
+    "q": "Sindirim kanalında su ve minerallerin emiliminin gerçekleştiği bölüm nedir?",
+    "note": "Kalın bağırsakta dışkı oluşumuna katkı sağlanır."
+  },
+  {
+    "l": "K",
+    "unit": 3,
+    "a": "Kalp",
+    "alt": [],
+    "q": "Kanı damarlar aracılığıyla vücuda pompalayan kaslı organ nedir?",
+    "note": "Kalp dolaşım sisteminin pompasıdır."
+  },
+  {
+    "l": "K",
+    "unit": 3,
+    "a": "Kan",
+    "alt": [],
+    "q": "Damarlar içinde dolaşarak madde taşınmasını sağlayan sıvı doku nedir?",
+    "note": "Kan plazma ve kan hücrelerinden oluşur."
+  },
+  {
+    "l": "K",
+    "unit": 3,
+    "a": "Karaciğer",
+    "alt": [],
+    "q": "Safra üreten ve birçok metabolik görev üstlenen organ nedir?",
+    "note": "Karaciğer safra üretir."
+  },
+  {
+    "l": "M",
+    "unit": 3,
+    "a": "Mide",
+    "alt": [],
+    "q": "Besinlerin kas hareketleri ve salgılarla işlendiği sindirim organı nedir?",
+    "note": "Midede özellikle protein sindirimi başlar."
+  },
+  {
+    "l": "N",
+    "unit": 3,
+    "a": "Nefes",
+    "alt": [],
+    "q": "Solunum sırasında havanın akciğerlere alınıp verilmesi sürecine günlük dilde ne denir?",
+    "note": "Nefes alıp verme gaz alışverişine yardımcı olur."
+  },
+  {
+    "l": "O",
+    "unit": 3,
+    "a": "Organ",
+    "alt": [],
+    "q": "Birden fazla dokunun belirli bir görevi yapmak üzere bir araya gelmesiyle ne oluşur?",
+    "note": "Organlar farklı dokulardan oluşur."
+  },
+  {
+    "l": "P",
+    "unit": 3,
+    "a": "Pankreas",
+    "alt": [],
+    "q": "Sindirim enzimleri salgılayan ve kan şekerinin düzenlenmesinde görev alan organ nedir?",
+    "note": "Pankreas hem sindirim hem hormon görevi üstlenir."
+  },
+  {
+    "l": "R",
+    "unit": 3,
+    "a": "Rektum",
+    "alt": [],
+    "q": "Kalın bağırsağın dışkının geçici olarak biriktiği son bölümü nedir?",
+    "note": "Rektum, anüsten önce yer alır."
+  },
+  {
+    "l": "S",
+    "unit": 3,
+    "a": "Safra",
+    "alt": [],
+    "q": "Karaciğer tarafından üretilip yağların fiziksel sindirimine yardımcı olan sıvı nedir?",
+    "note": "Safra yağları küçük damlacıklara ayırır."
+  },
+  {
+    "l": "S",
+    "unit": 3,
+    "a": "Soluk borusu",
+    "alt": [],
+    "q": "Gırtlaktan gelen havayı bronşlara ileten boru biçimindeki yapı nedir?",
+    "note": "Soluk borusu kıkırdak halkalar içerir."
+  },
+  {
+    "l": "S",
+    "unit": 3,
+    "a": "Solunum",
+    "alt": [],
+    "q": "Hücrelerin enerji elde etmek için besinleri oksijen kullanarak parçaladığı yaşamsal olay nedir?",
+    "note": "Hücresel solunumda enerji açığa çıkar."
+  },
+  {
+    "l": "T",
+    "unit": 3,
+    "a": "Tükürük",
+    "alt": [],
+    "q": "Ağızda besinleri ıslatan ve nişastanın sindirimini başlatan salgı nedir?",
+    "note": "Tükürükte amilaz enzimi bulunur."
+  },
+  {
+    "l": "Ü",
+    "unit": 3,
+    "a": "Üreter",
+    "alt": [],
+    "q": "Böbreklerde oluşan idrarı idrar kesesine taşıyan kanal nedir?",
+    "note": "Her böbrekten idrar kesesine bir üreter uzanır."
+  },
+  {
+    "l": "Ü",
+    "unit": 3,
+    "a": "Üretra",
+    "alt": [],
+    "q": "İdrarın vücut dışına atılmasını sağlayan kanal nedir?",
+    "note": "Üretra idrar kesesinden dışarı açılır."
+  },
+  {
+    "l": "V",
+    "unit": 3,
+    "a": "Villus",
+    "alt": [],
+    "q": "İnce bağırsakta emilim yüzeyini artıran parmak benzeri çıkıntılara ne denir?",
+    "note": "Villuslar emilimi kolaylaştırır."
+  },
+  {
+    "l": "Y",
+    "unit": 3,
+    "a": "Yemek borusu",
+    "alt": [],
+    "q": "Yutulan besinleri mideye ileten kaslı kanal nedir?",
+    "note": "Yemek borusu besinleri peristaltik hareketlerle taşır."
+  },
+  {
+    "l": "Y",
+    "unit": 3,
+    "a": "Yutak",
+    "alt": [],
+    "q": "Ağız ve burun boşluğunun yemek ve soluk borusuna bağlandığı ortak bölge nedir?",
+    "note": "Yutak hem sindirim hem solunum yolunda ortaktır."
+  },
+  {
+    "l": "Z",
+    "unit": 3,
+    "a": "Zar",
+    "alt": [],
+    "q": "Hücreyi dış ortamdan ayıran ve madde alışverişini düzenleyen yapı nedir?",
+    "note": "Hücre zarı seçici geçirgendir."
+  },
+  {
+    "l": "A",
+    "unit": 4,
+    "a": "Az yoğun ortam",
+    "alt": [],
+    "q": "Işığın daha küçük optik yoğunluğa sahip olduğu saydam ortama ne denir?",
+    "note": "Işık çok yoğun ortamdan az yoğun ortama geçerken normalden uzaklaşır."
+  },
+  {
+    "l": "C",
+    "unit": 4,
+    "a": "Cam",
+    "alt": [],
+    "q": "Pencere ve gözlük merceklerinde sık kullanılan saydam madde nedir?",
+    "note": "Cam ışığı geçirir ve kırılmaya neden olabilir."
+  },
+  {
+    "l": "Ç",
+    "unit": 4,
+    "a": "Çok yoğun ortam",
+    "alt": [],
+    "q": "Işığın daha büyük optik yoğunluğa sahip olduğu saydam ortama ne denir?",
+    "note": "Işık az yoğun ortamdan çok yoğun ortama geçerken normale yaklaşır."
+  },
+  {
+    "l": "D",
+    "unit": 4,
+    "a": "Dik gelme",
+    "alt": [],
+    "q": "Işının yüzeye normal doğrultusunda, yani dik olarak gelmesine ne denir?",
+    "note": "Dik gelen ışık doğrultu değiştirmez."
+  },
+  {
+    "l": "G",
+    "unit": 4,
+    "a": "Gelme açısı",
+    "alt": [],
+    "q": "Gelen ışın ile yüzey normali arasındaki açıya ne denir?",
+    "note": "Açı normalden ölçülür."
+  },
+  {
+    "l": "G",
+    "unit": 4,
+    "a": "Gelen ışın",
+    "alt": [],
+    "q": "Bir yüzeye veya ortama ulaşan ışık ışınına ne denir?",
+    "note": "Gelen ışın, kırılma öncesindeki ışındır."
+  },
+  {
+    "l": "H",
+    "unit": 4,
+    "a": "Hava",
+    "alt": [],
+    "q": "Işığın su ve cama göre daha az yoğun ortamda yayıldığı gaz karışımı nedir?",
+    "note": "Hava saydam bir ortamdır."
+  },
+  {
+    "l": "İ",
+    "unit": 4,
+    "a": "İnce kenarlı mercek",
+    "alt": [],
+    "q": "Ortası kenarlarından daha kalın olan merceğe ne denir?",
+    "note": "İnce kenarlı mercek ışığı bir noktada toplayabilir."
+  },
+  {
+    "l": "K",
+    "unit": 4,
+    "a": "Kalın kenarlı mercek",
+    "alt": [],
+    "q": "Ortası kenarlarından daha ince olan merceğe ne denir?",
+    "note": "Kalın kenarlı mercek ışığı dağıtır."
+  },
+  {
+    "l": "K",
+    "unit": 4,
+    "a": "Kırılma",
+    "alt": [],
+    "q": "Işığın bir saydam ortamdan başka bir saydam ortama geçerken doğrultu değiştirmesine ne denir?",
+    "note": "Kırılma, ışığın hızının ortamda değişmesiyle ilişkilidir."
+  },
+  {
+    "l": "K",
+    "unit": 4,
+    "a": "Kırılan ışın",
+    "alt": [],
+    "q": "Ortam değiştirdikten sonra doğrultusu değişen ışık ışınına ne denir?",
+    "note": "Kırılan ışın ikinci ortamda ilerler."
+  },
+  {
+    "l": "M",
+    "unit": 4,
+    "a": "Mercek",
+    "alt": [],
+    "q": "Işığı kırarak görüntü oluşturan saydam optik araca ne denir?",
+    "note": "Mercekler ince veya kalın kenarlı olabilir."
+  },
+  {
+    "l": "M",
+    "unit": 4,
+    "a": "Mikroskop",
+    "alt": [],
+    "q": "Çok küçük cisimleri büyüterek incelemeyi sağlayan optik araç nedir?",
+    "note": "Mikroskopta mercekler kullanılır."
+  },
+  {
+    "l": "N",
+    "unit": 4,
+    "a": "Normal",
+    "alt": [],
+    "q": "Işığın yüzeye geldiği noktadan yüzeye dik çizilen hayalî doğruya ne denir?",
+    "note": "Gelme ve kırılma açıları normale göre ölçülür."
+  },
+  {
+    "l": "O",
+    "unit": 4,
+    "a": "Odak noktası",
+    "alt": [],
+    "q": "İnce kenarlı merceğe paralel gelen ışınların toplandığı noktaya ne denir?",
+    "note": "Odak noktası merceğin temel özelliklerindendir."
+  },
+  {
+    "l": "O",
+    "unit": 4,
+    "a": "Optik",
+    "alt": [],
+    "q": "Işığın davranışlarını ve ışıkla çalışan araçları inceleyen fizik alanı nedir?",
+    "note": "Optik, ışık olaylarını inceler."
+  },
+  {
+    "l": "P",
+    "unit": 4,
+    "a": "Prizma",
+    "alt": [],
+    "q": "Beyaz ışığı kırarak renklerine ayırabilen saydam geometrik cisim nedir?",
+    "note": "Prizma beyaz ışığı renklerine ayırabilir."
+  },
+  {
+    "l": "R",
+    "unit": 4,
+    "a": "Renk",
+    "alt": [],
+    "q": "Beyaz ışığın prizmadan geçmesiyle ayrışan görsel özelliklerden her birine ne denir?",
+    "note": "Beyaz ışık farklı renklerden oluşur."
+  },
+  {
+    "l": "S",
+    "unit": 4,
+    "a": "Saydam",
+    "alt": [],
+    "q": "Işığın büyük bölümünü geçiren maddeler hangi adla sınıflandırılır?",
+    "note": "Cam ve temiz su saydam maddelerdir."
+  },
+  {
+    "l": "S",
+    "unit": 4,
+    "a": "Serap",
+    "alt": [],
+    "q": "Hava katmanlarında ışığın kırılması sonucu uzaktaki görüntülerin farklı yerde algılanmasına ne denir?",
+    "note": "Serap, ışığın atmosferde kırılmasıyla ilişkilidir."
+  },
+  {
+    "l": "S",
+    "unit": 4,
+    "a": "Su",
+    "alt": [],
+    "q": "Kalemin bardağın içindeyken kırılmış gibi görünmesine neden olabilen saydam sıvı nedir?",
+    "note": "Su ve hava sınırında ışık kırılır."
+  },
+  {
+    "l": "T",
+    "unit": 4,
+    "a": "Teleskop",
+    "alt": [],
+    "q": "Uzak gök cisimlerini gözlemlemek için kullanılan optik araç nedir?",
+    "note": "Teleskoplarda mercek veya aynalar kullanılabilir."
+  },
+  {
+    "l": "U",
+    "unit": 4,
+    "a": "Uzaklık",
+    "alt": [],
+    "q": "Merceklerin görüntü özelliklerini incelerken cisim ile mercek arasındaki hangi büyüklük önemlidir?",
+    "note": "Cisim-mercek uzaklığı görüntüyü etkiler."
+  },
+  {
+    "l": "Y",
+    "unit": 4,
+    "a": "Yakınsak mercek",
+    "alt": [],
+    "q": "Işınları bir noktada toplamaya eğilimli ince kenarlı merceğin diğer adı nedir?",
+    "note": "Yakınsak mercek ışınları toplar."
+  },
+  {
+    "l": "Y",
+    "unit": 4,
+    "a": "Yakınsak ışınlar",
+    "alt": [],
+    "q": "İnce kenarlı mercekten geçtikten sonra bir noktada toplanan ışınlar nasıl adlandırılır?",
+    "note": "Işınlar odak noktasında toplanır."
+  },
+  {
+    "l": "G",
+    "unit": 4,
+    "a": "Gözlük",
+    "alt": [],
+    "q": "Görme kusurlarının düzeltilmesinde merceklerden yararlanan araç nedir?",
+    "note": "Gözlükte uygun mercek türü kullanılır."
+  },
+  {
+    "l": "B",
+    "unit": 4,
+    "a": "Büyüteç",
+    "alt": [],
+    "q": "Küçük yazıları veya nesneleri daha büyük görmeye yarayan araç nedir?",
+    "note": "Büyüteç ince kenarlı mercek içerir."
+  },
+  {
+    "l": "F",
+    "unit": 4,
+    "a": "Fotoğraf makinesi",
+    "alt": [],
+    "q": "Işığı merceklerle algılayıcıya odaklayan görüntüleme aracı nedir?",
+    "note": "Fotoğraf makinelerinde mercek sistemi bulunur."
+  },
+  {
+    "l": "K",
+    "unit": 4,
+    "a": "Kırılma açısı",
+    "alt": [],
+    "q": "Kırılan ışın ile normal arasındaki açıya ne denir?",
+    "note": "Kırılma açısı ikinci ortamda ölçülür."
+  },
+  {
+    "l": "Y",
+    "unit": 4,
+    "a": "Yoğunluk",
+    "alt": [],
+    "q": "Işığın farklı ortamlarda farklı hızlarda ilerlemesiyle ilişkili optik özellik nedir?",
+    "note": "Optik yoğunluk arttığında ışık hızı azalır."
+  },
+  {
+    "l": "A",
+    "unit": 5,
+    "a": "Atom",
+    "alt": [],
+    "q": "Maddeleri oluşturan temel taneciklerden biri olan yapı birimine ne denir?",
+    "note": "Atom proton, nötron ve elektron içerir."
+  },
+  {
+    "l": "B",
+    "unit": 5,
+    "a": "Bileşik",
+    "alt": [],
+    "q": "Farklı tür atomların belirli oranlarda kimyasal bağla birleşmesiyle oluşan saf madde nedir?",
+    "note": "Su ve karbondioksit bileşiktir."
+  },
+  {
+    "l": "Ç",
+    "unit": 5,
+    "a": "Çözelti",
+    "alt": [],
+    "q": "Çözücü ve çözünen maddeden oluşan homojen karışıma ne denir?",
+    "note": "Tuzlu su bir çözeltidir."
+  },
+  {
+    "l": "D",
+    "unit": 5,
+    "a": "Damıtma",
+    "alt": [],
+    "q": "Sıvıların kaynama noktası farkından yararlanarak ayırma yöntemine ne denir?",
+    "note": "Damıtma sıvı karışımlarını ayırmada kullanılır."
+  },
+  {
+    "l": "E",
+    "unit": 5,
+    "a": "Elektron",
+    "alt": [],
+    "q": "Atom çekirdeğinin çevresinde bulunan negatif yüklü parçacık nedir?",
+    "note": "Elektronun yükü negatiftir."
+  },
+  {
+    "l": "E",
+    "unit": 5,
+    "a": "Element",
+    "alt": [],
+    "q": "Aynı tür atomlardan oluşan saf maddeye ne denir?",
+    "note": "Demir ve oksijen elementtir."
+  },
+  {
+    "l": "F",
+    "unit": 5,
+    "a": "Formül",
+    "alt": [],
+    "q": "Bir bileşiğin hangi elementlerden ve kaç atomdan oluştuğunu gösteren gösterim nedir?",
+    "note": "H2O suyun kimyasal formülüdür."
+  },
+  {
+    "l": "G",
+    "unit": 5,
+    "a": "Gaz",
+    "alt": [],
+    "q": "Belirli şekli ve hacmi olmayan madde hâli nedir?",
+    "note": "Gazlar bulundukları kabı doldurur."
+  },
+  {
+    "l": "H",
+    "unit": 5,
+    "a": "Homojen karışım",
+    "alt": [],
+    "q": "Her noktasında aynı özellik gösteren karışımlara ne denir?",
+    "note": "Tuzlu su homojen karışımdır."
+  },
+  {
+    "l": "İ",
+    "unit": 5,
+    "a": "İyon",
+    "alt": [],
+    "q": "Elektron almış veya vermiş, elektrik yükü kazanmış atom ya da atom grubuna ne denir?",
+    "note": "İyonlar pozitif veya negatif yüklü olabilir."
+  },
+  {
+    "l": "K",
+    "unit": 5,
+    "a": "Karışım",
+    "alt": [],
+    "q": "Birden fazla maddenin kendi özelliklerini kaybetmeden bir araya gelmesiyle oluşan madde türü nedir?",
+    "note": "Karışımlar fiziksel yöntemlerle ayrılabilir."
+  },
+  {
+    "l": "K",
+    "unit": 5,
+    "a": "Kütle",
+    "alt": [],
+    "q": "Bir maddenin sahip olduğu madde miktarına ne denir?",
+    "note": "Kütle maddenin ayırt edici olmayan ortak özelliğidir."
+  },
+  {
+    "l": "M",
+    "unit": 5,
+    "a": "Molekül",
+    "alt": [],
+    "q": "Aynı veya farklı atomların belirli biçimde bir araya gelmesiyle oluşan tanecik nedir?",
+    "note": "Su molekülü farklı atomlardan oluşur."
+  },
+  {
+    "l": "N",
+    "unit": 5,
+    "a": "Nötron",
+    "alt": [],
+    "q": "Atom çekirdeğinde bulunan yüksüz temel parçacık nedir?",
+    "note": "Nötron elektrik yükü taşımaz."
+  },
+  {
+    "l": "O",
+    "unit": 5,
+    "a": "Oksijen",
+    "alt": [],
+    "q": "Havada bulunan ve solunum için gerekli olan element nedir?",
+    "note": "Oksijenin sembolü O'dur."
+  },
+  {
+    "l": "P",
+    "unit": 5,
+    "a": "Proton",
+    "alt": [],
+    "q": "Atom çekirdeğinde bulunan pozitif yüklü temel parçacık nedir?",
+    "note": "Protonun yükü pozitiftir."
+  },
+  {
+    "l": "S",
+    "unit": 5,
+    "a": "Saf madde",
+    "alt": [],
+    "q": "Her noktasında aynı tür taneciklerden oluşan maddeye ne denir?",
+    "note": "Elementler ve bileşikler saf maddedir."
+  },
+  {
+    "l": "S",
+    "unit": 5,
+    "a": "Sembol",
+    "alt": [],
+    "q": "Elementleri uluslararası ortak dille gösteren harf veya harf grubuna ne denir?",
+    "note": "Element sembolünde ilk harf büyük yazılır."
+  },
+  {
+    "l": "S",
+    "unit": 5,
+    "a": "Süzme",
+    "alt": [],
+    "q": "Katı-sıvı heterojen karışımı süzgeçten geçirerek ayırma yöntemine ne denir?",
+    "note": "Kumlu su süzme ile ayrılabilir."
+  },
+  {
+    "l": "T",
+    "unit": 5,
+    "a": "Tortu",
+    "alt": [],
+    "q": "Bir sıvı içinde çözünmeyip dibe çöken katı maddeye ne denir?",
+    "note": "Tortu çöktürme ve süzme ile ayrılabilir."
+  },
+  {
+    "l": "U",
+    "unit": 5,
+    "a": "Uçucu madde",
+    "alt": [],
+    "q": "Kolay buharlaşabilen maddeler için kullanılan sıfat nedir?",
+    "note": "Uçuculuk, buharlaşma eğilimiyle ilişkilidir."
+  },
+  {
+    "l": "Y",
+    "unit": 5,
+    "a": "Yoğunluk",
+    "alt": [],
+    "q": "Bir maddenin birim hacminin kütlesini ifade eden özellik nedir?",
+    "note": "Yoğunluk kütlenin hacme oranıdır."
+  },
+  {
+    "l": "Z",
+    "unit": 5,
+    "a": "Zeytinyağı",
+    "alt": [],
+    "q": "Su ile karışmayan ve yoğunluğu sudan küçük olan sıvı örneği nedir?",
+    "note": "Zeytinyağı su üzerinde tabaka oluşturur."
+  },
+  {
+    "l": "B",
+    "unit": 5,
+    "a": "Buharlaştırma",
+    "alt": [],
+    "q": "Çözeltideki sıvıyı gaz hâline geçirerek çözünmüş katıyı elde etme yöntemi nedir?",
+    "note": "Buharlaştırma tuzlu sudan tuz elde etmekte kullanılır."
+  },
+  {
+    "l": "Ç",
+    "unit": 5,
+    "a": "Çözünen",
+    "alt": [],
+    "q": "Çözelti oluşurken çözücü içinde dağılan maddeye ne denir?",
+    "note": "Tuzlu suda tuz çözünen maddedir."
+  },
+  {
+    "l": "Ç",
+    "unit": 5,
+    "a": "Çözücü",
+    "alt": [],
+    "q": "Çözelti oluşurken diğer maddeyi çözen bileşene ne denir?",
+    "note": "Tuzlu suda su çözücüdür."
+  },
+  {
+    "l": "K",
+    "unit": 5,
+    "a": "Karıştırma",
+    "alt": [],
+    "q": "Çözünme hızını artırabilen ve çözeltiyi hareket ettiren işlem nedir?",
+    "note": "Karıştırma çözünme hızını artırabilir."
+  },
+  {
+    "l": "S",
+    "unit": 5,
+    "a": "Sıcaklık",
+    "alt": [],
+    "q": "Katıların sıvılarda çözünme hızını etkileyen çevresel değişkenlerden biri nedir?",
+    "note": "Sıcaklık artışı çoğu katının çözünme hızını artırır."
+  },
+  {
+    "l": "T",
+    "unit": 5,
+    "a": "Temas yüzeyi",
+    "alt": [],
+    "q": "Katının sıvıyla temas eden yüzeyinin büyüklüğüne ne denir?",
+    "note": "Tanecik boyutu küçüldükçe temas yüzeyi artar."
+  },
+  {
+    "l": "P",
+    "unit": 5,
+    "a": "Periyodik tablo",
+    "alt": [],
+    "q": "Elementlerin belirli özelliklerine göre sıralandığı çizelgeye ne denir?",
+    "note": "Elementler periyodik tabloda düzenlenir."
+  },
+  {
+    "l": "A",
+    "unit": 6,
+    "a": "Artı yük",
+    "alt": [],
+    "q": "Elektron sayısı proton sayısından az olan cismin sahip olduğu yükün işareti nedir?",
+    "note": "Elektron veren cisim pozitif yüklenir."
+  },
+  {
+    "l": "B",
+    "unit": 6,
+    "a": "Bakır",
+    "alt": [],
+    "q": "Elektriği iyi ileten ve kablolarda kullanılan metal örneği nedir?",
+    "note": "Bakır iyi bir elektrik iletkenidir."
+  },
+  {
+    "l": "C",
+    "unit": 6,
+    "a": "Cisim",
+    "alt": [],
+    "q": "Elektrik yükü kazanabilen veya yükleri ayrışabilen nesneye ne denir?",
+    "note": "Cisimler pozitif, negatif veya nötr olabilir."
+  },
+  {
+    "l": "D",
+    "unit": 6,
+    "a": "Dokunma ile elektriklenme",
+    "alt": [],
+    "q": "Yüklü bir cismin nötr cisme temas etmesiyle gerçekleşen elektriklenme türü nedir?",
+    "note": "Temasla elektrik yükü aktarılabilir."
+  },
+  {
+    "l": "E",
+    "unit": 6,
+    "a": "Elektrik yükü",
+    "alt": [],
+    "q": "Maddelerin elektriksel etkileşimlerinin temelinde bulunan özelliğe ne denir?",
+    "note": "Elektrik yükü pozitif veya negatif olabilir."
+  },
+  {
+    "l": "E",
+    "unit": 6,
+    "a": "Elektroskop",
+    "alt": [],
+    "q": "Bir cismin elektrik yüklü olup olmadığını anlamaya yarayan araç nedir?",
+    "note": "Elektroskop yapraklarının açılması yüklenmeyi gösterir."
+  },
+  {
+    "l": "E",
+    "unit": 6,
+    "a": "Etki ile elektriklenme",
+    "alt": [],
+    "q": "Yüklü bir cisim temas etmeden yaklaştırıldığında yüklerin ayrışmasıyla gerçekleşen olay nedir?",
+    "note": "Etki ile elektriklenmede temas gerekmez."
+  },
+  {
+    "l": "F",
+    "unit": 6,
+    "a": "Fazla elektron",
+    "alt": [],
+    "q": "Elektron sayısı proton sayısından fazla olan cisim hangi parçacık bakımından fazladır?",
+    "note": "Fazla elektron negatif yük durumunu oluşturur."
+  },
+  {
+    "l": "İ",
+    "unit": 6,
+    "a": "İletken",
+    "alt": [],
+    "q": "Elektrik yüklerinin içinde kolayca hareket edebildiği maddelere ne denir?",
+    "note": "Metaller çoğunlukla iyi iletkendir."
+  },
+  {
+    "l": "İ",
+    "unit": 6,
+    "a": "İzolâtör",
+    "alt": [],
+    "q": "Elektrik yüklerinin kolay hareket edemediği maddelere ne denir?",
+    "note": "Plastik ve cam yalıtkan örnekleridir."
+  },
+  {
+    "l": "K",
+    "unit": 6,
+    "a": "Kıvılcım",
+    "alt": [],
+    "q": "Yük farkının havada ani boşalması sırasında görülebilen ışıklı olaya ne denir?",
+    "note": "Kıvılcım elektrik yükü boşalmasıyla oluşabilir."
+  },
+  {
+    "l": "N",
+    "unit": 6,
+    "a": "Negatif yük",
+    "alt": [],
+    "q": "Elektron sayısı proton sayısından fazla olan cismin net yükü hangi işarettedir?",
+    "note": "Negatif yük elektron fazlalığıyla ilişkilidir."
+  },
+  {
+    "l": "N",
+    "unit": 6,
+    "a": "Nötr cisim",
+    "alt": [],
+    "q": "Pozitif ve negatif yük miktarları eşit olan cisme ne denir?",
+    "note": "Nötr cisimde net yük sıfırdır."
+  },
+  {
+    "l": "P",
+    "unit": 6,
+    "a": "Pozitif yük",
+    "alt": [],
+    "q": "Elektron kaybeden cismin net yükü hangi işaretli olur?",
+    "note": "Elektron kaybeden cisim pozitif yüklenir."
+  },
+  {
+    "l": "S",
+    "unit": 6,
+    "a": "Sürtünme ile elektriklenme",
+    "alt": [],
+    "q": "İki farklı cismin birbirine sürtülmesiyle yük aktarılmasına ne denir?",
+    "note": "Sürtünme sırasında elektron alışverişi olabilir."
+  },
+  {
+    "l": "T",
+    "unit": 6,
+    "a": "Topraklama",
+    "alt": [],
+    "q": "Yüklü cismin iletken bağlantıyla Dünya'ya bağlanarak yük alışverişi yapmasına ne denir?",
+    "note": "Topraklama yük fazlasının aktarılmasını sağlar."
+  },
+  {
+    "l": "Y",
+    "unit": 6,
+    "a": "Yük korunumu",
+    "alt": [],
+    "q": "Elektriklenme olaylarında toplam elektrik yükünün sabit kalmasını ifade eden ilke nedir?",
+    "note": "Yük yoktan var edilemez, toplam yük korunur."
+  },
+  {
+    "l": "E",
+    "unit": 6,
+    "a": "Elektron",
+    "alt": [],
+    "q": "Atomda negatif elektrik yükü taşıyan parçacık nedir?",
+    "note": "Elektron elektriklenmede aktarılabilen parçacıktır."
+  },
+  {
+    "l": "P",
+    "unit": 6,
+    "a": "Proton",
+    "alt": [],
+    "q": "Atom çekirdeğinde pozitif yük taşıyan parçacık nedir?",
+    "note": "Proton normal elektriklenmede çekirdekten ayrılmaz."
+  },
+  {
+    "l": "N",
+    "unit": 6,
+    "a": "Nötron",
+    "alt": [],
+    "q": "Atom çekirdeğinde elektrik yükü taşımayan parçacık nedir?",
+    "note": "Nötron yüksüzdür."
+  },
+  {
+    "l": "Ç",
+    "unit": 6,
+    "a": "Çekme",
+    "alt": [],
+    "q": "Zıt elektrik yükleri arasında görülen kuvvet etkisi nedir?",
+    "note": "Zıt yükler birbirini çeker."
+  },
+  {
+    "l": "İ",
+    "unit": 6,
+    "a": "İtme",
+    "alt": [],
+    "q": "Aynı elektrik yükleri arasında görülen kuvvet etkisi nedir?",
+    "note": "Aynı yükler birbirini iter."
+  },
+  {
+    "l": "Y",
+    "unit": 6,
+    "a": "Yalıtkan",
+    "alt": [],
+    "q": "Elektrik yüklerinin kolayca geçiş yapamadığı maddeye verilen ad nedir?",
+    "note": "Yalıtkan maddeler elektrik akımını zor iletir."
+  },
+  {
+    "l": "M",
+    "unit": 6,
+    "a": "Metal",
+    "alt": [],
+    "q": "Elektrik yüklerinin hareketine izin veren madde sınıfına örnek olan malzeme türü nedir?",
+    "note": "Metaller iletken özellik gösterir."
+  },
+  {
+    "l": "S",
+    "unit": 6,
+    "a": "Statik elektrik",
+    "alt": [],
+    "q": "Cisimlerde biriken ve çoğunlukla durgun yüklerle ilgili olaylara genel olarak ne denir?",
+    "note": "Statik elektrik günlük yaşamda gözlenebilir."
+  },
+  {
+    "l": "Ş",
+    "unit": 6,
+    "a": "Şimşek",
+    "alt": [],
+    "q": "Bulutlar arasında gerçekleşen büyük elektrik boşalmasının ışıklı görünümüne ne denir?",
+    "note": "Şimşek atmosferdeki elektrik boşalmasıdır."
+  },
+  {
+    "l": "Y",
+    "unit": 6,
+    "a": "Yıldırım",
+    "alt": [],
+    "q": "Bulut ile yer arasında gerçekleşen elektrik boşalmasına ne denir?",
+    "note": "Yıldırım elektrik yüklerinin ani boşalmasıdır."
+  },
+  {
+    "l": "K",
+    "unit": 6,
+    "a": "Kâğıt parçaları",
+    "alt": [],
+    "q": "Yüklü bir tarağın çekebildiği hafif küçük nesnelere örnek nedir?",
+    "note": "Elektriklenmiş tarak hafif kâğıt parçalarını çekebilir."
+  },
+  {
+    "l": "B",
+    "unit": 6,
+    "a": "Balon",
+    "alt": [],
+    "q": "Saça sürtüldüğünde elektriklenerek duvara yapışabilen nesne nedir?",
+    "note": "Balon sürtünmeyle elektriklenebilir."
+  },
+  {
+    "l": "E",
+    "unit": 6,
+    "a": "Elektrostatik",
+    "alt": [],
+    "q": "Durgun elektrik yüklerini inceleyen fizik alanı nedir?",
+    "note": "Elektrostatik elektrik yüklerinin etkileşimini inceler."
+  },
+  {
+    "l": "B",
+    "unit": 7,
+    "a": "Besin ağı",
+    "alt": [],
+    "q": "Birden fazla besin zincirinin birbirine bağlanmasıyla oluşan yapıya ne denir?",
+    "note": "Besin ağı ekosistemdeki beslenme ilişkilerini gösterir."
+  },
+  {
+    "l": "B",
+    "unit": 7,
+    "a": "Besin zinciri",
+    "alt": [],
+    "q": "Canlılar arasındaki beslenme ve enerji aktarım sırasını gösteren ilişki nedir?",
+    "note": "Besin zincirinde oklar enerji aktarım yönünü gösterir."
+  },
+  {
+    "l": "B",
+    "unit": 7,
+    "a": "Biyolojik birikim",
+    "alt": [],
+    "q": "Zararlı maddelerin besin zincirinde üst basamaklara çıkıldıkça canlılarda artmasına ne denir?",
+    "note": "Biyolojik birikim besin zinciri boyunca artabilir."
+  },
+  {
+    "l": "C",
+    "unit": 7,
+    "a": "Canlı",
+    "alt": [],
+    "q": "Besin zincirinde üretici, tüketici veya ayrıştırıcı olarak görev alabilen varlık nedir?",
+    "note": "Canlılar ekosistemde birbirleriyle etkileşir."
+  },
+  {
+    "l": "Ç",
+    "unit": 7,
+    "a": "Çevre",
+    "alt": [],
+    "q": "Canlıların etkileşimde bulunduğu canlı ve cansız koşulların tümüne ne denir?",
+    "note": "Çevre doğal ve yapay unsurları içerir."
+  },
+  {
+    "l": "E",
+    "unit": 7,
+    "a": "Ekoloji piramidi",
+    "alt": [],
+    "q": "Besin basamaklarındaki canlı sayısı, biyokütle veya enerji miktarını gösteren şema nedir?",
+    "note": "Ekoloji piramidi basamaklar arasındaki farkları gösterir."
+  },
+  {
+    "l": "E",
+    "unit": 7,
+    "a": "Enerji akışı",
+    "alt": [],
+    "q": "Enerjinin üreticilerden tüketicilere beslenme yoluyla aktarılmasına ne denir?",
+    "note": "Enerji akışı tek yönlüdür."
+  },
+  {
+    "l": "F",
+    "unit": 7,
+    "a": "Fotosentez",
+    "alt": [],
+    "q": "Üreticilerin ışık enerjisini kullanarak besin üretmesi olayı nedir?",
+    "note": "Fotosentez besin zincirinin temel enerji girişidir."
+  },
+  {
+    "l": "G",
+    "unit": 7,
+    "a": "Geri kullanım",
+    "alt": [],
+    "q": "Bir ürünü atık hâline getirmeden yeniden kullanmaya ne denir?",
+    "note": "Yeniden kullanım atık miktarını azaltır."
+  },
+  {
+    "l": "H",
+    "unit": 7,
+    "a": "Habitat",
+    "alt": [],
+    "q": "Bir canlının doğal olarak yaşadığı yere ne denir?",
+    "note": "Habitat canlıya besin ve barınak sağlar."
+  },
+  {
+    "l": "İ",
+    "unit": 7,
+    "a": "İsraf",
+    "alt": [],
+    "q": "Kaynakların gereksiz veya aşırı kullanılmasına ne denir?",
+    "note": "İsrafı önlemek kaynakların korunmasına yardımcı olur."
+  },
+  {
+    "l": "K",
+    "unit": 7,
+    "a": "Kaynak",
+    "alt": [],
+    "q": "İnsanların ihtiyaçlarını karşılamak için yararlandığı su, toprak ve enerji gibi unsurlara ne denir?",
+    "note": "Doğal kaynaklar sınırlı olabilir."
+  },
+  {
+    "l": "K",
+    "unit": 7,
+    "a": "Kompost",
+    "alt": [],
+    "q": "Organik atıkların ayrıştırılarak toprağı zenginleştiren ürüne dönüştürülmesine ne denir?",
+    "note": "Kompost organik atıklardan elde edilir."
+  },
+  {
+    "l": "S",
+    "unit": 7,
+    "a": "Su ayak izi",
+    "alt": [],
+    "q": "Bir kişinin veya ürünün tüketimi için doğrudan ve dolaylı kullanılan toplam tatlı su miktarını ifade eden kavram nedir?",
+    "note": "Su ayak izi su kullanımının etkisini gösterir."
+  },
+  {
+    "l": "S",
+    "unit": 7,
+    "a": "Su tasarrufu",
+    "alt": [],
+    "q": "Suyu ihtiyaç kadar ve verimli kullanmaya ne denir?",
+    "note": "Su tasarrufu tatlı su kaynaklarını korur."
+  },
+  {
+    "l": "A",
+    "unit": 7,
+    "a": "Atık su",
+    "alt": [],
+    "q": "Kullanım sonucunda kirlenmiş ve arıtılması gereken suya ne denir?",
+    "note": "Atık su arıtma tesislerinde temizlenebilir."
+  },
+  {
+    "l": "T",
+    "unit": 7,
+    "a": "Tatlı su",
+    "alt": [],
+    "q": "Tuz oranı düşük olup içme ve kullanma suyu kaynaklarını oluşturan su türü nedir?",
+    "note": "Tatlı su kaynakları sınırlıdır."
+  },
+  {
+    "l": "Ü",
+    "unit": 7,
+    "a": "Üretici",
+    "alt": [],
+    "q": "Kendi besinini fotosentez gibi yollarla üretebilen canlıya ne denir?",
+    "note": "Bitkiler üreticidir."
+  },
+  {
+    "l": "T",
+    "unit": 7,
+    "a": "Tüketici",
+    "alt": [],
+    "q": "Besinini başka canlıları yiyerek elde eden canlıya ne denir?",
+    "note": "Tüketiciler üreticilerle veya diğer tüketicilerle beslenir."
+  },
+  {
+    "l": "A",
+    "unit": 7,
+    "a": "Ayrıştırıcı",
+    "alt": [],
+    "q": "Ölü canlıları ve atıkları parçalayarak maddeleri doğaya geri kazandıran canlı grubu nedir?",
+    "note": "Bakteri ve mantarlar ayrıştırıcı olabilir."
+  },
+  {
+    "l": "Y",
+    "unit": 7,
+    "a": "Yaşam döngüsü",
+    "alt": [],
+    "q": "Bir canlının oluşumundan üremesine ve ölümüne kadar geçen süreç nedir?",
+    "note": "Canlıların yaşam döngüleri ekosistemi etkiler."
+  },
+  {
+    "l": "Z",
+    "unit": 7,
+    "a": "Zincir",
+    "alt": [],
+    "q": "Beslenme ilişkilerinin üreticiden tüketicilere sıralandığı yapının kısa adı nedir?",
+    "note": "Besin zinciri enerji aktarımını gösterir."
+  },
+  {
+    "l": "O",
+    "unit": 7,
+    "a": "Orman",
+    "alt": [],
+    "q": "Canlı çeşitliliği ve su döngüsü açısından önemli bir doğal ekosistem örneği nedir?",
+    "note": "Ormanlar çok sayıda canlıya yaşam alanı sağlar."
+  },
+  {
+    "l": "P",
+    "unit": 7,
+    "a": "Pestisit",
+    "alt": [],
+    "q": "Tarımda zararlı canlılarla mücadele amacıyla kullanılan kimyasal maddeye ne denir?",
+    "note": "Pestisitler besin zincirinde birikebilir."
+  },
+  {
+    "l": "R",
+    "unit": 7,
+    "a": "Rüzgâr enerjisi",
+    "alt": [],
+    "q": "Havanın hareketinden yararlanılarak elde edilen yenilenebilir enerji türü nedir?",
+    "note": "Rüzgâr enerjisi elektrik üretiminde kullanılabilir."
+  },
+  {
+    "l": "S",
+    "unit": 7,
+    "a": "Sürdürülebilirlik",
+    "alt": [],
+    "q": "Kaynakları gelecek kuşakların ihtiyaçlarını da gözeterek kullanma anlayışı nedir?",
+    "note": "Sürdürülebilirlik kaynakların uzun vadeli korunmasını hedefler."
+  },
+  {
+    "l": "T",
+    "unit": 7,
+    "a": "Toprak",
+    "alt": [],
+    "q": "Bitkilerin büyüdüğü ve birçok canlının yaşadığı doğal kaynak nedir?",
+    "note": "Toprak canlı yaşamı için önemlidir."
+  },
+  {
+    "l": "Ü",
+    "unit": 7,
+    "a": "Ürün",
+    "alt": [],
+    "q": "Üretim ve tüketim süreçleri sonucunda kullanılan eşya veya maddeye ne denir?",
+    "note": "Ürünlerin yeniden kullanılması atığı azaltabilir."
+  },
+  {
+    "l": "V",
+    "unit": 7,
+    "a": "Vahşi yaşam",
+    "alt": [],
+    "q": "İnsan bakımına bağlı olmadan doğal ortamında yaşayan canlıların tümüne ne denir?",
+    "note": "Vahşi yaşamın korunması biyoçeşitliliği destekler."
+  },
+  {
+    "l": "Y",
+    "unit": 7,
+    "a": "Yenilenebilir kaynak",
+    "alt": [],
+    "q": "Doğal süreçlerle kendini kısa sürede yenileyebilen kaynaklara ne denir?",
+    "note": "Güneş ve rüzgâr yenilenebilir kaynaklardır."
+  }
+]
