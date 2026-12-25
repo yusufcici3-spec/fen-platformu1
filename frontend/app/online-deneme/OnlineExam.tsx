@@ -194,7 +194,7 @@ export function OnlineExam({ slug }: { slug: string }) {
             <div className="border-b border-slate-200 bg-white px-5 py-4">
               <div className="flex items-center gap-4">
                 <div className="flex h-20 w-20 shrink-0 items-center justify-center overflow-hidden rounded-full border-4 border-sky-100 bg-sky-50">
-                  <span className="text-4xl">🧪</span>
+                  {/* eslint-disable-next-line @next/next/no-img-element */}<img src="/karne-logo.webp" alt="fenvebilimkulübü logosu" className="h-full w-full object-cover" />
                 </div>
                 <div className="min-w-0 flex-1">
                   <p className="text-xl font-black tracking-tight text-[#10264b]">fenvebilim<span className="text-teal-600">kulübü</span></p>
