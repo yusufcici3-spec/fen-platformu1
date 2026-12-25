@@ -387,7 +387,8 @@ function startGame() {
     $("best").textContent = "Devam etmek için en az bir ünite seçmelisin.";
     return;
   }
-  Q = ALL_QUESTIONS.filter(item => selectedUnits.includes(item.unit));
+  Q = ALL_QUESTIONS.filter(item => selectedUnits.includes(item.unit))
+    .sort((x, y) => x.l.localeCompare(y.l, "tr"));
   N = Q.length;
   buildBubbles();
   limit = parseInt(document.querySelector("input[name=t]:checked").value, 10);

@@ -130,7 +130,7 @@ export function OnlineExam({ slug }: { slug: string }) {
 
   return (
     <div className="mx-auto max-w-3xl space-y-5 px-4 py-8">
-      <style>{`@media print { header, footer, nav, .no-print { display: none !important; } .print-block { break-inside: avoid; } * { -webkit-print-color-adjust: exact; print-color-adjust: exact; } .karne { zoom: .82; box-shadow: none !important; } @page { margin: 8mm; } body { background: #fff !important; color: #000 !important; } }`}</style>
+      <style>{`@media print { header, footer, nav, .no-print { display: none !important; } .print-block { break-inside: avoid; } * { -webkit-print-color-adjust: exact; print-color-adjust: exact; } .karne { zoom: .78; box-shadow: none !important; } @page { margin: 8mm; } body { background: #fff !important; color: #000 !important; } }`}</style>
       <div className={state.result ? "no-print" : ""}>
         <h1 className="font-display text-2xl font-bold">{state.title}</h1>
         <p className="mt-1 text-sm text-lab-inkMuted dark:text-lab-paper/60">
