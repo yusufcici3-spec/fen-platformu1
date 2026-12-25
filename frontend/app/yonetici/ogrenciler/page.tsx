@@ -25,7 +25,14 @@ export default function TeacherStudentsPage() {
     if (!accessToken) return;
     setIsLoading(true);
     const res = await apiFetch<StudentSummary[]>(`/kullanicilar/ogrenciler?classLevel=${classLevel}`, { token: accessToken });
-    setStudents(res.data ?? []);
+    const sortedStudents = [...(res.data ?? [])].sort((a, b) => {
+      const pointsDifference = (Number(b.points) || 0) - (Number(a.points) || 0);
+      if (pointsDifference !== 0) return pointsDifference;
+
+      // Puan eşitliğinde mevcut seri, ikinci sıralama ölçütüdür.
+      return (Number(b.currentStreak) || 0) - (Number(a.currentStreak) || 0);
+    });
+    setStudents(sortedStudents);
     setIsLoading(false);
   }, [accessToken, classLevel]);
 
