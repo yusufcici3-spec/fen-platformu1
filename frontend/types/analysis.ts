@@ -31,7 +31,7 @@ export interface AnalysisReport {
   completedTopicsCount: number;
   totalStudyMinutes: number;
   avgSecondsPerQuestion: number;
-  developmentScore: number;
+  developmentScore: number | null;
   dailyChart: ChartPoint[];
   weeklyChart: ChartPoint[];
   monthlyChart: ChartPoint[];
