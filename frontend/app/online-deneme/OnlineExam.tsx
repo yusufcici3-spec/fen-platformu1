@@ -101,11 +101,14 @@ export function OnlineExam({ slug }: { slug: string }) {
     });
   }, [slug, headers]);
 
+  // Kaydedilemeyen cevapları sınav devam ederken 5 saniyede bir yeniden gönder.
+  // tick bağımlılığı kullanılmaz; aksi halde her 500 ms'de timeout sıfırlanıp hiç çalışmayabilir.
   useEffect(() => {
     if (phase !== "during" || Object.keys(unsaved).length === 0) return;
-    const id = window.setTimeout(() => Object.entries(unsaved).forEach(([i, c]) => save(i, c)), 5000);
-    return () => window.clearTimeout(id);
-  }, [unsaved, phase, save, tick]);
+    const retry = () => Object.entries(unsaved).forEach(([i, c]) => save(i, c));
+    const id = window.setInterval(retry, 5000);
+    return () => window.clearInterval(id);
+  }, [unsaved, phase, save]);
 
   function choose(index: number, letter: string) {
     const choice = answers[index] === letter ? "" : letter;
@@ -161,7 +164,7 @@ export function OnlineExam({ slug }: { slug: string }) {
             <span className="font-mono text-xl font-bold">{clock(state.end - now)}</span>
           </div>
           {Object.keys(unsaved).length > 0 && (
-            <p className="text-center text-xs text-amber-600">Cevabın kaydediliyor… İnternet bağlantını kontrol et.</p>
+            <p className="text-center text-xs text-amber-600">Bazı cevaplar henüz kaydedilmedi; otomatik olarak tekrar deneniyor. İnternet bağlantını kontrol et.</p>
           )}
           {state.questions.map((image, i) => (
             <div key={i} className={card}>
