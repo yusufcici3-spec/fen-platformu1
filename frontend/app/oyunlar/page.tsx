@@ -111,7 +111,7 @@ const STATIC_GAMES = [
     label: "7. Sınıf · Passaparola",
     title: "Passafenola 7",
     description:
-      "Uzay Araştırmaları ile Kuvvet, İş ve Enerji ünitelerinden 21 harflik passaparola. Soruyu oku, cevabı yaz, süre bitmeden harfleri tamamla.",
+      "Türkiye Yüzyılı Maarif Modeli'ne uygun 7 üniteden birini seç; her ünitedeki 30 soruyla toplam 210 soruluk passaparola havuzunda yarış.",
   },
   {
     href: "/oyunlar/harf-yarismasi",
