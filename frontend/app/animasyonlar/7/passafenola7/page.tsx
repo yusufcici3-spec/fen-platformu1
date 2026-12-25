@@ -24,9 +24,9 @@ export default function Passafenola7Page() {
           <span className={styles.eyebrow}>7. SINIF · 7 ÜNİTE · OYUN</span>
           <h1>Passafenola 7</h1>
           <p>
-            Girişte yedi üniteden istediğini veya birden fazlasını seçebilirsin. Seçtiğin ünitelere ait harf soruları gelir. Doğru bilirsen harf yeşile, yanlışsa
+            Yedi üniteden birini seçerek 30 soruluk passaparola turuna katılabilirsin. Doğru bilirsen harf yeşile, yanlışsa
             kırmızıya döner. Bilmediğini pas geç, süre bitmeden turu tamamla. Oyun sonunda tüm soruların
-            cevaplarını ve kısa bilgi notlarını inceleyebilirsin.
+            cevaplarını ve kısa bilgi notlarını inceleyebilirsin. Toplam soru havuzu 210 özgün sorudan oluşur.
           </p>
         </header>
 
