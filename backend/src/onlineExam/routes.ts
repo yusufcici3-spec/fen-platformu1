@@ -12,7 +12,7 @@ import encrypted from "./deneme1.enc";
  * Saatli online deneme: üyeliksiz, yalnızca ad soyad ile katılım.
  * - Herkes için ortak başlangıç ve bitiş (sunucu saati).
  * - Sorular başlamadan, cevaplar ise sınav bitmeden gönderilmez.
- * - Sıralama bitişten 15 dakika sonra açılır.
+ * - Sonuçlar ve sıralama ortak sınav bitiş saatinde açılır.
  */
 
 interface Schedule { id: string; title: string; start: number; end: number; rankingAt: number; }
@@ -25,7 +25,7 @@ const GRACE_MS = 15_000;
 function mainSchedule(): Schedule {
   const start = Date.parse(process.env.ONLINE_EXAM_START ?? "2026-12-27T19:00:00+03:00");
   const end = start + 40 * MIN;
-  return { id: "deneme-1", title: "8. Sınıf Online Deneme 1", start, end, rankingAt: end + 15 * MIN };
+  return { id: "deneme-1", title: "8. Sınıf Online Deneme 1", start, end, rankingAt: end };
 }
 
 // Prova: her 15 dakikada bir yeniden başlar (10 dk sınav, 1 dk sonra sıralama). Gerçek soru içermez.
@@ -210,8 +210,8 @@ router.get(
       // Sınavın resmi bitişinde henüz erken bitirmemiş tüm katılımcılar otomatik tamamlanır.
       if (now >= schedule.end) {
         await prisma.$executeRawUnsafe(
-          `UPDATE "online_exam_entries" SET "finished_at" = COALESCE("finished_at", to_timestamp($2 / 1000.0)) WHERE "exam_id" = $1`,
-          schedule.id, schedule.end
+          `UPDATE "online_exam_entries" SET "finished_at" = COALESCE("finished_at", CURRENT_TIMESTAMP) WHERE "exam_id" = $1`,
+          schedule.id
         );
         entry.finished_at = entry.finished_at ?? new Date(schedule.end);
       }
