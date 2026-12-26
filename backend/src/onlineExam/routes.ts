@@ -35,7 +35,23 @@ function practiceSchedule(cycle: number): Schedule {
   return { id: `prova-${cycle}`, title: "Prova Sınavı (deneme amaçlı)", start, end, rankingAt: end + MIN };
 }
 
+// Öğretmene özel gerçek sorulu prova: gizli bağlantıyla açılır (depoda yalnızca özeti durur).
+// Katıldığın an başlar, 10 dk sürer; asıl sınavın sıralamasına karışmaz. 27 Aralık 18:00'de kapanır.
+const REHEARSAL_PREFIX = "gercek-prova-";
+const REHEARSAL_HASH = "dfe896c2df652adb4f0f4d7ba099bf94bb12b18bfb813ea7e10f9684571d1ccd";
+const REHEARSAL_CLOSES = Date.parse("2026-12-27T18:00:00+03:00");
+
+function rehearsalSchedule(slug: string, entryExamId?: string): Schedule {
+  if (hash(slug.slice(REHEARSAL_PREFIX.length)) !== REHEARSAL_HASH || Date.now() >= REHEARSAL_CLOSES) {
+    throw new ApiError(404, "Sınav bulunamadı.");
+  }
+  const start = entryExamId ? Number(entryExamId.slice("gprova-".length)) : Date.now();
+  const end = start + 10 * MIN;
+  return { id: `gprova-${start}`, title: "Gerçek Sorularla Prova (yalnızca öğretmen)", start, end, rankingAt: end + MIN };
+}
+
 function scheduleFor(slug: string, entryExamId?: string): Schedule {
+  if (slug.startsWith(REHEARSAL_PREFIX)) return rehearsalSchedule(slug, entryExamId);
   if (slug === "deneme-1") return mainSchedule();
   if (slug === "prova") {
     const own = entryExamId?.startsWith("prova-") ? Number(entryExamId.slice(6)) : NaN;
@@ -111,7 +127,9 @@ async function findEntry(req: Request, slug: string): Promise<Entry | null> {
   );
   const entry = rows[0];
   if (!entry) return null;
-  const matches = slug === "prova" ? entry.exam_id.startsWith("prova-") : entry.exam_id === slug;
+  const matches = slug === "prova" ? entry.exam_id.startsWith("prova-")
+    : slug.startsWith(REHEARSAL_PREFIX) ? entry.exam_id.startsWith("gprova-")
+    : entry.exam_id === slug;
   return matches ? entry : null;
 }
 
