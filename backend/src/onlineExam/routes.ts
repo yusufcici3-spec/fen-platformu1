@@ -106,6 +106,9 @@ function ensureTable(): Promise<void> {
       await prisma.$executeRawUnsafe(
         `CREATE UNIQUE INDEX IF NOT EXISTS "online_exam_entries_exam_name" ON "online_exam_entries" ("exam_id", "name_key")`
       );
+      await prisma.$executeRawUnsafe(
+        `ALTER TABLE "online_exam_entries" ADD COLUMN IF NOT EXISTS "finished_at" TIMESTAMP(3)`
+      );
     })().catch((err) => {
       ready = null;
       throw err;
@@ -114,7 +117,7 @@ function ensureTable(): Promise<void> {
   return ready;
 }
 
-interface Entry { id: string; exam_id: string; name: string; name_key: string; answers: Record<string, string>; }
+interface Entry { id: string; exam_id: string; name: string; name_key: string; answers: Record<string, string>; finished_at?: Date | string | null; }
 
 const hash = (token: string) => crypto.createHash("sha256").update(token).digest("hex");
 
@@ -122,7 +125,7 @@ async function findEntry(req: Request, slug: string): Promise<Entry | null> {
   const token = req.header("x-exam-token");
   if (!token) return null;
   const rows = await prisma.$queryRawUnsafe<Entry[]>(
-    `SELECT "id","exam_id","name","name_key","answers" FROM "online_exam_entries" WHERE "token_hash" = $1`,
+    `SELECT "id","exam_id","name","name_key","answers","finished_at" FROM "online_exam_entries" WHERE "token_hash" = $1`,
     hash(token)
   );
   const entry = rows[0];
@@ -149,7 +152,7 @@ function score(answers: Record<string, string>, questions: Question[]) {
 
 async function ranked(examId: string, questions: Question[]) {
   const rows = await prisma.$queryRawUnsafe<Entry[]>(
-    `SELECT "id","name","answers" FROM "online_exam_entries" WHERE "exam_id" = $1`,
+    `SELECT "id","name","answers","finished_at" FROM "online_exam_entries" WHERE "exam_id" = $1 AND "finished_at" IS NOT NULL`,
     examId
   );
   const list = rows
@@ -204,10 +207,21 @@ router.get(
 
     if (entry) {
       data.name = entry.name;
-      if (now >= schedule.start && now < schedule.end) {
+      // Sınavın resmi bitişinde henüz erken bitirmemiş tüm katılımcılar otomatik tamamlanır.
+      if (now >= schedule.end) {
+        await prisma.$executeRawUnsafe(
+          `UPDATE "online_exam_entries" SET "finished_at" = COALESCE("finished_at", to_timestamp($2 / 1000.0)) WHERE "exam_id" = $1`,
+          schedule.id, schedule.end
+        );
+        entry.finished_at = entry.finished_at ?? new Date(schedule.end);
+      }
+      data.finished = Boolean(entry.finished_at);
+      if (now >= schedule.start && now < schedule.end && !entry.finished_at) {
         data.questions = questionsFor(slug).map((q) => q.image);
         data.answers = entry.answers;
-      } else if (now >= schedule.end) {
+      }
+      // Erken bitirenler de dahil sonuçlar yalnızca ortak açıklanma saatinde gösterilir.
+      if (now >= schedule.rankingAt && entry.finished_at) {
         const questions = questionsFor(slug);
         const topics = new Map<string, { code: string; topic: string; correct: number; total: number }>();
         questions.forEach((q, i) => {
@@ -223,16 +237,14 @@ router.get(
           })),
           topics: [...topics.values()],
         };
-        if (now >= schedule.rankingAt) {
-          const list = await ranked(schedule.id, questions);
-          data.ranking = {
-            total: list.length,
-            myRank: list.find((r) => r.id === entry.id)?.rank,
-            list: list.map((r) => ({
-              rank: r.rank, name: shortName(r.name), correct: r.correct, wrong: r.wrong, net: r.net, me: r.id === entry.id,
-            })),
-          };
-        }
+        const list = await ranked(schedule.id, questions);
+        data.ranking = {
+          total: list.length,
+          myRank: list.find((r) => r.id === entry.id)?.rank,
+          list: list.map((r) => ({
+            rank: r.rank, name: shortName(r.name), correct: r.correct, wrong: r.wrong, net: r.net, me: r.id === entry.id,
+          })),
+        };
       }
     }
     return sendSuccess(res, data);
@@ -286,6 +298,24 @@ router.post(
   })
 );
 
+/** Öğrenci sınavı erken bitirir; cevapları kilitlenir, sonuçlar ortak açıklanma saatinde görünür. */
+router.post(
+  "/:slug/bitir",
+  catchAsync(async (req: Request, res: Response) => {
+    const { slug } = req.params;
+    const entry = await findEntry(req, slug);
+    if (!entry) throw new ApiError(401, "Katılım bulunamadı.");
+    const schedule = scheduleFor(slug, entry.exam_id);
+    const now = Date.now();
+    if (now < schedule.start || now >= schedule.end) throw new ApiError(400, "Sınav bitirme süresi dışında.");
+    await prisma.$executeRawUnsafe(
+      `UPDATE "online_exam_entries" SET "finished_at" = COALESCE("finished_at", CURRENT_TIMESTAMP) WHERE "id" = $1`,
+      entry.id
+    );
+    return sendSuccess(res, { finished: true, resultsAt: schedule.rankingAt }, "Sınav tamamlandı. Sonuçlar açıklanma saatinde gösterilecek.");
+  })
+);
+
 /** Tek bir sorunun cevabını kaydeder (boş gönderilirse siler). */
 router.post(
   "/:slug/cevap",
@@ -295,6 +325,7 @@ router.post(
     if (!entry) throw new ApiError(401, "Katılım bulunamadı.");
     const schedule = scheduleFor(slug, entry.exam_id);
     const now = Date.now();
+    if (entry.finished_at) throw new ApiError(400, "Sınavı bitirdin; cevapların kilitlendi.");
     if (now < schedule.start || now > schedule.end + GRACE_MS) throw new ApiError(400, "Sınav süresi dışında.");
 
     const index = Number(req.body?.index);
