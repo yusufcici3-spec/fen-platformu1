@@ -24,7 +24,7 @@ const GRACE_MS = 15_000;
 
 function mainSchedule(): Schedule {
   const start = Date.parse(process.env.ONLINE_EXAM_START ?? "2026-12-27T19:00:00+03:00");
-  const end = start + 40 * MIN;
+  const end = start + 30 * MIN;
   return { id: "deneme-1", title: "8. Sınıf Online Deneme 1", start, end, rankingAt: end };
 }
 
