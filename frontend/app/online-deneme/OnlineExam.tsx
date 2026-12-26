@@ -13,6 +13,7 @@ interface Result {
 interface State {
   title: string; start: number; end: number; rankingAt: number; now: number;
   name?: string;
+  finished?: boolean;
   questions?: string[];
   answers?: Record<string, string>;
   result?: Result;
@@ -42,6 +43,8 @@ export function OnlineExam({ slug }: { slug: string }) {
   const [tick, setTick] = useState(Date.now());
   const [answers, setAnswers] = useState<Record<string, string>>({});
   const [unsaved, setUnsaved] = useState<Record<string, string>>({});
+  const [finishing, setFinishing] = useState(false);
+  const [finishError, setFinishError] = useState("");
   const loadedPhase = useRef("");
   const queue = useRef<Promise<unknown>>(Promise.resolve());
 
@@ -117,6 +120,25 @@ export function OnlineExam({ slug }: { slug: string }) {
     save(String(index), choice);
   }
 
+  async function finishExam() {
+    if (finishing || state.finished) return;
+    if (!window.confirm("Sınavı bitirmek istediğine emin misin? Onayladığında cevapların kilitlenecek.")) return;
+    setFinishing(true);
+    setFinishError("");
+    try {
+      await queue.current;
+      if (Object.keys(unsaved).length > 0) {
+        throw new Error("Bazı cevapların henüz kaydedilmedi. İnternet bağlantını kontrol edip tekrar dene.");
+      }
+      await apiFetch(`/online-deneme/${slug}/bitir`, { method: "POST", headers: headers() });
+      await load();
+    } catch (e) {
+      setFinishError(e instanceof Error ? e.message : "Sınav bitirilemedi. Tekrar dene.");
+    } finally {
+      setFinishing(false);
+    }
+  }
+
   if (!state) {
     return (
       <div className="mx-auto max-w-xl px-4 py-16 text-center">
@@ -157,6 +179,16 @@ export function OnlineExam({ slug }: { slug: string }) {
 
       {phase === "during" && state.name && !state.questions && <div className={card}>Sorular yükleniyor…</div>}
 
+      {state.finished && !state.result && (
+        <div className={`${card} space-y-3 text-center`}>
+          <div className="text-4xl">✓</div>
+          <h2 className="text-xl font-bold">Sınavın tamamlandı!</h2>
+          <p className="text-sm text-lab-inkMuted dark:text-lab-paper/70">Cevapların kaydedildi. Sonuçlarını ve genel sıralamanı saat <b>{hour(state.rankingAt)}</b>'ta görebilirsin.</p>
+          <p className="font-mono text-3xl font-bold text-beaker">{clock(state.rankingAt - now)}</p>
+          <button className={primary} onClick={load}>Durumu yenile</button>
+        </div>
+      )}
+
       {phase === "during" && state.questions && (
         <>
           <div className="sticky top-16 z-30 flex items-center justify-between rounded-full bg-lab-ink px-5 py-3 text-white shadow-lg">
@@ -184,7 +216,11 @@ export function OnlineExam({ slug }: { slug: string }) {
               </div>
             </div>
           ))}
-          <p className="text-center text-sm">Cevapların her işaretlemede kaydedilir; süre bitene kadar değiştirebilirsin.</p>
+          <p className="text-center text-sm">Cevapların her işaretlemede kaydedilir. Sınavı erken tamamlamak istersen aşağıdaki tuşu kullanabilirsin.</p>
+          {finishError && <p className="rounded-xl bg-red-50 p-3 text-sm text-red-700">{finishError}</p>}
+          <button type="button" disabled={finishing || Object.keys(unsaved).length > 0} onClick={finishExam} className="no-print w-full rounded-xl bg-rose-600 px-6 py-4 text-lg font-bold text-white shadow-lg hover:bg-rose-700 disabled:opacity-50">
+            {finishing ? "Sınav tamamlanıyor…" : "Sınavı Bitir"}
+          </button>
         </>
       )}
 
