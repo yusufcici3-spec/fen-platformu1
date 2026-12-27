@@ -121,7 +121,7 @@ export function OnlineExam({ slug }: { slug: string }) {
   }
 
   async function finishExam() {
-    if (finishing || state.finished) return;
+    if (finishing || !state || state.finished) return;
     if (!window.confirm("Sınavı bitirmek istediğine emin misin? Onayladığında cevapların kilitlenecek.")) return;
     setFinishing(true);
     setFinishError("");
@@ -177,13 +177,13 @@ export function OnlineExam({ slug }: { slug: string }) {
         </div>
       )}
 
-      {phase === "during" && state.name && !state.questions && <div className={card}>Sorular yükleniyor…</div>}
+      {phase === "during" && state.name && !state.questions && !state.finished && <div className={card}>Sorular yükleniyor…</div>}
 
       {state.finished && !state.result && (
         <div className={`${card} space-y-3 text-center`}>
           <div className="text-4xl">✓</div>
           <h2 className="text-xl font-bold">Sınavın tamamlandı!</h2>
-          <p className="text-sm text-lab-inkMuted dark:text-lab-paper/70">Cevapların kaydedildi. Sonuçlarını ve genel sıralamanı saat <b>{hour(state.rankingAt)}</b>'ta görebilirsin.</p>
+          <p className="text-sm text-lab-inkMuted dark:text-lab-paper/70">Cevapların kaydedildi. Sonuçların ve genel sıralama şu saatte açılacak: <b>{hour(state.rankingAt)}</b></p>
           <p className="font-mono text-3xl font-bold text-beaker">{clock(state.rankingAt - now)}</p>
           <button className={primary} onClick={load}>Durumu yenile</button>
         </div>

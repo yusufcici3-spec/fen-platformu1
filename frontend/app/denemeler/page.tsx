@@ -71,7 +71,7 @@ export default async function ExamsPage() {
         <Link href="/online-deneme" className="block rounded-card border-2 border-beaker bg-beaker/10 p-5 transition hover:shadow-md">
           <span className="rounded-full bg-beaker px-2.5 py-1 text-xs font-semibold text-white">Saatli Online Deneme</span>
           <h2 className="mt-2 font-display text-xl font-bold">8. Sınıf Online Deneme 1</h2>
-          <p className="mt-1 text-sm">27 Aralık Pazar 19.00 · 20 soru · 40 dakika. Adını soyadını yaz, katıl →</p>
+          <p className="mt-1 text-sm">27 Aralık Pazar 19.00 · 20 soru · 30 dakika. Adını soyadını yaz, katıl →</p>
         </Link>
         {CLASS_GROUPS.map(({ level, label }) => {
           const ready = DENEME_EXAMS.filter((exam) => exam.classLevel === level);
