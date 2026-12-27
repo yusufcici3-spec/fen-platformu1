@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Script from "next/script";
 import "./globals.css";
 import { Providers } from "./providers";
 import { Header } from "@/components/layout/Header";
@@ -34,6 +35,19 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <AIAssistantWidget />
         </Providers>
         <Analytics />
+        <Script
+          src="https://www.googletagmanager.com/gtag/js?id=G-TW1G38Q1X8"
+          strategy="afterInteractive"
+        />
+        <Script id="google-analytics-4" strategy="afterInteractive">
+          {`
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){window.dataLayer.push(arguments);}
+            window.gtag = gtag;
+            gtag('js', new Date());
+            gtag('config', 'G-TW1G38Q1X8');
+          `}
+        </Script>
       </body>
     </html>
   );
