@@ -388,11 +388,11 @@ function JoinForm({ slug, tokenKey, onJoined }: { slug: string; tokenKey: string
 }
 
 /** Yalnızca yönetici hesabıyla giriş yapılmışsa görünür. */
-function AdminResults({ slug }: { slug: string }) {
+export function AdminResults({ slug }: { slug: string }) {
   const { user, accessToken } = useAuth();
   const [rows, setRows] = useState<Row[] | null>(null);
   const [message, setMessage] = useState("");
-  if (user?.role !== "ADMIN") return null;
+  if (user?.role !== "ADMIN" && user?.role !== "TEACHER") return null;
 
   async function show() {
     try {
@@ -406,9 +406,9 @@ function AdminResults({ slug }: { slug: string }) {
 
   return (
     <div className={`${card} no-print`}>
-      <button className={primary} onClick={show}>Yönetici: tam adlarla sonuçlar</button>
+      <button className={primary} onClick={show}>Deneme sonuç listesini göster / yenile</button>
       {message && <p className="mt-2 text-sm text-red-600">{message}</p>}
-      {rows && (rows.length ? <RankingTable rows={rows} /> : <p className="mt-2 text-sm">Henüz katılan yok.</p>)}
+      {rows && (rows.length ? <RankingTable rows={rows} /> : <p className="mt-2 text-sm">Henüz sınavını bitiren yok.</p>)}
     </div>
   );
 }

@@ -6,6 +6,7 @@ import { Card } from "@/components/ui/Card";
 import { EmptyPanelState } from "@/components/ui/EmptyPanelState";
 import { useAuth } from "@/context/AuthContext";
 import Link from "next/link";
+import { AdminResults } from "@/app/online-deneme/OnlineExam";
 
 const NAV_ITEMS = [
   { href: "/ogretmen", label: "Genel Bakış", icon: "🏠" },
@@ -30,6 +31,11 @@ function TeacherPanelContent() {
       <p className="mt-1 text-sm text-lab-inkMuted dark:text-lab-paper/60">
         Konu ve soru oluşturma araçların burada yer alacak.
       </p>
+
+      <div className="my-4">
+        <h2 className="mb-2 font-display text-lg font-bold">8. Sınıf Online Deneme 1 sonuçları</h2>
+        <AdminResults slug="deneme-1" />
+      </div>
 
       <Link
         href="/yonetici/konular"

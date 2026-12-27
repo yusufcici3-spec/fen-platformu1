@@ -183,14 +183,20 @@ router.use((_req, res, next) => {
   ensureTable().then(() => next(), next);
 });
 
-/** Öğretmen görünümü: tam adlarla tüm sonuçlar. */
+/** Öğretmen görünümü: paylaşılabilsin diye soyadları kısaltılmış tüm sonuçlar. */
 router.get(
   "/:slug/yonetici",
   requireAuth,
-  requireRole("ADMIN"),
+  requireRole("ADMIN", "TEACHER"),
   catchAsync(async (req: Request, res: Response) => {
     const schedule = scheduleFor(req.params.slug);
-    const list = await ranked(schedule.id, questionsFor(req.params.slug));
+    if (Date.now() >= schedule.end) {
+      await prisma.$executeRawUnsafe(
+        `UPDATE "online_exam_entries" SET "finished_at" = COALESCE("finished_at", CURRENT_TIMESTAMP) WHERE "exam_id" = $1`,
+        schedule.id
+      );
+    }
+    const list = (await ranked(schedule.id, questionsFor(req.params.slug))).map((r) => ({ ...r, name: shortName(r.name) }));
     return sendSuccess(res, { title: schedule.title, list });
   })
 );
