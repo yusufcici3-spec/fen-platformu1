@@ -674,12 +674,7 @@ function drawBackground(t) {
 
   // Seçilen hava durumunu sahaya yansıt.
   if (weather === "sunny") {
-    ctx.save();
-    const sun = ctx.createRadialGradient(820, 58, 8, 820, 58, 62);
-    sun.addColorStop(0, "#fff7b8"); sun.addColorStop(.35, "#ffd95a"); sun.addColorStop(1, "#ffd95a00");
-    ctx.fillStyle = sun; ctx.beginPath(); ctx.arc(820, 58, 62, 0, Math.PI * 2); ctx.fill();
-    ctx.fillStyle = "#ffe58a"; ctx.beginPath(); ctx.arc(820, 58, 22, 0, Math.PI * 2); ctx.fill();
-    ctx.restore();
+    // Açık hava görünümü; güneş simgesi çizilmez.
   } else if (weather === "rain") {
     ctx.save();
     ctx.fillStyle = "#14263dcc"; ctx.fillRect(0, 0, CW, 168);
@@ -706,7 +701,7 @@ function drawBackground(t) {
   }
   ctx.save(); ctx.font = "bold 15px system-ui"; ctx.textAlign = "right";
   ctx.fillStyle = "#ffffffdd";
-  ctx.fillText(weather === "sunny" ? "☀️ GÜNEŞLİ" : weather === "rain" ? "🌧️ YAĞMURLU" : "❄️ KARLI", 940, 28);
+  ctx.fillText(weather === "sunny" ? "GÜNEŞLİ" : weather === "rain" ? "🌧️ YAĞMURLU" : "❄️ KARLI", 940, 28);
   ctx.restore();
 }
 
