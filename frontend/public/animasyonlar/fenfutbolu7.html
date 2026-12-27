@@ -806,12 +806,16 @@ function drawKeeper(t, dive, dir) {
   }
   ctx.beginPath(); ctx.arc(-58 - 8 * reach, -83 + 15 * reach, 10, 0, Math.PI * 2); ctx.fill();
 
-  // Baş ve saç
-  ctx.fillStyle = "#e0ac84";
-  ctx.beginPath(); ctx.arc(-2, -123, 15, 0, Math.PI * 2); ctx.fill();
-  ctx.fillStyle = "#22160c";
-  ctx.beginPath(); ctx.arc(-2, -128, 15, Math.PI, Math.PI * 2); ctx.fill();
-  ctx.fillRect(-17, -128, 30, 5);
+  // Öğrencinin izin verilen oyun içi portresi: yüz fotoğrafı korunur, yalnızca dairesel kırpılır.
+  ctx.save();
+  ctx.beginPath(); ctx.arc(-2, -124, 18, 0, Math.PI * 2); ctx.clip();
+  if (keeperPortrait.complete && keeperPortrait.naturalWidth) {
+    ctx.drawImage(keeperPortrait, -20, -144, 36, 40);
+  } else {
+    ctx.fillStyle = "#e0ac84"; ctx.fillRect(-20, -144, 36, 40);
+    ctx.fillStyle = "#22160c"; ctx.fillRect(-20, -144, 36, 10);
+  }
+  ctx.restore();
 
   ctx.restore();
 
