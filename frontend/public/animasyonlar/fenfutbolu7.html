@@ -369,6 +369,8 @@ const BANK = [
 const $ = id => document.getElementById(id);
 const TOUCH = window.matchMedia && matchMedia("(pointer: coarse)").matches;
 const cv = $("cv"), ctx = cv.getContext("2d");
+const keeperPortrait = new Image();
+keeperPortrait.src = "/animasyonlar/fen-futbolu7-kaleci.jpg";
 const CW = 960, CH = 540;
 let weather = "sunny";
 const WIN_GOALS = 3, Q_TIME = 20000, STEAL_TIME = 15000;
