@@ -6,7 +6,7 @@ import { catchAsync } from "../utils/catchAsync";
 import { sendSuccess, ApiError } from "../utils/apiResponse";
 import { requireAuth } from "../middleware/auth";
 import { requireRole } from "../middleware/role";
-import encrypted from "./deneme1.enc";
+import encrypted from "./deneme2.enc";
 
 /**
  * Saatli online deneme: üyeliksiz, yalnızca ad soyad ile katılım.
@@ -36,10 +36,10 @@ function practiceSchedule(cycle: number): Schedule {
 }
 
 // Öğretmene özel gerçek sorulu prova: gizli bağlantıyla açılır (depoda yalnızca özeti durur).
-// Katıldığın an başlar, 10 dk sürer; asıl sınavın sıralamasına karışmaz. 27 Aralık 18:00'de kapanır.
+// Katıldığın an başlar, 10 dk sürer; asıl sınavın sıralamasına karışmaz. 27 Aralık 18:45'te kapanır.
 const REHEARSAL_PREFIX = "gercek-prova-";
 const REHEARSAL_HASH = "dfe896c2df652adb4f0f4d7ba099bf94bb12b18bfb813ea7e10f9684571d1ccd";
-const REHEARSAL_CLOSES = Date.parse("2026-12-27T18:00:00+03:00");
+const REHEARSAL_CLOSES = Date.parse("2026-12-27T18:45:00+03:00");
 
 function rehearsalSchedule(slug: string, entryExamId?: string): Schedule {
   if (hash(slug.slice(REHEARSAL_PREFIX.length)) !== REHEARSAL_HASH || Date.now() >= REHEARSAL_CLOSES) {
@@ -79,7 +79,7 @@ let decrypted: Question[] | null = null;
 function questionsFor(slug: string): Question[] {
   if (slug === "prova") return PRACTICE;
   if (!decrypted) {
-    const key = Buffer.from((process.env.ONLINE_EXAM_KEY ?? "").trim(), "hex");
+    const key = Buffer.from((process.env.ONLINE_EXAM_KEY2 ?? "").trim(), "hex");
     if (key.length !== 32) throw new ApiError(503, "Sınav içeriği henüz hazır değil.");
     const raw = Buffer.from(encrypted, "base64");
     const decipher = crypto.createDecipheriv("aes-256-gcm", key, raw.subarray(0, 12));
