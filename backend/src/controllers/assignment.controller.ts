@@ -6,6 +6,13 @@ import { notifyClassLevel, createNotification } from "../utils/notification";
 
 /** [Öğretmen/Yönetici] Yeni ödev oluşturur ve o sınıftaki tüm öğrencilere bildirim gönderir. */
 export const createAssignment = catchAsync(async (req: Request, res: Response) => {
+  if (req.body.targetUserId) {
+    const target = await prisma.user.findFirst({
+      where: { id: req.body.targetUserId, classLevel: req.body.classLevel, role: { name: "STUDENT" } },
+      select: { id: true },
+    });
+    if (!target) throw new ApiError(404, "Seçilen sınıfta öğrenci bulunamadı.");
+  }
   const assignment = await prisma.assignment.create({
     data: { ...req.body, dueDate: new Date(req.body.dueDate), teacherId: req.user!.id },
   });
