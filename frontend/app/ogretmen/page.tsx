@@ -80,6 +80,12 @@ function TeacherPanelContent() {
         📚 Ödev Ver
       </Link>
       <Link
+        href="/yonetici/calisma-programi"
+        className="mt-4 ml-3 inline-flex items-center gap-2 rounded-full border border-beaker px-5 py-2.5 text-sm font-semibold text-beaker-dark hover:bg-beaker/10 dark:text-beaker-light"
+      >
+        📅 Haftalık Çizelge
+      </Link>
+      <Link
         href="/yonetici/duyurular"
         className="mt-4 ml-3 inline-flex items-center gap-2 rounded-full border border-beaker px-5 py-2.5 text-sm font-semibold text-beaker-dark hover:bg-beaker/10 dark:text-beaker-light"
       >

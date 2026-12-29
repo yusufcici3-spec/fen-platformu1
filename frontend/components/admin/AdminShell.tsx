@@ -14,6 +14,7 @@ export const ADMIN_NAV_ITEMS = [
   { href: "/yonetici/denemeler", label: "Denemeler", icon: "📝" },
   { href: "/yonetici/ogrenciler", label: "Öğrenci Raporları", icon: "📈" },
   { href: "/yonetici/odevler", label: "Ödevler", icon: "📚" },
+  { href: "/yonetici/calisma-programi", label: "Haftalık Çizelge", icon: "📅" },
   { href: "/yonetici/kullanicilar", label: "Kullanıcılar", icon: "👥" },
   { href: "/yonetici/duyurular", label: "Duyurular", icon: "📢" },
 ];

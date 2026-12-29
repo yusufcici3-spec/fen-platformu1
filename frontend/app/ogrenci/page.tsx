@@ -16,7 +16,7 @@ import { MyStats, Suggestions } from "@/types/questions";
   { href: "/ogrenci", label: "Genel Bakış", icon: "🏠" },
   { href: "/ogrenci/analiz", label: "Gelişim Analizim", icon: "📈" },
   { href: "/ogrenci/takvim", label: "Çalışma Takvimim", icon: "🗓️" },
-  { href: "/ogrenci/calisma-programim", label: "Öğretmenimin Programı", icon: "📅" },
+  { href: "/ogrenci/calisma-programim", label: "Haftalık Çizelgem", icon: "📅" },
   { href: "/ogrenci/odevlerim", label: "Ödevlerim", icon: "📚" },
   { href: "/ogrenci/favorilerim", label: "Favorilerim", icon: "⭐" },
   { href: "/ogrenci/yanlislarim", label: "Yanlışlarım", icon: "📌" },
