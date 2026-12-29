@@ -164,7 +164,7 @@ export function StaticExamRunner({ exam }: { exam: StaticExam }) {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               {q.image ? (
                 // eslint-disable-next-line @next/next/no-img-element
-                <img src={q.image + (q.image.includes("?") ? "&" : "?") + "v=20261102"} alt={q.imageAlt} loading="lazy" decoding="async" className="mx-auto my-4 h-auto w-full max-w-xl rounded-xl" />
+                <img src={q.image.startsWith("data:") ? q.image : q.image + (q.image.includes("?") ? "&" : "?") + "v=20261229"} alt={q.imageAlt} loading="lazy" decoding="async" className="mx-auto my-4 h-auto w-full max-w-2xl rounded-xl bg-white p-2 object-contain shadow-sm" />
               ) : null}
               <p className="whitespace-pre-line font-semibold">{q.stem}</p>
               <div className="mt-3 space-y-2" role="radiogroup" aria-label={`Soru ${q.no} seçenekleri`}>
