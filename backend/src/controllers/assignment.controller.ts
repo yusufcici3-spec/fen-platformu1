@@ -10,12 +10,17 @@ export const createAssignment = catchAsync(async (req: Request, res: Response) =
     data: { ...req.body, dueDate: new Date(req.body.dueDate), teacherId: req.user!.id },
   });
 
-  await notifyClassLevel(assignment.classLevel, {
-    type: "ASSIGNMENT",
-    title: `📚 Yeni Ödev: ${assignment.title}`,
-    message: `Son teslim tarihi: ${new Date(assignment.dueDate).toLocaleDateString("tr-TR")}`,
-    relatedUrl: "/ogrenci/odevlerim",
-  });
+  const notice = {
+    type: "ASSIGNMENT" as const,
+    title: `📅 Yeni çalışma programı: ${assignment.title}`,
+    message: `${assignment.startTime ?? ""}${assignment.endTime ? ` - ${assignment.endTime}` : ""} · ${new Date(assignment.dueDate).toLocaleDateString("tr-TR")}`,
+    relatedUrl: "/ogrenci/calisma-programim",
+  };
+  if (assignment.targetUserId) {
+    await createNotification({ userId: assignment.targetUserId, ...notice });
+  } else {
+    await notifyClassLevel(assignment.classLevel, notice);
+  }
 
   return sendSuccess(res, assignment, "Ödev oluşturuldu.", 201);
 });
@@ -36,7 +41,7 @@ export const listMyClassAssignments = catchAsync(async (req: Request, res: Respo
   if (!classLevel) return sendSuccess(res, [], "Sınıf bilgisi bulunamadı.");
 
   const assignments = await prisma.assignment.findMany({
-    where: { classLevel },
+    where: { OR: [{ classLevel, targetUserId: null }, { targetUserId: req.user!.id }] },
     orderBy: { dueDate: "asc" },
     include: {
       submissions: { where: { studentId: req.user!.id } },
@@ -77,7 +82,7 @@ export const completeAssignment = catchAsync(async (req: Request, res: Response)
 /** [Öğretmen] Bir ödevin teslim/tamamlama durumlarını (sınıftaki tüm öğrenciler için) listeler. */
 export const getAssignmentSubmissions = catchAsync(async (req: Request, res: Response) => {
   const assignment = await prisma.assignment.findUnique({ where: { id: req.params.id } });
-  if (!assignment) throw new ApiError(404, "Ödev bulunamadı.");
+  if (!assignment || (req.user!.role !== "ADMIN" && assignment.teacherId !== req.user!.id)) throw new ApiError(404, "Program bulunamadı.");
 
   const students = await prisma.user.findMany({
     where: { classLevel: assignment.classLevel, role: { name: "STUDENT" } },

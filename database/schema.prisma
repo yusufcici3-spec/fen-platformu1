@@ -84,6 +84,7 @@ model User {
   notifications      Notification[]
   assignmentsCreated Assignment[]           @relation("AssignmentTeacher")
   submissions        AssignmentSubmission[]
+  assignedStudyPlans Assignment[] @relation("AssignmentTarget")
   teacherNotesAbout  TeacherNote[]           @relation("TeacherNoteStudent")
   teacherNotesWritten TeacherNote[]          @relation("TeacherNoteAuthor")
   childLinks         ParentChild[]           @relation("ParentLinks")
@@ -1040,6 +1041,12 @@ model Assignment {
   description String?   @db.Text
   classLevel  Int       @map("class_level")
   dueDate     DateTime  @map("due_date")
+  startTime   String?   @map("start_time")
+  endTime     String?   @map("end_time")
+  testTarget  Int?      @map("test_target")
+  questionTarget Int?   @map("question_target")
+  targetUserId String?  @map("target_user_id")
+  targetUser   User?    @relation("AssignmentTarget", fields: [targetUserId], references: [id], onDelete: Cascade)
 
   teacherId String @map("teacher_id")
   teacher   User   @relation("AssignmentTeacher", fields: [teacherId], references: [id])

@@ -104,7 +104,7 @@ export interface Assignment {
   title: string;
   description: string | null;
   classLevel: number;
-  dueDate: string;
+  dueDate: string;\n  startTime?: string | null;\n  endTime?: string | null;\n  testTarget?: number | null;\n  questionTarget?: number | null;
   createdAt: string;
   topic?: { title: string; slug: string } | null;
   teacher?: { firstName: string; lastName: string };
