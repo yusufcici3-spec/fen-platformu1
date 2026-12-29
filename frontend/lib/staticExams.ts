@@ -1,4 +1,5 @@
 import examFizKim1 from "@/content/denemeler/konu-tarama-fiziksel-kimyasal-1.json";
+import examKimyasalTepkimeler from "@/content/denemeler/konu-tarama-kimyasal-tepkimeler-1.json";
 import examMevsimDna from "@/content/denemeler/8-sinif-yeni-nesil-mevsim-dna.json";
 import examLgs2 from "@/content/denemeler/8-sinif-lgs-denemesi-2.json";
 import examIlkUcUnite from "@/content/denemeler/8-sinif-ilk-3-unite-genel-deneme.json";
@@ -22,37 +23,16 @@ import exam7Sistemler from "@/content/denemeler/7-sinif-sindirim-solunum-dolasim
 import exam5Bursluluk from "@/content/denemeler/5-sinif-bursluluk-1-5-unite-gorselli-oncullu-deneme.json";
 
 export interface StaticExamQuestion {
-  no: number;
-  unit: string;
-  outcome: string;
-  skill: string;
-  scenario: string;
-  image: string;
-  imageAlt: string;
-  stem: string;
-  options: string[];
-  answer: number;
-  explanation: string;
+  no: number; unit: string; outcome: string; skill: string; scenario: string;
+  image: string; imageAlt: string; stem: string; options: string[]; answer: number; explanation: string;
 }
-
 export interface StaticExam {
-  id: string;
-  slug: string;
-  title: string;
-  description: string;
-  classLevel: number;
-  durationMin: number;
-  units: string[];
-  source: string;
-  /** "konu-tarama" ise ayrı "Konu Tarama Testleri" (/konu-tarama) sayfasında listelenir. */
-  category?: string;
-  /** Konu tarama testlerinde konu başlığı (ör. "Katı Basıncı"). */
-  topic?: string;
+  id: string; slug: string; title: string; description: string; classLevel: number;
+  durationMin: number; units: string[]; source: string; category?: string; topic?: string;
   questions: StaticExamQuestion[];
 }
 
-// Yayındaki denemeler ve konu tarama testleri. Denemeler her sınıfta ayrı ayrı Deneme 1, Deneme 2... diye numaralanır;
-// konu tarama testleri kendi başlığını korur.
+// Yayındaki denemeler ve konu tarama testleri.
 const ACTIVE_EXAMS: StaticExam[] = [
   examFenBilimKulubu3 as unknown as StaticExam,
   examKatiBasinci1 as unknown as StaticExam,
@@ -60,6 +40,7 @@ const ACTIVE_EXAMS: StaticExam[] = [
   examAcikHava1 as unknown as StaticExam,
   examPeriyodik1 as unknown as StaticExam,
   examFizKim1 as unknown as StaticExam,
+  examKimyasalTepkimeler as unknown as StaticExam,
   examMevsimDna as unknown as StaticExam,
   examIlkUcUnite as unknown as StaticExam,
   examLgs2 as unknown as StaticExam,
@@ -79,16 +60,13 @@ const ACTIVE_EXAMS: StaticExam[] = [
 ];
 
 export const KONU_TARAMA_EXAMS: StaticExam[] = ACTIVE_EXAMS.filter((e) => e.category === "konu-tarama");
-
 export const DENEME_EXAMS: StaticExam[] = ACTIVE_EXAMS.filter((e) => e.category !== "konu-tarama").map(
   (exam, _index, all) => ({
     ...exam,
     title: `Deneme ${all.filter((e) => e.classLevel === exam.classLevel).indexOf(exam) + 1}`,
   })
 );
-
 export const STATIC_EXAMS: StaticExam[] = [...DENEME_EXAMS, ...KONU_TARAMA_EXAMS];
-
 export function getStaticExam(slug: string): StaticExam | undefined {
   return STATIC_EXAMS.find((e) => e.slug === slug);
 }
