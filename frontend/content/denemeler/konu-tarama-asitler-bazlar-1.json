@@ -1,0 +1,376 @@
+{
+ "id": "konu-tarama-asitler-bazlar-1",
+ "slug": "asitler-bazlar-1",
+ "title": "Asitler ve Bazlar Konu Tarama Testi",
+ "category": "konu-tarama",
+ "topic": "Asitler ve Bazlar",
+ "description": "8. sınıf 4. ünite Asitler ve Bazlar konusundan görselli 20 soruluk konu tarama testi.",
+ "classLevel": 8,
+ "durationMin": 40,
+ "units": [
+  "Asitler ve Bazlar"
+ ],
+ "source": "Fen ve Bilim Kulübü özgün soruları (F.8.4.4 kazanımları).",
+ "questions": [
+  {
+   "no": 1,
+   "unit": "Asitler ve Bazlar",
+   "outcome": "Asitler ve Bazlar",
+   "skill": "pH yorumlama",
+   "scenario": "K, L ve M sıvılarının pH değerleri cetvelde işaretlenmiştir.",
+   "image": "/denemeler/konu-tarama-asitler-bazlar/q01.svg",
+   "imageAlt": "1. soru görseli",
+   "stem": "Buna göre aşağıdakilerden hangisi doğrudur?",
+   "options": [
+    "K bazik, M asidiktir.",
+    "L nötr, M baziktir.",
+    "K nötr, L asidiktir.",
+    "L bazik, M nötrdür."
+   ],
+   "answer": 1,
+   "explanation": "pH 7 nötr, 7’den küçük değerler asidik, büyük değerler baziktir. K=2 asidik, L=7 nötr, M=11 baziktir."
+  },
+  {
+   "no": 2,
+   "unit": "Asitler ve Bazlar",
+   "outcome": "Asitler ve Bazlar",
+   "skill": "Tablo okuma",
+   "scenario": "Üç sıvının pH değerleri tablodaki gibi ölçülmüştür.",
+   "image": "/denemeler/konu-tarama-asitler-bazlar/q02.svg",
+   "imageAlt": "2. soru görseli",
+   "stem": "Asitlik özelliği en kuvvetli olan ve bazlık özelliği en kuvvetli olan sıvılar hangileridir?",
+   "options": [
+    "Asit: Z, Baz: X",
+    "Asit: T, Baz: Y",
+    "Asit: X, Baz: Z",
+    "Asit: X, Baz: Y"
+   ],
+   "answer": 2,
+   "explanation": "pH 0’a yaklaştıkça asitlik, 14’e yaklaştıkça bazlık kuvvetlenir. En küçük pH X’te (2), en büyük pH Z’dedir (13)."
+  },
+  {
+   "no": 3,
+   "unit": "Asitler ve Bazlar",
+   "outcome": "Asitler ve Bazlar",
+   "skill": "Deney sonucu yorumlama",
+   "scenario": "K, L ve M sıvılarına turnusol kâğıdı batırılıyor ve renkler gözlemleniyor.",
+   "image": "/denemeler/konu-tarama-asitler-bazlar/q03.svg",
+   "imageAlt": "3. soru görseli",
+   "stem": "Bu sonuçlara göre aşağıdakilerden hangisi kesinlikle doğrudur?",
+   "options": [
+    "K baziktir.",
+    "M nötrdür.",
+    "M asidiktir.",
+    "L’nin pH değeri 7’den büyüktür."
+   ],
+   "answer": 3,
+   "explanation": "L kırmızı turnusolu maviye çevirdiği için baziktir; pH’ı 7’den büyüktür. M mavi turnusolun rengini değiştirmemiştir; nötr ya da bazik olabilir."
+  },
+  {
+   "no": 4,
+   "unit": "Asitler ve Bazlar",
+   "outcome": "Asitler ve Bazlar",
+   "skill": "Ayıraç kullanımı",
+   "scenario": "Üç kaptaki sıvılara fenolftalein damlatıldığında yalnız L kabındaki sıvı pembeye dönüyor.",
+   "image": "/denemeler/konu-tarama-asitler-bazlar/q04.svg",
+   "imageAlt": "4. soru görseli",
+   "stem": "Buna göre hangi ifade doğrudur?",
+   "options": [
+    "L baziktir; K ve M asidik ya da nötr olabilir.",
+    "K ve M kesinlikle asittir.",
+    "L asittir; K ve M baziktir.",
+    "K, L ve M’nin pH değerleri 7’den küçüktür."
+   ],
+   "answer": 0,
+   "explanation": "Fenolftalein bazik ortamda pembe olur; asidik ve nötr ortamda renksiz kalır."
+  },
+  {
+   "no": 5,
+   "unit": "Asitler ve Bazlar",
+   "outcome": "Asitler ve Bazlar",
+   "skill": "Doğal ayıraç",
+   "scenario": "Kırmızı lahana suyu eklenen sıvıların aldığı renkler görselde verilmiştir.",
+   "image": "/denemeler/konu-tarama-asitler-bazlar/q05.svg",
+   "imageAlt": "5. soru görseli",
+   "stem": "X sıvısı ile ilgili hangisi söylenebilir?",
+   "options": [
+    "Saf su gibi nötrdür.",
+    "Kırmızı turnusolu maviye çevirir.",
+    "pH değeri 7’den küçüktür.",
+    "Ele kayganlık veren bir bazdır."
+   ],
+   "answer": 2,
+   "explanation": "X, limon suyu ile aynı rengi verdiği için asidiktir; asitlerin pH değeri 7’den küçüktür."
+  },
+  {
+   "no": 6,
+   "unit": "Asitler ve Bazlar",
+   "outcome": "Asitler ve Bazlar",
+   "skill": "Özellik karşılaştırma",
+   "scenario": "Bir öğrenci X ve Y maddelerinin sulu çözeltileriyle ilgili bilgileri tabloya yazmıştır.",
+   "image": "/denemeler/konu-tarama-asitler-bazlar/q06.svg",
+   "imageAlt": "6. soru görseli",
+   "stem": "Buna göre X ve Y için hangisi doğrudur?",
+   "options": [
+    "X baz, Y asittir.",
+    "X asit, Y bazdır.",
+    "İkisi de asittir.",
+    "İkisi de bazdır."
+   ],
+   "answer": 1,
+   "explanation": "pH’ı 7’den küçük olan ve mavi turnusolu kırmızıya çeviren X asittir; pH’ı 7’den büyük olan ve kırmızı turnusolu maviye çeviren Y bazdır."
+  },
+  {
+   "no": 7,
+   "unit": "Asitler ve Bazlar",
+   "outcome": "Asitler ve Bazlar",
+   "skill": "Venn şeması",
+   "scenario": "Asit ve bazların özellikleri Venn şemasında gösterilecektir.",
+   "image": "/denemeler/konu-tarama-asitler-bazlar/q07.svg",
+   "imageAlt": "7. soru görseli",
+   "stem": "“Sulu çözeltisi elektrik akımını iletir.”, “Tadı ekşidir.” ve “Ele kayganlık hissi verir.” özellikleri sırasıyla hangi bölgelere yazılmalıdır?",
+   "options": [
+    "1, 2, 3",
+    "2, 3, 1",
+    "3, 1, 2",
+    "2, 1, 3"
+   ],
+   "answer": 3,
+   "explanation": "Elektrik iletme ortak özelliktir (2), ekşi tat asitlere (1), kayganlık bazlara (3) aittir."
+  },
+  {
+   "no": 8,
+   "unit": "Asitler ve Bazlar",
+   "outcome": "Asitler ve Bazlar",
+   "skill": "Deneyden çıkarım",
+   "scenario": "Özdeş düzeneklerle üç sıvının elektrik iletkenliği deneniyor. Ampulün yanma durumu görseldeki gibidir.",
+   "image": "/denemeler/konu-tarama-asitler-bazlar/q08.svg",
+   "imageAlt": "8. soru görseli",
+   "stem": "Bu deneye göre hangisi doğrudur?",
+   "options": [
+    "Sirke ve sabunlu su elektriği iletir; yalnız bu gözlemle asit-baz ayrımı yapılamaz.",
+    "Ampulü yakan her sıvı asittir.",
+    "Sabunlu su asit, sirke bazdır.",
+    "Bazlar elektrik akımını iletmez."
+   ],
+   "answer": 0,
+   "explanation": "Asit ve baz çözeltilerinin ikisi de elektriği iletir. Ayırmak için ayıraç veya pH ölçümü gerekir."
+  },
+  {
+   "no": 9,
+   "unit": "Asitler ve Bazlar",
+   "outcome": "Asitler ve Bazlar",
+   "skill": "Günlük yaşam örnekleri",
+   "scenario": "Günlük hayatta kullanılan maddeler iki gruba ayrılmıştır.",
+   "image": "/denemeler/konu-tarama-asitler-bazlar/q09.svg",
+   "imageAlt": "9. soru görseli",
+   "stem": "Gruplardaki hangi iki madde yer değiştirirse sınıflandırma doğru olur?",
+   "options": [
+    "Sirke ile sabun",
+    "Limon ile çamaşır suyu",
+    "Yoğurt ile amonyak",
+    "Sabun ile elma"
+   ],
+   "answer": 2,
+   "explanation": "Yoğurt (laktik asit) asidik, amonyak baziktir. Bu ikisi yanlış gruptadır."
+  },
+  {
+   "no": 10,
+   "unit": "Asitler ve Bazlar",
+   "outcome": "Asitler ve Bazlar",
+   "skill": "Asitlerin maddelere etkisi",
+   "scenario": "Mermer tezgâha limon suyu ve saf su damlatılıyor. Limon suyu damlayan yerde kabarcık ve matlaşma görülüyor.",
+   "image": "/denemeler/konu-tarama-asitler-bazlar/q10.svg",
+   "imageAlt": "10. soru görseli",
+   "stem": "Bu gözleme göre aşağıdaki önerilerden hangisi uygundur?",
+   "options": [
+    "Mermer yüzeyler sirkeyle temizlenmelidir.",
+    "Mermer yüzeylerde asidik temizlik maddesi kullanılmamalıdır.",
+    "Saf su mermeri aşındırır.",
+    "Limon suyu bazik olduğu için mermeri aşındırır."
+   ],
+   "answer": 1,
+   "explanation": "Asitler mermeri aşındırır; bu nedenle mermerde sirke, limon tuzu, tuz ruhu gibi asidik maddeler kullanılmamalıdır."
+  },
+  {
+   "no": 11,
+   "unit": "Asitler ve Bazlar",
+   "outcome": "Asitler ve Bazlar",
+   "skill": "Uygun kap seçimi",
+   "scenario": "Tuz ruhu (hidroklorik asit) bulunan tüplerden çinko atılanda gaz çıkışı oluyor, cam atılanda değişiklik görülmüyor.",
+   "image": "/denemeler/konu-tarama-asitler-bazlar/q11.svg",
+   "imageAlt": "11. soru görseli",
+   "stem": "Bu deneyden çıkarılabilecek en uygun sonuç hangisidir?",
+   "options": [
+    "Asitler bazı metalleri aşındırdığından metal kaplarda saklanmamalıdır.",
+    "Asitler metal kaplarda saklanmalıdır.",
+    "Cam, asitle hızlıca tepkimeye girer.",
+    "Tuz ruhu bir bazdır."
+   ],
+   "answer": 0,
+   "explanation": "Asitler metallerle tepkimeye girip gaz çıkarabilir. Bu yüzden tuz ruhu metal kapta saklanmaz."
+  },
+  {
+   "no": 12,
+   "unit": "Asitler ve Bazlar",
+   "outcome": "Asitler ve Bazlar",
+   "skill": "Bazların maddelere etkisi",
+   "scenario": "Kuvvetli baz içeren bir temizleyiciyle sık sık yıkanan cam bardak zamanla matlaşmıştır.",
+   "image": "/denemeler/konu-tarama-asitler-bazlar/q12.svg",
+   "imageAlt": "12. soru görseli",
+   "stem": "Bu durumun nedeni ve alınabilecek önlem hangisinde doğru verilmiştir?",
+   "options": [
+    "Cam asidikleşmiştir; sirkede bekletilmelidir.",
+    "Cam elektriği ilettiği için matlaşmıştır.",
+    "Bazlar yalnız metalleri etkiler; bardak kireçlenmiştir.",
+    "Kuvvetli bazlar camı aşındırır; cam eşyalarda bu tür temizleyiciler kullanılmamalıdır."
+   ],
+   "answer": 3,
+   "explanation": "Kuvvetli bazlar cam ve porseleni aşındırabilir."
+  },
+  {
+   "no": 13,
+   "unit": "Asitler ve Bazlar",
+   "outcome": "Asitler ve Bazlar",
+   "skill": "Güvenli kullanım",
+   "scenario": "Evde temizlik yapılırken tuz ruhu ve çamaşır suyu gibi ürünler kullanılmaktadır.",
+   "image": "/denemeler/konu-tarama-asitler-bazlar/q13.svg",
+   "imageAlt": "13. soru görseli",
+   "stem": "Aşağıdaki davranışlardan hangisi tehlikelidir?",
+   "options": [
+    "Eldiven takarak çalışmak",
+    "Ortamı iyi havalandırmak",
+    "Daha iyi temizlesin diye iki ürünü karıştırmak",
+    "Ürünleri etiketli, kendi kabında saklamak"
+   ],
+   "answer": 2,
+   "explanation": "Tuz ruhu ile çamaşır suyu karıştırılırsa zehirli gaz açığa çıkar. Asit ve baz içeren temizlik ürünleri asla karıştırılmaz."
+  },
+  {
+   "no": 14,
+   "unit": "Asitler ve Bazlar",
+   "outcome": "Asitler ve Bazlar",
+   "skill": "Grafik yorumlama",
+   "scenario": "Bir kaptaki sıvıya X sıvısı damla damla eklenirken kaptaki çözeltinin pH değeri grafikteki gibi değişiyor.",
+   "image": "/denemeler/konu-tarama-asitler-bazlar/q14.svg",
+   "imageAlt": "14. soru görseli",
+   "stem": "Buna göre hangisi doğrudur?",
+   "options": [
+    "Başlangıçtaki sıvı asit, X bazdır.",
+    "Kaptaki çözeltinin asitliği giderek artmıştır.",
+    "Başlangıçtaki sıvı baz, X asittir.",
+    "Son durumda çözelti kuvvetli baziktir."
+   ],
+   "answer": 0,
+   "explanation": "pH başlangıçta 2’dir (asidik). Eklenen sıvı pH’ı yükselttiği için X baziktir; son pH 9 olup çözelti baziktir."
+  },
+  {
+   "no": 15,
+   "unit": "Asitler ve Bazlar",
+   "outcome": "Asitler ve Bazlar",
+   "skill": "Asit yağmuru oluşumu",
+   "scenario": "Görselde asit yağmurunun oluşumu gösterilmiştir.",
+   "image": "/denemeler/konu-tarama-asitler-bazlar/q15.svg",
+   "imageAlt": "15. soru görseli",
+   "stem": "Asit yağmuruna başlıca neden olan gazlar hangisinde verilmiştir?",
+   "options": [
+    "Oksijen ve azot",
+    "Kükürt dioksit ve azot oksitleri",
+    "Helyum ve neon",
+    "Hidrojen ve oksijen"
+   ],
+   "answer": 1,
+   "explanation": "Fosil yakıtların yanmasıyla çıkan kükürt ve azot oksitleri, havadaki su ile birleşip asit yağmuruna yol açar."
+  },
+  {
+   "no": 16,
+   "unit": "Asitler ve Bazlar",
+   "outcome": "Asitler ve Bazlar",
+   "skill": "Asit yağmurunun etkileri",
+   "scenario": "Bir bölgede asit yağmurları uzun süre etkili olmuştur.",
+   "image": "/denemeler/konu-tarama-asitler-bazlar/q16.svg",
+   "imageAlt": "16. soru görseli",
+   "stem": "Aşağıdakilerden hangisi bu bölgede beklenen sonuçlardan biri DEĞİLDİR?",
+   "options": [
+    "Mermer heykellerin aşınması",
+    "Göl suyunun pH değerinin düşmesi",
+    "Orman ağaçlarının zarar görmesi",
+    "Toprağın veriminin artması"
+   ],
+   "answer": 3,
+   "explanation": "Asit yağmuru topraktaki yararlı mineralleri uzaklaştırır; verimi artırmaz, azaltır."
+  },
+  {
+   "no": 17,
+   "unit": "Asitler ve Bazlar",
+   "outcome": "Asitler ve Bazlar",
+   "skill": "Çözüm önerisi",
+   "scenario": "Bir belediye asit yağmurlarını azaltmak için proje hazırlamaktadır.",
+   "image": "/denemeler/konu-tarama-asitler-bazlar/q17.svg",
+   "imageAlt": "17. soru görseli",
+   "stem": "Aşağıdaki önerilerden hangisi bu amaca uygun DEĞİLDİR?",
+   "options": [
+    "Fabrika bacalarına filtre takılması",
+    "Toplu taşımanın yaygınlaştırılması",
+    "Isınmada kalitesiz kömür kullanımının artırılması",
+    "Güneş ve rüzgâr enerjisinden yararlanılması"
+   ],
+   "answer": 2,
+   "explanation": "Kalitesiz kömür yakmak kükürt dioksit salınımını artırır ve asit yağmurunu çoğaltır."
+  },
+  {
+   "no": 18,
+   "unit": "Asitler ve Bazlar",
+   "outcome": "Asitler ve Bazlar",
+   "skill": "Kontrollü deney",
+   "scenario": "Özdeş iki yumurta kabuğu, eşit hacimde ve aynı sıcaklıktaki sirke ile saf suya konuyor. Bir gün sonra kabuklar inceleniyor.",
+   "image": "/denemeler/konu-tarama-asitler-bazlar/q18.svg",
+   "imageAlt": "18. soru görseli",
+   "stem": "Bu deneyde bağımsız değişken hangisidir?",
+   "options": [
+    "Sıvının türü",
+    "Sıvının hacmi",
+    "Kabuktaki aşınma miktarı",
+    "Sıvının sıcaklığı"
+   ],
+   "answer": 0,
+   "explanation": "Deneyi yapanın değiştirdiği değişken sıvının türüdür. Aşınma bağımlı; hacim, sıcaklık ve kabuk kontrol değişkenidir."
+  },
+  {
+   "no": 19,
+   "unit": "Asitler ve Bazlar",
+   "outcome": "Asitler ve Bazlar",
+   "skill": "Yeni ayıraç",
+   "scenario": "Ceren bir bitki özütünü üç sıvıya damlatmış ve görseldeki renkleri gözlemlemiştir. Aynı özüt Z sıvısında sarı renk vermiştir.",
+   "image": "/denemeler/konu-tarama-asitler-bazlar/q19.svg",
+   "imageAlt": "19. soru görseli",
+   "stem": "Z sıvısı ile ilgili hangisi söylenebilir?",
+   "options": [
+    "Mavi turnusolu kırmızıya çevirir.",
+    "pH değeri 7’den büyüktür.",
+    "Tadı limon gibi ekşi olan bir asittir.",
+    "Nötr bir sıvıdır."
+   ],
+   "answer": 1,
+   "explanation": "Özüt bazik sıvıda sarı renk vermiştir. Z de sarı renk verdiğine göre baziktir; pH’ı 7’den büyüktür."
+  },
+  {
+   "no": 20,
+   "unit": "Asitler ve Bazlar",
+   "outcome": "Asitler ve Bazlar",
+   "skill": "Öncüllü yorum",
+   "scenario": "X ve Y sulu çözeltilerinin pH değerleri cetvelde gösterilmiştir.",
+   "image": "/denemeler/konu-tarama-asitler-bazlar/q20.svg",
+   "imageAlt": "20. soru görseli",
+   "stem": "I. X, mavi turnusolu kırmızıya çevirir.\nII. Y’ye fenolftalein damlatılırsa pembe renk oluşur.\nIII. X’in pH değeri Y’ninkinden büyüktür.\n\nİfadelerinden hangileri doğrudur?",
+   "options": [
+    "Yalnız I",
+    "I, II ve III",
+    "II ve III",
+    "I ve II"
+   ],
+   "answer": 3,
+   "explanation": "X’in pH’ı 3 (asit), Y’nin 12’dir (baz). I ve II doğrudur; X’in pH’ı Y’ninkinden küçüktür."
+  }
+ ]
+}
