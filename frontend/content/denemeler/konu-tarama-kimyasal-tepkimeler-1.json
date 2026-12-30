@@ -178,37 +178,37 @@
       "no": 10,
       "unit": "Kimyasal Tepkimeler",
       "outcome": "Kimyasal Tepkimeler",
-      "skill": "Atomların korunumu",
-      "scenario": "Aşağıdaki denkleştirilmiş tepkimede X ile gösterilen bir madde vardır.",
+      "skill": "Denklem denkleştirme",
+      "scenario": "Metan gazının yanmasına ait tepkime denklemi aşağıda verilmiştir.",
       "image": "/denemeler/konu-tarama-kimyasal-tepkimeler/q10.svg",
       "imageAlt": "10. soru görseli",
-      "stem": "Atomların korunumuna göre X’in formülü hangisidir?",
+      "stem": "Denklem en küçük tam sayılarla denkleştirildiğinde a, b ve c kaç olur?",
       "options": [
-        "H₂O",
-        "H₂",
-        "H₂O₂",
-        "OH"
+        "a = 1, b = 1, c = 2",
+        "a = 2, b = 1, c = 2",
+        "a = 2, b = 2, c = 1",
+        "a = 3, b = 1, c = 4"
       ],
-      "answer": 0,
-      "explanation": "Kalan 12 H ve 6 O atomu, 6 H₂O oluşturur."
+      "answer": 1,
+      "explanation": "CH₄ + 2O₂ → CO₂ + 2H₂O. Her iki tarafta 1 C, 4 H ve 4 O atomu vardır."
     },
     {
       "no": 11,
       "unit": "Kimyasal Tepkimeler",
       "outcome": "Kimyasal Tepkimeler",
       "skill": "Model yorumlama",
-      "scenario": "X₂ ve Y₂ gazlarının tam verimle tepkimesi modellenmiştir.",
+      "scenario": "Aşağıda dört olayın önceki ve sonraki tanecik modelleri verilmiştir.",
       "image": "/denemeler/konu-tarama-kimyasal-tepkimeler/q11.svg",
       "imageAlt": "11. soru görseli",
-      "stem": "Bu tepkimenin en küçük tam sayılarla denklemi hangisidir?",
+      "stem": "Hangi modelde kimyasal tepkime gerçekleşmiştir?",
       "options": [
-        "2X₂ + 6Y₂ → 2XY₃",
-        "X₂ + 3Y₂ → X₂Y₆",
-        "X₂ + 3Y₂ → 2XY₃",
-        "2X₂ + 3Y₂ → 4XY₃"
+        "A görseli",
+        "B görseli",
+        "C görseli",
+        "D görseli"
       ],
       "answer": 2,
-      "explanation": "Modelin denklemi 2X₂ + 6Y₂ → 4XY₃'tür; sadeleştirilince X₂ + 3Y₂ → 2XY₃ olur."
+      "explanation": "C’de bağlar kırılıp yeni bağlar kurulmuş, farklı bir molekül oluşmuştur. Diğerlerinde moleküller değişmemiştir."
     },
     {
       "no": 12,
@@ -304,19 +304,19 @@
       "no": 17,
       "unit": "Kimyasal Tepkimeler",
       "outcome": "Kimyasal Tepkimeler",
-      "skill": "Denklem inceleme",
-      "scenario": "Aşağıda dört tepkime denklemi verilmiştir.",
+      "skill": "Atomların korunumu",
+      "scenario": "Hidrojen peroksidin (H₂O₂) ayrışma tepkimesiyle ilgili bir tablo hazırlanmıştır.",
       "image": "/denemeler/konu-tarama-kimyasal-tepkimeler/q17.svg",
       "imageAlt": "17. soru görseli",
-      "stem": "Hangilerinde atomların korunumu sağlanmıştır?",
+      "stem": "Tablodaki K, L ve M yerine sırasıyla hangi sayılar yazılmalıdır?",
       "options": [
-        "I ve II",
-        "I ve IV",
-        "II ve III",
-        "II, III ve IV"
+        "2, 4, 4",
+        "3, 3, 4",
+        "4, 3, 2",
+        "3, 4, 4"
       ],
-      "answer": 2,
-      "explanation": "II ve III’te her iki taraftaki atom sayıları eşittir. I’de Al, IV’te O atomları eşit değildir."
+      "answer": 3,
+      "explanation": "Ürünlerde 2 H₂O ve 1 O₂ olmak üzere 3 molekül, 4 O atomu ve 4 H atomu vardır."
     },
     {
       "no": 18,
