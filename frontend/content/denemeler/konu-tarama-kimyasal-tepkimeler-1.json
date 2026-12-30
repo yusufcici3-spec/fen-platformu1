@@ -178,37 +178,37 @@
       "no": 10,
       "unit": "Kimyasal Tepkimeler",
       "outcome": "Kimyasal Tepkimeler",
-      "skill": "Denklem denkleştirme",
-      "scenario": "Metan gazının yanmasına ait tepkime denklemi aşağıda verilmiştir.",
+      "skill": "Artansız tepkime grafiği",
+      "scenario": "Kapalı kapta gerçekleşen X + Y → Z tepkimesinde maddelerin kütlelerinin zamanla değişimi grafikte verilmiştir.",
       "image": "/denemeler/konu-tarama-kimyasal-tepkimeler/q10.svg",
       "imageAlt": "10. soru görseli",
-      "stem": "Denklem en küçük tam sayılarla denkleştirildiğinde a, b ve c kaç olur?",
+      "stem": "I. Tepkime sonunda X ve Y’den artan madde yoktur.\nII. X ile Y kütlece 3/2 oranında birleşir.\nIII. 24 g X ile 16 g Y’den en fazla 40 g Z oluşur.\n\nİfadelerden hangileri doğrudur?",
       "options": [
-        "a = 1, b = 1, c = 2",
-        "a = 2, b = 1, c = 2",
-        "a = 2, b = 2, c = 1",
-        "a = 3, b = 1, c = 4"
+        "Yalnız I",
+        "I ve II",
+        "II ve III",
+        "I, II ve III"
       ],
-      "answer": 1,
-      "explanation": "CH₄ + 2O₂ → CO₂ + 2H₂O. Her iki tarafta 1 C, 4 H ve 4 O atomu vardır."
+      "answer": 3,
+      "explanation": "X ve Y sıfıra inmiştir. Oran 12/8 = 3/2’dir. Miktarlar iki katına çıkınca 40 g Z oluşur."
     },
     {
       "no": 11,
       "unit": "Kimyasal Tepkimeler",
       "outcome": "Kimyasal Tepkimeler",
-      "skill": "Model yorumlama",
-      "scenario": "Aşağıda dört olayın önceki ve sonraki tanecik modelleri verilmiştir.",
+      "skill": "Artanlı tepkime grafiği",
+      "scenario": "Kapalı kapta gerçekleşen K + L → M tepkimesinde maddelerin kütlelerinin zamanla değişimi grafikte verilmiştir.",
       "image": "/denemeler/konu-tarama-kimyasal-tepkimeler/q11.svg",
       "imageAlt": "11. soru görseli",
-      "stem": "Hangi modelde kimyasal tepkime gerçekleşmiştir?",
+      "stem": "Artan maddenin tamamen tükenmesi için kaba en az kaç gram L daha eklenmelidir?",
       "options": [
-        "A görseli",
-        "B görseli",
-        "C görseli",
-        "D görseli"
+        "2 g",
+        "3 g",
+        "5 g",
+        "8 g"
       ],
-      "answer": 2,
-      "explanation": "C’de bağlar kırılıp yeni bağlar kurulmuş, farklı bir molekül oluşmuştur. Diğerlerinde moleküller değişmemiştir."
+      "answer": 0,
+      "explanation": "20 g K ile 8 g L birleşmiştir (5/2). Artan 5 g K için 2 g L gerekir."
     },
     {
       "no": 12,
@@ -304,19 +304,19 @@
       "no": 17,
       "unit": "Kimyasal Tepkimeler",
       "outcome": "Kimyasal Tepkimeler",
-      "skill": "Atomların korunumu",
-      "scenario": "Hidrojen peroksidin (H₂O₂) ayrışma tepkimesiyle ilgili bir tablo hazırlanmıştır.",
+      "skill": "Artanlı tepkime, sütun grafiği",
+      "scenario": "X + Y → Z tepkimesinde maddelerin başlangıç ve son kütleleri sütun grafiğinde verilmiştir.",
       "image": "/denemeler/konu-tarama-kimyasal-tepkimeler/q17.svg",
       "imageAlt": "17. soru görseli",
-      "stem": "Tablodaki K, L ve M yerine sırasıyla hangi sayılar yazılmalıdır?",
+      "stem": "Aynı tepkime 32 g X ve 10 g Y ile yapılırsa en fazla kaç gram Z oluşur ve hangi maddeden ne kadar artar?",
       "options": [
-        "2, 4, 4",
-        "3, 3, 4",
-        "4, 3, 2",
-        "3, 4, 4"
+        "42 g Z; artan yok",
+        "40 g Z; 2 g Y",
+        "40 g Z; 2 g X",
+        "36 g Z; 6 g Y"
       ],
-      "answer": 3,
-      "explanation": "Ürünlerde 2 H₂O ve 1 O₂ olmak üzere 3 molekül, 4 O atomu ve 4 H atomu vardır."
+      "answer": 1,
+      "explanation": "16 g X ile 4 g Y birleşir (4/1). 32 g X için 8 g Y gerekir; 2 g Y artar ve 40 g Z oluşur."
     },
     {
       "no": 18,
