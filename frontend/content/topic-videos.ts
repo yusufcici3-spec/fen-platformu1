@@ -11,6 +11,7 @@ export const TOPIC_VIDEOS: Record<string, { videoId: string; note?: string }> = 
   "6/gunes-sistemi-ve-tutulmalar": { videoId: "6-sinif-1-unite" },
   "6/kuvvetin-etkisinde-hareket": { videoId: "6-sinif-2-unite" },
   "6/canlilarda-sistemler": { videoId: "6-sinif-3-unite" },
+  "6/isigin-yansimasi-ve-renkler": { videoId: "6-sinif-4-unite" },
   "7/uzay-cagi": { videoId: "7-sinif-1-unite" },
   "7/kuvvet-ve-enerjiyi-kesfedelim": { videoId: "7-sinif-2-unite" },
   "7/vucudumuzdaki-sistemler": { videoId: "7-sinif-3-unite" },

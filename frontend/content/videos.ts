@@ -53,6 +53,15 @@ export const videos = [
     link: { href: "/sinif/6/canlilarda-sistemler", label: "Konu anlatımını aç" },
   },
   {
+    id: "6-sinif-4-unite",
+    grade: "6. SINIF · 4. ÜNİTE",
+    title: "Işığın Yansıması ve Renkler",
+    description: "6. sınıf 4. ünite: yansıma ve yansıma kanunu, periskop, düz, çukur ve tümsek aynalar, ışığın soğurulması, renkler ve güneş enerjisi; kısa bir soru turu.",
+    src: "/videolar/6-sinif-4-unite-isik-ve-renkler.mp4",
+    poster: "/videolar/6-sinif-4-unite-isik-ve-renkler.jpg",
+    link: { href: "/sinif/6/isigin-yansimasi-ve-renkler", label: "Konu anlatımını aç" },
+  },
+  {
     id: "7-sinif-2-unite",
     grade: "7. SINIF · 2. ÜNİTE",
     title: "Kuvvet ve Enerjiyi Keşfedelim",
