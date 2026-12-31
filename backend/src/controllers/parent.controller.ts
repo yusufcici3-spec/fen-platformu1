@@ -74,9 +74,8 @@ export const linkChild = catchAsync(async (req: Request, res: Response) => {
 });
 
 /**
- * [Veli] Bağlı bir çocuğun gelişim raporunu, çalışma sürelerini, deneme
- * sonuçlarını ve öğretmen notlarını getirir. Yalnızca kendi bağlı
- * çocukları için erişime izin verilir.
+ * [Veli] Bağlı çocuğun gelişim raporunu ve günlük çalışma planını getirir.
+ * Her veri sorgusu yalnızca öğrenci onaylı veli bağlantısı doğrulandıktan sonra yapılır.
  */
 export const getChildReport = catchAsync(async (req: Request, res: Response) => {
   const link = await prisma.parentChild.findUnique({
@@ -84,7 +83,12 @@ export const getChildReport = catchAsync(async (req: Request, res: Response) => 
   });
   if (!link || link.status !== "APPROVED") throw new ApiError(403, "Bu öğrenciye erişim yetkiniz yok.");
 
-  const [child, report, examResults, teacherNotes] = await Promise.all([
+  const today = new Date();
+  today.setUTCHours(0, 0, 0, 0);
+  const sevenDaysAgo = new Date(today);
+  sevenDaysAgo.setUTCDate(sevenDaysAgo.getUTCDate() - 6);
+
+  const [child, report, examResults, teacherNotes, todayPlan, topicProgress, recentStudyLogs] = await Promise.all([
     prisma.user.findUnique({
       where: { id: req.params.childId },
       select: { id: true, firstName: true, lastName: true, classLevel: true, points: true, currentStreak: true },
@@ -101,7 +105,28 @@ export const getChildReport = catchAsync(async (req: Request, res: Response) => 
       include: { teacher: { select: { firstName: true, lastName: true } } },
       orderBy: { createdAt: "desc" },
     }),
+    prisma.studyPlanItem.findMany({
+      where: { userId: req.params.childId, date: today },
+      orderBy: { order: "asc" },
+      include: { topic: { select: { title: true } } },
+    }),
+    prisma.progress.findMany({
+      where: { userId: req.params.childId },
+      orderBy: { lastActivity: "desc" },
+      take: 30,
+      include: { topic: { select: { title: true, unit: { select: { title: true } } } } },
+    }),
+    prisma.studyTimeLog.findMany({
+      where: { userId: req.params.childId, date: { gte: sevenDaysAgo } },
+      orderBy: [{ date: "desc" }, { createdAt: "desc" }],
+      take: 30,
+      select: { id: true, date: true, minutes: true, source: true },
+    }),
   ]);
 
-  return sendSuccess(res, { child, report, examResults, teacherNotes }, "Çocuk gelişim raporu.");
+  return sendSuccess(
+    res,
+    { child, report, examResults, teacherNotes, todayPlan, topicProgress, recentStudyLogs },
+    "Çocuk gelişim raporu."
+  );
 });
