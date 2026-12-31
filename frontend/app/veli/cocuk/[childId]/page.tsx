@@ -15,6 +15,9 @@ interface ChildReportResponse {
   report: AnalysisReport;
   examResults: { id: string; successPercent: number; finishedAt: string | null; exam: { title: string; type: string } }[];
   teacherNotes: TeacherNote[];
+  todayPlan: { id: string; title: string; description: string | null; estimatedMinutes: number; isCompleted: boolean; completedAt: string | null; topic: { title: string } | null }[];
+  topicProgress: { id: string; completion: number; score: number; lastActivity: string; topic: { title: string; unit: { title: string } } }[];
+  recentStudyLogs: { id: string; date: string; minutes: number; source: string }[];
 }
 
 export default function ChildReportPage({ params }: { params: { childId: string } }) {
@@ -28,17 +31,19 @@ export default function ChildReportPage({ params }: { params: { childId: string 
 function ChildReportContent({ childId }: { childId: string }) {
   const { accessToken } = useAuth();
   const [data, setData] = useState<ChildReportResponse | null>(null);
+  const [error, setError] = useState<string | null>(null);
 
   useEffect(() => {
     if (!accessToken) return;
-    apiFetch<ChildReportResponse>(`/veli/cocuk/${childId}/rapor`, { token: accessToken }).then((res) => setData(res.data ?? null));
+    apiFetch<ChildReportResponse>(`/veli/cocuk/${childId}/rapor`, { token: accessToken })
+      .then((res) => setData(res.data ?? null))
+      .catch((err) => setError(err instanceof Error ? err.message : "Rapor yüklenemedi."));
   }, [accessToken, childId]);
 
-  if (!data) {
-    return <p className="p-10 text-center text-sm text-lab-inkMuted">Yükleniyor...</p>;
-  }
+  if (error) return <p className="p-10 text-center text-sm text-reaction-dark">{error}</p>;
+  if (!data) return <p className="p-10 text-center text-sm text-lab-inkMuted">Yükleniyor...</p>;
 
-  const { child, report, examResults, teacherNotes } = data;
+  const { child, report, examResults, teacherNotes, todayPlan, topicProgress, recentStudyLogs } = data;
 
   return (
     <div className="mx-auto max-w-4xl px-4 py-10 sm:px-6 lg:px-8">
@@ -49,7 +54,7 @@ function ChildReportContent({ childId }: { childId: string }) {
         {child.firstName} {child.lastName}
       </h1>
       <p className="text-sm text-lab-inkMuted dark:text-lab-paper/60">
-        {child.classLevel}. Sınıf · ⭐ {child.points} puan · 🔥 {child.currentStreak} gün seri
+        {child.classLevel ?? "Sınıf bilgisi yok"}. Sınıf · ⭐ {child.points} puan · 🔥 {child.currentStreak} gün seri
       </p>
 
       <div className="mt-6 grid gap-6 lg:grid-cols-[auto_1fr] lg:items-center">
@@ -77,7 +82,69 @@ function ChildReportContent({ childId }: { childId: string }) {
       </div>
 
       <Card className="mt-6">
-        <h2 className="font-display text-sm font-semibold">Haftalık Çalışma Grafiği</h2>
+        <h2 className="font-display text-sm font-semibold">🗓️ Bugünkü Çalışma Programı</h2>
+        {todayPlan.length === 0 ? (
+          <p className="mt-2 text-sm text-lab-inkMuted">Bugün için kayıtlı çalışma programı bulunmuyor.</p>
+        ) : (
+          <ul className="mt-3 space-y-2">
+            {todayPlan.map((item) => (
+              <li key={item.id} className="flex items-start justify-between gap-3 rounded-lg border border-lab-paperLine p-3 text-sm dark:border-white/10">
+                <div>
+                  <p className="font-medium">{item.title}</p>
+                  {item.topic?.title && <p className="text-xs text-lab-inkMuted">{item.topic.title}</p>}
+                  {item.description && <p className="mt-1 text-xs text-lab-inkMuted">{item.description}</p>}
+                  <p className="mt-1 text-xs text-lab-inkMuted">Tahmini {item.estimatedMinutes} dakika</p>
+                </div>
+                <span className={item.isCompleted ? "shrink-0 text-xs font-semibold text-beaker" : "shrink-0 text-xs text-lab-inkMuted"}>
+                  {item.isCompleted ? "✓ Tamamlandı" : "Bekliyor"}
+                </span>
+              </li>
+            ))}
+          </ul>
+        )}
+      </Card>
+
+      <div className="mt-4 grid gap-4 lg:grid-cols-2">
+        <Card>
+          <h2 className="font-display text-sm font-semibold">📚 Konu İlerlemeleri</h2>
+          {topicProgress.length === 0 ? (
+            <p className="mt-2 text-sm text-lab-inkMuted">Henüz konu ilerlemesi kaydedilmedi.</p>
+          ) : (
+            <ul className="mt-3 space-y-3">
+              {topicProgress.map((item) => (
+                <li key={item.id} className="text-sm">
+                  <div className="flex justify-between gap-2">
+                    <span>{item.topic.title}</span>
+                    <span className="font-mono text-xs">%{item.completion}</span>
+                  </div>
+                  <p className="text-xs text-lab-inkMuted">{item.topic.unit.title}</p>
+                  <div className="mt-1 h-1.5 overflow-hidden rounded-full bg-lab-paperLine dark:bg-white/10">
+                    <div className="h-full rounded-full bg-beaker" style={{ width: `${Math.max(0, Math.min(100, item.completion))}%` }} />
+                  </div>
+                </li>
+              ))}
+            </ul>
+          )}
+        </Card>
+        <Card>
+          <h2 className="font-display text-sm font-semibold">⏱️ Son 7 Günün Çalışma Kayıtları</h2>
+          {recentStudyLogs.length === 0 ? (
+            <p className="mt-2 text-sm text-lab-inkMuted">Henüz çalışma süresi kaydı yok.</p>
+          ) : (
+            <ul className="mt-3 space-y-2">
+              {recentStudyLogs.map((log) => (
+                <li key={log.id} className="flex items-center justify-between gap-2 text-sm">
+                  <span>{new Date(log.date).toLocaleDateString("tr-TR")} · {studySourceLabel(log.source)}</span>
+                  <span className="font-mono">{log.minutes} dk</span>
+                </li>
+              ))}
+            </ul>
+          )}
+        </Card>
+      </div>
+
+      <Card className="mt-6">
+        <h2 className="font-display text-sm font-semibold">Haftalık Soru Çözme Grafiği</h2>
         <TrendChart data={report.weeklyChart} dataKeyLabel="Çözülen Soru" />
       </Card>
 
@@ -130,6 +197,17 @@ function ChildReportContent({ childId }: { childId: string }) {
       </div>
     </div>
   );
+}
+
+function studySourceLabel(source: string) {
+  const labels: Record<string, string> = {
+    question: "Soru çözümü",
+    exam: "Deneme",
+    game: "Eğitsel oyun",
+    experiment: "Deney",
+    topic: "Konu çalışması",
+  };
+  return labels[source] ?? "Çalışma";
 }
 
 function TopicRateList({ topics, emptyText, tone }: { topics: TopicRate[]; emptyText: string; tone: "good" | "weak" }) {
