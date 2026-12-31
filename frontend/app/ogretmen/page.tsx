@@ -7,6 +7,7 @@ import { EmptyPanelState } from "@/components/ui/EmptyPanelState";
 import { useAuth } from "@/context/AuthContext";
 import Link from "next/link";
 import { AdminResults } from "@/app/online-deneme/OnlineExam";
+import { GRADE_EXAMS } from "@/app/online-deneme/exams";
 
 const NAV_ITEMS = [
   { href: "/ogretmen", label: "Genel Bakış", icon: "🏠" },
@@ -32,10 +33,12 @@ function TeacherPanelContent() {
         Konu ve soru oluşturma araçların burada yer alacak.
       </p>
 
-      <div className="my-4">
-        <h2 className="mb-2 font-display text-lg font-bold">8. Sınıf Online Deneme 1 sonuçları</h2>
-        <AdminResults slug="deneme-1" />
-      </div>
+      {[...GRADE_EXAMS, { slug: "deneme-1", title: "8. Sınıf Online Deneme 1" }].map((exam) => (
+        <div key={exam.slug} className="my-4">
+          <h2 className="mb-2 font-display text-lg font-bold">{exam.title} sonuçları</h2>
+          <AdminResults slug={exam.slug} />
+        </div>
+      ))}
 
       <Link
         href="/yonetici/konular"

@@ -239,7 +239,7 @@ export function OnlineExam({ slug }: { slug: string }) {
               </div>
             </div>
             <div className="relative overflow-hidden bg-gradient-to-r from-[#0d376c] to-[#14508b] px-5 py-6 text-center text-white">
-              <p className="inline-flex rounded-full bg-sky-100 px-5 py-1.5 text-sm font-black tracking-wide text-[#10264b]">LGS FEN BİLİMLERİ</p>
+              <p className="inline-flex rounded-full bg-sky-100 px-5 py-1.5 text-sm font-black tracking-wide text-[#10264b]">{slug === "deneme-8" || slug === "deneme-1" ? "LGS FEN BİLİMLERİ" : "FEN BİLİMLERİ"}</p>
               <h2 className="mt-3 text-2xl font-black tracking-tight sm:text-3xl">DİJİTAL DENEME KARNESİ</h2>
               <p className="mt-1 text-sm text-sky-100">Sınav performansın ve konu gelişimin</p>
             </div>

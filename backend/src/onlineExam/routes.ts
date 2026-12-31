@@ -7,6 +7,10 @@ import { sendSuccess, ApiError } from "../utils/apiResponse";
 import { requireAuth } from "../middleware/auth";
 import { requireRole } from "../middleware/role";
 import encrypted from "./deneme2.enc";
+import sinif5 from "./sinif5.enc";
+import sinif6 from "./sinif6.enc";
+import sinif7 from "./sinif7.enc";
+import sinif8 from "./sinif8.enc";
 
 /**
  * Saatli online deneme: üyeliksiz, yalnızca ad soyad ile katılım.
@@ -50,7 +54,22 @@ function rehearsalSchedule(slug: string, entryExamId?: string): Schedule {
   return { id: `gprova-${start}`, title: "Gerçek Sorularla Prova (yalnızca öğretmen)", start, end, rankingAt: end + MIN };
 }
 
+// 3 Ocak 2027 Pazar 19.00: her sınıf için ayrı sınav, ayrı sıralama.
+const GRADE_EXAMS: Record<string, { title: string; data: string }> = {
+  "deneme-5": { title: "5. Sınıf Online Deneme", data: sinif5 },
+  "deneme-6": { title: "6. Sınıf Online Deneme", data: sinif6 },
+  "deneme-7": { title: "7. Sınıf Online Deneme", data: sinif7 },
+  "deneme-8": { title: "8. Sınıf Online Deneme 2", data: sinif8 },
+};
+const GRADE_START = Date.parse("2027-01-03T19:00:00+03:00");
+
+function gradeSchedule(slug: string): Schedule {
+  const end = GRADE_START + 30 * MIN;
+  return { id: `2027-01-03-${slug}`, title: GRADE_EXAMS[slug].title, start: GRADE_START, end, rankingAt: end };
+}
+
 function scheduleFor(slug: string, entryExamId?: string): Schedule {
+  if (Object.prototype.hasOwnProperty.call(GRADE_EXAMS, slug)) return gradeSchedule(slug);
   if (slug.startsWith(REHEARSAL_PREFIX)) return rehearsalSchedule(slug, entryExamId);
   if (slug === "deneme-1") return mainSchedule();
   if (slug === "prova") {
@@ -75,19 +94,36 @@ const PRACTICE: Question[] = [
   { image: practiceImage(3, "4 - 1 kaçtır?"), answer: "C", code: "-", topic: "Prova konusu 2" },
 ];
 
-let decrypted: Question[] | null = null;
+function decrypt(data: string, envName: string): Question[] {
+  const key = Buffer.from((process.env[envName] ?? "").trim(), "hex");
+  if (key.length !== 32) throw new ApiError(503, "Sınav içeriği henüz hazır değil.");
+  const raw = Buffer.from(data, "base64");
+  const decipher = crypto.createDecipheriv("aes-256-gcm", key, raw.subarray(0, 12));
+  decipher.setAuthTag(raw.subarray(12, 28));
+  const text = Buffer.concat([decipher.update(raw.subarray(28)), decipher.final()]).toString("utf8");
+  return (JSON.parse(text) as { questions: Question[] }).questions;
+}
+
+const cache = new Map<string, Question[]>();
 function questionsFor(slug: string): Question[] {
   if (slug === "prova") return PRACTICE;
-  if (!decrypted) {
-    const key = Buffer.from((process.env.ONLINE_EXAM_KEY2 ?? "").trim(), "hex");
-    if (key.length !== 32) throw new ApiError(503, "Sınav içeriği henüz hazır değil.");
-    const raw = Buffer.from(encrypted, "base64");
-    const decipher = crypto.createDecipheriv("aes-256-gcm", key, raw.subarray(0, 12));
-    decipher.setAuthTag(raw.subarray(12, 28));
-    const text = Buffer.concat([decipher.update(raw.subarray(28)), decipher.final()]).toString("utf8");
-    decrypted = (JSON.parse(text) as { questions: Question[] }).questions;
+  const isGrade = Object.prototype.hasOwnProperty.call(GRADE_EXAMS, slug);
+  const id = isGrade ? slug : "deneme-1";
+  let list = cache.get(id);
+  if (!list) {
+    list = isGrade ? decrypt(GRADE_EXAMS[slug].data, "ONLINE_EXAM_KEY3") : decrypt(encrypted, "ONLINE_EXAM_KEY2");
+    cache.set(id, list);
   }
-  return decrypted;
+  return list;
+}
+
+// Sorular sınavdan önce açılabiliyor mu? İçerik göndermez, yalnızca evet/hayır.
+function isReady(slug: string): boolean {
+  try {
+    return questionsFor(slug).length > 0;
+  } catch {
+    return false;
+  }
 }
 
 let ready: Promise<void> | null = null;
@@ -132,6 +168,7 @@ async function findEntry(req: Request, slug: string): Promise<Entry | null> {
   if (!entry) return null;
   const matches = slug === "prova" ? entry.exam_id.startsWith("prova-")
     : slug.startsWith(REHEARSAL_PREFIX) ? entry.exam_id.startsWith("gprova-")
+    : Object.prototype.hasOwnProperty.call(GRADE_EXAMS, slug) ? entry.exam_id === gradeSchedule(slug).id
     : entry.exam_id === slug;
   return matches ? entry : null;
 }
@@ -209,7 +246,7 @@ router.get(
     const entry = await findEntry(req, slug);
     const schedule = scheduleFor(slug, entry?.exam_id);
     const now = Date.now();
-    const data: Record<string, unknown> = { ...schedule, now };
+    const data: Record<string, unknown> = { ...schedule, now, ready: isReady(slug) };
 
     if (entry) {
       data.name = entry.name;
