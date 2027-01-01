@@ -80,6 +80,15 @@ export const videos = [
     link: { href: "/sinif/7/vucudumuzdaki-sistemler", label: "Konu anlatımını aç" },
   },
   {
+    id: "7-sinif-4-unite",
+    grade: "7. SINIF · 4. ÜNİTE",
+    title: "Işığın Kırılması ve Mercekler",
+    description: "7. sınıf 4. ünite (FB.7.4.1–3): ışığın kırılması, prizma, ince ve kalın kenarlı mercekler, odak noktası, merceklerin kullanım alanları; kısa bir soru turu. Seslendirme: dfki Türkçe sesi (Piper, CC BY-NC-SA 4.0).",
+    src: "/videolar/7-sinif-4-unite-isik-kirilmasi-mercekler.mp4",
+    poster: "/videolar/7-sinif-4-unite-isik-kirilmasi-mercekler.jpg",
+    link: { href: "/sinif/7/isigin-kirilmasi-ve-mercekler", label: "Konu anlatımını aç" },
+  },
+  {
     id: "7-sinif-5-unite",
     grade: "7. SINIF · 5. ÜNİTE",
     title: "Maddenin Doğasına Yolculuk",
